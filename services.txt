@@ -1,0 +1,1240 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS — ALL SERVICES HUB & DIRECTORY (GREATER SYDNEY)
+     Remodeled: Live Dispatch Quote Card (Unified Sheets + Email + CRM D1)
+     • Interactive 6-Division Service Cards + Live Search (26 Sub-Services)
+     • One-Visit Sydney Combo Bundles • 4-Step Process • Spotlight FAQs
+     • JSON-LD SEO Schema • Strict Australian English • Zero /services-2/ URLs
+     ========================================================================== -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "name": "Squeaky Kleaners Pty Ltd",
+      "url": "https://squeakykleaners.com.au/services/",
+      "telephone": "+61290703139",
+      "email": "info@squeakykleaners.com.au",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "200A Marion St",
+        "addressLocality": "Bankstown",
+        "addressRegion": "NSW",
+        "postalCode": "2200",
+        "addressCountry": "AU"
+      },
+      "areaServed": "Greater Sydney, NSW"
+    },
+    {
+      "@type": "ItemList",
+      "name": "Squeaky Kleaners Greater Sydney Services",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Junk & Rubbish Removal", "url": "https://squeakykleaners.com.au/junk-rubbish-removal/" },
+        { "@type": "ListItem", "position": 2, "name": "End of Lease & Residential Cleaning", "url": "https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/" },
+        { "@type": "ListItem", "position": 3, "name": "Carpet & Upholstery Steam Cleaning", "url": "https://squeakykleaners.com.au/carpet-upholstery/" },
+        { "@type": "ListItem", "position": 4, "name": "Hard Floors & Exterior Cleaning", "url": "https://squeakykleaners.com.au/hard-floors/" },
+        { "@type": "ListItem", "position": 5, "name": "Oven & BBQ Cleaning", "url": "https://squeakykleaners.com.au/oven-bbq-cleaning/" },
+        { "@type": "ListItem", "position": 6, "name": "Commercial & Strata Cleaning", "url": "https://squeakykleaners.com.au/commercial-strata/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I combine multiple cleaning and rubbish removal services in one booking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can bundle End of Lease cleaning, 110°C carpet steam, oven degreasing, pressure washing, and junk removal into one coordinated Greater Sydney visit with bundle savings and a single ABN GST tax invoice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast do you send a written quote across Sydney?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our Bankstown dispatch team responds with a clear written quote within 15 to 30 minutes during operating hours (7:00 AM – 8:00 PM, 7 days a week)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are your Sydney crews insured and police-checked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every crew member is trained, national police-checked, and backed by $10 million Public Liability Insurance plus SafeWork NSW SWMS documentation for strata and commercial sites."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer a Bond-Back or service re-clean guarantee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Eligible End of Lease and checklist cleans include our 72-hour free re-clean guarantee for any checklist item raised during inspection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which suburbs across Greater Sydney do you service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We dispatch 7 days a week across Greater Sydney—including Sydney CBD, Inner West, Eastern Suburbs, North Shore, Northern Beaches, Parramatta, Hills District, Bankstown, Sutherland Shire, and Western Sydney."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  header, .site-header, .elementor-location-header { margin-bottom: 0 !important; }
+  .entry-header, .page-header, .ast-archive-description { display: none !important; margin: 0 !important; padding: 0 !important; }
+  .site-content, .entry-content, .elementor-section, .elementor-container,
+  .elementor-column, .elementor-column-wrap, .elementor-widget-wrap,
+  .elementor-widget-html, .elementor-widget-container, .e-con, .e-con-inner,
+  .wp-block-post-content { margin-top: 0 !important; padding-top: 0 !important; --padding-top: 0px !important; }
+
+  #sk-svc-page {
+    --sk-teal-deep: #021c1b;
+    --sk-teal-dark: #032524;
+    --sk-teal-mid: #0a5f5e;
+    --sk-teal-soft: #e6f4f1;
+    --sk-teal-tint: #f0f9f7;
+    --sk-gold: #ffd23f;
+    --sk-orange: #ff9f1c;
+    --sk-ink: #0f172a;
+    --sk-body: #334155;
+    --sk-muted: #64748b;
+    --sk-border: #e2e8f0;
+    --sk-surface: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--sk-ink);
+    background: #ffffff;
+    width: 100%;
+    overflow-x: clip;
+  }
+  #sk-svc-page *, #sk-svc-page *::before, #sk-svc-page *::after { box-sizing: border-box; }
+  #sk-svc-page a { text-decoration: none; }
+
+  .sk-sp-wrap { max-width: 1220px; margin: 0 auto; }
+  .sk-sp-sec { padding: clamp(50px, 6.2vw, 82px) clamp(16px, 4vw, 48px); }
+  .sk-sp-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px; border-radius: 999px;
+    font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em;
+    background: var(--sk-teal-soft); color: var(--sk-teal-mid); border: 1px solid rgba(10,95,94,0.22);
+    margin-bottom: 12px;
+  }
+  .sk-sp-eyebrow--dark { background: rgba(255,210,63,0.14); color: var(--sk-gold); border-color: rgba(255,210,63,0.42); }
+  .sk-sp-dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 4px rgba(34,197,94,0.25); }
+  .sk-sp-h2 { font-size: clamp(25px, 3.3vw, 40px); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; color: var(--sk-teal-dark); margin: 0 0 10px; }
+  .sk-sp-h2 span { color: var(--sk-teal-mid); }
+  .sk-sp-lead { margin: 0; font-size: 15px; line-height: 1.62; color: var(--sk-muted); max-width: 700px; }
+
+  /* ========================================================================
+     SECTION 1: HERO + LIVE DISPATCH QUOTE CARD
+     ======================================================================== */
+  .sk-sp-hero {
+    position: relative; overflow: hidden; color: #ffffff;
+    background: radial-gradient(circle at 12% 10%, rgba(255,210,63,0.14) 0%, transparent 45%),
+                linear-gradient(135deg, #021c1b 0%, #032524 55%, #074443 100%);
+    padding: clamp(42px, 5.5vw, 72px) clamp(16px, 4vw, 48px) clamp(48px, 6vw, 76px);
+  }
+  .sk-sp-vid-layer { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+  .sk-sp-vid-layer video { width: 100%; height: 100%; object-fit: cover; opacity: 0.22; }
+  .sk-sp-vid-scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(110deg, rgba(2,28,27,0.88) 0%, rgba(3,37,36,0.82) 55%, rgba(2,28,27,0.94) 100%); pointer-events: none; }
+
+  .sk-sp-hero-grid {
+    position: relative; z-index: 2; max-width: 1220px; margin: 0 auto;
+    display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: clamp(28px, 4.5vw, 58px); align-items: center;
+  }
+  .sk-sp-crumb { display: flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; color: rgba(255,255,255,0.72); margin-bottom: 12px; }
+  .sk-sp-crumb a { color: #99f6e4; }
+  .sk-sp-crumb a:hover { color: var(--sk-gold); }
+  .sk-sp-h1 { font-size: clamp(30px, 4.1vw, 48px); font-weight: 900; line-height: 1.08; letter-spacing: -0.028em; color: #ffffff; margin: 0 0 14px; }
+  .sk-sp-h1 strong { color: var(--sk-gold); font-weight: 900; }
+  .sk-sp-hero-sub { font-size: clamp(14.8px, 1.25vw, 16.5px); line-height: 1.64; color: #d1fae5; margin: 0 0 22px; max-width: 560px; }
+
+  .sk-sp-trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 560px; margin-bottom: 22px; }
+  .sk-sp-trust-tile {
+    display: flex; align-items: center; gap: 10px; padding: 11px 13px; border-radius: 14px;
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
+  }
+  .sk-sp-trust-ico {
+    width: 34px; height: 34px; border-radius: 10px; background: rgba(255,210,63,0.16); color: var(--sk-gold);
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-sp-trust-ico svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .sk-sp-trust-tile strong { display: block; font-size: 12.5px; font-weight: 900; color: #ffffff; }
+  .sk-sp-trust-tile small { display: block; font-size: 11px; color: #99f6e4; font-weight: 600; }
+
+  .sk-sp-hero-links { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .sk-sp-btn-primary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 22px; border-radius: 999px;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%);
+    color: #021c1b !important; font-size: 14px; font-weight: 900;
+    box-shadow: 0 10px 24px rgba(255,159,28,0.34); transition: transform .18s ease;
+  }
+  .sk-sp-btn-primary:hover { transform: translateY(-2px); }
+  .sk-sp-btn-ghost {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 12px 18px; border-radius: 999px;
+    background: rgba(255,255,255,0.09); border: 1.5px solid rgba(255,255,255,0.28);
+    color: #ffffff !important; font-size: 13.8px; font-weight: 800; transition: all .18s ease;
+  }
+  .sk-sp-btn-ghost:hover { background: rgba(255,255,255,0.18); border-color: var(--sk-gold); }
+
+  /* LIVE DISPATCH QUOTE CARD */
+  .sk-quote-card {
+    position: relative; background: #ffffff; color: var(--sk-ink); border-radius: 22px;
+    padding: 24px 24px 22px; border: 2px solid rgba(255,210,63,0.58);
+    box-shadow: 0 26px 60px rgba(0,0,0,0.38); width: 100%; max-width: 490px; margin-left: auto;
+  }
+  .sk-fast-ribbon {
+    display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px;
+    background: var(--sk-teal-dark); color: var(--sk-gold); font-size: 11px; font-weight: 900;
+    margin-bottom: 12px; letter-spacing: .02em;
+  }
+  .sk-fast-ribbon i { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; display: inline-block; box-shadow: 0 0 0 3px rgba(34,197,94,0.32); }
+  .sk-q-title { margin: 0; font-size: 22px; font-weight: 900; color: var(--sk-teal-dark); letter-spacing: -0.02em; }
+  .sk-q-sub { margin: 4px 0 14px; font-size: 12.2px; color: var(--sk-muted); font-weight: 600; }
+
+  .sk-q-field { margin-bottom: 11px; }
+  .sk-q-field label { display: block; font-size: 12px; font-weight: 800; color: var(--sk-teal-dark); margin-bottom: 4px; }
+  .sk-q-label-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+  .sk-q-label-row label { margin-bottom: 0; }
+  #sk-svc-page .sk-loc-btn {
+    display: inline-flex !important; align-items: center !important; gap: 5px !important;
+    padding: 3px 9px !important; border-radius: 999px !important;
+    border: 1px solid rgba(10,95,94,0.28) !important; background: var(--sk-teal-soft) !important;
+    color: var(--sk-teal-mid) !important; font-size: 11px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-svc-page .sk-loc-btn:hover { background: var(--sk-teal-mid) !important; color: #ffffff !important; }
+  .sk-q-input, .sk-q-select, .sk-q-textarea {
+    width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 11px;
+    font-size: 13.5px; font-weight: 600; color: var(--sk-ink); background: #ffffff; font-family: inherit; outline: none;
+  }
+  .sk-q-input, .sk-q-select { height: 42px; }
+  .sk-q-textarea { min-height: 62px; padding: 9px 12px; resize: vertical; }
+  .sk-q-input:focus, .sk-q-select:focus, .sk-q-textarea:focus { border-color: var(--sk-teal-mid); box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+  .sk-q-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sk-addr-status { display: none; margin-top: 4px; font-size: 11px; font-weight: 700; color: var(--sk-teal-mid); }
+  .sk-addr-status.is-visible { display: block; }
+  .sk-addr-status.is-error { color: #dc2626; }
+  .sk-q-error { display: none; margin: 0 0 10px; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; }
+  .sk-q-error.is-visible { display: block; }
+  #sk-svc-page .sk-q-submit {
+    width: 100% !important; height: 46px !important; border: none !important; border-radius: 12px !important;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important;
+    font-size: 14.5px !important; font-weight: 900 !important; cursor: pointer !important;
+    box-shadow: 0 10px 22px rgba(255,159,28,0.34) !important;
+  }
+  #sk-svc-page .sk-q-submit:disabled { opacity: .65 !important; cursor: not-allowed !important; }
+  .sk-q-foot { text-align: center; font-size: 11.2px; color: var(--sk-muted); margin: 9px 0 0; }
+  .sk-q-done { display: none; text-align: center; padding: 24px 10px; }
+  .sk-q-done.is-visible { display: block; }
+  #sk-svc-page .sk-q-reset {
+    padding: 10px 18px !important; border-radius: 999px !important; border: 1.5px solid #cbd5e1 !important;
+    background: #ffffff !important; color: var(--sk-teal-dark) !important; font-size: 13px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+
+  /* ========================================================================
+     SECTION 2: INTERACTIVE 6-DIVISION SERVICE HUB CARDS + LIVE SEARCH
+     ======================================================================== */
+  .sk-hub-sec { background: linear-gradient(180deg, #f0f9f7 0%, #ffffff 100%); border-bottom: 1px solid var(--sk-border); scroll-margin-top: 100px; }
+  .sk-hub-controls {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    margin: 22px 0 24px; padding: 14px 16px; border-radius: 18px;
+    background: #ffffff; border: 1.5px solid #d5ebe5; box-shadow: 0 8px 22px rgba(3,37,36,0.05);
+  }
+  .sk-hub-filters { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  #sk-svc-page .sk-hub-pill {
+    padding: 8px 14px !important; border-radius: 999px !important;
+    background: var(--sk-surface) !important; border: 1.5px solid #cbd5e1 !important;
+    color: var(--sk-teal-dark) !important; font-size: 12.2px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-svc-page .sk-hub-pill.is-active, #sk-svc-page .sk-hub-pill:hover {
+    background: var(--sk-teal-dark) !important; border-color: var(--sk-teal-dark) !important; color: var(--sk-gold) !important;
+  }
+  .sk-hub-search-wrap { position: relative; flex: 1 1 240px; max-width: 320px; }
+  .sk-hub-search {
+    width: 100%; height: 40px; padding: 0 14px 0 36px; border-radius: 999px;
+    border: 1.5px solid #cbd5e1; background: var(--sk-surface); color: var(--sk-ink);
+    font-size: 13px; font-weight: 600; font-family: inherit; outline: none;
+  }
+  .sk-hub-search:focus { border-color: var(--sk-teal-mid); background: #ffffff; box-shadow: 0 0 0 3px rgba(10,95,94,0.1); }
+  .sk-hub-search-ico { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; stroke: var(--sk-teal-mid); fill: none; stroke-width: 2.3; pointer-events: none; }
+
+  .sk-hub-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .sk-hub-card {
+    background: #ffffff; border: 1.5px solid #d5ebe5; border-radius: 22px; overflow: hidden;
+    display: flex; flex-direction: column; box-shadow: 0 12px 28px rgba(3,37,36,0.06);
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  }
+  .sk-hub-card:hover { transform: translateY(-4px); border-color: var(--sk-teal-mid); box-shadow: 0 20px 44px rgba(3,37,36,0.12); }
+  .sk-hub-card.is-hidden { display: none; }
+
+  .sk-hub-media { position: relative; aspect-ratio: 16 / 10; background: #021c1b; overflow: hidden; }
+  .sk-hub-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .42s ease; }
+  .sk-hub-card:hover .sk-hub-media img { transform: scale(1.05); }
+  .sk-hub-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(2,28,27,0.12) 0%, rgba(2,28,27,0.68) 100%); pointer-events: none; }
+  .sk-hub-badge {
+    position: absolute; top: 12px; left: 12px; z-index: 2; padding: 4px 10px; border-radius: 999px;
+    background: rgba(2,28,27,0.88); border: 1px solid rgba(255,210,63,0.5);
+    color: var(--sk-gold); font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .05em;
+  }
+  .sk-hub-count {
+    position: absolute; bottom: 12px; right: 12px; z-index: 2; padding: 5px 11px; border-radius: 999px;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%); color: #021c1b; font-size: 11.5px; font-weight: 900;
+  }
+
+  .sk-hub-body { padding: 18px 18px 20px; display: flex; flex-direction: column; flex: 1; }
+  .sk-hub-title { margin: 0 0 7px; font-size: 19.5px; font-weight: 900; line-height: 1.2; color: var(--sk-teal-dark); }
+  .sk-hub-desc { margin: 0 0 13px; font-size: 13.4px; line-height: 1.54; color: var(--sk-body); }
+
+  .sk-hub-sublinks { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+  .sk-hub-chip {
+    display: inline-flex; align-items: center; gap: 4px; padding: 5px 10px; border-radius: 999px;
+    background: var(--sk-teal-tint); border: 1px solid #cce3dd; color: var(--sk-teal-dark) !important;
+    font-size: 11.5px; font-weight: 800; transition: all .15s ease;
+  }
+  .sk-hub-chip:hover { background: var(--sk-teal-dark); border-color: var(--sk-teal-dark); color: var(--sk-gold) !important; }
+
+  .sk-hub-foot { margin-top: auto; padding-top: 13px; border-top: 1px solid #e6f0ed; display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; }
+  .sk-hub-go {
+    display: inline-flex; align-items: center; justify-content: center; padding: 10px 14px; border-radius: 999px;
+    background: var(--sk-teal-dark); color: var(--sk-gold) !important; font-size: 12.8px; font-weight: 900; transition: all .18s ease;
+  }
+  .sk-hub-go:hover { background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%); color: #021c1b !important; }
+  #sk-svc-page .sk-hub-quote-btn {
+    padding: 9px 13px !important; border-radius: 999px !important; border: 1.5px solid #cbd5e1 !important;
+    background: #ffffff !important; color: var(--sk-teal-dark) !important; font-size: 12.2px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-svc-page .sk-hub-quote-btn:hover { border-color: var(--sk-teal-mid) !important; background: var(--sk-teal-soft) !important; }
+  .sk-hub-empty { display: none; text-align: center; padding: 34px 16px; font-size: 15px; font-weight: 700; color: var(--sk-muted); }
+  .sk-hub-empty.is-visible { display: block; }
+
+  /* ========================================================================
+     SECTION 3: ONE-VISIT SYDNEY COMBO BUNDLES + FULL SERVICE-TYPE MATRIX
+     ======================================================================== */
+  .sk-combo-sec { background: #ffffff; border-bottom: 1px solid var(--sk-border); }
+  .sk-combo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 24px; }
+  .sk-combo-card {
+    background: linear-gradient(145deg, #021c1b 0%, #032524 62%, #074443 100%); color: #ffffff;
+    border-radius: 20px; padding: 22px; border: 1.5px solid rgba(255,210,63,0.34);
+    display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    box-shadow: 0 16px 36px rgba(3,37,36,0.14);
+  }
+  .sk-combo-tag { display: inline-block; align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: rgba(255,210,63,0.16); border: 1px solid rgba(255,210,63,0.45); color: var(--sk-gold); font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; }
+  .sk-combo-card h3 { margin: 8px 0 6px; font-size: 19px; font-weight: 900; color: #ffffff; }
+  .sk-combo-card p { margin: 0 0 12px; font-size: 13.4px; line-height: 1.54; color: #d1fae5; }
+  .sk-combo-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .sk-combo-list li { font-size: 12.6px; font-weight: 700; color: #e6f4f1; display: flex; align-items: center; gap: 7px; }
+  .sk-combo-list li span { color: var(--sk-gold); font-weight: 900; }
+  #sk-svc-page .sk-combo-btn {
+    width: 100% !important; padding: 11px 16px !important; border-radius: 999px !important; border: none !important;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important;
+    font-size: 13.2px !important; font-weight: 900 !important; cursor: pointer !important;
+  }
+
+  /* Quick Access Index of Every Service Page */
+  .sk-idx-wrap { margin-top: 34px; padding: 24px; border-radius: 22px; background: var(--sk-teal-tint); border: 1.5px solid #d5ebe5; }
+  .sk-idx-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 16px; }
+  .sk-idx-col h4 { margin: 0 0 9px; font-size: 13.5px; font-weight: 900; color: var(--sk-teal-dark); text-transform: uppercase; letter-spacing: .05em; }
+  .sk-idx-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .sk-idx-col a { font-size: 13px; font-weight: 700; color: var(--sk-teal-mid); display: inline-flex; align-items: center; gap: 5px; }
+  .sk-idx-col a:hover { color: var(--sk-teal-dark); text-decoration: underline; }
+
+  /* ========================================================================
+     SECTION 4: 4-STEP BOOKING PROCESS + SYDNEY STANDARDS
+     ======================================================================== */
+  .sk-proc-sec { background: var(--sk-surface); border-bottom: 1px solid var(--sk-border); }
+  .sk-proc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+  .sk-proc-card { background: #ffffff; border: 1.5px solid #d5ebe5; border-radius: 18px; padding: 20px; box-shadow: 0 8px 22px rgba(3,37,36,0.04); }
+  .sk-proc-num { width: 32px; height: 32px; border-radius: 10px; background: var(--sk-teal-dark); color: var(--sk-gold); font-size: 13px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 11px; }
+  .sk-proc-card h3 { margin: 0 0 6px; font-size: 16px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-proc-card p { margin: 0; font-size: 13.2px; line-height: 1.54; color: var(--sk-muted); }
+
+  /* ========================================================================
+     SECTION 5: SPOTLIGHT CONSOLE FAQS + FINAL CTA BAND
+     ======================================================================== */
+  .sk-fq-sec { background: #ffffff; color: #0f172a; padding: clamp(54px, 6.8vw, 84px) clamp(16px, 4vw, 48px); }
+  .sk-fq-wrap { max-width: 1220px; margin: 0 auto; }
+  .sk-fq-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+  .sk-fq-count-badge { font-size: 12px; font-weight: 800; color: #032524; background: #f8fafc; border: 1.5px solid #cbd5e1; padding: 8px 16px; border-radius: 999px; white-space: nowrap; }
+  .sk-fq-console { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); gap: 22px; align-items: stretch; }
+  .sk-fq-list { display: flex; flex-direction: column; gap: 10px; }
+  .sk-fq-item { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px; overflow: hidden; transition: all .18s ease; }
+  .sk-fq-item.is-active { border-color: #032524; box-shadow: 0 10px 26px rgba(3,37,36,0.09); }
+  .sk-fq-sec .sk-fq-btn { width: 100% !important; padding: 15px 16px !important; background: transparent !important; border: none !important; display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; text-align: left !important; cursor: pointer !important; }
+  .sk-fq-btn-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .sk-fq-num { width: 30px; height: 30px; border-radius: 9px; background: #e6f4f1; color: #0a5f5e; font-size: 11.5px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sk-fq-item.is-active .sk-fq-num { background: #032524; color: #ffd23f; }
+  .sk-fq-q-meta { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; color: #0a5f5e; margin-bottom: 2px; }
+  .sk-fq-q-text { display: block; font-size: 14.2px; font-weight: 800; color: #032524; line-height: 1.32; }
+  .sk-fq-arrow { width: 28px; height: 28px; border-radius: 50%; background: #f1f5f9; color: #475569; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sk-fq-arrow svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 2.4; }
+  .sk-fq-item.is-active .sk-fq-arrow { background: #032524; color: #ffd23f; }
+  .sk-fq-mobile-answer { display: none; padding: 0 16px 16px; font-size: 13.8px; line-height: 1.6; color: #475569; }
+  .sk-fq-mobile-fact { display: inline-block; margin-top: 10px; font-size: 11.5px; font-weight: 800; color: #0a5f5e; background: #e6f4f1; padding: 5px 11px; border-radius: 999px; }
+
+  .sk-fq-stage { background: linear-gradient(145deg, #021c1b 0%, #032524 62%, #074443 100%); color: #ffffff; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 24px 54px rgba(2,28,27,0.28); border: 1.5px solid rgba(255,210,63,0.28); }
+  .sk-fq-stage-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+  .sk-fq-stage-tag { font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; color: #ffd23f; background: rgba(255,210,63,0.14); border: 1px solid rgba(255,210,63,0.4); padding: 5px 12px; border-radius: 999px; }
+  .sk-fq-stage-step { font-size: 12px; font-weight: 800; color: #99f6e4; }
+  .sk-fq-stage-q { font-size: clamp(20px, 2.2vw, 25px); font-weight: 900; line-height: 1.22; color: #ffffff; margin: 0 0 14px; }
+  .sk-fq-stage-a { font-size: 15px; line-height: 1.65; color: #d1fae5; margin: 0 0 20px; }
+  .sk-fq-glance { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 12px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); font-size: 12.5px; font-weight: 700; color: #ffffff; }
+  .sk-fq-glance .dot { width: 8px; height: 8px; border-radius: 50%; background: #ffd23f; flex-shrink: 0; }
+  .sk-fq-stage-foot { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.14); }
+  .sk-fq-foot-label { margin: 0 0 12px; font-size: 13px; font-weight: 700; color: #99f6e4; }
+  .sk-fq-foot-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .sk-fq-cta-quote { display: inline-flex; align-items: center; justify-content: center; padding: 11px 20px; border-radius: 999px; background: #ff9f1c; color: #032524 !important; font-size: 13.5px; font-weight: 900; }
+  .sk-fq-cta-call { display: inline-flex; align-items: center; justify-content: center; padding: 10px 18px; border-radius: 999px; background: rgba(255,255,255,0.1); border: 1.5px solid rgba(255,255,255,0.28); color: #ffffff !important; font-size: 13.5px; font-weight: 800; }
+  .sk-fq-mobile-cta { display: none; margin-top: 18px; background: #032524; border-radius: 16px; padding: 18px; }
+
+  .sk-final-band {
+    background: linear-gradient(135deg, #021c1b 0%, #032524 60%, #074443 100%);
+    padding: clamp(44px, 5.5vw, 66px) clamp(16px, 4vw, 48px);
+    border-top: 2px solid rgba(255,210,63,0.38); color: #ffffff;
+  }
+  .sk-final-box { max-width: 1220px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap; }
+  .sk-final-box h2 { margin: 0 0 6px; font-size: clamp(24px, 3vw, 36px); font-weight: 900; color: #ffffff; }
+  .sk-final-box h2 span { color: var(--sk-gold); }
+  .sk-final-box p { margin: 0; font-size: 14.8px; color: #d1fae5; max-width: 600px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .sk-sp-hero-grid { grid-template-columns: 1fr; }
+    .sk-quote-card { max-width: 100%; margin: 0; }
+    .sk-hub-grid, .sk-combo-grid, .sk-idx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sk-proc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 900px) {
+    .sk-fq-console { grid-template-columns: 1fr; }
+    .sk-fq-stage { display: none; }
+    .sk-fq-item.is-active .sk-fq-mobile-answer { display: block; }
+    .sk-fq-item.is-active .sk-fq-arrow { transform: rotate(90deg); }
+    .sk-fq-mobile-cta { display: block; }
+  }
+  @media (max-width: 640px) {
+    .sk-hub-grid, .sk-combo-grid, .sk-idx-grid, .sk-proc-grid, .sk-q-grid-2, .sk-sp-trust-grid { grid-template-columns: 1fr; }
+    .sk-hub-search-wrap { max-width: 100%; }
+    .sk-q-input, .sk-q-select, .sk-q-textarea { font-size: 16px; }
+  }
+
+  /* SK-LEFT-ALIGN-START */
+
+  .sk-sp-hero { padding-top: clamp(58px, 6.5vw, 88px) !important; }
+  @media (min-width: 960px) {
+    .sk-sp-hero-grid { grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr) !important; }
+    .sk-sp-hero-grid > .sk-quote-card { order: 1 !important; margin-left: 0 !important; margin-right: auto !important; }
+    .sk-sp-hero-grid > div:not(.sk-quote-card) { order: 2 !important; }
+  }
+  /* SK-LEFT-ALIGN-END */
+</style>
+
+<main id="sk-svc-page">
+
+  <!-- ======================================================================
+       SECTION 1: HERO + LIVE DISPATCH QUOTE CARD
+       ====================================================================== -->
+  <section id="sk-services-hero" class="sk-sp-hero" aria-labelledby="sk-sp-h1">
+    <div class="sk-sp-vid-layer" aria-hidden="true">
+      <video id="sk-sp-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="sk-sp-vid-scrim" aria-hidden="true"></div>
+
+    <div class="sk-sp-hero-grid">
+      <div>
+        <nav class="sk-sp-crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span>/</span><span>All Services</span>
+        </nav>
+        <div>
+          <span class="sk-sp-eyebrow sk-sp-eyebrow--dark">
+            <span class="sk-sp-dot" aria-hidden="true"></span>
+            <span>6 Core Divisions • 26 Specialist Services • Greater Sydney</span>
+          </span>
+        </div>
+        <h1 id="sk-sp-h1" class="sk-sp-h1">
+          Every Cleaning, Floor Care &amp; Rubbish Service — <strong>Booked With One Sydney Crew.</strong>
+        </h1>
+        <p class="sk-sp-hero-sub">
+          Explore our complete directory of hand-loaded rubbish removal, bond-back cleaning, 110°C carpet &amp; upholstery steam, rotary hard-floor restoration, oven degreasing, and commercial strata care—or request a fast written quote in 60 seconds.
+        </p>
+
+        <div class="sk-sp-trust-grid">
+          <div class="sk-sp-trust-tile">
+            <span class="sk-sp-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><strong>$10M Insured &amp; SWMS</strong><small>Police-Checked Sydney Crew</small></div>
+          </div>
+          <div class="sk-sp-trust-tile">
+            <span class="sk-sp-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div><strong>72-Hr Free Re-Clean</strong><small>Checklist-Verified Handover</small></div>
+          </div>
+          <div class="sk-sp-trust-tile">
+            <span class="sk-sp-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/></svg></span>
+            <div><strong>7-Day Mobile Dispatch</strong><small>Same-Day Slots Available</small></div>
+          </div>
+          <div class="sk-sp-trust-tile">
+            <span class="sk-sp-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+            <div><strong>One ABN GST Invoice</strong><small>Bundle Multiple Services</small></div>
+          </div>
+        </div>
+
+        <div class="sk-sp-hero-links">
+          <a href="#sk-all-services-hub" class="sk-sp-btn-primary">Browse All 6 Divisions ↓</a>
+          <a href="tel:0290703139" class="sk-sp-btn-ghost">Call 02 9070 3139</a>
+          <a href="sms:0420141070" class="sk-sp-btn-ghost">SMS 0420 141 070</a>
+        </div>
+      </div>
+
+      <!-- LIVE DISPATCH QUOTE CARD (WIRED TO UNIFIED V2 SHEETS + EMAIL + CRM D1) -->
+      <div class="sk-quote-card" id="sk-quote-calculator">
+        <div class="sk-fast-ribbon"><i></i><span>15-Min Fast Reply • Sydney Dispatch Live</span></div>
+        <h2 class="sk-q-title">Request a Service Quote</h2>
+        <p class="sk-q-sub">Upfront written pricing • Official ABN GST tax invoice included</p>
+
+        <form id="sk-quote-form" novalidate>
+          <div class="sk-q-field">
+            <label for="sk-service-select">Choose a Service *</label>
+            <select id="sk-service-select" class="sk-q-select" required>
+              <option value="" selected disabled>Choose a service...</option>
+              <optgroup label="1. Junk &amp; Rubbish Removal">
+                <option value="Junk &amp; Rubbish Removal">Rubbish Removal (General &amp; Hard Waste)</option>
+                <option value="Household &amp; Furniture Removal">Household &amp; Furniture Removal</option>
+                <option value="End-of-Lease Rubbish Removal">End-of-Lease Rubbish Removal</option>
+                <option value="Green &amp; Garden Waste Removal">Green &amp; Garden Waste Removal</option>
+                <option value="Construction &amp; Renovation Waste">Construction &amp; Renovation Waste</option>
+              </optgroup>
+              <optgroup label="2. End of Lease &amp; Residential">
+                <option value="End of Lease Cleaning">End of Lease Cleaning (Bond Back)</option>
+                <option value="House Cleaning">House Cleaning</option>
+                <option value="Airbnb Cleaning">Airbnb Turnaround Cleaning</option>
+              </optgroup>
+              <optgroup label="3. Carpet &amp; Upholstery">
+                <option value="Carpet Steam Cleaning">Carpet Steam Cleaning</option>
+                <option value="Couch &amp; Sofa Cleaning">Couch &amp; Sofa Cleaning</option>
+                <option value="Upholstery Cleaning">Upholstery Cleaning</option>
+                <option value="Mattress Cleaning">Mattress Cleaning</option>
+                <option value="Rug Cleaning">Rug Cleaning</option>
+              </optgroup>
+              <optgroup label="4. Hard Floors &amp; Exterior">
+                <option value="Floor Cleaning">Floor Cleaning &amp; Rotary Scrub</option>
+                <option value="Floor Stripping &amp; Sealing">Floor Stripping &amp; Sealing</option>
+                <option value="Tile &amp; Grout Cleaning">Tile &amp; Grout Cleaning</option>
+                <option value="High Pressure Cleaning">High Pressure &amp; Driveway Cleaning</option>
+                <option value="Window Cleaning">Window Cleaning</option>
+              </optgroup>
+              <optgroup label="5. Oven &amp; BBQ Cleaning">
+                <option value="Oven &amp; BBQ Cleaning">Oven &amp; BBQ Carbon-Strip Cleaning</option>
+              </optgroup>
+              <optgroup label="6. Commercial &amp; Strata">
+                <option value="Commercial Cleaning">Commercial Cleaning</option>
+                <option value="Commercial Kitchen Cleaning">Commercial Kitchen Cleaning</option>
+                <option value="Office Cleaning">Office Cleaning</option>
+                <option value="Strata Cleaning">Strata Cleaning</option>
+                <option value="Builders Cleaning">Builders Cleaning</option>
+              </optgroup>
+              <optgroup label="Multi-Service Combos">
+                <option value="Move-Out Bond Bundle (EOL + Carpet + Rubbish)">Move-Out Bond Bundle (EOL + Carpet + Rubbish)</option>
+                <option value="Home Refresh Bundle (House + Oven + Windows)">Home Refresh Bundle (House + Oven + Windows)</option>
+                <option value="Commercial Turnkey Bundle (Office + Floors + Waste)">Commercial Turnkey Bundle (Office + Floors + Waste)</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="sk-q-grid-2">
+            <div class="sk-q-field">
+              <label for="sk-name">Full Name *</label>
+              <input type="text" id="sk-name" class="sk-q-input" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="sk-q-field">
+              <label for="sk-phone">Phone Number *</label>
+              <input type="tel" id="sk-phone" class="sk-q-input" placeholder="04XX XXX XXX" autocomplete="tel" required>
+            </div>
+          </div>
+
+          <div class="sk-q-grid-2">
+            <div class="sk-q-field">
+              <label for="sk-email">Email Address *</label>
+              <input type="email" id="sk-email" class="sk-q-input" placeholder="you@email.com" autocomplete="email" required>
+            </div>
+            <div class="sk-q-field">
+              <label for="sk-date">Preferred Date *</label>
+              <input type="date" id="sk-date" class="sk-q-input" required>
+            </div>
+          </div>
+
+          <div class="sk-q-field">
+            <div class="sk-q-label-row">
+              <label for="sk-address">Sydney Address *</label>
+              <button type="button" id="sk-use-location" class="sk-loc-btn">Use my location</button>
+            </div>
+            <input type="text" id="sk-address" class="sk-q-input" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address" required>
+            <span id="sk-addr-status" class="sk-addr-status" role="status" aria-live="polite"></span>
+          </div>
+
+          <div class="sk-q-field">
+            <label for="sk-details">Scope &amp; Property Details</label>
+            <textarea id="sk-details" class="sk-q-textarea" placeholder="Rooms, load size, stains, parking, or services you want bundled..."></textarea>
+          </div>
+
+          <p id="sk-q-error" class="sk-q-error" role="alert"></p>
+
+          <button type="submit" id="sk-q-submit" class="sk-q-submit">Get an Instant Quote →</button>
+          <p class="sk-q-foot">No payment needed now • Greater Sydney 7-day dispatch</p>
+        </form>
+
+        <div id="sk-q-done" class="sk-q-done" role="status">
+          <div style="width:52px;height:52px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:26px;font-weight:900;">✓</div>
+          <h3 style="margin:0 0 6px;font-size:20px;font-weight:900;color:#032524;">Quote Request Sent!</h3>
+          <p id="sk-q-done-text" style="margin:0 0 16px;font-size:13.5px;color:#475569;line-height:1.55;"></p>
+          <button type="button" id="sk-q-reset" class="sk-q-reset">Send Another Request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 2: INTERACTIVE 6-DIVISION SERVICE HUB CARDS + LIVE SEARCH
+       ====================================================================== -->
+  <section id="sk-all-services-hub" class="sk-sp-sec sk-hub-sec" aria-labelledby="sk-hub-heading">
+    <div class="sk-sp-wrap">
+      <span class="sk-sp-eyebrow">Complete Greater Sydney Service Directory</span>
+      <h2 id="sk-hub-heading" class="sk-sp-h2">Access every <span>service page &amp; specialty.</span></h2>
+      <p class="sk-sp-lead">Filter by property type or search any job (like <em>mattress, grout, green waste, strata, or BBQ</em>) to jump straight to the right Sydney service page.</p>
+
+      <div class="sk-hub-controls">
+        <div class="sk-hub-filters" role="tablist" aria-label="Filter service divisions">
+          <button type="button" class="sk-hub-pill is-active" data-hub-filter="all">All 6 Divisions</button>
+          <button type="button" class="sk-hub-pill" data-hub-filter="removal">Rubbish &amp; Clear-Outs</button>
+          <button type="button" class="sk-hub-pill" data-hub-filter="residential">Home &amp; Move-Out</button>
+          <button type="button" class="sk-hub-pill" data-hub-filter="specialist">Floors, Carpet &amp; Oven</button>
+          <button type="button" class="sk-hub-pill" data-hub-filter="commercial">Commercial &amp; Strata</button>
+        </div>
+        <div class="sk-hub-search-wrap">
+          <svg class="sk-hub-search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="sk-hub-search" class="sk-hub-search" placeholder="Search service (e.g. grout, sofa, bin)..." aria-label="Search cleaning and removal services">
+        </div>
+      </div>
+
+      <div class="sk-hub-grid" id="sk-hub-grid">
+        <!-- 1. JUNK & RUBBISH REMOVAL -->
+        <article class="sk-hub-card" data-hub-tags="removal residential" data-hub-search="junk rubbish removal furniture end of lease green garden waste construction renovation cardboard ewaste garage deceased estate">
+          <div class="sk-hub-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp" alt="Same-Day Junk and Rubbish Removal Sydney" loading="lazy">
+            <span class="sk-hub-badge">01 • Most Booked</span>
+            <span class="sk-hub-count">9 Services • From $69</span>
+          </div>
+          <div class="sk-hub-body">
+            <h3 class="sk-hub-title">Junk &amp; Rubbish Removal</h3>
+            <p class="sk-hub-desc">Same-day hand-loaded rubbish, bulky furniture, garden waste, and light renovation clearances—swept clean and EPA-sorted without skip-bin permits.</p>
+            <div class="sk-hub-sublinks">
+              <a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=rubbish#sk-jrr-rubbish" class="sk-hub-chip">Hard Rubbish ›</a>
+              <a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=furniture#sk-jrr-furniture" class="sk-hub-chip">Furniture &amp; EOL ›</a>
+              <a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=garden#sk-jrr-garden" class="sk-hub-chip">Green Waste ›</a>
+              <a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=construction#sk-jrr-construction" class="sk-hub-chip">Reno &amp; Site ›</a>
+              <a href="https://squeakykleaners.com.au/junk-rubbish-removal/#sk-jrr-all9" class="sk-hub-chip">All 9 Types ›</a>
+            </div>
+            <div class="sk-hub-foot">
+              <a href="https://squeakykleaners.com.au/junk-rubbish-removal/" class="sk-hub-go">Open Rubbish Page →</a>
+              <button type="button" class="sk-hub-quote-btn" data-prefill-svc="Junk &amp; Rubbish Removal">Quote ↑</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. END OF LEASE & RESIDENTIAL -->
+        <article class="sk-hub-card" data-hub-tags="residential" data-hub-search="end of lease bond back cleaning house cleaning airbnb turnaround residential inspection checklist">
+          <div class="sk-hub-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house.webp" alt="End of Lease and Residential House Cleaning Sydney" loading="lazy">
+            <span class="sk-hub-badge">02 • 72-Hr Free Re-Clean</span>
+            <span class="sk-hub-count">3 Services</span>
+          </div>
+          <div class="sk-hub-body">
+            <h3 class="sk-hub-title">End of Lease &amp; Residential</h3>
+            <p class="sk-hub-desc">Real-estate checklist bond cleans, detailed home resets, and hotel-standard Airbnb turnarounds backed by our 72-hour free re-clean guarantee.</p>
+            <div class="sk-hub-sublinks">
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/" class="sk-hub-chip">End of Lease ›</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/house-cleaning/" class="sk-hub-chip">House Cleaning ›</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/airbnb-cleaning/" class="sk-hub-chip">Airbnb Cleaning ›</a>
+            </div>
+            <div class="sk-hub-foot">
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/" class="sk-hub-go">Open End of Lease →</a>
+              <button type="button" class="sk-hub-quote-btn" data-prefill-svc="End of Lease Cleaning">Quote ↑</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. CARPET & UPHOLSTERY -->
+        <article class="sk-hub-card" data-hub-tags="specialist residential" data-hub-search="carpet steam cleaning couch sofa upholstery mattress rug stain odour pet sanitise hot water extraction">
+          <div class="sk-hub-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet.webp" alt="110 Degree Carpet and Upholstery Steam Cleaning Sydney" loading="lazy">
+            <span class="sk-hub-badge">03 • 110°C Hot Extraction</span>
+            <span class="sk-hub-count">5 Services • From $99</span>
+          </div>
+          <div class="sk-hub-body">
+            <h3 class="sk-hub-title">Carpet &amp; Upholstery</h3>
+            <p class="sk-hub-desc">Deep hot-water extraction for carpets, lounges, mattresses, and rugs—removing allergens, pet odours, and tough stains with fast drying times.</p>
+            <div class="sk-hub-sublinks">
+              <a href="https://squeakykleaners.com.au/carpet-upholstery/carpet-cleaning/" class="sk-hub-chip">Carpet Cleaning ›</a>
+              <a href="https://squeakykleaners.com.au/carpet-upholstery/couch-cleaning-services/" class="sk-hub-chip">Couch Cleaning ›</a>
+              <a href="https://squeakykleaners.com.au/carpet-upholstery/upholstery-cleaning-services/" class="sk-hub-chip">Upholstery ›</a>
+              <a href="https://squeakykleaners.com.au/carpet-upholstery/mattress-cleaning/" class="sk-hub-chip">Mattress ›</a>
+              <a href="https://squeakykleaners.com.au/carpet-upholstery/rug-cleaning-services/" class="sk-hub-chip">Rug Cleaning ›</a>
+            </div>
+            <div class="sk-hub-foot">
+              <a href="https://squeakykleaners.com.au/carpet-upholstery/" class="sk-hub-go">Open Carpet Hub →</a>
+              <button type="button" class="sk-hub-quote-btn" data-prefill-svc="Carpet Steam Cleaning">Quote ↑</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. HARD FLOORS & EXTERIOR -->
+        <article class="sk-hub-card" data-hub-tags="specialist residential" data-hub-search="hard floor cleaning stripping sealing vinyl tile grout high pressure driveway patio pavers brick concrete house soft wash window cleaning">
+          <div class="sk-hub-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure.webp" alt="Hard Floor Restoration and Exterior Pressure Washing Sydney" loading="lazy">
+            <span class="sk-hub-badge">04 • Rotary Scrub &amp; 4,000 PSI</span>
+            <span class="sk-hub-count">11 Services • From $129</span>
+          </div>
+          <div class="sk-hub-body">
+            <h3 class="sk-hub-title">Hard Floors &amp; Exterior</h3>
+            <p class="sk-hub-desc">Surface-matched vinyl strip-and-seal, heated tile &amp; grout restoration, 4,000 PSI driveway pressure washing, house soft washing, and pure-water windows.</p>
+            <div class="sk-hub-sublinks">
+              <a href="https://squeakykleaners.com.au/hard-floors/?sub=floor#sk-hfe-floor" class="sk-hub-chip">Floor Scrub ›</a>
+              <a href="https://squeakykleaners.com.au/hard-floors/?sub=strip#sk-hfe-strip" class="sk-hub-chip">Strip &amp; Seal ›</a>
+              <a href="https://squeakykleaners.com.au/hard-floors/?sub=grout#sk-hfe-grout" class="sk-hub-chip">Tile &amp; Grout ›</a>
+              <a href="https://squeakykleaners.com.au/hard-floors/?sub=pressure#sk-hfe-pressure" class="sk-hub-chip">Pressure Wash ›</a>
+              <a href="https://squeakykleaners.com.au/hard-floors/?sub=window#sk-hfe-window" class="sk-hub-chip">Windows ›</a>
+            </div>
+            <div class="sk-hub-foot">
+              <a href="https://squeakykleaners.com.au/hard-floors/" class="sk-hub-go">Open Floors Page →</a>
+              <button type="button" class="sk-hub-quote-btn" data-prefill-svc="Tile &amp; Grout Cleaning">Quote ↑</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. OVEN & BBQ CLEANING -->
+        <article class="sk-hub-card" data-hub-tags="specialist residential" data-hub-search="oven bbq barbecue cleaning rangehood cooktop carbon grease strip caustic free racks glass">
+          <div class="sk-hub-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.webp" alt="Caustic-Free Oven and BBQ Cleaning Sydney" loading="lazy">
+            <span class="sk-hub-badge">05 • Caustic-Free Dip</span>
+            <span class="sk-hub-count">Heavy-Duty Strip</span>
+          </div>
+          <div class="sk-hub-body">
+            <h3 class="sk-hub-title">Oven &amp; BBQ Cleaning</h3>
+            <p class="sk-hub-desc">Fume-free, caustic-free carbon and grease stripping for single/double ovens, glass doors, racks, rangehood filters, cooktops, and multi-burner BBQs.</p>
+            <div class="sk-hub-sublinks">
+              <a href="https://squeakykleaners.com.au/oven-bbq-cleaning/" class="sk-hub-chip">Single &amp; Double Ovens ›</a>
+              <a href="https://squeakykleaners.com.au/oven-bbq-cleaning/" class="sk-hub-chip">Multi-Burner BBQs ›</a>
+              <a href="https://squeakykleaners.com.au/oven-bbq-cleaning/" class="sk-hub-chip">Rangehoods &amp; Racks ›</a>
+            </div>
+            <div class="sk-hub-foot">
+              <a href="https://squeakykleaners.com.au/oven-bbq-cleaning/" class="sk-hub-go">Open Oven &amp; BBQ →</a>
+              <button type="button" class="sk-hub-quote-btn" data-prefill-svc="Oven &amp; BBQ Cleaning">Quote ↑</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. COMMERCIAL & STRATA (LAST POSITION MATCHING NAVBAR) -->
+        <article class="sk-hub-card" data-hub-tags="commercial" data-hub-search="commercial kitchen office strata builders cleaning swms safework nsw retail clinic warehouse handover">
+          <div class="sk-hub-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial.webp" alt="Commercial, Office, Kitchen, Strata and Builders Cleaning Sydney" loading="lazy">
+            <span class="sk-hub-badge">06 • SWMS &amp; SafeWork NSW</span>
+            <span class="sk-hub-count">5 Divisions • From $150</span>
+          </div>
+          <div class="sk-hub-body">
+            <h3 class="sk-hub-title">Commercial &amp; Strata</h3>
+            <p class="sk-hub-desc">Audit-ready commercial venues, hospitality kitchen degreasing, after-hours offices, strata common areas, and post-renovation builders handovers.</p>
+            <div class="sk-hub-sublinks">
+              <a href="https://squeakykleaners.com.au/commercial-strata/?sub=commercial#sk-com-commercial" class="sk-hub-chip">Commercial ›</a>
+              <a href="https://squeakykleaners.com.au/commercial-strata/?sub=kitchen#sk-com-kitchen" class="sk-hub-chip">Kitchens ›</a>
+              <a href="https://squeakykleaners.com.au/commercial-strata/?sub=office#sk-com-office" class="sk-hub-chip">Office ›</a>
+              <a href="https://squeakykleaners.com.au/commercial-strata/?sub=strata#sk-com-strata" class="sk-hub-chip">Strata ›</a>
+              <a href="https://squeakykleaners.com.au/commercial-strata/?sub=builders#sk-com-builders" class="sk-hub-chip">Builders ›</a>
+            </div>
+            <div class="sk-hub-foot">
+              <a href="https://squeakykleaners.com.au/commercial-strata/" class="sk-hub-go">Open Commercial →</a>
+              <button type="button" class="sk-hub-quote-btn" data-prefill-svc="Commercial Cleaning">Quote ↑</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="sk-hub-empty" class="sk-hub-empty">No matching service found—try searching “carpet”, “rubbish”, “grout”, “strata”, or clear the search box.</p>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3: ONE-VISIT SYDNEY COMBO BUNDLES + COMPLETE PAGE INDEX
+       ====================================================================== -->
+  <section id="sk-service-combos" class="sk-sp-sec sk-combo-sec" aria-labelledby="sk-combo-heading">
+    <div class="sk-sp-wrap">
+      <span class="sk-sp-eyebrow">Smart Multi-Service Bundles • One Dispatch</span>
+      <h2 id="sk-combo-heading" class="sk-sp-h2">Combine services in <span>one coordinated visit.</span></h2>
+      <p class="sk-sp-lead">Skip juggling three separate contractors. Tap any popular Sydney combo below to pre-load it into your instant quote.</p>
+
+      <div class="sk-combo-grid">
+        <article class="sk-combo-card">
+          <div>
+            <span class="sk-combo-tag">Tenants &amp; Property Managers</span>
+            <h3>Move-Out Bond Bundle</h3>
+            <p>Everything required for key handover completed in sequence on the same day with one GST receipt.</p>
+            <ul class="sk-combo-list">
+              <li><span>✓</span>Full End of Lease Checklist Clean</li>
+              <li><span>✓</span>110°C Carpet Steam Extraction</li>
+              <li><span>✓</span>Leftover Rubbish &amp; Furniture Removal</li>
+            </ul>
+          </div>
+          <button type="button" class="sk-combo-btn" data-prefill-svc="Move-Out Bond Bundle (EOL + Carpet + Rubbish)">Quote Move-Out Bundle ↑</button>
+        </article>
+
+        <article class="sk-combo-card">
+          <div>
+            <span class="sk-combo-tag">Homeowners &amp; Pre-Sale</span>
+            <h3>Full Home Refresh Bundle</h3>
+            <p>Inside-and-out property reset ideal before open-home inspections, family events, or seasonal deep cleans.</p>
+            <ul class="sk-combo-list">
+              <li><span>✓</span>Detailed House &amp; Kitchen Reset</li>
+              <li><span>✓</span>Caustic-Free Oven &amp; BBQ Strip</li>
+              <li><span>✓</span>Driveway Pressure Wash + Windows</li>
+            </ul>
+          </div>
+          <button type="button" class="sk-combo-btn" data-prefill-svc="Home Refresh Bundle (House + Oven + Windows)">Quote Home Refresh ↑</button>
+        </article>
+
+        <article class="sk-combo-card">
+          <div>
+            <span class="sk-combo-tag">Businesses &amp; Strata</span>
+            <h3>Commercial Turnkey Bundle</h3>
+            <p>After-hours or weekend commercial dispatch with full SWMS documentation and $10M liability cover.</p>
+            <ul class="sk-combo-list">
+              <li><span>✓</span>Office, Retail or Commercial Kitchen</li>
+              <li><span>✓</span>Hard Floor Strip &amp; Seal / Grout Care</li>
+              <li><span>✓</span>Commercial Rubbish &amp; Packaging Clear</li>
+            </ul>
+          </div>
+          <button type="button" class="sk-combo-btn" data-prefill-svc="Commercial Turnkey Bundle (Office + Floors + Waste)">Quote Commercial Bundle ↑</button>
+        </article>
+      </div>
+
+      <!-- COMPLETE DIRECT ACCESS INDEX TO EVERY SERVICE PAGE -->
+      <div class="sk-idx-wrap" aria-label="Direct links to all Squeaky Kleaners service pages">
+        <span class="sk-sp-eyebrow" style="margin-bottom:6px;">Direct A–Z Service Access</span>
+        <h3 style="margin:0;font-size:20px;font-weight:900;color:#032524;">Quick links to every Sydney service page &amp; tool</h3>
+        <div class="sk-idx-grid">
+          <div class="sk-idx-col">
+            <h4>Rubbish &amp; Residential</h4>
+            <ul>
+              <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=rubbish#sk-jrr-rubbish">› Hard Rubbish &amp; Garage Clear-Outs</a></li>
+              <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=furniture#sk-jrr-furniture">› Furniture &amp; End-of-Lease Rubbish</a></li>
+              <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=garden#sk-jrr-garden">› Green &amp; Garden Waste Removal</a></li>
+              <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=construction#sk-jrr-construction">› Construction &amp; Reno Debris</a></li>
+              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/">› End of Lease Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/house-cleaning/">› House Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/airbnb-cleaning/">› Airbnb Cleaning</a></li>
+            </ul>
+          </div>
+          <div class="sk-idx-col">
+            <h4>Carpet, Floors &amp; Oven</h4>
+            <ul>
+              <li><a href="https://squeakykleaners.com.au/carpet-upholstery/carpet-cleaning/">› Carpet Steam Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/carpet-upholstery/couch-cleaning-services/">› Couch &amp; Sofa Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/carpet-upholstery/upholstery-cleaning-services/">› Upholstery Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/carpet-upholstery/mattress-cleaning/">› Mattress Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/carpet-upholstery/rug-cleaning-services/">› Rug Cleaning Services</a></li>
+              <li><a href="https://squeakykleaners.com.au/hard-floors/?sub=grout#sk-hfe-grout">› Tile &amp; Grout Restoration</a></li>
+              <li><a href="https://squeakykleaners.com.au/oven-bbq-cleaning/">› Oven &amp; BBQ Cleaning</a></li>
+            </ul>
+          </div>
+          <div class="sk-idx-col">
+            <h4>Exterior, Commercial &amp; Proof</h4>
+            <ul>
+              <li><a href="https://squeakykleaners.com.au/hard-floors/?sub=floor#sk-hfe-floor">› Hard Floor Scrub &amp; Strip-and-Seal</a></li>
+              <li><a href="https://squeakykleaners.com.au/hard-floors/?sub=pressure#sk-hfe-pressure">› High Pressure &amp; Driveway Washing</a></li>
+              <li><a href="https://squeakykleaners.com.au/hard-floors/?sub=window#sk-hfe-window">› Interior &amp; Exterior Window Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/commercial-strata/?sub=commercial#sk-com-commercial">› Commercial &amp; Office Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/commercial-strata/?sub=kitchen#sk-com-kitchen">› Commercial Kitchen &amp; Strata</a></li>
+              <li><a href="https://squeakykleaners.com.au/commercial-strata/?sub=builders#sk-com-builders">› Post-Build &amp; Builders Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/results/">› Real Before &amp; After Results</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 4: 4-STEP BOOKING FLOW
+       ====================================================================== -->
+  <section id="sk-how-it-works" class="sk-sp-sec sk-proc-sec" aria-labelledby="sk-proc-heading">
+    <div class="sk-sp-wrap">
+      <span class="sk-sp-eyebrow">Simple 4-Step Sydney Booking</span>
+      <h2 id="sk-proc-heading" class="sk-sp-h2">How every <span>Squeaky Kleaners</span> job runs.</h2>
+      <p class="sk-sp-lead">Clear scope upfront, punctual Sydney dispatch, and documented handover—every single time.</p>
+
+      <div class="sk-proc-grid">
+        <article class="sk-proc-card">
+          <span class="sk-proc-num">01</span>
+          <h3>Choose Your Scope</h3>
+          <p>Select one service or combine multiple divisions in our quote card above, or SMS photos to 0420 141 070.</p>
+        </article>
+        <article class="sk-proc-card">
+          <span class="sk-proc-num">02</span>
+          <h3>15-Min Written Quote</h3>
+          <p>Our Bankstown dispatch team confirms your fixed upfront price, arrival window, and access notes in writing.</p>
+        </article>
+        <article class="sk-proc-card">
+          <span class="sk-proc-num">03</span>
+          <h3>Equipped Crew Arrives</h3>
+          <p>Our police-checked team arrives with commercial steam extractors, rotary scrubbers, or rubbish trucks ready to go.</p>
+        </article>
+        <article class="sk-proc-card">
+          <span class="sk-proc-num">04</span>
+          <h3>Walkthrough &amp; GST Invoice</h3>
+          <p>We verify every checklist item with you and issue an official ABN GST tax invoice backed by our 72-hour support.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 5: ALL-SERVICES SPOTLIGHT FAQS
+       ====================================================================== -->
+  <section id="sk-svc-faqs" class="sk-fq-sec" aria-labelledby="sk-fq-heading">
+    <div class="sk-fq-wrap">
+      <header class="sk-fq-head">
+        <div>
+          <span class="sk-sp-eyebrow">Booking &amp; Service FAQs</span>
+          <h2 id="sk-fq-heading" class="sk-sp-h2">Quick answers <span>before you book.</span></h2>
+          <p class="sk-sp-lead">Common questions about combining Sydney services, quote speed, insurance, and suburbs covered.</p>
+        </div>
+        <span class="sk-fq-count-badge">5 Common Questions</span>
+      </header>
+
+      <div class="sk-fq-console" id="sk-fq-console">
+        <div class="sk-fq-list" role="tablist">
+          <div class="sk-fq-item is-active" data-fq-idx="0">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="true" aria-expanded="true">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">01</span><span><span class="sk-fq-q-meta">Bundles</span><span class="sk-fq-q-text">Can I combine multiple cleaning &amp; rubbish services in one booking?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Yes. You can bundle End of Lease cleaning, 110°C carpet steam, oven degreasing, pressure washing, and junk removal into one coordinated Greater Sydney visit with bundle savings and a single ABN GST tax invoice.<div><span class="sk-fq-mobile-fact">One Coordinated Dispatch • One GST Invoice</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="1">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">02</span><span><span class="sk-fq-q-meta">Response Time</span><span class="sk-fq-q-text">How fast will I receive my written quote?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Our Bankstown dispatch team responds within 15 to 30 minutes between 7:00 AM and 8:00 PM, 7 days a week—or call 02 9070 3139 for immediate booking confirmation.<div><span class="sk-fq-mobile-fact">15–30 Min Reply • 7 Days (7am – 8pm)</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="2">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">03</span><span><span class="sk-fq-q-meta">Compliance</span><span class="sk-fq-q-text">Are your crews insured, police-checked, and strata compliant?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Yes. Every team member is national police-checked and backed by $10 million Public Liability Insurance plus SafeWork NSW SWMS documentation for commercial and strata buildings.<div><span class="sk-fq-mobile-fact">$10M Public Liability • SafeWork NSW SWMS</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="3">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">04</span><span><span class="sk-fq-q-meta">Guarantee</span><span class="sk-fq-q-text">How does your 72-hour free re-clean guarantee work?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">For eligible End of Lease and checklist cleans, if your property manager flags any checklist item within 72 hours of completion, our crew returns promptly to rectify it at zero extra charge.<div><span class="sk-fq-mobile-fact">72-Hour Free Re-Clean on Checklist Items</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="4">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">05</span><span><span class="sk-fq-q-meta">Coverage</span><span class="sk-fq-q-text">Which Sydney suburbs do your crews cover?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">We operate across all of Greater Sydney—including CBD, Inner West, Eastern Suburbs, North Shore, Northern Beaches, Parramatta, Hills District, Bankstown, Sutherland Shire, and Western Sydney.<div><span class="sk-fq-mobile-fact">All Greater Sydney Metro • 7 Days</span></div></div>
+          </div>
+        </div>
+
+        <aside class="sk-fq-stage" aria-live="polite">
+          <div>
+            <div class="sk-fq-stage-top">
+              <span class="sk-fq-stage-tag" id="sk-fq-stage-tag">Bundles</span>
+              <span class="sk-fq-stage-step" id="sk-fq-stage-step">01 / 05</span>
+            </div>
+            <h3 class="sk-fq-stage-q" id="sk-fq-stage-q">Can I combine multiple cleaning &amp; rubbish services in one booking?</h3>
+            <p class="sk-fq-stage-a" id="sk-fq-stage-a">Yes. You can bundle End of Lease cleaning, 110°C carpet steam, oven degreasing, pressure washing, and junk removal into one coordinated Greater Sydney visit with bundle savings and a single ABN GST tax invoice.</p>
+            <div class="sk-fq-glance"><span class="dot" aria-hidden="true"></span><span id="sk-fq-stage-fact">One Coordinated Dispatch • One GST Invoice</span></div>
+          </div>
+          <div class="sk-fq-stage-foot">
+            <p class="sk-fq-foot-label">Ready to book your Sydney crew?</p>
+            <div class="sk-fq-foot-btns">
+              <a href="#sk-quote-calculator" class="sk-fq-cta-quote">Request Instant Quote ↑</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="sk-fq-mobile-cta">
+        <p class="sk-fq-foot-label">Ready to book your Sydney crew?</p>
+        <div class="sk-fq-foot-btns">
+          <a href="#sk-quote-calculator" class="sk-fq-cta-quote">Request Instant Quote ↑</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CONVERSION BAND -->
+  <section id="sk-prefooter-cta" class="sk-final-band" aria-label="Book Squeaky Kleaners Sydney">
+    <div class="sk-final-box">
+      <div>
+        <h2>Ready to get it done with <span>one trusted Sydney team?</span></h2>
+        <p>Lock in your written quote in 60 seconds or call our Bankstown dispatch desk directly 7 days a week.</p>
+      </div>
+      <div class="sk-sp-hero-links">
+        <a href="#sk-quote-calculator" class="sk-sp-btn-primary">Get an Instant Quote ↑</a>
+        <a href="tel:0290703139" class="sk-sp-btn-ghost">Call 02 9070 3139</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  "use strict";
+
+  var bgVid = document.getElementById("sk-sp-bg-vid");
+  if (bgVid && window.innerWidth > 768) {
+    bgVid.muted = true; bgVid.playsInline = true; bgVid.play().catch(function () {});
+  }
+
+  /* 1. LIVE DISPATCH QUOTE FORM -> UNIFIED V2 GOOGLE SHEETS + EMAIL + CRM D1 */
+  var UNIFIED_SHEETS_CRM_URL =
+    "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+
+  var form = document.getElementById("sk-quote-form");
+  var svcSelect = document.getElementById("sk-service-select");
+  var nameInp = document.getElementById("sk-name");
+  var phoneInp = document.getElementById("sk-phone");
+  var emailInp = document.getElementById("sk-email");
+  var dateInp = document.getElementById("sk-date");
+  var addrInp = document.getElementById("sk-address");
+  var detailsInp = document.getElementById("sk-details");
+  var locBtn = document.getElementById("sk-use-location");
+  var addrStatus = document.getElementById("sk-addr-status");
+  var errEl = document.getElementById("sk-q-error");
+  var submitBtn = document.getElementById("sk-q-submit");
+  var doneBox = document.getElementById("sk-q-done");
+  var doneText = document.getElementById("sk-q-done-text");
+  var resetBtn = document.getElementById("sk-q-reset");
+
+  function getTodayISO() {
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit"
+    }).formatToParts(new Date());
+    var map = {};
+    parts.forEach(function (p) { map[p.type] = p.value; });
+    return map.year + "-" + map.month + "-" + map.day;
+  }
+
+  if (dateInp) {
+    dateInp.min = getTodayISO();
+    dateInp.addEventListener("click", function () {
+      if (typeof dateInp.showPicker === "function") { try { dateInp.showPicker(); } catch (_) {} }
+    });
+  }
+
+  if (locBtn && addrInp) {
+    locBtn.addEventListener("click", function () {
+      if (!navigator.geolocation) {
+        if (addrStatus) { addrStatus.textContent = "Location not supported—please type your Sydney address."; addrStatus.className = "sk-addr-status is-visible is-error"; }
+        return;
+      }
+      locBtn.disabled = true; locBtn.textContent = "Locating...";
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            var a = (d && d.address) || {};
+            var st = [a.house_number, a.road].filter(Boolean).join(" ");
+            var sub = a.suburb || a.town || a.city || "";
+            var pc = a.postcode || "";
+            var formatted = [st, [sub, "NSW", pc].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+            addrInp.value = formatted || (d && d.display_name) || "";
+            if (addrStatus) { addrStatus.textContent = "Location filled — edit unit or street number if needed."; addrStatus.className = "sk-addr-status is-visible"; }
+          })
+          .catch(function () {
+            if (addrStatus) { addrStatus.textContent = "Could not detect address—please enter manually."; addrStatus.className = "sk-addr-status is-visible is-error"; }
+          })
+          .finally(function () { locBtn.disabled = false; locBtn.textContent = "Use my location"; });
+      }, function () {
+        if (addrStatus) { addrStatus.textContent = "Location permission denied—please enter your address."; addrStatus.className = "sk-addr-status is-visible is-error"; }
+        locBtn.disabled = false; locBtn.textContent = "Use my location";
+      }, { timeout: 9000 });
+    });
+  }
+
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var svc = svcSelect ? svcSelect.value.trim() : "";
+      var nm = nameInp ? nameInp.value.trim() : "";
+      var ph = phoneInp ? phoneInp.value.trim() : "";
+      var em = emailInp ? emailInp.value.trim() : "";
+      var dt = dateInp ? dateInp.value.trim() : "";
+      var ad = addrInp ? addrInp.value.trim() : "";
+      var det = detailsInp ? detailsInp.value.trim() : "";
+
+      function fail(msg, el) {
+        if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
+        if (el && el.focus) el.focus();
+      }
+      if (!svc) return fail("Please select a service.", svcSelect);
+      if (!nm) return fail("Please enter your full name.", nameInp);
+      if (!ph) return fail("Please enter your phone number.", phoneInp);
+      if (!em || em.indexOf("@") === -1) return fail("Please enter a valid email address.", emailInp);
+      if (!dt) return fail("Please choose a preferred date.", dateInp);
+      if (!ad) return fail("Please enter your Sydney address.", addrInp);
+
+      if (errEl) errEl.classList.remove("is-visible");
+      submitBtn.disabled = true; submitBtn.textContent = "Sending...";
+
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var payload = {
+        timestamp: sydneyTime,
+        source: "All Services Hub Quote Form",
+        service: svc,
+        items: svc,
+        total_items: 1,
+        base_subtotal: 0,
+        bundle_discount: 0,
+        floor_access: "Not specified",
+        floor_fee: 0,
+        van_parking: "Not specified",
+        when_needed: dt,
+        address: ad,
+        additional_info: det || "None provided",
+        subtotal_ex_gst: 0,
+        gst_amount: "0.00",
+        total_incl_gst: "0.00",
+        full_name: nm,
+        phone: ph,
+        email: em,
+        page_url: window.location.href
+      };
+
+      fetch(UNIFIED_SHEETS_CRM_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      })
+      .then(function () {
+        form.style.display = "none";
+        if (doneText) doneText.textContent = "Thanks " + nm + "! Your quote request for " + svc + " has been sent. Our Sydney dispatch team will contact you on " + ph + " within 15–30 minutes.";
+        if (doneBox) doneBox.classList.add("is-visible");
+      })
+      .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
+      .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Get an Instant Quote →"; });
+    });
+  }
+
+  if (resetBtn && form) {
+    resetBtn.addEventListener("click", function () {
+      form.reset();
+      if (doneBox) doneBox.classList.remove("is-visible");
+      form.style.display = "block";
+    });
+  }
+
+  /* 2. INTERACTIVE HUB CATEGORY FILTER + LIVE SEARCH */
+  var filterPills = Array.prototype.slice.call(document.querySelectorAll("[data-hub-filter]"));
+  var searchInput = document.getElementById("sk-hub-search");
+  var hubCards = Array.prototype.slice.call(document.querySelectorAll(".sk-hub-card"));
+  var emptyMsg = document.getElementById("sk-hub-empty");
+  var activeFilter = "all";
+
+  function applyHubFilters() {
+    var q = (searchInput ? searchInput.value : "").toLowerCase().trim();
+    var visibleCount = 0;
+    hubCards.forEach(function (card) {
+      var tags = (card.getAttribute("data-hub-tags") || "").toLowerCase();
+      var hay = (card.getAttribute("data-hub-search") || "").toLowerCase() + " " + card.textContent.toLowerCase();
+      var matchTag = activeFilter === "all" || tags.indexOf(activeFilter) >= 0;
+      var matchSearch = !q || hay.indexOf(q) >= 0;
+      var show = matchTag && matchSearch;
+      card.classList.toggle("is-hidden", !show);
+      if (show) visibleCount++;
+    });
+    if (emptyMsg) emptyMsg.classList.toggle("is-visible", visibleCount === 0);
+  }
+
+  filterPills.forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      activeFilter = pill.getAttribute("data-hub-filter") || "all";
+      filterPills.forEach(function (p) { p.classList.toggle("is-active", p === pill); });
+      applyHubFilters();
+    });
+  });
+  if (searchInput) searchInput.addEventListener("input", applyHubFilters);
+
+  /* 3. PRE-FILL SERVICE IN HERO QUOTE CARD WHEN CLICKING ANY CARD/COMBO CTA */
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest("[data-prefill-svc]") : null;
+    if (!btn || !svcSelect) return;
+    var val = btn.getAttribute("data-prefill-svc");
+    if (val) {
+      svcSelect.value = val;
+      if (form) form.style.display = "block";
+      if (doneBox) doneBox.classList.remove("is-visible");
+      var card = document.getElementById("sk-quote-calculator");
+      if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  });
+
+  /* 4. SPOTLIGHT FAQS */
+  var fqRoot = document.getElementById("sk-svc-faqs");
+  if (fqRoot) {
+    var FAQS = [
+      { tag: "Bundles", q: "Can I combine multiple cleaning & rubbish services in one booking?", a: "Yes. You can bundle End of Lease cleaning, 110°C carpet steam, oven degreasing, pressure washing, and junk removal into one coordinated Greater Sydney visit with bundle savings and a single ABN GST tax invoice.", fact: "One Coordinated Dispatch • One GST Invoice" },
+      { tag: "Response Time", q: "How fast will I receive my written quote?", a: "Our Bankstown dispatch team responds within 15 to 30 minutes between 7:00 AM and 8:00 PM, 7 days a week—or call 02 9070 3139 for immediate booking confirmation.", fact: "15–30 Min Reply • 7 Days (7am – 8pm)" },
+      { tag: "Compliance", q: "Are your crews insured, police-checked, and strata compliant?", a: "Yes. Every team member is national police-checked and backed by $10 million Public Liability Insurance plus SafeWork NSW SWMS documentation for commercial and strata buildings.", fact: "$10M Public Liability • SafeWork NSW SWMS" },
+      { tag: "Guarantee", q: "How does your 72-hour free re-clean guarantee work?", a: "For eligible End of Lease and checklist cleans, if your property manager flags any checklist item within 72 hours of completion, our crew returns promptly to rectify it at zero extra charge.", fact: "72-Hour Free Re-Clean on Checklist Items" },
+      { tag: "Coverage", q: "Which Sydney suburbs do your crews cover?", a: "We operate across all of Greater Sydney—including CBD, Inner West, Eastern Suburbs, North Shore, Northern Beaches, Parramatta, Hills District, Bankstown, Sutherland Shire, and Western Sydney.", fact: "All Greater Sydney Metro • 7 Days" }
+    ];
+    var fqItems = Array.prototype.slice.call(fqRoot.querySelectorAll(".sk-fq-item"));
+    var stTag = fqRoot.querySelector("#sk-fq-stage-tag");
+    var stStep = fqRoot.querySelector("#sk-fq-stage-step");
+    var stQ = fqRoot.querySelector("#sk-fq-stage-q");
+    var stA = fqRoot.querySelector("#sk-fq-stage-a");
+    var stFact = fqRoot.querySelector("#sk-fq-stage-fact");
+    fqItems.forEach(function (item, idx) {
+      var btn = item.querySelector(".sk-fq-btn");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var isMob = window.innerWidth <= 900;
+        if (isMob && item.classList.contains("is-active")) {
+          item.classList.remove("is-active");
+          btn.setAttribute("aria-selected", "false"); btn.setAttribute("aria-expanded", "false");
+          return;
+        }
+        fqItems.forEach(function (el, i) {
+          var a = i === idx;
+          el.classList.toggle("is-active", a);
+          var b = el.querySelector(".sk-fq-btn");
+          if (b) { b.setAttribute("aria-selected", a ? "true" : "false"); b.setAttribute("aria-expanded", a ? "true" : "false"); }
+        });
+        var d = FAQS[idx] || FAQS[0];
+        if (stTag) stTag.textContent = d.tag;
+        if (stStep) stStep.textContent = "0" + (idx + 1) + " / 0" + FAQS.length;
+        if (stQ) stQ.textContent = d.q;
+        if (stA) stA.textContent = d.a;
+        if (stFact) stFact.textContent = d.fact;
+      });
+    });
+  }
+})();
+</script>

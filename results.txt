@@ -1,0 +1,1134 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS — BEFORE & AFTER RESULTS (COMPLETE REMODEL)
+     No Carousel • Interactive Draggable Split-Slider Studio + Visual Proof Grid
+     Rotating FAST REPLY Quote Card • Unified Sheets + Email + CRM D1 Sync
+     ========================================================================== -->
+
+<style>
+  /* Remove WordPress / Elementor top & bottom gaps */
+  main:has(#sk-results-page),
+  .site-main:has(#sk-results-page),
+  .site-content:has(#sk-results-page),
+  .entry-content:has(#sk-results-page),
+  .page-content:has(#sk-results-page),
+  .elementor-section:has(#sk-results-page),
+  .e-con:has(#sk-results-page),
+  .elementor-widget-html:has(#sk-results-page),
+  .elementor-widget-container:has(> #sk-results-page) {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  .entry-header:has(~ * #sk-results-page),
+  .page-header:has(~ * #sk-results-page),
+  .elementor-widget-container:has(> #sk-results-page) > p:empty {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body:has(#sk-results-page) .site-footer,
+  body:has(#sk-results-page) .elementor-location-footer {
+    margin-top: 0 !important;
+  }
+
+  #sk-results-page {
+    --sk-teal-deep: #021c1b;
+    --sk-teal-dark: #032524;
+    --sk-teal-mid: #0a5f5e;
+    --sk-teal-soft: #e6f4f1;
+    --sk-teal-tint: #f0f9f7;
+    --sk-gold: #ffd23f;
+    --sk-orange: #ff9f1c;
+    --sk-orange-hover: #f38b00;
+    --sk-green: #10b981;
+    --sk-ink: #0f172a;
+    --sk-body: #334155;
+    --sk-muted: #475569;
+    --sk-surface: #f8fafc;
+    --sk-border: #e2e8f0;
+
+    position: relative;
+    width: 100vw;
+    max-width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    overflow-x: clip;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--sk-ink);
+    background: #ffffff;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+  }
+  #sk-results-page *, #sk-results-page *::before, #sk-results-page *::after { box-sizing: border-box; }
+  #sk-results-page a { text-decoration: none; }
+
+  .sk-rs-wrap { max-width: 1220px; margin: 0 auto; width: 100%; }
+  .sk-rs-sec { padding: clamp(54px, 6.8vw, 88px) clamp(16px, 4vw, 48px); }
+  .sk-rs-eyebrow {
+    display: inline-flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 800;
+    letter-spacing: .09em; text-transform: uppercase; color: var(--sk-teal-mid);
+    background: var(--sk-teal-soft); border: 1px solid rgba(10,95,94,0.22);
+    padding: 6px 13px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .sk-rs-eyebrow--dark { color: var(--sk-gold); background: rgba(255,210,63,0.12); border-color: rgba(255,210,63,0.4); }
+  .sk-rs-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sk-green); box-shadow: 0 0 0 3px rgba(16,185,129,0.28); flex-shrink: 0; }
+  .sk-rs-h2 { font-size: clamp(26px, 3.5vw, 42px); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; color: var(--sk-teal-dark); margin: 0 0 12px; }
+  .sk-rs-h2 span { color: var(--sk-teal-mid); }
+  .sk-rs-lead { font-size: 15.5px; line-height: 1.62; color: var(--sk-muted); margin: 0; max-width: 58ch; }
+
+  .sk-rs-btn-primary {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important;
+    background: var(--sk-orange) !important; color: var(--sk-teal-dark) !important;
+    font-size: 14.5px !important; font-weight: 900 !important; padding: 13px 24px !important; border-radius: 999px !important;
+    box-shadow: 0 10px 24px rgba(255,159,28,0.34) !important; transition: all .18s ease !important; white-space: nowrap !important;
+  }
+  .sk-rs-btn-primary:hover { background: var(--sk-orange-hover) !important; transform: translateY(-2px) !important; }
+  .sk-rs-btn-ghost {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important;
+    background: rgba(255,255,255,0.08) !important; border: 1.5px solid rgba(255,255,255,0.3) !important;
+    color: #ffffff !important; font-size: 14.5px !important; font-weight: 800 !important; padding: 12px 22px !important;
+    border-radius: 999px !important; backdrop-filter: blur(6px); transition: all .18s ease !important; white-space: nowrap !important;
+  }
+  .sk-rs-btn-ghost:hover { background: #ffffff !important; color: var(--sk-teal-dark) !important; border-color: #ffffff !important; }
+
+  /* ========================================================================
+     SECTION 1: HERO + QUOTE CARD WITH ROTATING FAST REPLY SEAL
+     ======================================================================== */
+  #sk-results-hero {
+    position: relative; background: var(--sk-teal-dark); color: #ffffff;
+    padding: clamp(46px, 6vw, 80px) clamp(16px, 4vw, 48px);
+    overflow: hidden;
+  }
+  .sk-rs-vid-layer { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .sk-rs-vid-layer video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
+  .sk-rs-vid-scrim {
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background:
+      radial-gradient(circle at 14% 20%, rgba(10,95,94,0.46) 0%, transparent 55%),
+      linear-gradient(115deg, rgba(2,28,27,0.95) 0%, rgba(3,37,36,0.88) 54%, rgba(3,37,36,0.8) 100%);
+  }
+  @media (max-width: 768px) {
+    .sk-rs-vid-layer, .sk-rs-vid-layer video { display: none !important; }
+    .sk-rs-vid-scrim { background: linear-gradient(160deg, #021c1b 0%, #032524 60%, #063d3b 100%); }
+  }
+
+  .sk-rs-hero-grid {
+    position: relative; z-index: 2; max-width: 1220px; margin: 0 auto;
+    display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, 470px);
+    gap: clamp(28px, 4.5vw, 56px); align-items: center;
+  }
+  .sk-rs-crumb { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; color: #99f6e4; margin-bottom: 14px; }
+  .sk-rs-crumb a { color: #ffffff; opacity: 0.82; }
+  .sk-rs-crumb a:hover { color: var(--sk-gold); opacity: 1; }
+  .sk-rs-h1 { font-size: clamp(30px, 4vw, 48px); font-weight: 900; line-height: 1.08; letter-spacing: -0.028em; color: #ffffff; margin: 0 0 16px; }
+  .sk-rs-h1 strong { color: var(--sk-gold); font-weight: 900; }
+  .sk-rs-hero-sub { font-size: clamp(15px, 1.35vw, 17px); line-height: 1.64; color: #d1fae5; margin: 0 0 24px; max-width: 550px; }
+  .sk-rs-hero-actions { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; margin-bottom: 24px; }
+
+  .sk-rs-trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 540px; }
+  .sk-rs-trust-tile {
+    display: flex; align-items: center; gap: 11px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 14px; padding: 11px 14px; backdrop-filter: blur(8px);
+  }
+  .sk-rs-trust-ico {
+    width: 34px; height: 34px; border-radius: 10px; background: rgba(255,210,63,0.14);
+    border: 1px solid rgba(255,210,63,0.36); color: var(--sk-gold);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-rs-trust-ico svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .sk-rs-trust-tile strong { display: block; font-size: 13px; font-weight: 800; color: #ffffff; line-height: 1.2; }
+  .sk-rs-trust-tile small { display: block; font-size: 11px; font-weight: 600; color: #a7f3d0; margin-top: 2px; }
+
+  /* Crisp White Quote Card + Modern Floating Live Dispatch Pill */
+  @keyframes sk-sonar-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+    70% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+  }
+  .sk-q-card {
+    position: relative; background: #ffffff; color: var(--sk-ink); border-radius: 22px; overflow: visible;
+    padding: 30px 24px 22px; width: 100%; max-width: 470px; justify-self: end;
+    box-shadow: 0 28px 64px rgba(0,0,0,0.42), 0 0 0 1.5px rgba(255,210,63,0.34);
+  }
+  .sk-fast-ribbon {
+    position: absolute; top: -18px; left: 22px; z-index: 5;
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 7px 14px 7px 11px; border-radius: 999px;
+    background: linear-gradient(135deg, #021c1b 0%, #074443 100%);
+    border: 1.5px solid var(--sk-gold);
+    box-shadow: 0 10px 24px rgba(2,28,27,0.38);
+    pointer-events: none; white-space: nowrap;
+  }
+  .sk-fast-ribbon-dot {
+    width: 8px; height: 8px; border-radius: 50%; background: #4ade80; flex-shrink: 0;
+    animation: sk-sonar-pulse 2.1s ease-out infinite;
+  }
+  .sk-fast-ribbon-ico { width: 14px; height: 14px; stroke: var(--sk-gold); fill: var(--sk-gold); flex-shrink: 0; }
+  .sk-fast-ribbon-text { font-size: 11px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--sk-gold); line-height: 1; }
+  .sk-fast-ribbon-sep { width: 1px; height: 11px; background: rgba(255,255,255,0.24); }
+  .sk-fast-ribbon-sub { font-size: 10.5px; font-weight: 700; color: #d1fae5; letter-spacing: .02em; line-height: 1; }
+  .sk-q-head-clean { padding-left: 0; margin-bottom: 16px; text-align: left !important; }
+  .sk-q-title { font-size: 22px; font-weight: 900; color: var(--sk-teal-dark); margin: 0 0 3px; line-height: 1.15; }
+  .sk-q-sub { font-size: 12px; color: var(--sk-muted); margin: 0; font-weight: 600; }
+
+  .sk-q-field { margin-bottom: 11px; }
+  .sk-q-field label { display: block; font-size: 11.8px; font-weight: 800; color: var(--sk-teal-dark); margin-bottom: 5px; }
+  .sk-q-grid-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+  .sk-q-input, .sk-q-textarea {
+    width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 11px;
+    font-size: 13.5px; font-weight: 600; color: var(--sk-ink); background: var(--sk-surface);
+    font-family: inherit; outline: none; transition: all .16s ease;
+  }
+  .sk-q-input { height: 42px; }
+  .sk-q-textarea { min-height: 60px; padding: 8px 12px; resize: vertical; line-height: 1.45; }
+  .sk-q-input:focus, .sk-q-textarea:focus { background: #ffffff; border-color: var(--sk-teal-mid); box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+
+  /* Custom Service Dropdown */
+  .sk-svc-dropdown { position: relative; width: 100%; }
+  .sk-svc-native-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; border: 0 !important; pointer-events: none !important; }
+  #sk-results-page .sk-svc-trigger {
+    display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 10px !important;
+    width: 100% !important; min-height: 42px !important; padding: 8px 12px !important;
+    border: 1.5px solid #cbd5e1 !important; border-radius: 11px !important; background: var(--sk-surface) !important;
+    color: var(--sk-ink) !important; font-family: inherit !important; font-size: 13.5px !important; font-weight: 600 !important;
+    text-align: left !important; cursor: pointer !important;
+  }
+  #sk-results-page .sk-svc-trigger:hover,
+  #sk-results-page .sk-svc-dropdown.is-open .sk-svc-trigger { background: #ffffff !important; border-color: var(--sk-teal-mid) !important; box-shadow: 0 0 0 3px rgba(10,95,94,0.12) !important; }
+  .sk-svc-trigger-text { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sk-svc-trigger-text.is-placeholder { color: #64748b; font-weight: 500; }
+  .sk-svc-chevron { width: 16px; height: 16px; stroke: var(--sk-teal-mid); fill: none; stroke-width: 2.4; flex-shrink: 0; transition: transform .2s ease; }
+  .sk-svc-dropdown.is-open .sk-svc-chevron { transform: rotate(180deg); }
+  .sk-svc-panel {
+    display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0; width: 100%;
+    max-height: 290px; overflow-y: auto; -webkit-overflow-scrolling: touch; background: #ffffff;
+    border: 1.5px solid #cbd5e1; border-radius: 13px; box-shadow: 0 18px 42px rgba(3,37,36,0.22); z-index: 60; padding: 6px 0;
+  }
+  .sk-svc-dropdown.is-open .sk-svc-panel { display: block; }
+  .sk-svc-group + .sk-svc-group { margin-top: 4px; border-top: 1px solid #e2e8f0; padding-top: 4px; }
+  .sk-svc-cat { padding: 7px 14px 5px; background: var(--sk-teal-tint); color: var(--sk-teal-dark); font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .04em; }
+  #sk-results-page .sk-svc-opt {
+    display: flex !important; align-items: center !important; width: 100% !important; min-height: 36px !important;
+    padding: 6px 14px 6px 22px !important; border: none !important; background: #ffffff !important;
+    color: #1e293b !important; font-family: inherit !important; font-size: 13px !important; font-weight: 600 !important;
+    text-align: left !important; cursor: pointer !important;
+  }
+  #sk-results-page .sk-svc-opt:hover { background: var(--sk-teal-soft) !important; color: var(--sk-teal-dark) !important; }
+  #sk-results-page .sk-svc-opt.is-selected { background: #d1fae5 !important; color: var(--sk-teal-dark) !important; font-weight: 800 !important; }
+
+  /* Date Combo + GPS */
+  .sk-q-date-combo { position: relative; display: flex; align-items: center; width: 100%; }
+  .sk-q-date-combo .sk-q-input { padding-right: 40px; }
+  .sk-q-date-icon-btn {
+    position: absolute; right: 5px; top: 50%; transform: translateY(-50%);
+    width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 8px; color: var(--sk-teal-mid); cursor: pointer; overflow: hidden;
+  }
+  .sk-q-date-icon-btn:hover { background: var(--sk-teal-soft); }
+  .sk-q-date-icon-btn svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.1; pointer-events: none; }
+  .sk-q-date-native-overlay { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; border: 0; padding: 0; margin: 0; z-index: 2; }
+  .sk-q-date-native-overlay::-webkit-calendar-picker-indicator { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; opacity: 0; cursor: pointer; }
+
+  .sk-q-label-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
+  .sk-q-label-row label { margin-bottom: 0; }
+  #sk-results-page .sk-loc-btn {
+    display: inline-flex !important; align-items: center !important; gap: 5px !important; padding: 4px 10px !important;
+    border-radius: 999px !important; border: 1px solid rgba(10,95,94,0.28) !important; background: var(--sk-teal-soft) !important;
+    color: var(--sk-teal-mid) !important; font-size: 11px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-results-page .sk-loc-btn:hover:not(:disabled) { background: var(--sk-teal-mid) !important; color: #ffffff !important; }
+  #sk-results-page .sk-loc-btn svg { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2.3; }
+  .sk-address-status { display: none; margin-top: 4px; font-size: 11.2px; font-weight: 600; color: var(--sk-teal-mid); }
+  .sk-address-status.is-visible { display: block; }
+  .sk-address-status.is-error { color: #dc2626; }
+
+  .sk-q-error { display: none; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; font-size: 12px; font-weight: 700; color: #dc2626; margin: 0 0 10px; }
+  .sk-q-error.is-visible { display: block; }
+  .sk-q-terms { font-size: 11px; color: var(--sk-muted); line-height: 1.4; margin: 6px 0 11px; }
+  .sk-q-terms a { color: var(--sk-teal-mid); font-weight: 700; text-decoration: underline; }
+  #sk-results-page .sk-q-btn {
+    width: 100% !important; height: 48px !important; border: none !important; border-radius: 999px !important;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important; color: var(--sk-teal-dark) !important;
+    font-size: 14.5px !important; font-weight: 900 !important; cursor: pointer !important;
+    box-shadow: 0 8px 20px rgba(255,159,28,0.32) !important;
+  }
+  #sk-results-page .sk-q-btn:disabled { opacity: 0.65 !important; cursor: not-allowed !important; }
+  .sk-q-foot { text-align: center; font-size: 11.2px; color: var(--sk-muted); font-weight: 600; margin: 9px 0 0; }
+  .sk-q-done { display: none; text-align: center; padding: 26px 10px; }
+  .sk-q-done.is-visible { display: block; }
+  #sk-results-page .sk-q-reset {
+    padding: 10px 20px !important; border: none !important; border-radius: 999px !important;
+    background: var(--sk-teal-dark) !important; color: var(--sk-gold) !important; font-size: 13px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+
+  /* ========================================================================
+     SECTION 2: INTERACTIVE BEFORE & AFTER COMPARISON STUDIO (NO CAROUSEL!)
+     ======================================================================== */
+  #results-list { background: #ffffff; }
+  .sk-ba-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 24px; }
+
+  /* Category Filter Pills (Navbar Priority Order) */
+  .sk-ba-tabs {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-bottom: 26px; padding-bottom: 14px; border-bottom: 1.5px solid #e2e8f0;
+  }
+  #sk-results-page .sk-ba-tab {
+    display: inline-flex !important; align-items: center !important; gap: 7px !important;
+    padding: 9px 15px !important; border-radius: 999px !important;
+    background: var(--sk-surface) !important; border: 1.5px solid var(--sk-border) !important;
+    color: var(--sk-body) !important; font-size: 13px !important; font-weight: 800 !important;
+    cursor: pointer !important; transition: all .18s ease !important;
+  }
+  #sk-results-page .sk-ba-tab:hover { border-color: var(--sk-teal-mid) !important; background: var(--sk-teal-tint) !important; color: var(--sk-teal-dark) !important; }
+  #sk-results-page .sk-ba-tab.is-active {
+    background: var(--sk-teal-dark) !important; border-color: var(--sk-teal-dark) !important; color: #ffffff !important;
+    box-shadow: 0 8px 20px rgba(3,37,36,0.16) !important;
+  }
+  .sk-ba-tab-ct { font-size: 10.5px; font-weight: 900; padding: 2px 7px; border-radius: 999px; background: var(--sk-teal-soft); color: var(--sk-teal-mid); }
+  .sk-ba-tab.is-active .sk-ba-tab-ct { background: var(--sk-gold); color: var(--sk-teal-dark); }
+
+  /* INTERACTIVE DRAGGABLE SPLIT-SCREEN COMPARE STAGE */
+  .sk-compare-stage {
+    display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.68fr);
+    background: linear-gradient(135deg, #021c1b 0%, #032524 62%, #074443 100%);
+    border: 1.5px solid rgba(255,210,63,0.34); border-radius: 24px; overflow: hidden;
+    box-shadow: 0 24px 54px rgba(3,37,36,0.2); margin-bottom: 28px;
+  }
+  .sk-split-box {
+    position: relative; aspect-ratio: 16 / 10; min-height: 360px; background: #021c1b;
+    overflow: hidden; user-select: none; touch-action: pan-y; cursor: ew-resize;
+  }
+  .sk-split-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .sk-split-before-wrap {
+    position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden;
+    clip-path: inset(0 50% 0 0);
+  }
+  .sk-split-pill {
+    position: absolute; top: 14px; z-index: 4; padding: 5px 12px; border-radius: 999px;
+    font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em;
+    pointer-events: none;
+  }
+  .sk-split-pill--before { left: 14px; background: rgba(15,23,42,0.82); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); }
+  .sk-split-pill--after { right: 14px; background: rgba(3,37,36,0.9); color: var(--sk-gold); border: 1px solid rgba(255,210,63,0.55); }
+
+  .sk-split-line {
+    position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--sk-gold);
+    transform: translateX(-50%); z-index: 5; pointer-events: none;
+    box-shadow: 0 0 14px rgba(0,0,0,0.45);
+  }
+  .sk-split-handle {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    width: 44px; height: 44px; border-radius: 50%; background: var(--sk-gold); color: var(--sk-teal-dark);
+    border: 3px solid #032524; box-shadow: 0 6px 20px rgba(0,0,0,0.42);
+    display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 900;
+  }
+  .sk-split-range {
+    position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 6;
+  }
+
+  .sk-compare-info {
+    padding: clamp(22px, 3vw, 32px); color: #ffffff;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+  }
+  .sk-compare-cat {
+    display: inline-flex; font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em;
+    color: var(--sk-gold); background: rgba(255,210,63,0.14); border: 1px solid rgba(255,210,63,0.4);
+    padding: 5px 12px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .sk-compare-title { margin: 0 0 8px; font-size: clamp(20px, 2.2vw, 26px); font-weight: 900; color: #ffffff; line-height: 1.2; }
+  .sk-compare-suburb { margin: 0 0 14px; font-size: 13.5px; font-weight: 700; color: #99f6e4; }
+  .sk-compare-note { margin: 0; font-size: 14px; line-height: 1.6; color: #d1fae5; }
+
+  .sk-split-quick-btns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 14px; }
+  #sk-results-page .sk-sq-btn {
+    padding: 7px 6px !important; border-radius: 9px !important; border: 1px solid rgba(255,255,255,0.2) !important;
+    background: rgba(255,255,255,0.08) !important; color: #ffffff !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-results-page .sk-sq-btn:hover { background: var(--sk-gold) !important; color: var(--sk-teal-dark) !important; border-color: var(--sk-gold) !important; }
+
+  /* VISUAL PROOF GRID (ALL RESULTS VISIBLE AT ONCE — NO CAROUSEL!) */
+  .sk-proof-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .sk-proof-card {
+    background: #ffffff; border: 1.5px solid var(--sk-border); border-radius: 18px; overflow: hidden;
+    display: flex; flex-direction: column; cursor: pointer;
+    transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+  }
+  .sk-proof-card:hover { border-color: var(--sk-teal-mid); transform: translateY(-3px); box-shadow: 0 14px 30px rgba(3,37,36,0.09); }
+  .sk-proof-card.is-selected { border-color: var(--sk-teal-dark); box-shadow: 0 14px 32px rgba(3,37,36,0.14); }
+  .sk-proof-pair {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: #032524; aspect-ratio: 16 / 10; position: relative;
+  }
+  .sk-proof-half { position: relative; overflow: hidden; background: #021c1b; }
+  .sk-proof-half img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+  .sk-proof-card:hover .sk-proof-half img { transform: scale(1.05); }
+  .sk-proof-lbl {
+    position: absolute; bottom: 7px; left: 7px; font-size: 9.5px; font-weight: 900; text-transform: uppercase;
+    letter-spacing: .06em; padding: 3px 8px; border-radius: 999px;
+  }
+  .sk-proof-lbl--b { background: rgba(15,23,42,0.82); color: #ffffff; }
+  .sk-proof-lbl--a { background: rgba(3,37,36,0.9); color: var(--sk-gold); border: 1px solid rgba(255,210,63,0.45); }
+  .sk-proof-body { padding: 15px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1 1 auto; }
+  .sk-proof-body h3 { margin: 0; font-size: 15.5px; font-weight: 900; color: var(--sk-teal-dark); line-height: 1.25; }
+  .sk-proof-meta { margin: 0; font-size: 12.6px; font-weight: 600; color: var(--sk-muted); }
+  .sk-proof-foot {
+    margin-top: auto; padding-top: 10px; border-top: 1px solid #f1f5f9;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .sk-proof-compare-tag { font-size: 12px; font-weight: 900; color: var(--sk-teal-mid); }
+  .sk-proof-quote-link { font-size: 12px; font-weight: 800; color: #032524; background: var(--sk-teal-soft); padding: 4px 10px; border-radius: 999px; }
+  .sk-proof-quote-link:hover { background: var(--sk-teal-dark); color: var(--sk-gold); }
+
+  /* ========================================================================
+     SECTION 3: FLEET & 7-DAY SYDNEY DISPATCH STRIP (#sk-fleet-strip)
+     ======================================================================== */
+  #sk-fleet-strip {
+    background: linear-gradient(125deg, #021c1b 0%, #032524 58%, #0a5f5e 100%);
+    color: #ffffff; padding: clamp(48px, 6vw, 76px) clamp(16px, 4vw, 48px);
+    border-top: 2px solid rgba(255,210,63,0.35);
+  }
+  .sk-fleet-inner { max-width: 1220px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; }
+  .sk-fleet-copy { max-width: 660px; }
+  .sk-fleet-copy h2 { margin: 0 0 10px; font-size: clamp(24px, 3.1vw, 36px); font-weight: 900; color: #ffffff; line-height: 1.12; }
+  .sk-fleet-copy h2 span { color: var(--sk-gold); }
+  .sk-fleet-copy p { margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #d1fae5; }
+  .sk-fleet-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+  .sk-fleet-stats span {
+    font-size: 12px; font-weight: 800; background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.2);
+    padding: 6px 12px; border-radius: 999px; color: #ffffff;
+  }
+  .sk-fleet-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+  /* Responsive */
+  @media (max-width: 1040px) {
+    .sk-rs-hero-grid { grid-template-columns: 1fr; max-width: 680px; }
+    .sk-q-card { max-width: 100%; justify-self: stretch; margin-top: 18px; }
+    .sk-compare-stage { grid-template-columns: 1fr; }
+    .sk-proof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 640px) {
+    .sk-proof-grid, .sk-q-grid-2, .sk-rs-trust-grid { grid-template-columns: 1fr; }
+    .sk-split-box { min-height: 250px; }
+    .sk-q-input, .sk-q-textarea { font-size: 16px; }
+    .sk-q-card { padding: 28px 18px 18px; }
+    .sk-fast-ribbon { left: 16px; padding: 6px 12px 6px 10px; gap: 7px; }
+    .sk-fast-ribbon-sub, .sk-fast-ribbon-sep { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sk-fast-ribbon-dot { animation: none !important; }
+  }
+
+  /* SK-LEFT-ALIGN-START */
+
+  #sk-results-hero { padding-top: clamp(58px, 6.5vw, 88px) !important; }
+  @media (min-width: 960px) {
+    .sk-rs-hero-grid { grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr) !important; }
+    .sk-rs-hero-grid > .sk-q-card { order: 1 !important; margin-left: 0 !important; margin-right: auto !important; }
+    .sk-rs-hero-grid > div:not(.sk-q-card) { order: 2 !important; }
+  }
+  /* SK-LEFT-ALIGN-END */
+</style>
+
+<div id="sk-results-page">
+
+  <!-- ======================================================================
+       SECTION 1: HERO + QUOTE CARD
+       ====================================================================== -->
+  <section id="sk-results-hero" aria-label="Squeaky Kleaners Results &amp; Instant Quote">
+    <div class="sk-rs-vid-layer" aria-hidden="true">
+      <video id="sk-rs-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="sk-rs-vid-scrim" aria-hidden="true"></div>
+
+    <div class="sk-rs-hero-grid">
+      <div>
+        <nav class="sk-rs-crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Before &amp; After Results</span>
+        </nav>
+
+        <div>
+          <span class="sk-rs-eyebrow sk-rs-eyebrow--dark">
+            <span class="sk-rs-dot" aria-hidden="true"></span>
+            <span>Real Sydney Jobs • Unedited Before &amp; After Proof</span>
+          </span>
+        </div>
+
+        <h1 class="sk-rs-h1">
+          Real Sydney Results, <strong>Proven Side by Side.</strong>
+        </h1>
+
+        <p class="sk-rs-hero-sub">
+          Drag the live Before &amp; After slider below to inspect real jobs completed by our Bankstown-dispatched crews—from rubbish clearances and bond cleans to 110°C carpet steam, grout restoration, and caustic-free oven degreasing.
+        </p>
+
+        <div class="sk-rs-hero-actions">
+          <a href="#results-list" class="sk-rs-btn-primary">Inspect Before &amp; Afters ↓</a>
+          <a href="tel:0290703139" class="sk-rs-btn-ghost">Call 02 9070 3139</a>
+          <a href="sms:0420141070" class="sk-rs-btn-ghost">SMS Photo</a>
+        </div>
+
+        <div class="sk-rs-trust-grid">
+          <div class="sk-rs-trust-tile">
+            <span class="sk-rs-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><strong>$10M Liability Insured</strong><small>Police-Checked Sydney Crew</small></div>
+          </div>
+          <div class="sk-rs-trust-tile">
+            <span class="sk-rs-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <div><strong>72-Hr Free Re-Clean</strong><small>NSW Agent Checklist Backed</small></div>
+          </div>
+          <div class="sk-rs-trust-tile">
+            <span class="sk-rs-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+            <div><strong>8+ Equipped Vans</strong><small>Dispatched 7 Days Sydney-Wide</small></div>
+          </div>
+          <div class="sk-rs-trust-tile">
+            <span class="sk-rs-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+            <div><strong>ABN GST Tax Invoice</strong><small>Timestamped Handover Proof</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: QUOTE CARD -->
+      <div class="sk-q-card" id="sk-results-quote">
+        <div class="sk-fast-ribbon" aria-hidden="true">
+          <span class="sk-fast-ribbon-dot"></span>
+          <svg class="sk-fast-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span class="sk-fast-ribbon-text">15-Min Fast Reply</span>
+          <span class="sk-fast-ribbon-sep"></span>
+          <span class="sk-fast-ribbon-sub">Sydney Dispatch Live</span>
+        </div>
+
+        <div class="sk-q-head-clean">
+          <h2 class="sk-q-title">Get a Quote</h2>
+          <p class="sk-q-sub">Want results like these? Send your details for a fast upfront quote.</p>
+        </div>
+
+        <form id="sk-quote-form" novalidate>
+          <!-- SERVICE -->
+          <div class="sk-q-field">
+            <label for="sk-service-trigger" id="sk-service-label">Choose a Service *</label>
+            <div class="sk-svc-dropdown" id="sk-service-dropdown">
+              <select id="sk-service-select" class="sk-svc-native-hidden" tabindex="-1" aria-hidden="true" required>
+                <option value="" selected disabled>Choose a service...</option>
+
+                <optgroup label="Junk & Rubbish Removal">
+                  <option value="Rubbish Removal">Rubbish Removal</option>
+                  <option value="Household & Furniture Removal">Household &amp; Furniture Removal</option>
+                  <option value="End-of-Lease Rubbish Removal">End-of-Lease Rubbish Removal</option>
+                  <option value="Green & Garden Waste Removal">Green &amp; Garden Waste Removal</option>
+                </optgroup>
+
+                <optgroup label="End of Lease & Residential">
+                  <option value="End of Lease Cleaning">End of Lease Cleaning</option>
+                  <option value="House Cleaning">House Cleaning</option>
+                  <option value="Air Bnb Cleaning">Air Bnb Cleaning</option>
+                </optgroup>
+
+                <optgroup label="Carpet & Upholstery">
+                  <option value="Carpet Cleaning">Carpet Cleaning</option>
+                  <option value="Couch Cleaning Services">Couch Cleaning Services</option>
+                  <option value="Upholstery Cleaning Services">Upholstery Cleaning Services</option>
+                  <option value="Mattress Cleaning">Mattress Cleaning</option>
+                  <option value="Rug Cleaning Services">Rug Cleaning Services</option>
+                </optgroup>
+
+                <optgroup label="Hard Floors & Exterior">
+                  <option value="Floor Cleaning">Floor Cleaning</option>
+                  <option value="Floor Stripping & Sealing">Floor Stripping &amp; Sealing</option>
+                  <option value="Tile & Grout Cleaning">Tile &amp; Grout Cleaning</option>
+                  <option value="High Pressure Cleaning">High Pressure Cleaning</option>
+                  <option value="Window Cleaning">Window Cleaning</option>
+                </optgroup>
+
+                <optgroup label="Oven & BBQ Cleaning">
+                  <option value="Oven & BBQ Cleaning">Oven &amp; BBQ Cleaning</option>
+                  <option value="Oven Cleaning">Oven Cleaning</option>
+                  <option value="BBQ Cleaning">BBQ Cleaning</option>
+                </optgroup>
+
+                <optgroup label="Commercial & Strata">
+                  <option value="Commercial Cleaning">Commercial Cleaning</option>
+                  <option value="Commercial Kitchen Cleaning">Commercial Kitchen Cleaning</option>
+                  <option value="Office Cleaning">Office Cleaning</option>
+                  <option value="Strata Cleaning">Strata Cleaning</option>
+                  <option value="Builders Cleaning">Builders Cleaning</option>
+                </optgroup>
+              </select>
+
+              <button type="button" id="sk-service-trigger" class="sk-svc-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="sk-service-panel" aria-labelledby="sk-service-label sk-service-trigger-text">
+                <span id="sk-service-trigger-text" class="sk-svc-trigger-text is-placeholder">Choose a service...</span>
+                <svg class="sk-svc-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </button>
+              <div id="sk-service-panel" class="sk-svc-panel" role="listbox" aria-labelledby="sk-service-label"></div>
+            </div>
+          </div>
+
+          <div class="sk-q-grid-2">
+            <div class="sk-q-field">
+              <label for="sk-name">Name *</label>
+              <input type="text" id="sk-name" class="sk-q-input" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="sk-q-field">
+              <label for="sk-phone">Phone number *</label>
+              <input type="tel" id="sk-phone" class="sk-q-input" placeholder="04XX XXX XXX" autocomplete="tel" required>
+            </div>
+          </div>
+
+          <div class="sk-q-grid-2">
+            <div class="sk-q-field">
+              <label for="sk-email">Email *</label>
+              <input type="email" id="sk-email" class="sk-q-input" placeholder="you@email.com" autocomplete="email" required>
+            </div>
+            <div class="sk-q-field">
+              <label for="sk-date-manual">Preferred Date *</label>
+              <div class="sk-q-date-combo">
+                <input type="text" id="sk-date-manual" class="sk-q-input" placeholder="DD/MM/YYYY" inputmode="text" autocomplete="off" required>
+                <div class="sk-q-date-icon-btn" id="sk-date-icon-wrap" title="Pick from calendar">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  <input type="date" id="sk-date-picker" class="sk-q-date-native-overlay" aria-label="Pick Preferred Date from Calendar">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sk-q-field">
+            <div class="sk-q-label-row">
+              <label for="sk-address">Sydney Address *</label>
+              <button type="button" id="sk-use-location-btn" class="sk-loc-btn" aria-label="Use my current location">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>Use my location</span>
+              </button>
+            </div>
+            <input type="text" id="sk-address" class="sk-q-input" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address" required>
+            <span id="sk-address-status" class="sk-address-status" role="status" aria-live="polite"></span>
+          </div>
+
+          <div class="sk-q-field">
+            <label for="sk-details">Job details (optional)</label>
+            <textarea id="sk-details" class="sk-q-textarea" placeholder="Rooms, stains, load size, stairs or parking notes..."></textarea>
+          </div>
+
+          <p class="sk-q-error" id="sk-q-error" role="alert"></p>
+          <p class="sk-q-terms">By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/">Terms &amp; Conditions</a>.</p>
+
+          <button type="submit" class="sk-q-btn" id="sk-q-submit">Get My Instant Quote →</button>
+          <p class="sk-q-foot">No payment required now • Greater Sydney dispatch</p>
+        </form>
+
+        <div class="sk-q-done" id="sk-quote-success" role="status">
+          <div style="width:52px;height:52px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px;font-weight:900;">✓</div>
+          <h3 style="margin:0 0 8px;font-size:20px;font-weight:900;color:#032524;">Quote Request Received!</h3>
+          <p id="sk-success-text" style="margin:0 0 18px;font-size:13.5px;color:#475569;line-height:1.58;"></p>
+          <button type="button" class="sk-q-reset" id="sk-reset-calc">Send Another Request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 2: INTERACTIVE BEFORE & AFTER COMPARISON STUDIO (NO CAROUSEL!)
+       ====================================================================== -->
+  <section class="sk-rs-sec" id="results-list" aria-labelledby="sk-ba-heading">
+    <div class="sk-rs-wrap">
+      <div class="sk-ba-head">
+        <div>
+          <span class="sk-rs-eyebrow">Interactive Split-Screen Proof • Greater Sydney</span>
+          <h2 id="sk-ba-heading" class="sk-rs-h2">Before &amp; After <span>Results Studio</span></h2>
+        </div>
+        <p class="sk-rs-lead">
+          Drag the handle across any photo to reveal the full transformation—or filter by service below to inspect every job side by side with zero carousels.
+        </p>
+      </div>
+
+      <!-- Category Tabs (Navbar Priority Order) -->
+      <div class="sk-ba-tabs" id="sk-ba-tabs" role="tablist" aria-label="Filter Before and After Results">
+        <button type="button" class="sk-ba-tab is-active" data-cat="featured" aria-selected="true">Featured Highlights <span class="sk-ba-tab-ct">6</span></button>
+        <button type="button" class="sk-ba-tab" data-cat="junk" aria-selected="false">Junk &amp; Rubbish <span class="sk-ba-tab-ct">5</span></button>
+        <button type="button" class="sk-ba-tab" data-cat="eol" aria-selected="false">End of Lease &amp; Home <span class="sk-ba-tab-ct">4</span></button>
+        <button type="button" class="sk-ba-tab" data-cat="carpet" aria-selected="false">Carpet &amp; Upholstery <span class="sk-ba-tab-ct">4</span></button>
+        <button type="button" class="sk-ba-tab" data-cat="floors" aria-selected="false">Hard Floors &amp; Exterior <span class="sk-ba-tab-ct">4</span></button>
+        <button type="button" class="sk-ba-tab" data-cat="oven" aria-selected="false">Oven &amp; BBQ <span class="sk-ba-tab-ct">4</span></button>
+        <button type="button" class="sk-ba-tab" data-cat="commercial" aria-selected="false">Commercial &amp; Strata <span class="sk-ba-tab-ct">4</span></button>
+      </div>
+
+      <!-- LIVE DRAGGABLE BEFORE / AFTER COMPARISON STAGE -->
+      <div class="sk-compare-stage" id="sk-compare-stage">
+        <div class="sk-split-box" id="sk-split-box">
+          <img id="sk-split-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-after.jpg" alt="After result">
+          <div class="sk-split-before-wrap" id="sk-split-before-wrap">
+            <img id="sk-split-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-before.jpg" alt="Before result">
+          </div>
+          <span class="sk-split-pill sk-split-pill--before">Before</span>
+          <span class="sk-split-pill sk-split-pill--after">After</span>
+          <div class="sk-split-line" id="sk-split-line"><div class="sk-split-handle" aria-hidden="true">⇄</div></div>
+          <input type="range" id="sk-split-range" class="sk-split-range" min="0" max="100" value="50" aria-label="Drag to compare Before and After photo">
+        </div>
+
+        <div class="sk-compare-info" aria-live="polite">
+          <div>
+            <span class="sk-compare-cat" id="sk-cmp-cat">Junk &amp; Rubbish Removal</span>
+            <h3 class="sk-compare-title" id="sk-cmp-title">Full Garage &amp; Household Clear-Out</h3>
+            <p class="sk-compare-suburb" id="sk-cmp-suburb">Bankstown NSW • Loaded &amp; Swept</p>
+            <p class="sk-compare-note" id="sk-cmp-note">Two-person hand loading with zero skip-bin permits, swept spotless on completion and sorted for lawful NSW EPA disposal.</p>
+
+            <div class="sk-split-quick-btns">
+              <button type="button" class="sk-sq-btn" data-set-split="100">Full Before</button>
+              <button type="button" class="sk-sq-btn" data-set-split="50">50 / 50 Split</button>
+              <button type="button" class="sk-sq-btn" data-set-split="0">Full After</button>
+            </div>
+          </div>
+
+          <div>
+            <a href="#sk-results-quote" class="sk-rs-btn-primary" id="sk-cmp-book-btn" data-preselect="Rubbish Removal" style="width:100%;">Book This Service →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FULL VISUAL PROOF GRID (ALL JOBS IN SELECTED CATEGORY VISIBLE AT ONCE) -->
+      <div class="sk-proof-grid" id="sk-proof-grid"></div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3: FLEET & 7-DAY GREATER SYDNEY DISPATCH STRIP
+       ====================================================================== -->
+  <section id="sk-fleet-strip" aria-label="Sydney-Wide 7-Day Dispatch with 8+ Vans">
+    <div class="sk-fleet-inner">
+      <div class="sk-fleet-copy">
+        <span class="sk-rs-eyebrow sk-rs-eyebrow--dark" style="margin-bottom:10px;">8+ Fully Equipped Vans • Bankstown HQ</span>
+        <h2>Want your property looking like <span>these After photos?</span></h2>
+        <p>Our mobile crews operate 7 days across Greater Sydney with 110°C steam extractors, rotary floor machines, caustic-free oven kits, and rubbish trucks—ready for single or bundled visits.</p>
+        <div class="sk-fleet-stats">
+          <span>$10M Public Liability</span>
+          <span>72-Hr Free Re-Clean</span>
+          <span>Official ABN GST Invoice</span>
+        </div>
+      </div>
+      <div class="sk-fleet-btns">
+        <a href="#sk-results-quote" class="sk-rs-btn-primary">Get an Instant Quote ↑</a>
+        <a href="tel:0290703139" class="sk-rs-btn-ghost">Call 02 9070 3139</a>
+        <a href="sms:0420141070" class="sk-rs-btn-ghost">SMS Photo</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* 1. HERO VIDEO */
+  var bgVid = document.getElementById("sk-rs-bg-vid");
+  if (bgVid && window.innerWidth > 768) {
+    bgVid.muted = true;
+    bgVid.playsInline = true;
+    bgVid.play().catch(function () {});
+  }
+
+  /* 2. ALL REAL BEFORE & AFTER RESULTS DATA (NO CAROUSEL — INSTANT SPLIT STUDIO + GRID) */
+  var RESULTS_DB = {
+    featured: [
+      { cat: "Junk & Rubbish Removal", title: "Full Garage & Household Clear-Out", meta: "Bankstown NSW • Loaded & Swept", note: "Two-person hand loading with zero skip-bin permits, swept spotless on completion and sorted for lawful NSW EPA disposal.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-after.jpg", quoteValue: "Rubbish Removal" },
+      { cat: "End of Lease & Residential", title: "Full Bond Vacate Clean", meta: "Parramatta NSW • Vacate & Home", note: "Real-estate inspection checklist clean covering kitchen, bathrooms, tracks, skirtings, and cupboards with 72-hour guarantee.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg", quoteValue: "End of Lease Cleaning" },
+      { cat: "Carpet & Upholstery", title: "110°C Hot-Water Carpet Steam", meta: "Inner West NSW • 110°C Extraction", note: "Commercial hot-water extraction and bio-enzyme stain pre-spray restoring heavy traffic lanes with fast 4–6 hour dry time.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet-after.jpg", quoteValue: "Carpet Cleaning" },
+      { cat: "Hard Floors & Exterior", title: "Driveway High-Pressure Restoration", meta: "Chatswood NSW • Floors & Wash", note: "4000 PSI rotary pressure washing lifting years of built-up moss, grime, and tyre marks cleanly off outdoor concrete.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive-after.jpg", quoteValue: "High Pressure Cleaning" },
+      { cat: "Oven & BBQ Cleaning", title: "Caustic-Free Oven Restoration", meta: "Hurstville NSW • Degreased & Polished", note: "Baked-on carbon and grease stripped from oven walls, racks, trays, and inner door glass—100% fume-free and cook-ready same day.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-before-1.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-after-1.jpg", quoteValue: "Oven & BBQ Cleaning" },
+      { cat: "Commercial & Strata", title: "Strata Common-Area Restoration", meta: "Sydney CBD NSW • Strata & Sites", note: "Scheduled body-corporate common-area deep clean backed by $10M Public Liability insurance and SafeWork NSW practices.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/strata-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/strata-after.jpg", quoteValue: "Strata Cleaning" }
+    ],
+    junk: [
+      { cat: "Junk & Rubbish Removal", title: "Garage & Household Clear-Out", meta: "Bankstown NSW • Loaded & Swept", note: "Hand-loaded household junk and clutter cleared in a single visit and swept tidy.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-after.jpg", quoteValue: "Rubbish Removal" },
+      { cat: "Junk & Rubbish Removal", title: "Room Rubbish & Clutter Clearance", meta: "Auburn NSW • Full Load & Sweep", note: "Complete interior room clearance removing unwanted boxes, clutter, and leftover tenancy items.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/room-rubbish-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/room-rubbish-after.jpg", quoteValue: "End-of-Lease Rubbish Removal" },
+      { cat: "Junk & Rubbish Removal", title: "Green & Garden Waste Removal", meta: "Kogarah NSW • Branches & Yard Waste", note: "Fast loading of pruned branches, palm fronds, and garden waste—sorted for green recycling.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/green-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/green-after.jpg", quoteValue: "Green & Garden Waste Removal" },
+      { cat: "Junk & Rubbish Removal", title: "Old Furniture Removal & Disposal", meta: "Blacktown NSW • Pre-Inspection Load", note: "Two-person heavy lifting of bulky sofas, beds, and unwanted furniture with zero wall scuffs.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/furniture-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Furniture-after.jpg", quoteValue: "Household & Furniture Removal" },
+      { cat: "Junk & Rubbish Removal", title: "Light Renovation Debris Clearance", meta: "Penrith NSW • Timber, Boxes & Offcuts", note: "Cleared timber offcuts, packaging, and renovation leftovers ready for final handover.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/renovation-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/renovation-after.jpg", quoteValue: "Rubbish Removal" }
+    ],
+    eol: [
+      { cat: "End of Lease & Residential", title: "End of Lease Vacate Clean", meta: "Parramatta NSW • Skirting & Tracks", note: "Complete room-by-room vacate clean built around NSW property manager inspection checklists.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg", quoteValue: "End of Lease Cleaning" },
+      { cat: "End of Lease & Residential", title: "Bathroom Descale & Glass Polish", meta: "Chatswood NSW • Soap Scum & Descale", note: "Limescale, soap scum, and grout haze removed from shower screens, chrome tapware, and basins.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-after.jpg", quoteValue: "End of Lease Cleaning" },
+      { cat: "End of Lease & Residential", title: "Kitchen Cupboards & Splashback Detail", meta: "Randwick NSW • Cupboards & Splashback", note: "Full interior/exterior cabinetry wipe, splashback degreasing, and sink sanitisation.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-k-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-k-after.jpg", quoteValue: "House Cleaning" },
+      { cat: "End of Lease & Residential", title: "Airbnb Same-Day Turnaround", meta: "Manly NSW • Reset & Sanitised", note: "Fast guest-ready kitchen, bathroom, and living reset between check-out and check-in.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-k-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-k-after.jpg", quoteValue: "Air Bnb Cleaning" }
+    ],
+    carpet: [
+      { cat: "Carpet & Upholstery", title: "Deep Carpet Stain & Soil Extraction", meta: "Surry Hills NSW • Stain & Soil Lift", note: "Targeted bio-enzyme pre-treatment and 110°C steam extraction lifting stubborn marks and odours.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet-result-bf-scaled-1.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet-result-af-scaled-1.jpg", quoteValue: "Carpet Cleaning" },
+      { cat: "Carpet & Upholstery", title: "Fabric Lounge & Couch Revival", meta: "Cronulla NSW • Fabric & Sofa Revival", note: "Low-moisture upholstery extraction lifting spills, body oils, and pet marks safely from woven fabric.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/couch-before-scaled-1.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/couch-after-scaled-1.jpg", quoteValue: "Couch Cleaning Services" },
+      { cat: "Carpet & Upholstery", title: "Mattress Steam & Dust-Mite Sanitise", meta: "Newtown NSW • Fibre-Safe Rinse", note: "High-temperature steam extraction and deodorising for a fresher, allergen-reduced mattress.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/mattress-before-scaled-1.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/mattress-after-scaled-1.jpg", quoteValue: "Mattress Cleaning" },
+      { cat: "Carpet & Upholstery", title: "Hallway & Bedroom Traffic Lane Lift", meta: "Ashfield NSW • Traffic Lane Lift", note: "Heavy walkway soil lifted cleanly with anti-browning rinse and fast drying.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet-after.jpg", quoteValue: "Carpet Cleaning" }
+    ],
+    floors: [
+      { cat: "Hard Floors & Exterior", title: "Tile & Grout Deep Rotary Clean", meta: "Liverpool NSW • Rotary & Grout Lift", note: "Commercial rotary scrubbing restoring darkened grout lines and dull ceramic tiles.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-after.jpg", quoteValue: "Tile & Grout Cleaning" },
+      { cat: "Hard Floors & Exterior", title: "4000 PSI Driveway & Patio Wash", meta: "Castle Hill NSW • Patios & Driveways", note: "High-pressure surface cleaner removing moss, lichen, and grime evenly without striping.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive-after.jpg", quoteValue: "High Pressure Cleaning" },
+      { cat: "Hard Floors & Exterior", title: "Floor Stripping & Protective Seal", meta: "Ryde NSW • Protective Finish", note: "Old yellowed polish stripped back and resealed with commercial slip-rated coats.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-and-grout-before.jpeg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-and-grout-after.jpg", quoteValue: "Floor Stripping & Sealing" },
+      { cat: "Hard Floors & Exterior", title: "Streak-Free Window & Frame Detail", meta: "Mosman NSW • Glass, Sills & Frames", note: "Interior and exterior glass, frames, sills, and tracks cleaned crystal clear.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/window.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/After-window-cleaning-4.jpeg", quoteValue: "Window Cleaning" }
+    ],
+    oven: [
+      { cat: "Oven & BBQ Cleaning", title: "Oven Cavity, Racks & Door Glass", meta: "Hurstville NSW • Carbon & Grease Lift", note: "Full caustic-free strip-down of racks, trays, walls, and door glass with zero fumes.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-after.jpg", quoteValue: "Oven Cleaning" },
+      { cat: "Oven & BBQ Cleaning", title: "Built-In Domestic Oven Detail", meta: "Hurstville NSW • Degreased & Polished", note: "Baked-on grease lifted cleanly from enamel walls and stainless fascia panel.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-before-1.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-after-1.jpg", quoteValue: "Oven & BBQ Cleaning" },
+      { cat: "Oven & BBQ Cleaning", title: "Outdoor BBQ Hotplates & Hood", meta: "Bankstown NSW • Char & Fat Removed", note: "Cast-iron plates, grill grates, flame tamers, drip trays, and stainless hood degreased.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/bbq-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/bbq-after.jpg", quoteValue: "BBQ Cleaning" },
+      { cat: "Oven & BBQ Cleaning", title: "Cooktop Burners & Rangehood Filters", meta: "Maroubra NSW • Mesh Filters & Burners", note: "Gas trivets, burners, stovetop glass, and clogged stainless rangehood filters restored.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Stovetop-before.jpeg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Stovetop-after.jpeg", quoteValue: "Oven & BBQ Cleaning" }
+    ],
+    commercial: [
+      { cat: "Commercial & Strata", title: "Strata Lobby & Common-Area Care", meta: "Bondi Junction NSW • $10M Insured", note: "Scheduled common-area floor, glass, stairwell, and lift-track maintenance.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/strata-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/strata-after.jpg", quoteValue: "Strata Cleaning" },
+      { cat: "Commercial & Strata", title: "Builders Post-Reno Handover Clean", meta: "Rhodes NSW • Fine Dust & Detail", note: "Fine plaster dust, paint specks, and adhesive residue removed for move-in handover.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/renovation-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/renovation-after.jpg", quoteValue: "Builders Cleaning" },
+      { cat: "Commercial & Strata", title: "After-Hours Commercial Office Clean", meta: "North Sydney NSW • After-Hours Care", note: "Workstations, boardrooms, kitchenettes, and washrooms maintained outside business hours.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Commercial-office-before.jpeg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Commercial-office-after.jpeg", quoteValue: "Office Cleaning" },
+      { cat: "Commercial & Strata", title: "Commercial Kitchen Deep Degrease", meta: "Mascot NSW • Grease & Steel", note: "Heavy-duty canopy, stainless steel benches, and commercial floor sanitisation.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Commercial-kitchen-before.jpeg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Commercial-kitchen-after.jpeg", quoteValue: "Commercial Kitchen Cleaning" }
+    ]
+  };
+
+  /* SPLIT SLIDER LOGIC */
+  var splitRange = document.getElementById("sk-split-range");
+  var splitBeforeWrap = document.getElementById("sk-split-before-wrap");
+  var splitLine = document.getElementById("sk-split-line");
+  var splitBeforeImg = document.getElementById("sk-split-before");
+  var splitAfterImg = document.getElementById("sk-split-after");
+  var cmpCat = document.getElementById("sk-cmp-cat");
+  var cmpTitle = document.getElementById("sk-cmp-title");
+  var cmpSuburb = document.getElementById("sk-cmp-suburb");
+  var cmpNote = document.getElementById("sk-cmp-note");
+  var cmpBookBtn = document.getElementById("sk-cmp-book-btn");
+  var proofGrid = document.getElementById("sk-proof-grid");
+  var baTabs = Array.prototype.slice.call(document.querySelectorAll("#sk-ba-tabs .sk-ba-tab"));
+
+  function setSplitPercent(pct) {
+    var v = Math.max(0, Math.min(100, Number(pct)));
+    if (splitRange) splitRange.value = String(v);
+    if (splitBeforeWrap) splitBeforeWrap.style.clipPath = "inset(0 " + (100 - v) + "% 0 0)";
+    if (splitLine) splitLine.style.left = v + "%";
+  }
+
+  if (splitRange) {
+    splitRange.addEventListener("input", function () { setSplitPercent(splitRange.value); });
+    splitRange.addEventListener("change", function () { setSplitPercent(splitRange.value); });
+  }
+  document.querySelectorAll("[data-set-split]").forEach(function (btn) {
+    btn.addEventListener("click", function () { setSplitPercent(btn.getAttribute("data-set-split")); });
+  });
+
+  function loadIntoStage(item) {
+    if (!item) return;
+    if (splitBeforeImg) { splitBeforeImg.src = item.before; splitBeforeImg.alt = "Before — " + item.title; }
+    if (splitAfterImg) { splitAfterImg.src = item.after; splitAfterImg.alt = "After — " + item.title; }
+    if (cmpCat) cmpCat.textContent = item.cat;
+    if (cmpTitle) cmpTitle.textContent = item.title;
+    if (cmpSuburb) cmpSuburb.textContent = item.meta;
+    if (cmpNote) cmpNote.textContent = item.note;
+    if (cmpBookBtn) cmpBookBtn.setAttribute("data-preselect", item.quoteValue);
+    setSplitPercent(50);
+  }
+
+  function renderProofCategory(catKey) {
+    var items = RESULTS_DB[catKey] || RESULTS_DB.featured;
+    loadIntoStage(items[0]);
+    if (!proofGrid) return;
+    proofGrid.innerHTML = "";
+
+    items.forEach(function (item, idx) {
+      var card = document.createElement("article");
+      card.className = "sk-proof-card" + (idx === 0 ? " is-selected" : "");
+
+      var pair = document.createElement("div");
+      pair.className = "sk-proof-pair";
+
+      var bHalf = document.createElement("div");
+      bHalf.className = "sk-proof-half";
+      var bImg = document.createElement("img");
+      bImg.src = item.before; bImg.alt = "Before — " + item.title; bImg.loading = "lazy";
+      var bLbl = document.createElement("span");
+      bLbl.className = "sk-proof-lbl sk-proof-lbl--b"; bLbl.textContent = "Before";
+      bHalf.appendChild(bImg); bHalf.appendChild(bLbl);
+
+      var aHalf = document.createElement("div");
+      aHalf.className = "sk-proof-half";
+      var aImg = document.createElement("img");
+      aImg.src = item.after; aImg.alt = "After — " + item.title; aImg.loading = "lazy";
+      var aLbl = document.createElement("span");
+      aLbl.className = "sk-proof-lbl sk-proof-lbl--a"; aLbl.textContent = "After";
+      aHalf.appendChild(aImg); aHalf.appendChild(aLbl);
+
+      pair.appendChild(bHalf);
+      pair.appendChild(aHalf);
+
+      var body = document.createElement("div");
+      body.className = "sk-proof-body";
+      var h3 = document.createElement("h3"); h3.textContent = item.title;
+      var meta = document.createElement("p"); meta.className = "sk-proof-meta"; meta.textContent = item.meta;
+      var foot = document.createElement("div"); foot.className = "sk-proof-foot";
+      var cmpTag = document.createElement("span"); cmpTag.className = "sk-proof-compare-tag"; cmpTag.textContent = "Compare Slider ⇄";
+      var qLink = document.createElement("a");
+      qLink.href = "#sk-results-quote"; qLink.className = "sk-proof-quote-link";
+      qLink.setAttribute("data-preselect", item.quoteValue); qLink.textContent = "Book Similar →";
+      foot.appendChild(cmpTag); foot.appendChild(qLink);
+
+      body.appendChild(h3); body.appendChild(meta); body.appendChild(foot);
+      card.appendChild(pair); card.appendChild(body);
+
+      card.addEventListener("click", function (e) {
+        if (e.target && e.target.closest && e.target.closest("a")) return;
+        loadIntoStage(item);
+        proofGrid.querySelectorAll(".sk-proof-card").forEach(function (c, i) { c.classList.toggle("is-selected", i === idx); });
+        var stage = document.getElementById("sk-compare-stage");
+        if (stage && window.innerWidth <= 960) stage.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      proofGrid.appendChild(card);
+    });
+  }
+
+  baTabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      var key = tab.getAttribute("data-cat") || "featured";
+      baTabs.forEach(function (t) {
+        var a = t === tab;
+        t.classList.toggle("is-active", a);
+        t.setAttribute("aria-selected", a ? "true" : "false");
+      });
+      renderProofCategory(key);
+    });
+  });
+  renderProofCategory("featured");
+
+  /* 3. QUOTE FORM — UNIFIED SHEETS + EMAIL + CRM D1 SYNC */
+  var UNIFIED_SHEETS_CRM_URL =
+    "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+
+  var form = document.getElementById("sk-quote-form");
+  if (!form) return;
+
+  var svcSelect = document.getElementById("sk-service-select");
+  var svcDropdown = document.getElementById("sk-service-dropdown");
+  var svcTrigger = document.getElementById("sk-service-trigger");
+  var svcTriggerText = document.getElementById("sk-service-trigger-text");
+  var svcPanel = document.getElementById("sk-service-panel");
+  var nameInp = document.getElementById("sk-name");
+  var phoneInp = document.getElementById("sk-phone");
+  var emailInp = document.getElementById("sk-email");
+  var dateManualInp = document.getElementById("sk-date-manual");
+  var datePickerInp = document.getElementById("sk-date-picker");
+  var dateIconWrap = document.getElementById("sk-date-icon-wrap");
+  var addressInp = document.getElementById("sk-address");
+  var useLocBtn = document.getElementById("sk-use-location-btn");
+  var addrStatus = document.getElementById("sk-address-status");
+  var detailsInp = document.getElementById("sk-details");
+  var errEl = document.getElementById("sk-q-error");
+  var submitBtn = document.getElementById("sk-q-submit");
+  var successBox = document.getElementById("sk-quote-success");
+  var successText = document.getElementById("sk-success-text");
+  var resetBtn = document.getElementById("sk-reset-calc");
+
+  var customOptBtns = [];
+  function setDropdownOpen(open) {
+    if (!svcDropdown || !svcTrigger) return;
+    svcDropdown.classList.toggle("is-open", open);
+    svcTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  function syncServiceUI() {
+    var val = svcSelect ? svcSelect.value : "";
+    if (svcTriggerText) {
+      svcTriggerText.textContent = val || "Choose a service...";
+      svcTriggerText.classList.toggle("is-placeholder", !val);
+    }
+    customOptBtns.forEach(function (btn) {
+      var m = btn.getAttribute("data-value") === val;
+      btn.classList.toggle("is-selected", m);
+      btn.setAttribute("aria-selected", m ? "true" : "false");
+    });
+  }
+
+  if (svcSelect && svcPanel && svcTrigger) {
+    svcSelect.querySelectorAll("optgroup").forEach(function (group) {
+      var gWrap = document.createElement("div"); gWrap.className = "sk-svc-group";
+      var cat = document.createElement("div"); cat.className = "sk-svc-cat"; cat.textContent = group.label;
+      gWrap.appendChild(cat);
+      group.querySelectorAll("option").forEach(function (opt) {
+        var btn = document.createElement("button");
+        btn.type = "button"; btn.className = "sk-svc-opt"; btn.setAttribute("role", "option");
+        btn.setAttribute("data-value", opt.value); btn.textContent = opt.textContent.trim();
+        btn.addEventListener("click", function () {
+          svcSelect.value = opt.value; syncServiceUI();
+          if (errEl) errEl.classList.remove("is-visible");
+          setDropdownOpen(false);
+        });
+        customOptBtns.push(btn); gWrap.appendChild(btn);
+      });
+      svcPanel.appendChild(gWrap);
+    });
+    svcTrigger.addEventListener("click", function () { setDropdownOpen(!svcDropdown.classList.contains("is-open")); });
+    document.addEventListener("click", function (e) { if (svcDropdown && !svcDropdown.contains(e.target)) setDropdownOpen(false); });
+  }
+
+  document.addEventListener("click", function (e) {
+    var link = e.target && e.target.closest ? e.target.closest("[data-preselect]") : null;
+    if (!link || !svcSelect) return;
+    var targetVal = link.getAttribute("data-preselect");
+    if (!targetVal) return;
+    for (var i = 0; i < svcSelect.options.length; i++) {
+      if (svcSelect.options[i].value.toLowerCase() === targetVal.toLowerCase()) {
+        svcSelect.selectedIndex = i; syncServiceUI(); break;
+      }
+    }
+  });
+
+  function getTodayISO() {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+    var v = {}; parts.forEach(function (p) { v[p.type] = p.value; });
+    return v.year + "-" + v.month + "-" + v.day;
+  }
+  function formatDisplayDate(iso) {
+    var p = (iso || "").split("-"); return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : "";
+  }
+  function parseManualDate(txt) {
+    var raw = (txt || "").trim();
+    var dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
+    var ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
+    var d, m, y;
+    if (dmy) { d = Number(dmy[1]); m = Number(dmy[2]); y = Number(dmy[3]); }
+    else if (ymd) { y = Number(ymd[1]); m = Number(ymd[2]); d = Number(ymd[3]); }
+    else return null;
+    if (y < 1000 || y > 9999 || m < 1 || m > 12) return null;
+    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    if (d < 1 || d > maxD) return null;
+    return String(y).padStart(4, "0") + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+  }
+
+  if (datePickerInp && dateManualInp) {
+    datePickerInp.min = getTodayISO();
+    function openCal() {
+      datePickerInp.min = getTodayISO();
+      if (typeof datePickerInp.showPicker === "function") { try { datePickerInp.showPicker(); return; } catch (_) {} }
+      datePickerInp.focus();
+    }
+    if (dateIconWrap) dateIconWrap.addEventListener("click", function (e) { if (e.target !== datePickerInp) openCal(); });
+    datePickerInp.addEventListener("click", openCal);
+    function syncCal() {
+      if (datePickerInp.value && /^\d{4}-\d{2}-\d{2}$/.test(datePickerInp.value)) dateManualInp.value = formatDisplayDate(datePickerInp.value);
+      if (errEl) errEl.classList.remove("is-visible");
+    }
+    datePickerInp.addEventListener("change", syncCal);
+    datePickerInp.addEventListener("input", syncCal);
+    dateManualInp.addEventListener("input", function () {
+      var parsed = parseManualDate(dateManualInp.value);
+      if (parsed && parsed >= getTodayISO()) datePickerInp.value = parsed;
+      if (errEl) errEl.classList.remove("is-visible");
+    });
+  }
+
+  if (useLocBtn && addressInp) {
+    var origBtn = useLocBtn.innerHTML;
+    useLocBtn.addEventListener("click", function () {
+      if (!navigator.geolocation) {
+        if (addrStatus) { addrStatus.textContent = "Location not supported — enter address manually."; addrStatus.classList.add("is-visible", "is-error"); }
+        return;
+      }
+      useLocBtn.disabled = true;
+      var sp = useLocBtn.querySelector("span"); if (sp) sp.textContent = "Locating...";
+      navigator.geolocation.getCurrentPosition(
+        function (pos) {
+          fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+              var a = (d && d.address) || {};
+              var st = [a.house_number, a.road].filter(Boolean).join(" ");
+              var sub = a.suburb || a.town || a.city || "";
+              var loc = [sub, "NSW", a.postcode].filter(Boolean).join(" ");
+              addressInp.value = [st, loc].filter(Boolean).join(", ") || (d && d.display_name) || "";
+              if (addrStatus) { addrStatus.textContent = "Location filled — edit unit/street if needed."; addrStatus.classList.add("is-visible"); addrStatus.classList.remove("is-error"); }
+            })
+            .catch(function () { if (addrStatus) { addrStatus.textContent = "Could not look up street — enter manually."; addrStatus.classList.add("is-visible", "is-error"); } })
+            .finally(function () { useLocBtn.disabled = false; useLocBtn.innerHTML = origBtn; });
+        },
+        function () {
+          if (addrStatus) { addrStatus.textContent = "Location permission denied — enter manually."; addrStatus.classList.add("is-visible", "is-error"); }
+          useLocBtn.disabled = false; useLocBtn.innerHTML = origBtn;
+        },
+        { enableHighAccuracy: true, timeout: 10000 }
+      );
+    });
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var service = svcSelect ? svcSelect.value.trim() : "";
+    var name = nameInp ? nameInp.value.trim() : "";
+    var phone = phoneInp ? phoneInp.value.trim() : "";
+    var email = emailInp ? emailInp.value.trim() : "";
+    var manualDate = dateManualInp ? dateManualInp.value.trim() : "";
+    var isoDate = parseManualDate(manualDate);
+    var address = addressInp ? addressInp.value.trim() : "";
+    var details = detailsInp ? detailsInp.value.trim() : "";
+
+    function fail(msg, el) {
+      if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
+      if (el && el.focus) el.focus();
+    }
+    if (!service) return fail("Please choose a service.", svcTrigger);
+    if (!name) return fail("Please enter your name.", nameInp);
+    if (!phone) return fail("Please enter your phone number.", phoneInp);
+    if (!email || !emailInp.checkValidity()) return fail("Please enter a valid email address.", emailInp);
+    if (!manualDate || !isoDate) return fail("Please enter or select a valid date (DD/MM/YYYY).", dateManualInp);
+    if (isoDate < getTodayISO()) return fail("Please select today or a future date.", dateManualInp);
+    if (!address) return fail("Please enter your Sydney address.", addressInp);
+
+    if (errEl) errEl.classList.remove("is-visible");
+    submitBtn.disabled = true; submitBtn.textContent = "Sending...";
+
+    var displayDate = formatDisplayDate(isoDate);
+    var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+
+    var unifiedPayload = {
+      timestamp: sydneyTime,
+      source: "Results Page Instant Quote",
+      service: service,
+      items: service + " (Preferred Date: " + displayDate + ")",
+      total_items: 1,
+      base_subtotal: 0,
+      bundle_discount: 0,
+      floor_access: "Preferred Date: " + displayDate,
+      floor_fee: 0,
+      van_parking: "Results Page Form",
+      when_needed: displayDate,
+      address: address,
+      additional_info: details || "None provided",
+      subtotal_ex_gst: 0,
+      gst_amount: "0.00",
+      total_incl_gst: "0.00",
+      full_name: name,
+      phone: phone,
+      email: email,
+      preferred_date: isoDate,
+      page_url: window.location.href
+    };
+
+    fetch(UNIFIED_SHEETS_CRM_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(unifiedPayload)
+    })
+      .then(function () {
+        form.style.display = "none";
+        if (successText) {
+          successText.textContent = "Thanks " + name + "! Your quote request for " + service + " (" + displayDate + ") has been submitted. Our Bankstown team will call or SMS you on " + phone + " within 15 minutes.";
+        }
+        if (successBox) successBox.classList.add("is-visible");
+      })
+      .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
+      .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Get My Instant Quote →"; });
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      form.reset(); svcSelect.value = ""; syncServiceUI();
+      if (datePickerInp) datePickerInp.value = "";
+      if (dateManualInp) dateManualInp.value = "";
+      if (addrStatus) addrStatus.classList.remove("is-visible", "is-error");
+      if (errEl) errEl.classList.remove("is-visible");
+      if (successBox) successBox.classList.remove("is-visible");
+      form.style.display = "block";
+    });
+  }
+})();
+</script>

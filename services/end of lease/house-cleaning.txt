@@ -1,0 +1,2148 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS — HOUSE CLEANING SYDNEY
+     Remodeled: Top & Bottom Synced Wide 2-Pane Workbenches + Book 2-Col Calculator
+     • Interactive Room Checklist • Condition Guide • Draggable Before/After
+     • Spotlight FAQs • JSON-LD SEO Schema • Unified Google Sheet + Email + CRM D1
+     ========================================================================== -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "House Cleaning Sydney",
+      "serviceType": [
+        "House Cleaning",
+        "Regular Home Cleaning",
+        "Spring Deep Cleaning",
+        "Apartment Cleaning"
+      ],
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "Squeaky Kleaners Pty Ltd",
+        "telephone": "+61290703139",
+        "email": "info@squeakykleaners.com.au",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "200A Marion St",
+          "addressLocality": "Bankstown",
+          "addressRegion": "NSW",
+          "postalCode": "2200",
+          "addressCountry": "AU"
+        },
+        "areaServed": "Greater Sydney, NSW"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to supply any cleaning products or a vacuum?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No—our Sydney crew arrives fully equipped with commercial HEPA vacuums, microfibre cloths, and eco-safe, surface-matched detergents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I book weekly or fortnightly cleaning with no lock-in contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! Regular home clients enjoy consistent scheduling with zero lock-in contracts—you can pause, skip, or reschedule anytime with notice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are your cleaning products safe for children and indoor pets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We use low-tox, biodegradable solutions for everyday surfaces and never leave harsh chemical residue on kitchen benches or floors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to be home while the crew cleans?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not at all. Many Sydney clients provide a lockbox code, spare key, or concierge access so they can come home to a freshly cleaned house."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add inside oven, fridge, or carpet steam to my house clean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes—mix any two categories in the workbench above to unlock an automatic $20 bundle saving and get everything done in one visit."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  header, .site-header, .elementor-location-header { margin-bottom: 0 !important; }
+  .entry-header, .page-header, .ast-archive-description { display: none !important; margin: 0 !important; padding: 0 !important; }
+  .site-content, .entry-content, .elementor-section, .elementor-container,
+  .elementor-column, .elementor-column-wrap, .elementor-widget-wrap,
+  .elementor-widget-html, .elementor-widget-container, .e-con, .e-con-inner,
+  .wp-block-post-content { margin-top: 0 !important; padding-top: 0 !important; --padding-top: 0px !important; }
+
+  #sk-hs-page {
+    --sk-teal-deep: #021c1b;
+    --sk-teal-dark: #032524;
+    --sk-teal-mid: #0a5f5e;
+    --sk-teal-soft: #e6f4f1;
+    --sk-teal-tint: #f0f9f7;
+    --sk-gold: #ffd23f;
+    --sk-orange: #ff9f1c;
+    --sk-ink: #0f172a;
+    --sk-body: #334155;
+    --sk-muted: #64748b;
+    --sk-border: #e2e8f0;
+    --sk-surface: #f8fafc;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--sk-ink);
+    background: #ffffff;
+    width: 100%;
+    overflow-x: clip;
+  }
+  #sk-hs-page *, #sk-hs-page *::before, #sk-hs-page *::after { box-sizing: border-box; }
+  #sk-hs-page a { text-decoration: none; }
+
+  .sk-el-wrap { max-width: 1200px; margin: 0 auto; }
+  .sk-el-sec { padding: clamp(50px, 6.2vw, 80px) clamp(16px, 4vw, 48px); }
+  .sk-el-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px; padding: 6px 13px; border-radius: 999px;
+    font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em;
+    background: var(--sk-teal-soft); color: var(--sk-teal-mid); border: 1px solid rgba(10,95,94,0.22);
+    margin-bottom: 12px;
+  }
+  .sk-el-eyebrow--dark { background: rgba(255,210,63,0.14); color: var(--sk-gold); border-color: rgba(255,210,63,0.42); }
+  .sk-el-dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 4px rgba(34,197,94,0.25); }
+  .sk-el-h2 { font-size: clamp(25px, 3.3vw, 40px); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; color: var(--sk-teal-dark); margin: 0 0 10px; }
+  .sk-el-h2 span { color: var(--sk-teal-mid); }
+  .sk-el-lead { margin: 0; font-size: 15px; line-height: 1.62; color: var(--sk-muted); max-width: 680px; }
+
+  /* ========================================================================
+     SECTION 1: HERO + WIDE 2-PANE END OF LEASE WORKBENCH
+     ======================================================================== */
+  .sk-el-hero {
+    position: relative; overflow: hidden; color: #ffffff;
+    background: radial-gradient(circle at 12% 10%, rgba(255,210,63,0.15) 0%, transparent 45%),
+                linear-gradient(135deg, #021c1b 0%, #032524 55%, #074443 100%);
+    padding: clamp(44px, 5.5vw, 72px) clamp(16px, 4vw, 48px) clamp(50px, 6vw, 76px);
+  }
+  .sk-el-vid-layer { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+  .sk-el-vid-layer video { width: 100%; height: 100%; object-fit: cover; opacity: 0.22; }
+  .sk-el-vid-scrim { position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(2,28,27,0.82) 0%, rgba(3,37,36,0.92) 60%, rgba(2,28,27,0.98) 100%); pointer-events: none; }
+  .sk-el-inner { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+
+  .sk-el-crumb { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 12px; font-weight: 700; color: rgba(255,255,255,0.72); margin-bottom: 12px; }
+  .sk-el-crumb a { color: #99f6e4; }
+  .sk-el-crumb a:hover { color: var(--sk-gold); }
+  .sk-el-h1 { font-size: clamp(30px, 4.3vw, 52px); font-weight: 900; line-height: 1.07; letter-spacing: -0.028em; color: #ffffff; margin: 0 0 12px; max-width: 860px; }
+  .sk-el-h1 strong { color: var(--sk-gold); font-weight: 900; }
+  .sk-el-hero-sub { font-size: clamp(14.5px, 1.3vw, 17px); line-height: 1.62; color: #d1fae5; margin: 0 0 18px; max-width: 720px; }
+
+  .sk-el-hero-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+  .sk-el-btn-primary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 13px 24px; border-radius: 999px;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%);
+    color: #021c1b !important; font-size: 14.5px; font-weight: 900;
+    box-shadow: 0 10px 24px rgba(255,159,28,0.34); transition: transform .18s ease;
+  }
+  .sk-el-btn-primary:hover { transform: translateY(-2px); }
+  .sk-el-btn-ghost {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 12px 20px; border-radius: 999px;
+    background: rgba(255,255,255,0.09); border: 1.5px solid rgba(255,255,255,0.28);
+    color: #ffffff !important; font-size: 14px; font-weight: 800; transition: all .18s ease;
+  }
+  .sk-el-btn-ghost:hover { background: rgba(255,255,255,0.18); border-color: var(--sk-gold); }
+
+  .sk-el-trust-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .sk-el-trust-tile {
+    display: flex; align-items: center; gap: 10px; padding: 11px 13px; border-radius: 14px;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+  }
+  .sk-el-trust-ico {
+    width: 34px; height: 34px; border-radius: 10px; background: rgba(255,210,63,0.16); color: var(--sk-gold);
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-el-trust-ico svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .sk-el-trust-tile strong { display: block; font-size: 12.5px; font-weight: 900; color: #ffffff; }
+  .sk-el-trust-tile small { display: block; font-size: 11px; color: #99f6e4; font-weight: 600; }
+
+  /* WIDE 2-PANE END OF LEASE WORKBENCH */
+  .sk-el-wb {
+    width: 100%; max-width: 100%; min-width: 0; border-radius: 24px; overflow: hidden;
+    background: #f5fbf9; border: 2px solid rgba(255,210,63,0.52);
+    box-shadow: 0 28px 64px rgba(0,0,0,0.44); color: var(--sk-ink);
+  }
+  .sk-el-wb-head {
+    background: linear-gradient(125deg, #021c1b 0%, #053837 68%, #0a5f5e 100%);
+    padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    border-bottom: 2px solid var(--sk-gold);
+  }
+  .sk-el-wb-top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .sk-el-wb-title { margin: 0; font-size: clamp(17px, 2vw, 22px); font-weight: 900; color: #ffffff; letter-spacing: -0.02em; }
+  .sk-el-live-pill {
+    display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 999px;
+    background: rgba(255,210,63,0.16); border: 1px solid rgba(255,210,63,0.45);
+    color: var(--sk-gold); font-size: 11px; font-weight: 800; white-space: nowrap;
+  }
+  .sk-el-live-pill i { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; display: inline-block; }
+
+  .sk-el-stepper-nav { display: grid; grid-template-columns: repeat(3, auto); gap: 8px; }
+  #sk-hs-page .sk-el-step-node {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 6px !important;
+    padding: 7px 13px !important; border-radius: 999px !important;
+    background: rgba(255,255,255,0.1) !important; border: 1px solid rgba(255,255,255,0.22) !important;
+    color: rgba(255,255,255,0.72) !important; font-size: 12px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-hs-page .sk-el-step-node.is-current { background: var(--sk-gold) !important; border-color: var(--sk-gold) !important; color: #021c1b !important; }
+  #sk-hs-page .sk-el-step-node.is-done { background: rgba(16,185,129,0.25) !important; border-color: rgba(16,185,129,0.5) !important; color: #d1fae5 !important; }
+  .sk-el-step-n {
+    width: 18px; height: 18px; border-radius: 50%; background: rgba(0,0,0,0.2);
+    display: inline-flex; align-items: center; justify-content: center; font-size: 10.5px; font-weight: 900;
+  }
+  .sk-el-step-node.is-current .sk-el-step-n { background: #021c1b; color: var(--sk-gold); }
+
+  .sk-el-wb-body { padding: 18px 20px 14px; background: #f5fbf9; }
+  .sk-el-pane { display: none; min-width: 0; }
+  .sk-el-pane.is-active { display: block; }
+  .sk-el-pane[data-el-step="1"].is-active {
+    display: grid; grid-template-columns: 186px minmax(0, 1fr); gap: 12px 18px; align-items: start;
+  }
+
+  .sk-el-cat-tabs {
+    grid-column: 1; grid-row: 1 / span 5;
+    display: flex; flex-direction: column; gap: 6px;
+    background: #021c1b; padding: 9px; border-radius: 16px; border: 1px solid rgba(255,210,63,0.22);
+  }
+  #sk-hs-page .sk-el-cat-tab {
+    position: relative !important; display: flex !important; align-items: center !important; justify-content: flex-start !important; gap: 8px !important;
+    width: 100% !important; padding: 10px 11px !important; border-radius: 11px !important;
+    background: rgba(255,255,255,0.06) !important; border: 1px solid rgba(255,255,255,0.09) !important;
+    color: #d1fae5 !important; font-size: 12.2px !important; font-weight: 800 !important; cursor: pointer !important; text-align: left !important;
+  }
+  #sk-hs-page .sk-el-cat-tab svg { width: 15px; height: 15px; stroke: var(--sk-gold); fill: none; stroke-width: 2.1; flex-shrink: 0; }
+  #sk-hs-page .sk-el-cat-tab.is-active {
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important;
+    border-color: var(--sk-gold) !important; color: #021c1b !important;
+    box-shadow: 0 6px 16px rgba(255,159,28,0.34) !important;
+  }
+  #sk-hs-page .sk-el-cat-tab.is-active svg { stroke: #021c1b; }
+  .sk-el-tab-count {
+    margin-left: auto; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 999px;
+    background: var(--sk-teal-mid); color: #ffffff; font-size: 10px; font-weight: 900;
+    display: none; align-items: center; justify-content: center;
+  }
+  .sk-el-cat-tab.is-active .sk-el-tab-count { background: #021c1b; color: var(--sk-gold); }
+  .sk-el-tab-count.has-items { display: inline-flex; }
+
+  .sk-el-bundle-bar, .sk-el-selected-tray, .sk-el-items-group, .sk-el-disclaimer { grid-column: 2; min-width: 0; }
+  .sk-el-bundle-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 14px; border-radius: 13px;
+    background: linear-gradient(120deg, #032524 0%, #095251 100%); color: #ffffff;
+    border-left: 4px solid var(--sk-gold); font-size: 12px;
+  }
+  .sk-el-bundle-bar.is-unlocked { background: linear-gradient(120deg, #065f46 0%, #047857 100%); border-left-color: #6ee7b7; }
+  .sk-el-bundle-pill {
+    padding: 4px 10px; border-radius: 999px; background: var(--sk-gold); color: #021c1b;
+    font-size: 11px; font-weight: 900; white-space: nowrap; flex-shrink: 0;
+  }
+  .sk-el-bundle-pill.is-unlocked { background: #dcfce7; color: #065f46; }
+
+  .sk-el-selected-tray {
+    display: none; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 8px 12px; border-radius: 11px; background: #ffffff; border: 1.5px solid #bfe3da;
+    font-size: 11.8px; font-weight: 800; color: var(--sk-teal-dark);
+  }
+  .sk-el-selected-tray.is-visible { display: flex; }
+  #sk-hs-page .sk-el-clear-btn {
+    border: none !important; background: transparent !important; color: #dc2626 !important;
+    font-size: 11.5px !important; font-weight: 800 !important; text-decoration: underline !important; cursor: pointer !important; padding: 0 !important; flex-shrink: 0;
+  }
+
+  .sk-el-items-group { display: none; }
+  .sk-el-items-group.is-active { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .sk-el-tile {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px; padding: 12px;
+    border-radius: 14px; background: #ffffff; border: 1.5px solid #d5e8e3; min-width: 0;
+    box-shadow: 0 4px 12px rgba(3,37,36,0.05); transition: all .16s ease;
+  }
+  .sk-el-tile:hover { transform: translateY(-2px); border-color: var(--sk-teal-mid); }
+  .sk-el-tile.has-qty {
+    border-color: var(--sk-teal-dark); background: linear-gradient(145deg, #e3f5f0 0%, #f7fdfb 100%);
+    box-shadow: 0 8px 20px rgba(3,37,36,0.13), inset 0 0 0 1px rgba(255,210,63,0.5);
+  }
+  .sk-el-tile-name { font-size: 12.8px; font-weight: 900; color: var(--sk-teal-dark); line-height: 1.24; }
+  .sk-el-tile-rate { font-size: 10.8px; font-weight: 700; color: var(--sk-teal-mid); margin-top: 3px; line-height: 1.3; }
+  .sk-el-stepper {
+    display: grid; grid-template-columns: 38px minmax(0, 1fr) 38px; align-items: center;
+    background: #eaf4f1; border: 1px solid #c4dfd8; border-radius: 9px; padding: 3px; width: 100%; overflow: hidden;
+  }
+  #sk-hs-page .sk-el-sbtn {
+    width: 100% !important; min-width: 0 !important; max-width: 100% !important; height: 30px !important;
+    padding: 0 !important; margin: 0 !important; line-height: 1 !important;
+    border-radius: 7px !important; border: none !important;
+    font-size: 16px !important; font-weight: 900 !important; cursor: pointer !important;
+    display: inline-flex !important; align-items: center !important; justify-content: center !important;
+  }
+  #sk-hs-page .sk-el-sminus { background: #ffffff !important; color: var(--sk-teal-dark) !important; }
+  #sk-hs-page .sk-el-sminus:disabled { opacity: 0.35 !important; cursor: not-allowed !important; }
+  #sk-hs-page .sk-el-splus { background: linear-gradient(135deg, #032524 0%, #0a5f5e 100%) !important; color: var(--sk-gold) !important; }
+  .sk-el-tile.has-qty .sk-el-splus { background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important; }
+  .sk-el-qty { text-align: center; font-size: 13.5px; font-weight: 900; color: var(--sk-teal-dark); }
+
+  .sk-el-disclaimer {
+    background: rgba(10,95,94,0.05); border-left: 3px solid var(--sk-teal-mid);
+    border-radius: 0 8px 8px 0; padding: 6px 10px; color: var(--sk-body); font-size: 11px; line-height: 1.45;
+  }
+
+  /* Step 2 & 3 Form Controls */
+  .sk-el-pane[data-el-step="2"].is-active,
+  .sk-el-pane[data-el-step="3"].is-active { max-width: 780px; margin: 0 auto; }
+  .sk-el-field { margin-bottom: 12px; }
+  .sk-el-field label { display: block; font-size: 12px; font-weight: 800; color: var(--sk-teal-dark); margin-bottom: 5px; }
+  .sk-el-input, .sk-el-textarea {
+    width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 11px;
+    font-size: 13.5px; font-weight: 600; color: var(--sk-ink); background: #ffffff; font-family: inherit; outline: none;
+  }
+  .sk-el-input { height: 42px; }
+  .sk-el-textarea { min-height: 64px; padding: 8px 12px; resize: vertical; }
+  .sk-el-input:focus, .sk-el-textarea:focus { border-color: var(--sk-teal-mid); box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+  .sk-el-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sk-el-choice-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  #sk-hs-page .sk-el-choice-btn {
+    padding: 9px 10px !important; border-radius: 10px !important; border: 1.5px solid #cbd5e1 !important;
+    background: #ffffff !important; color: var(--sk-teal-dark) !important; font-size: 12px !important; font-weight: 800 !important; cursor: pointer !important; text-align: left !important;
+  }
+  #sk-hs-page .sk-el-choice-btn.is-selected { background: var(--sk-teal-dark) !important; border-color: var(--sk-teal-dark) !important; color: var(--sk-gold) !important; }
+  .sk-el-error { display: none; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
+  .sk-el-error.is-visible { display: block; }
+  .sk-el-summary { background: #ffffff; border: 1.5px solid #cde4de; border-radius: 13px; padding: 12px 14px; margin-bottom: 12px; font-size: 12.2px; color: var(--sk-body); line-height: 1.5; }
+  .sk-el-success { display: none; text-align: center; padding: 36px 20px; background: #ffffff; }
+  .sk-el-success.is-active { display: block; }
+
+  /* Obsidian-Teal Command Dock Footer */
+  .sk-el-total-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: linear-gradient(125deg, #021c1b 0%, #043231 100%);
+    border-top: 2px solid rgba(255,210,63,0.45); padding: 14px 20px; color: #ffffff;
+  }
+  .sk-el-total-sub { font-size: 10.5px; font-weight: 700; color: #99f6e4; display: block; }
+  .sk-el-total-num { font-size: 26px; font-weight: 900; color: var(--sk-gold); line-height: 1.1; }
+  .sk-el-total-num small { font-size: 11px; color: #d1fae5; font-weight: 700; }
+  .sk-el-total-incl { font-size: 10.5px; font-weight: 700; color: #a7f3d0; display: block; }
+  .sk-el-nav-btns { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  #sk-hs-page .sk-el-back-btn {
+    width: 40px !important; height: 42px !important; padding: 0 !important; border-radius: 11px !important;
+    background: rgba(255,255,255,0.1) !important; border: 1px solid rgba(255,255,255,0.28) !important;
+    color: #ffffff !important; font-size: 16px !important; font-weight: 900 !important; cursor: pointer !important;
+  }
+  #sk-hs-page .sk-el-next-btn {
+    height: 44px !important; padding: 0 22px !important; border-radius: 999px !important; border: none !important;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important;
+    font-size: 13.5px !important; font-weight: 900 !important; cursor: pointer !important;
+    box-shadow: 0 8px 20px rgba(255,159,28,0.36) !important; white-space: nowrap !important;
+  }
+
+  /* ========================================================================
+     SECTION 1B: BOOK END OF LEASE CLEANING (2-COLUMN INTERACTIVE CALCULATOR)
+     ======================================================================== */
+  .sk-bk-sec { background: #f8fafc; border-bottom: 1px solid var(--sk-border); scroll-margin-top: 100px; }
+  .sk-bk-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+  .sk-bk-est-pill {
+    display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
+    background: var(--sk-teal-soft); border: 1.5px solid #bfe3da; color: var(--sk-teal-dark);
+    font-size: 13px; font-weight: 800; white-space: nowrap;
+  }
+  .sk-bk-est-pill strong { color: var(--sk-teal-dark); font-weight: 900; }
+
+  .sk-bk-grid { display: grid; grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr); gap: 22px; align-items: start; }
+  .sk-bk-card {
+    background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 22px; padding: clamp(20px, 2.8vw, 28px);
+    box-shadow: 0 12px 30px rgba(3,37,36,0.06);
+  }
+  .sk-bk-kicker { display: block; font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; color: var(--sk-teal-mid); margin-bottom: 8px; }
+  .sk-bk-left-title { margin: 0 0 10px; font-size: clamp(22px, 2.4vw, 28px); font-weight: 900; line-height: 1.16; color: var(--sk-teal-dark); }
+  .sk-bk-left-intro { margin: 0 0 18px; font-size: 14px; line-height: 1.62; color: var(--sk-body); }
+
+  .sk-bk-info-stack { display: flex; flex-direction: column; gap: 11px; margin-bottom: 16px; }
+  .sk-bk-info-item { padding: 13px 15px; border-radius: 14px; background: #ffffff; border: 1.5px solid #e2e8f0; }
+  .sk-bk-info-item h4 { margin: 0 0 4px; font-size: 14.5px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-bk-info-item p { margin: 0; font-size: 13px; line-height: 1.52; color: var(--sk-body); }
+
+  .sk-bk-tips { padding: 15px 17px; border-radius: 14px; background: var(--sk-teal-tint); border: 1.5px solid #cde5df; margin-bottom: 14px; }
+  .sk-bk-tips h4 { margin: 0 0 8px; font-size: 14px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-bk-tips ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; font-size: 12.8px; line-height: 1.5; color: var(--sk-body); }
+
+  .sk-bk-acc { border: 1.5px solid #e2e8f0; border-radius: 14px; overflow: hidden; margin-bottom: 18px; background: #ffffff; }
+  #sk-hs-page .sk-bk-acc-btn {
+    width: 100% !important; padding: 13px 15px !important; background: #f8fafc !important; border: none !important;
+    display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 10px !important;
+    font-size: 13.4px !important; font-weight: 800 !important; color: var(--sk-teal-dark) !important; cursor: pointer !important; text-align: left !important;
+  }
+  .sk-bk-acc-body { display: none; padding: 12px 15px 14px; font-size: 12.8px; line-height: 1.56; color: var(--sk-body); border-top: 1px solid #e2e8f0; }
+  .sk-bk-acc.is-open .sk-bk-acc-body { display: block; }
+
+  .sk-bk-trust-foot { padding-top: 16px; border-top: 1px solid #e2e8f0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; align-items: center; }
+  .sk-bk-checks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 12px; font-size: 12.4px; font-weight: 700; color: var(--sk-body); }
+  .sk-bk-checks li span { color: var(--sk-teal-mid); font-weight: 900; margin-right: 5px; }
+  .sk-bk-keys-seal { text-align: center; max-width: 150px; }
+  .sk-bk-keys-seal img { width: 118px; height: auto; display: block; margin: 0 auto 5px; border-radius: 8px; }
+  .sk-bk-keys-seal small { display: block; font-size: 10.5px; line-height: 1.35; color: var(--sk-muted); }
+
+  /* Right Column: Booking Form */
+  .sk-bk-form-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+  .sk-bk-field { margin-bottom: 12px; }
+  .sk-bk-field label { display: block; font-size: 12.2px; font-weight: 800; color: var(--sk-teal-dark); margin-bottom: 5px; }
+  .sk-bk-label-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 5px; flex-wrap: wrap; }
+  .sk-bk-label-row label { margin-bottom: 0; }
+  .sk-bk-input, .sk-bk-select, .sk-bk-textarea {
+    width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 11px;
+    font-size: 13.5px; font-weight: 600; color: var(--sk-ink); background: #ffffff; font-family: inherit; outline: none;
+  }
+  .sk-bk-input, .sk-bk-select { height: 42px; }
+  .sk-bk-textarea { min-height: 70px; padding: 9px 12px; resize: vertical; }
+  .sk-bk-input:focus, .sk-bk-select:focus, .sk-bk-textarea:focus { border-color: var(--sk-teal-mid); box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+
+  #sk-hs-page .sk-bk-loc-btn, #sk-hs-page .sk-bk-viewall-btn {
+    display: inline-flex !important; align-items: center !important; gap: 5px !important;
+    padding: 4px 10px !important; border-radius: 999px !important;
+    border: 1px solid rgba(10,95,94,0.3) !important; background: var(--sk-teal-soft) !important;
+    color: var(--sk-teal-mid) !important; font-size: 11px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-hs-page .sk-bk-loc-btn:hover, #sk-hs-page .sk-bk-viewall-btn:hover { background: var(--sk-teal-mid) !important; color: #ffffff !important; }
+
+  .sk-bk-addons-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-bottom: 14px; }
+  .sk-bk-addon {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 9px 10px; border-radius: 12px; border: 1.5px solid #e2e8f0; background: #ffffff; min-width: 0;
+    transition: border-color .16s ease, background .16s ease;
+  }
+  .sk-bk-addon.is-active { border-color: var(--sk-teal-mid); background: var(--sk-teal-tint); }
+  .sk-bk-addon.is-extra { display: none; }
+  .sk-bk-addons-grid.show-all .sk-bk-addon.is-extra { display: flex; }
+  .sk-bk-addon-left { display: flex; align-items: flex-start; gap: 7px; min-width: 0; cursor: pointer; }
+  .sk-bk-addon-left input { margin-top: 2px; accent-color: var(--sk-teal-mid); flex-shrink: 0; }
+  .sk-bk-addon-name { display: block; font-size: 12.2px; font-weight: 800; color: var(--sk-teal-dark); line-height: 1.25; }
+  .sk-bk-addon-rate { display: block; font-size: 10.8px; font-weight: 600; color: var(--sk-muted); }
+  .sk-bk-addon-step { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; }
+  #sk-hs-page .sk-bk-step-btn {
+    width: 26px !important; height: 26px !important; min-width: 26px !important; padding: 0 !important; margin: 0 !important;
+    border-radius: 7px !important; border: 1px solid #cbd5e1 !important; font-size: 14px !important; font-weight: 900 !important;
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; cursor: pointer !important; line-height: 1 !important;
+  }
+  #sk-hs-page .sk-bk-minus { background: #f8fafc !important; color: var(--sk-teal-dark) !important; }
+  #sk-hs-page .sk-bk-plus { background: var(--sk-teal-dark) !important; border-color: var(--sk-teal-dark) !important; color: #ffffff !important; }
+  .sk-bk-qty { min-width: 16px; text-align: center; font-size: 12.5px; font-weight: 900; color: var(--sk-teal-dark); }
+
+  .sk-bk-note {
+    padding: 12px 14px; border-radius: 12px; background: var(--sk-teal-tint); border: 1.5px solid #cde5df;
+    font-size: 12px; line-height: 1.52; color: var(--sk-body); margin-bottom: 14px;
+  }
+  .sk-bk-note strong { color: var(--sk-teal-dark); }
+  .sk-bk-error { display: none; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
+  .sk-bk-error.is-visible { display: block; }
+  .sk-bk-addr-status { display: none; margin-top: 4px; font-size: 11px; font-weight: 700; color: var(--sk-teal-mid); }
+  .sk-bk-addr-status.is-visible { display: block; }
+  .sk-bk-addr-status.is-error { color: #dc2626; }
+  #sk-hs-page .sk-bk-submit {
+    width: 100% !important; height: 48px !important; border: none !important; border-radius: 12px !important;
+    background: linear-gradient(135deg, #ffa928 0%, #f59e0b 100%) !important; color: #021c1b !important;
+    font-size: 15px !important; font-weight: 900 !important; cursor: pointer !important;
+    box-shadow: 0 10px 22px rgba(245,158,11,0.32) !important;
+  }
+  #sk-hs-page .sk-bk-submit:disabled { opacity: .65 !important; cursor: not-allowed !important; }
+  .sk-bk-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 12px; font-size: 11.5px; color: var(--sk-muted); }
+  .sk-bk-foot a { color: var(--sk-teal-dark); font-weight: 800; text-decoration: underline; }
+  .sk-bk-foot-btns { display: inline-flex; align-items: center; gap: 7px; }
+  .sk-bk-call-btn { padding: 7px 12px; border-radius: 999px; border: 1.5px solid var(--sk-teal-dark); color: var(--sk-teal-dark) !important; font-size: 12px; font-weight: 800; text-decoration: none !important; }
+  .sk-bk-call-btn:hover { background: var(--sk-teal-dark); color: var(--sk-gold) !important; }
+  .sk-bk-done { display: none; text-align: center; padding: 32px 14px; }
+  .sk-bk-done.is-visible { display: block; }
+
+  /* ========================================================================
+     SECTION 2: INTERACTIVE 6-ROOM AGENCY-READY CHECKLIST CONSOLE
+     ======================================================================== */
+  .sk-chk-sec { background: linear-gradient(180deg, #f0f9f7 0%, #ffffff 100%); border-bottom: 1px solid var(--sk-border); }
+  .sk-chk-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
+  .sk-chk-full-link { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 999px; background: #ffffff; border: 1.5px solid #cbd5e1; color: var(--sk-teal-dark) !important; font-size: 13px; font-weight: 800; }
+  .sk-chk-full-link:hover { border-color: var(--sk-teal-dark); background: var(--sk-teal-soft); }
+
+  .sk-chk-shell { background: #ffffff; border: 1.5px solid #cde5df; border-radius: 22px; overflow: hidden; box-shadow: 0 16px 36px rgba(3,37,36,0.07); }
+  .sk-chk-tabs { display: flex; flex-wrap: wrap; gap: 7px; padding: 14px 18px; background: linear-gradient(125deg, #021c1b 0%, #032524 100%); border-bottom: 2px solid rgba(255,210,63,0.4); }
+  #sk-hs-page .sk-chk-tab {
+    padding: 8px 14px !important; border-radius: 999px !important;
+    background: rgba(255,255,255,0.09) !important; border: 1px solid rgba(255,255,255,0.18) !important;
+    color: #d1fae5 !important; font-size: 12.2px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-hs-page .sk-chk-tab.is-active { background: var(--sk-gold) !important; border-color: var(--sk-gold) !important; color: #021c1b !important; }
+
+  .sk-chk-body { padding: clamp(20px, 3vw, 28px); }
+  .sk-chk-panel { display: none; }
+  .sk-chk-panel.is-active { display: block; }
+  .sk-chk-panel-title { margin: 0 0 6px; font-size: 20px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-chk-panel-sub { margin: 0 0 16px; font-size: 13.8px; color: var(--sk-muted); }
+  .sk-chk-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; }
+  .sk-chk-list li { display: flex; align-items: flex-start; gap: 9px; font-size: 13.6px; line-height: 1.48; font-weight: 600; color: var(--sk-ink); padding: 9px 12px; border-radius: 12px; background: var(--sk-surface); border: 1px solid #e2e8f0; }
+  .sk-chk-tick { width: 20px; height: 20px; border-radius: 6px; background: var(--sk-teal-dark); color: var(--sk-gold); font-size: 11px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .sk-chk-x { width: 20px; height: 20px; border-radius: 6px; background: #fee2e2; color: #dc2626; font-size: 11px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+
+  /* ========================================================================
+     SECTION 3: PROPERTY CONDITION GUIDE + 72-HR BOND-BACK TRUST ISLANDS
+     ======================================================================== */
+  .sk-cond-sec { background: var(--sk-teal-tint); border-bottom: 1px solid #d5ebe5; }
+  .sk-cond-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+  .sk-cond-card { background: #ffffff; border: 1.5px solid #d5ebe5; border-radius: 18px; padding: 20px; box-shadow: 0 8px 22px rgba(3,37,36,0.05); }
+  .sk-cond-tag { display: inline-block; padding: 4px 10px; border-radius: 8px; background: var(--sk-teal-dark); color: var(--sk-gold); font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 10px; }
+  .sk-cond-card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-cond-card p { margin: 0; font-size: 13.4px; line-height: 1.55; color: var(--sk-body); }
+
+  .sk-keys-banner {
+    margin-top: 22px; background: linear-gradient(135deg, #021c1b 0%, #032524 62%, #074443 100%);
+    border-radius: 22px; padding: 24px 26px; color: #ffffff; border: 1.5px solid rgba(255,210,63,0.36);
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 20px; align-items: center;
+  }
+  .sk-keys-img { width: 72px; height: 72px; border-radius: 16px; object-fit: cover; background: rgba(255,255,255,0.08); padding: 6px; border: 1px solid rgba(255,210,63,0.4); }
+  .sk-keys-banner h3 { margin: 0 0 5px; font-size: 20px; font-weight: 900; color: #ffffff; }
+  .sk-keys-banner h3 span { color: var(--sk-gold); }
+  .sk-keys-banner p { margin: 0; font-size: 13.8px; line-height: 1.54; color: #d1fae5; }
+
+  /* ========================================================================
+     SECTION 4: INTERACTIVE BEFORE / AFTER END OF LEASE STUDIO
+     ======================================================================== */
+  .sk-ba-sec { background: #ffffff; border-bottom: 1px solid var(--sk-border); }
+  .sk-ba-stage { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); background: linear-gradient(135deg, #021c1b 0%, #032524 62%, #074443 100%); border: 1.5px solid rgba(255,210,63,0.36); border-radius: 24px; overflow: hidden; box-shadow: 0 22px 50px rgba(3,37,36,0.18); margin-top: 24px; }
+  .sk-split-box { position: relative; aspect-ratio: 16 / 10; min-height: 320px; background: #021c1b; overflow: hidden; user-select: none; touch-action: pan-y; cursor: ew-resize; }
+  .sk-split-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .sk-split-before-wrap { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; clip-path: inset(0 50% 0 0); }
+  .sk-split-pill { position: absolute; top: 14px; z-index: 4; padding: 5px 11px; border-radius: 999px; font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em; pointer-events: none; }
+  .sk-split-pill--b { left: 14px; background: rgba(15,23,42,0.82); color: #ffffff; }
+  .sk-split-pill--a { right: 14px; background: rgba(3,37,36,0.9); color: var(--sk-gold); border: 1px solid rgba(255,210,63,0.5); }
+  .sk-split-line { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--sk-gold); transform: translateX(-50%); z-index: 5; pointer-events: none; }
+  .sk-split-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 42px; height: 42px; border-radius: 50%; background: var(--sk-gold); color: var(--sk-teal-dark); border: 3px solid #032524; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 900; }
+  .sk-split-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 6; }
+
+  .sk-ba-info { padding: clamp(22px, 3vw, 30px); color: #ffffff; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+  .sk-ba-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  #sk-hs-page .sk-ba-pill {
+    padding: 7px 11px !important; border-radius: 999px !important; border: 1px solid rgba(255,255,255,0.22) !important;
+    background: rgba(255,255,255,0.07) !important; color: #d1fae5 !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-hs-page .sk-ba-pill.is-active { background: var(--sk-gold) !important; border-color: var(--sk-gold) !important; color: var(--sk-teal-dark) !important; }
+  .sk-ba-info h3 { margin: 14px 0 6px; font-size: 21px; font-weight: 900; color: #ffffff; }
+  .sk-ba-info p { margin: 0; font-size: 13.8px; line-height: 1.58; color: #d1fae5; }
+
+  /* ========================================================================
+     SECTION 5: SPOTLIGHT CONSOLE FAQS
+     ======================================================================== */
+  .sk-fq-sec { background: #f8fafc; color: #0f172a; padding: clamp(54px, 6.8vw, 86px) clamp(16px, 4vw, 48px); }
+  .sk-fq-wrap { max-width: 1200px; margin: 0 auto; }
+  .sk-fq-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
+  .sk-fq-count-badge { font-size: 12px; font-weight: 800; color: #032524; background: #ffffff; border: 1.5px solid #cbd5e1; padding: 8px 16px; border-radius: 999px; white-space: nowrap; }
+  .sk-fq-console { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); gap: 22px; align-items: stretch; }
+  .sk-fq-list { display: flex; flex-direction: column; gap: 10px; }
+  .sk-fq-item { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px; overflow: hidden; transition: all .18s ease; }
+  .sk-fq-item.is-active { border-color: #032524; box-shadow: 0 10px 26px rgba(3,37,36,0.09); }
+  .sk-fq-sec .sk-fq-btn { width: 100% !important; padding: 15px 16px !important; background: transparent !important; border: none !important; display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; text-align: left !important; cursor: pointer !important; }
+  .sk-fq-btn-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .sk-fq-num { width: 30px; height: 30px; border-radius: 9px; background: #e6f4f1; color: #0a5f5e; font-size: 11.5px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sk-fq-item.is-active .sk-fq-num { background: #032524; color: #ffd23f; }
+  .sk-fq-q-meta { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; color: #0a5f5e; margin-bottom: 2px; }
+  .sk-fq-q-text { display: block; font-size: 14.2px; font-weight: 800; color: #032524; line-height: 1.32; }
+  .sk-fq-arrow { width: 28px; height: 28px; border-radius: 50%; background: #f1f5f9; color: #475569; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sk-fq-arrow svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 2.4; }
+  .sk-fq-item.is-active .sk-fq-arrow { background: #032524; color: #ffd23f; }
+  .sk-fq-mobile-answer { display: none; padding: 0 16px 16px; font-size: 13.8px; line-height: 1.6; color: #475569; }
+  .sk-fq-mobile-fact { display: inline-block; margin-top: 10px; font-size: 11.5px; font-weight: 800; color: #0a5f5e; background: #e6f4f1; padding: 5px 11px; border-radius: 999px; }
+
+  .sk-fq-stage { background: linear-gradient(145deg, #021c1b 0%, #032524 62%, #074443 100%); color: #ffffff; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 24px 54px rgba(2,28,27,0.28); border: 1.5px solid rgba(255,210,63,0.28); }
+  .sk-fq-stage-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+  .sk-fq-stage-tag { font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; color: #ffd23f; background: rgba(255,210,63,0.14); border: 1px solid rgba(255,210,63,0.4); padding: 5px 12px; border-radius: 999px; }
+  .sk-fq-stage-step { font-size: 12px; font-weight: 800; color: #99f6e4; }
+  .sk-fq-stage-q { font-size: clamp(20px, 2.2vw, 25px); font-weight: 900; line-height: 1.22; color: #ffffff; margin: 0 0 14px; }
+  .sk-fq-stage-a { font-size: 15px; line-height: 1.65; color: #d1fae5; margin: 0 0 20px; }
+  .sk-fq-glance { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 12px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); font-size: 12.5px; font-weight: 700; color: #ffffff; }
+  .sk-fq-glance .dot { width: 8px; height: 8px; border-radius: 50%; background: #ffd23f; flex-shrink: 0; }
+  .sk-fq-stage-foot { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.14); }
+  .sk-fq-foot-label { margin: 0 0 12px; font-size: 13px; font-weight: 700; color: #99f6e4; }
+  .sk-fq-foot-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .sk-fq-cta-quote { display: inline-flex; align-items: center; justify-content: center; padding: 11px 20px; border-radius: 999px; background: #ff9f1c; color: #032524 !important; font-size: 13.5px; font-weight: 900; }
+  .sk-fq-cta-call { display: inline-flex; align-items: center; justify-content: center; padding: 10px 18px; border-radius: 999px; background: rgba(255,255,255,0.1); border: 1.5px solid rgba(255,255,255,0.28); color: #ffffff !important; font-size: 13.5px; font-weight: 800; }
+  .sk-fq-mobile-cta { display: none; margin-top: 18px; background: #032524; border-radius: 16px; padding: 18px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .sk-el-trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sk-el-items-group.is-active { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sk-ba-stage, .sk-cond-grid, .sk-bk-grid { grid-template-columns: 1fr; }
+    .sk-keys-banner { grid-template-columns: 1fr; text-align: left; }
+  }
+  @media (max-width: 900px) {
+    .sk-fq-console { grid-template-columns: 1fr; }
+    .sk-fq-stage { display: none; }
+    .sk-fq-item.is-active .sk-fq-mobile-answer { display: block; }
+    .sk-fq-item.is-active .sk-fq-arrow { transform: rotate(90deg); }
+    .sk-fq-mobile-cta { display: block; }
+  }
+  @media (max-width: 860px) {
+    .sk-el-hero { padding: 32px 12px 40px; }
+    .sk-el-wb { border-radius: 18px; }
+    .sk-el-wb-head { padding: 14px 14px 12px; gap: 10px; }
+    .sk-el-wb-top { width: 100%; justify-content: space-between; }
+    .sk-el-stepper-nav { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+    #sk-hs-page .sk-el-step-node { padding: 6px 4px !important; font-size: 11px !important; }
+    .sk-el-wb-body { padding: 12px 12px 10px; }
+    .sk-el-pane[data-el-step="1"].is-active { display: block; }
+    .sk-el-cat-tabs { flex-direction: row; flex-wrap: wrap; gap: 6px; padding: 7px; border-radius: 13px; margin-bottom: 10px; }
+    #sk-hs-page .sk-el-cat-tab { width: auto !important; flex: 1 1 calc(33.333% - 6px) !important; justify-content: center !important; padding: 8px 6px !important; font-size: 11.5px !important; }
+    .sk-el-items-group.is-active { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .sk-el-tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .sk-el-total-bar { padding: 11px 12px; gap: 8px; }
+    .sk-el-total-num { font-size: 21px; }
+    #sk-hs-page .sk-el-next-btn { padding: 0 16px !important; height: 40px !important; font-size: 13px !important; }
+  }
+  @media (max-width: 600px) {
+    .sk-el-grid-2, .sk-el-choice-grid, .sk-chk-list, .sk-bk-form-grid2, .sk-bk-addons-grid, .sk-bk-trust-foot, .sk-bk-checks { grid-template-columns: 1fr; }
+    .sk-el-input, .sk-el-textarea, .sk-bk-input, .sk-bk-select, .sk-bk-textarea { font-size: 16px; }
+  }
+  @media (max-width: 400px) {
+    .sk-el-trust-grid, .sk-el-items-group.is-active { grid-template-columns: 1fr; }
+    #sk-hs-page .sk-el-cat-tab { flex: 1 1 calc(50% - 6px) !important; }
+  }
+
+  /* SK-LEFT-ALIGN-START */
+
+  #sk-hs-page .sk-el-hero {
+    padding-top: clamp(56px, 6.2vw, 84px);
+  }
+  @media (min-width: 960px) {
+    #sk-hs-page .sk-el-inner {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr) !important;
+      gap: clamp(24px, 3.6vw, 48px) !important;
+      align-items: start !important;
+    }
+    #sk-hs-page .sk-el-inner > .sk-el-wb { order: 1 !important; }
+    #sk-hs-page .sk-el-inner > div:not(.sk-el-wb) { order: 2 !important; }
+    #sk-hs-page .sk-el-trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    #sk-hs-page .sk-el-pane[data-el-step="1"].is-active { display: block !important; }
+    #sk-hs-page .sk-el-cat-tabs {
+      flex-direction: row !important; flex-wrap: wrap !important; gap: 6px !important;
+      padding: 8px !important; margin-bottom: 10px !important;
+    }
+    #sk-hs-page .sk-el-cat-tab {
+      width: auto !important; flex: 1 1 calc(33.333% - 6px) !important;
+      justify-content: center !important; padding: 8px 8px !important; font-size: 11.6px !important;
+    }
+    #sk-hs-page .sk-el-items-group.is-active {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 9px !important;
+    }
+    #sk-hs-page .sk-el-tile:last-child:nth-child(odd) { grid-column: 1 / -1 !important; }
+    #sk-hs-page .sk-el-bundle-bar { margin-bottom: 10px !important; }
+    #sk-hs-page .sk-el-selected-tray { margin-bottom: 10px !important; }
+    #sk-hs-page .sk-el-disclaimer { margin-top: 10px !important; }
+    #sk-hs-page .sk-bk-grid > .sk-bk-card:last-child { order: 1 !important; }
+    #sk-hs-page .sk-bk-grid > .sk-bk-card:first-child { order: 2 !important; }
+  }
+  #sk-hs-page .sk-ty-box {
+    text-align: left; background: #f0f9f7; border: 1.5px solid #bfe3da; border-radius: 14px;
+    padding: 14px 16px; margin: 12px 0 18px; font-size: 13px; color: #334155; line-height: 1.55;
+  }
+  #sk-hs-page .sk-ty-total {
+    margin-top: 8px; padding-top: 8px; border-top: 1px dashed #99d5c9;
+    font-size: 15px; font-weight: 900; color: #032524;
+  }
+  /* SK-LEFT-ALIGN-END */
+</style>
+
+<main id="sk-hs-page">
+
+  <!-- SECTION 1: HERO + TOP WIDE 2-PANE WORKBENCH -->
+  <section id="sk-cat-hero" class="sk-el-hero" aria-labelledby="sk-page-hero-title">
+    <div class="sk-el-vid-layer" aria-hidden="true">
+      <video id="sk-el-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="sk-el-vid-scrim" aria-hidden="true"></div>
+
+    <div class="sk-el-inner">
+      <div>
+        <nav class="sk-el-crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span>/</span>
+          <a href="https://squeakykleaners.com.au/services/">Services</a><span>/</span>
+          <span>House Cleaning</span>
+        </nav>
+        <div>
+          <span class="sk-el-eyebrow sk-el-eyebrow--dark">
+            <span class="sk-el-dot" aria-hidden="true"></span>
+            <span>Regular & Deep Home Resets • Eco-Safe Gear • 7 Days Sydney</span>
+          </span>
+        </div>
+        <h1 id="sk-page-hero-title" class="sk-el-h1">Calm, Dependable <strong>House Cleaning</strong> Across Greater Sydney</h1>
+        <p class="sk-el-hero-sub">Enjoy a genuinely fresh home without chasing unreliable cleaners. Choose a regular weekly/fortnightly reset or a top-to-bottom spring deep clean—completed by police-checked crews with all equipment supplied.</p>
+
+        <div class="sk-el-hero-actions">
+          <a href="#sk-hs-hero-wb" class="sk-el-btn-primary">Price My House Clean ↓</a>
+          <a href="tel:0290703139" class="sk-el-btn-ghost">Call 02 9070 3139</a>
+          <a href="#sk-condition-quote" class="sk-el-btn-ghost">Detailed Booking Form ↓</a>
+        </div>
+
+        <div class="sk-el-trust-grid">
+          
+          <div class="sk-el-trust-tile">
+            <span class="sk-el-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div><strong>Room-by-Room</strong><small>Detailed Home Checklist</small></div>
+          </div>
+          <div class="sk-el-trust-tile">
+            <span class="sk-el-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><strong>$10M Insured</strong><small>Police-Checked Crew</small></div>
+          </div>
+          <div class="sk-el-trust-tile">
+            <span class="sk-el-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+            <div><strong>$0 Call-Out Fee</strong><small>ABN GST Receipt Included</small></div>
+          </div>
+          <div class="sk-el-trust-tile">
+            <span class="sk-el-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+            <div><strong>72-Hr Support</strong><small>Careful Eco-Safe Gear</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-el-wb" id="sk-hs-hero-wb" data-el-wb="hero">
+        <div class="sk-el-wb-shell">
+          <div class="sk-el-wb-head">
+            <div class="sk-el-wb-top">
+              <h2 class="sk-el-wb-title">House Cleaning Estimate Workbench</h2>
+              <span class="sk-el-live-pill"><i></i>7 Days • Greater Sydney</span>
+            </div>
+            <div class="sk-el-stepper-nav" aria-label="Estimate steps">
+              <button type="button" class="sk-el-step-node is-current" data-step-nav="1"><span class="sk-el-step-n">1</span>Home</button>
+              <button type="button" class="sk-el-step-node" data-step-nav="2"><span class="sk-el-step-n">2</span>Frequency</button>
+              <button type="button" class="sk-el-step-node" data-step-nav="3"><span class="sk-el-step-n">3</span>Quote</button>
+            </div>
+          </div>
+
+          <form class="sk-el-form" novalidate>
+            <div class="sk-el-wb-body">
+              <p class="sk-el-error" role="alert"></p>
+
+              <div class="sk-el-pane is-active" data-el-step="1">
+                <div class="sk-el-cat-tabs" role="tablist" aria-label="House Cleaning Estimate Workbench categories">
+                  
+                  <button type="button" class="sk-el-cat-tab is-active" data-el-cat="home">
+                    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <span>Home Size</span>
+                    <span class="sk-el-tab-count" data-cat-count="home">0</span>
+                  </button>
+                  <button type="button" class="sk-el-cat-tab" data-el-cat="deep">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    <span>Deep Reset</span>
+                    <span class="sk-el-tab-count" data-cat-count="deep">0</span>
+                  </button>
+                  <button type="button" class="sk-el-cat-tab" data-el-cat="soft">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    <span>Carpet & Sofa</span>
+                    <span class="sk-el-tab-count" data-cat-count="soft">0</span>
+                  </button>
+                  <button type="button" class="sk-el-cat-tab" data-el-cat="glass">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+                    <span>Windows & Patio</span>
+                    <span class="sk-el-tab-count" data-cat-count="glass">0</span>
+                  </button>
+                </div>
+
+                <div class="sk-el-bundle-bar" aria-live="polite">
+                  <div><strong>Mix 2+ categories &amp; save $20</strong> — <span class="sk-el-bundle-sub">e.g. Home Clean + Inside Oven or Carpet Steam</span></div>
+                  <span class="sk-el-bundle-pill">Mix 2+</span>
+                </div>
+
+                <div class="sk-el-selected-tray">
+                  <span class="sk-el-selected-text"></span>
+                  <button type="button" class="sk-el-clear-btn">Clear all</button>
+                </div>
+
+                
+                <div class="sk-el-items-group is-active" data-el-panel="home">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-1b" data-cat="home" data-label="1–2 Bed Apartment House Clean" data-price="139">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">1–2 Bed Apartment</div><div class="sk-el-tile-rate">$139 + GST • Kitchen, bath & living</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-3b" data-cat="home" data-label="3 Bed, 2 Bath House Clean" data-price="189">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">3 Bed, 2 Bath Home</div><div class="sk-el-tile-rate">$189 + GST • Full family reset</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-4b" data-cat="home" data-label="4+ Bed Large House Clean" data-price="249">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">4+ Bed Large Home</div><div class="sk-el-tile-rate">$249 + GST • Multi-living & baths</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+                <div class="sk-el-items-group" data-el-panel="deep">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-spring" data-cat="deep" data-label="Spring Deep Clean Upgrade" data-price="79">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Spring Deep Upgrade</div><div class="sk-el-tile-rate">$79 + GST • Skirting, doors & fans</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-oven" data-cat="deep" data-label="Inside Oven & Racks Detail" data-price="69">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Inside Oven Detail</div><div class="sk-el-tile-rate">$69 + GST • Degreased & polished</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-fridge" data-cat="deep" data-label="Inside Fridge & Shelves Clean" data-price="45">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Inside Fridge Clean</div><div class="sk-el-tile-rate">$45 + GST • Sanitised & fresh</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+                <div class="sk-el-items-group" data-el-panel="soft">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-crp" data-cat="soft" data-label="Carpet Steam (1–3 Rooms)" data-price="99">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Carpet Steam (1–3 Rooms)</div><div class="sk-el-tile-rate">$99 + GST • 110°C extraction</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-sofa" data-cat="soft" data-label="3-Seater Lounge Steam Clean" data-price="119">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">3-Seater Lounge Steam</div><div class="sk-el-tile-rate">$119 + GST • Stain & odour lift</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-mat" data-cat="soft" data-label="Queen/King Mattress Sanitise" data-price="69">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Mattress Sanitise</div><div class="sk-el-tile-rate">$69 + GST • Dust-mite extraction</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+                <div class="sk-el-items-group" data-el-panel="glass">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-win" data-cat="glass" data-label="Interior Windows & Sills" data-price="59">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Interior Window Glass</div><div class="sk-el-tile-rate">$59 + GST • Streak-free finish</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-balc" data-cat="glass" data-label="Balcony / Alfresco Sweep & Mop" data-price="49">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Balcony / Alfresco Mop</div><div class="sk-el-tile-rate">$49 + GST • Glass & cobwebs</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-walls" data-cat="glass" data-label="Wall Mark Spot Detailing" data-price="45">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Wall Mark Spot Clean</div><div class="sk-el-tile-rate">$45 + GST • Hallways & switches</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+
+                <div class="sk-el-disclaimer">
+                  <strong>Upfront guide estimate:</strong> Standard guide pricing includes our commercial equipment and eco-safe detergents. Final quote confirmed upfront in writing.
+                </div>
+              </div>
+
+              <div class="sk-el-pane" data-el-step="2">
+                <div class="sk-el-field">
+                  <label>Cleaning Frequency</label>
+                  <div class="sk-el-choice-grid" data-choice-group="condition">
+                    <button type="button" class="sk-el-choice-btn is-selected" data-val="One-Off Deep Clean">One-Off Clean</button><button type="button" class="sk-el-choice-btn" data-val="Fortnightly Regular">Fortnightly</button><button type="button" class="sk-el-choice-btn" data-val="Weekly Regular">Weekly</button>
+                  </div>
+                </div>
+                <div class="sk-el-field">
+                  <label>Entry & Access</label>
+                  <div class="sk-el-choice-grid" data-choice-group="keys">
+                    <button type="button" class="sk-el-choice-btn is-selected" data-val="I Will Be Home">I’ll Be Home</button><button type="button" class="sk-el-choice-btn" data-val="Key Lockbox / Safe Spot">Lockbox / Key</button><button type="button" class="sk-el-choice-btn" data-val="Building Concierge">Concierge</button>
+                  </div>
+                </div>
+                <div class="sk-el-grid-2">
+                  <div class="sk-el-field">
+                    <label>Sydney Property Address *</label>
+                    <input type="text" class="sk-el-input" data-field="address" placeholder="e.g. 24 George St, Parramatta NSW 2150" required>
+                  </div>
+                  <div class="sk-el-field">
+                    <label>Preferred Date</label>
+                    <input type="date" class="sk-el-input" data-field="date">
+                  </div>
+                </div>
+              </div>
+
+              <div class="sk-el-pane" data-el-step="3">
+                <div class="sk-el-summary" data-el-summary></div>
+                <div class="sk-el-grid-2">
+                  <div class="sk-el-field">
+                    <label>Full Name *</label>
+                    <input type="text" class="sk-el-input" data-field="name" placeholder="Your name" required>
+                  </div>
+                  <div class="sk-el-field">
+                    <label>Phone Number *</label>
+                    <input type="tel" class="sk-el-input" data-field="phone" placeholder="04XX XXX XXX" required>
+                  </div>
+                </div>
+                <div class="sk-el-field">
+                  <label>Email Address *</label>
+                  <input type="email" class="sk-el-input" data-field="email" placeholder="you@email.com" required>
+                </div>
+                <div class="sk-el-field">
+                  <label>Home Priority Notes (pets, focus rooms, allergies, parking)</label>
+                  <textarea class="sk-el-textarea" data-field="notes" placeholder="e.g. Focus on master bathroom glass and kitchen splashback, 1 friendly dog..."></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="sk-el-total-bar">
+              <div>
+                <span class="sk-el-total-sub" data-el-count-lbl>Select a clean or add-on above</span>
+                <div class="sk-el-total-num"><span data-el-ex>$0</span> <small>+ GST</small></div>
+                <span class="sk-el-total-incl">= <span data-el-incl>$0.00</span> incl. GST</span>
+              </div>
+              <div class="sk-el-nav-btns">
+                <button type="button" class="sk-el-back-btn" style="display:none;" aria-label="Back">←</button>
+                <button type="button" class="sk-el-next-btn">Next: Frequency →</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="sk-el-success" role="status">
+          <div style="width:54px;height:54px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px;font-weight:900;">✓</div>
+          <h3 style="margin:0 0 8px;font-size:21px;font-weight:900;color:#032524;">House Cleaning Quote Sent!</h3>
+          <p class="sk-el-success-text" style="margin:0 0 18px;font-size:14px;color:#475569;line-height:1.6;"></p>
+          <button type="button" class="sk-el-next-btn sk-el-reset-btn">Start Another Estimate</button>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- SECTION 1B: 2-COLUMN BOOKING CALCULATOR (#sk-condition-quote) -->
+  <section id="sk-condition-quote" class="sk-el-sec sk-bk-sec" aria-labelledby="sk-bk-heading">
+    <div class="sk-el-wrap">
+      <div class="sk-bk-top">
+        <div>
+          <span class="sk-el-eyebrow" style="margin-bottom:6px;">Online Request</span>
+          <h2 id="sk-bk-heading" class="sk-el-h2" style="margin:0;">Book <span>House Cleaning</span></h2>
+        </div>
+        <div class="sk-bk-est-pill" aria-live="polite">
+          Starting Estimate: <strong id="sk-bk-live-est">$0 + GST</strong> • <span id="sk-bk-live-cond">Standard condition</span>
+        </div>
+      </div>
+
+      <div class="sk-bk-grid">
+        <div class="sk-bk-card">
+          <span class="sk-bk-kicker">Tailored Sydney Home Care</span>
+          <h3 class="sk-bk-left-title">Request Your Tailored Quote for House Cleaning Services</h3>
+          <p class="sk-bk-left-intro">Whether you need a calm weekly reset or a thorough seasonal spring clean, model your home size, condition, and priority extras on the right for an instant guide estimate.</p>
+
+          <div class="sk-bk-info-stack">
+            
+            <div class="sk-bk-info-item">
+              <h4>Regular Weekly & Fortnightly Care</h4>
+              <p>Consistent room-by-room upkeep for busy Sydney households—keeping kitchens, bathrooms, and living zones effortlessly fresh.</p>
+            </div>
+            <div class="sk-bk-info-item">
+              <h4>Seasonal Spring & Deep Resets</h4>
+              <p>Extra time dedicated to skirting boards, window sills, shower glass descaling, cupboard fronts, and hard-to-reach dust.</p>
+            </div>
+            <div class="sk-bk-info-item">
+              <h4>All Gear & Eco-Safe Products Supplied</h4>
+              <p>We bring HEPA vacuums, microfibre colour-coded cloths, and child- and pet-friendly cleaning solutions.</p>
+            </div>
+          </div>
+
+          <div class="sk-bk-tips">
+            <h4>Quick tips before submitting your request</h4>
+            <ul>
+              <li>Clear loose items off benchtops and floors so our crew can spend 100% of time deep cleaning.</li>
+              <li>Let us know if you have stone benchtops, oiled timber floors, or indoor pets.</li>
+              <li>Add inside oven, fridge, or interior windows only for the areas that need extra attention.</li>
+            </ul>
+          </div>
+
+          <div class="sk-bk-acc" id="sk-bk-acc">
+            <button type="button" class="sk-bk-acc-btn" id="sk-bk-acc-btn" aria-expanded="false">
+              <span>ⓘ What’s included in a standard Sydney house clean?</span>
+              <span aria-hidden="true">▾</span>
+            </button>
+            <div class="sk-bk-acc-body">Includes kitchen benchtops, splashback, stovetop, sink & exterior cupboards; bathroom showers, basins, toilets & mirrors; bedroom & living dusting, skirting wipe-down, thorough vacuuming, and floor mopping.</div>
+          </div>
+
+          <div class="sk-bk-trust-foot">
+            <ul class="sk-bk-checks">
+              <li><span>✓</span>Fully insured ($10M)</li>
+              <li><span>✓</span>100% satisfaction guaranteed</li>
+              <li><span>✓</span>72-hr re-clean support</li>
+              <li><span>✓</span>Sydney wide</li>
+              <li><span>✓</span>Free, no-obligation quotes</li>
+              <li><span>✓</span>ABN GST tax invoice</li>
+            </ul>
+            <div class="sk-bk-keys-seal">
+              <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/keys.png" alt="Squeaky Kleaners Service Guarantee" loading="lazy">
+              <small>Backed by our 72-hr re-clean support. <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning" style="color:#0a5f5e;text-decoration:underline;">Conditions apply</a></small>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-bk-card">
+          <form id="sk-bk-form" novalidate>
+            <div class="sk-bk-form-grid2">
+              <div class="sk-bk-field" style="margin-bottom:0;">
+                <label for="sk-bk-size">1. Property Size *</label>
+                <select id="sk-bk-size" class="sk-bk-select" required>
+                  <option value="" data-price="0" selected disabled>Choose a property size</option>
+                  <option value="Studio / 1 Bed, 1 Bath" data-price="119">Studio / 1 Bed, 1 Bath ($119)</option>
+                  <option value="2 Bed, 1 Bath" data-price="149">2 Bed, 1 Bath ($149)</option>
+                  <option value="2 Bed, 2 Bath" data-price="169">2 Bed, 2 Bath ($169)</option>
+                  <option value="3 Bed, 2 Bath" data-price="199">3 Bed, 2 Bath ($199)</option>
+                  <option value="4 Bed, 2 Bath" data-price="249">4 Bed, 2 Bath ($249)</option>
+                  <option value="5+ Bed / Large Home" data-price="299">5+ Bed / Large Home ($299)</option>
+                </select>
+              </div>
+              <div class="sk-bk-field" style="margin-bottom:0;">
+                <label for="sk-bk-cond">2. Property Condition</label>
+                <select id="sk-bk-cond" class="sk-bk-select">
+                  <option value="Standard condition" data-mult="1" selected>Standard condition (Base rate)</option>
+                  <option value="Moderate build-up (+15%)" data-mult="1.15">Moderate build-up (+15%)</option>
+                  <option value="Heavy detail / deep reset (+30%)" data-mult="1.3">Heavy detail / deep reset (+30%)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sk-bk-label-row" style="margin-top:14px;">
+              <label>3. Select Optional Add-Ons &amp; Quantities (<span id="sk-bk-addon-cond-lbl">Standard condition</span>)</label>
+              <button type="button" id="sk-bk-viewall" class="sk-bk-viewall-btn">View all (8)</button>
+            </div>
+
+            <div class="sk-bk-addons-grid" id="sk-bk-addons-grid">
+              
+              <div class="sk-bk-addon" data-bk-addon="oven" data-label="Inside oven clean" data-price="69">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Inside oven clean</span><span class="sk-bk-addon-rate">$69 per oven</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon" data-bk-addon="fridge" data-label="Inside fridge clean" data-price="45">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Inside fridge clean</span><span class="sk-bk-addon-rate">$45 per fridge</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon" data-bk-addon="windows" data-label="Interior windows" data-price="49">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Interior windows</span><span class="sk-bk-addon-rate">$49 per floor</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon" data-bk-addon="balcony" data-label="Balcony sweep & mop" data-price="49">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Balcony sweep & mop</span><span class="sk-bk-addon-rate">$49 per balcony</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon" data-bk-addon="carpet" data-label="Carpet steam room" data-price="45">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Carpet steam room</span><span class="sk-bk-addon-rate">$45 per room</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra" data-bk-addon="blinds" data-label="Blinds dusting" data-price="35">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Blinds dusting</span><span class="sk-bk-addon-rate">$35 per set</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra" data-bk-addon="cabinets" data-label="Inside kitchen cupboards" data-price="55">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Inside kitchen cupboards</span><span class="sk-bk-addon-rate">$55 per kitchen</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra" data-bk-addon="laundry" data-label="Fold & linen refresh" data-price="35">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Fold & linen refresh</span><span class="sk-bk-addon-rate">$35 per load</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+            </div>
+
+            <div class="sk-bk-form-grid2">
+              <div class="sk-bk-field" style="margin-bottom:0;">
+                <label for="sk-bk-date">Preferred Date</label>
+                <input type="date" id="sk-bk-date" class="sk-bk-input">
+              </div>
+              <div class="sk-bk-field" style="margin-bottom:0;">
+                <label for="sk-bk-time">Preferred Time</label>
+                <select id="sk-bk-time" class="sk-bk-select">
+                  <option value="Morning (8:00 AM – 11:00 AM)">Morning (8:00 AM – 11:00 AM)</option>
+                  <option value="Midday (11:30 AM – 2:30 PM)">Midday (11:30 AM – 2:30 PM)</option>
+                  <option value="Afternoon (3:00 PM – 6:00 PM)">Afternoon (3:00 PM – 6:00 PM)</option>
+                  <option value="Flexible / Any Time">Flexible / Any Time</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sk-bk-field" style="margin-top:12px;">
+              <div class="sk-bk-label-row">
+                <label for="sk-bk-address">Property Address *</label>
+                <button type="button" id="sk-bk-loc-btn" class="sk-bk-loc-btn">Use my location</button>
+              </div>
+              <input type="text" id="sk-bk-address" class="sk-bk-input" placeholder="200A Marion St, Bankstown NSW 2200" autocomplete="street-address" required>
+              <span id="sk-bk-addr-status" class="sk-bk-addr-status" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="sk-bk-form-grid2">
+              <div class="sk-bk-field" style="margin-bottom:0;">
+                <label for="sk-bk-name">Customer Name *</label>
+                <input type="text" id="sk-bk-name" class="sk-bk-input" placeholder="Full name" autocomplete="name" required>
+              </div>
+              <div class="sk-bk-field" style="margin-bottom:0;">
+                <label for="sk-bk-phone">Phone Number *</label>
+                <input type="tel" id="sk-bk-phone" class="sk-bk-input" placeholder="04XX XXX XXX" autocomplete="tel" required>
+              </div>
+            </div>
+
+            <div class="sk-bk-field" style="margin-top:12px;">
+              <label for="sk-bk-email">Email Address *</label>
+              <input type="email" id="sk-bk-email" class="sk-bk-input" placeholder="you@example.com" autocomplete="email" required>
+            </div>
+
+            <div class="sk-bk-field">
+              <label for="sk-bk-notes">Home Access, Pets & Priority Notes (Optional)</label>
+              <textarea id="sk-bk-notes" class="sk-bk-textarea" placeholder="Parking instructions, focus areas, pets at home, or lockbox access..."></textarea>
+            </div>
+
+            <div class="sk-bk-note">
+              <strong>Pricing Transparency Note:</strong> Base rates display <strong>+ GST</strong> (10% Australian GST applies). Current live estimate: <strong id="sk-bk-note-est">$0 + GST</strong> (<span id="sk-bk-note-incl">$0.00 incl. GST</span>). Sending this form submits a booking request—we’ll confirm your itemised quote and arrival window before locking anything in.
+            </div>
+
+            <p id="sk-bk-error" class="sk-bk-error" role="alert"></p>
+
+            <button type="submit" id="sk-bk-submit" class="sk-bk-submit">Submit Booking Request →</button>
+
+            <div class="sk-bk-foot">
+              <span>Zero obligation. Agree to <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning">Terms</a> &amp; <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.</span>
+              <div class="sk-bk-foot-btns">
+                <a href="tel:0290703139" class="sk-bk-call-btn">Call 02 9070 3139</a>
+                <a href="sms:0420141070" class="sk-bk-call-btn">SMS</a>
+              </div>
+            </div>
+          </form>
+
+          <div id="sk-bk-done" class="sk-bk-done" role="status">
+            <div style="width:54px;height:54px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:26px;font-weight:900;">✓</div>
+            <h3 style="margin:0 0 8px;font-size:21px;font-weight:900;color:#032524;">Booking Request Received!</h3>
+            <p id="sk-bk-done-text" style="margin:0 0 18px;font-size:14px;color:#475569;line-height:1.6;"></p>
+            <button type="button" id="sk-bk-reset" class="sk-el-next-btn">Submit Another Request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: INTERACTIVE ROOM CHECKLIST CONSOLE -->
+  <section id="sk-hs-checklist" class="sk-el-sec sk-chk-sec" aria-labelledby="sk-chk-heading">
+    <div class="sk-el-wrap">
+      <div class="sk-chk-head">
+        <div>
+          <span class="sk-el-eyebrow">Room-by-Room Home Standard</span>
+          <h2 id="sk-chk-heading" class="sk-el-h2">What our <span>house cleaning checklist</span> covers.</h2>
+          <p class="sk-el-lead">Every Sydney home clean follows a structured room-by-room system so nothing gets skipped.</p>
+        </div>
+      </div>
+
+      <div class="sk-chk-shell">
+        <div class="sk-chk-tabs" id="sk-chk-tabs" role="tablist">
+          <button type="button" class="sk-chk-tab is-active" data-chk-tab="kitchen">Kitchen</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="bath">Bathrooms & Laundry</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="living">Bedrooms & Living</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="outdoor">Entry, Balcony & Garage</button>
+        </div>
+        <div class="sk-chk-body">
+          
+          <div class="sk-chk-panel is-active" data-chk-panel="kitchen">
+            <h3 class="sk-chk-panel-title">Kitchen & Dining Reset</h3>
+            <p class="sk-chk-panel-sub">Sanitised food-prep areas, gleaming tapware, and grease-free surfaces.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>Benchtops, splashbacks & dining table sanitised</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Stovetop, trivets & exterior rangehood degreased</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Sink, drainer & chrome taps descaled and polished</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Microwave wiped inside and out; appliance exteriors dusted</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Cupboard fronts, kickboards & bins wiped clean</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Kitchen floors vacuumed and mopped streak-free</span></li>
+            </ul>
+          </div>
+
+          <div class="sk-chk-panel" data-chk-panel="bath">
+            <h3 class="sk-chk-panel-title">Bathrooms, Ensuites & Laundry</h3>
+            <p class="sk-chk-panel-sub">Soap scum lifted, mirrors spotless, and sanitary fixtures disinfected.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>Shower glass, tiles, grates & screens descaled</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Toilets disinfected top-to-bottom including base & hinges</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Vanities, basins & mirrors polished streak-free</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Towel rails, toilet-roll holders & switches wiped</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Laundry tub, taps & machine exteriors cleaned</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Floors vacuumed, scrubbed & edges detailed</span></li>
+            </ul>
+          </div>
+
+          <div class="sk-chk-panel" data-chk-panel="living">
+            <h3 class="sk-chk-panel-title">Bedrooms & Living Areas</h3>
+            <p class="sk-chk-panel-sub">Calm, dust-free rooms and fresh floors throughout.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>All furniture surfaces, shelves & window sills dusted</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Mirrors, glass coffee tables & TV screens lightly polished</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Beds straightened and cushions tidied on request</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Skirting boards, door handles & light switches wiped</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Cobwebs cleared from ceilings and corners</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Carpets vacuumed thoroughly; hard floors mopped</span></li>
+            </ul>
+          </div>
+
+          <div class="sk-chk-panel" data-chk-panel="outdoor">
+            <h3 class="sk-chk-panel-title">Entryway, Balcony & Garage</h3>
+            <p class="sk-chk-panel-sub">Tidy entrances and optional outdoor touch-ups.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>Front entry door, hallway & stairs vacuumed and wiped</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Sliding balcony glass doors cleaned of fingerprints</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Balcony floor swept clean (mop add-on available)</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Internal garage sweep available as optional extra</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CONDITION GUIDE & SUPPORT BANNER -->
+  <section id="sk-cond-guide" class="sk-el-sec sk-cond-sec" aria-labelledby="sk-cond-heading">
+    <div class="sk-el-wrap">
+      <span class="sk-el-eyebrow">Transparent Home Scoping</span>
+      <h2 id="sk-cond-heading" class="sk-el-h2">Match the clean to <span>your home’s condition.</span></h2>
+      <p class="sk-el-lead">Honest scoping upfront means our team brings the right hours and gear without rushing.</p>
+
+      <div class="sk-cond-grid">
+        
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Standard Clean</span>
+          <h3>Regularly Maintained Home</h3>
+          <p>Ideal for weekly, fortnightly, or light one-off resets—keeping kitchens, baths, and floors consistently spotless.</p>
+        </article>
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Deep / Spring Clean</span>
+          <h3>Extra Detail & Build-Up</h3>
+          <p>Perfect when it has been a few months since a deep clean—extra attention to shower scale, skirting, and kitchen grease.</p>
+        </article>
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Pre-Event / Post-Party</span>
+          <h3>Fast Turnaround Reset</h3>
+          <p>Same-week Sydney dispatch before guests arrive or after family gatherings, with optional oven and carpet steam.</p>
+        </article>
+      </div>
+
+      <div class="sk-keys-banner">
+        <img class="sk-keys-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-cleaning-worker.webp" alt="Squeaky Kleaners Sydney House Cleaning Specialist" loading="lazy">
+        <div>
+          <h3>72-Hour <span>Re-Clean Support</span> on Every Home Visit</h3>
+          <p>Not 100% delighted with a checklist area? Message us within 72 hours and we will gladly return to touch it up at zero cost.</p>
+        </div>
+        <a href="#sk-condition-quote" class="sk-el-btn-primary">Book My Slot ↑</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: INTERACTIVE BEFORE / AFTER STUDIO -->
+  <section id="sk-hs-before-after" class="sk-el-sec sk-ba-sec" aria-labelledby="sk-ba-heading">
+    <div class="sk-el-wrap">
+      <span class="sk-el-eyebrow">Real Sydney Home Results</span>
+      <h2 id="sk-ba-heading" class="sk-el-h2">Drag to see <span>real home detail.</span></h2>
+      <p class="sk-el-lead">Real hallway, skirting, and door-frame detailing completed across Greater Sydney homes.</p>
+
+      <div class="sk-ba-stage">
+        <div class="sk-split-box">
+          <img id="sk-eba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp" alt="After Hallway, Skirting & Floor Clean">
+          <div class="sk-split-before-wrap" id="sk-eba-bwrap">
+            <img id="sk-eba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp" alt="Before Hallway, Skirting & Floor Clean">
+          </div>
+          <span class="sk-split-pill sk-split-pill--b">Before</span>
+          <span class="sk-split-pill sk-split-pill--a">After</span>
+          <div class="sk-split-line" id="sk-eba-line"><div class="sk-split-handle" aria-hidden="true">⇄</div></div>
+          <input type="range" id="sk-eba-range" class="sk-split-range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+        </div>
+
+        <div class="sk-ba-info" aria-live="polite">
+          <div>
+            <div class="sk-ba-pills" id="sk-eba-pills">
+              <button type="button" class="sk-ba-pill is-active" data-ba-idx="0">Hallway Reset</button>
+              <button type="button" class="sk-ba-pill" data-ba-idx="1">Door & Frame Detail</button>
+            </div>
+            <h3 id="sk-eba-title">Hallway, Skirting & Floor Clean</h3>
+            <p id="sk-eba-meta" style="color:#99f6e4;font-weight:700;margin-bottom:8px;">Greater Sydney • Detailed Home Reset</p>
+            <p id="sk-eba-desc">Lifted stubborn scuff marks, edge dust, and dull floor film to restore a bright, fresh home entry.</p>
+          </div>
+          <a href="#sk-hs-hero-wb" class="sk-el-btn-primary" style="width:100%;">Quote My Clean ↑</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: SPOTLIGHT CONSOLE FAQS -->
+  <section id="sk-hs-faqs" class="sk-fq-sec" aria-labelledby="sk-fq-heading">
+    <div class="sk-fq-wrap">
+      <header class="sk-fq-head">
+        <div>
+          <span class="sk-el-eyebrow">House Cleaning FAQs</span>
+          <h2 id="sk-fq-heading" class="sk-el-h2">Common <span>house cleaning</span> questions.</h2>
+          <p class="sk-el-lead">Quick answers about equipment, regular schedules, pets, and pricing across Sydney.</p>
+        </div>
+        <span class="sk-fq-count-badge">5 Common Questions</span>
+      </header>
+
+      <div class="sk-fq-console" id="sk-fq-console">
+        <div class="sk-fq-list" role="tablist">
+          
+          <div class="sk-fq-item is-active" data-fq-idx="0">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="true" aria-expanded="true">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">01</span><span><span class="sk-fq-q-meta">Equipment</span><span class="sk-fq-q-text">Do I need to supply any cleaning products or a vacuum?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">No—our Sydney crew arrives fully equipped with commercial HEPA vacuums, microfibre cloths, and eco-safe, surface-matched detergents.<div><span class="sk-fq-mobile-fact">All Equipment & Eco-Safe Products Included</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="1">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">02</span><span><span class="sk-fq-q-meta">Regular Plans</span><span class="sk-fq-q-text">Can I book weekly or fortnightly cleaning with no lock-in contract?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Yes! Regular home clients enjoy consistent scheduling with zero lock-in contracts—you can pause, skip, or reschedule anytime with notice.<div><span class="sk-fq-mobile-fact">Zero Lock-In Contracts • Flexible Rescheduling</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="2">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">03</span><span><span class="sk-fq-q-meta">Pets & Kids</span><span class="sk-fq-q-text">Are your cleaning products safe for children and indoor pets?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Yes. We use low-tox, biodegradable solutions for everyday surfaces and never leave harsh chemical residue on kitchen benches or floors.<div><span class="sk-fq-mobile-fact">Child-Safe & Pet-Friendly Solutions</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="3">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">04</span><span><span class="sk-fq-q-meta">Access</span><span class="sk-fq-q-text">Do I need to be home while the crew cleans?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Not at all. Many Sydney clients provide a lockbox code, spare key, or concierge access so they can come home to a freshly cleaned house.<div><span class="sk-fq-mobile-fact">Police-Checked Crew • Lockbox Friendly</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="4">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">05</span><span><span class="sk-fq-q-meta">Add-Ons</span><span class="sk-fq-q-text">Can I add inside oven, fridge, or carpet steam to my house clean?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Yes—mix any two categories in the workbench above to unlock an automatic $20 bundle saving and get everything done in one visit.<div><span class="sk-fq-mobile-fact">$20 Multi-Category Bundle Discount</span></div></div>
+          </div>
+        </div>
+
+        <aside class="sk-fq-stage" aria-live="polite">
+          <div>
+            <div class="sk-fq-stage-top">
+              <span class="sk-fq-stage-tag" id="sk-fq-stage-tag">Equipment</span>
+              <span class="sk-fq-stage-step" id="sk-fq-stage-step">01 / 05</span>
+            </div>
+            <h3 class="sk-fq-stage-q" id="sk-fq-stage-q">Do I need to supply any cleaning products or a vacuum?</h3>
+            <p class="sk-fq-stage-a" id="sk-fq-stage-a">No—our Sydney crew arrives fully equipped with commercial HEPA vacuums, microfibre cloths, and eco-safe, surface-matched detergents.</p>
+            <div class="sk-fq-glance"><span class="dot" aria-hidden="true"></span><span id="sk-fq-stage-fact">All Equipment & Eco-Safe Products Included</span></div>
+          </div>
+          <div class="sk-fq-stage-foot">
+            <p class="sk-fq-foot-label">Ready to schedule your Sydney crew?</p>
+            <div class="sk-fq-foot-btns">
+              <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Quote ↓</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="sk-fq-mobile-cta">
+        <p class="sk-fq-foot-label">Ready to schedule your Sydney crew?</p>
+        <div class="sk-fq-foot-btns">
+          <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Quote ↓</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: BOTTOM SYNCED WIDE 2-PANE WORKBENCH (STATIC HTML EMBEDDED) -->
+  <section id="sk-final-conversion" class="sk-el-hero" aria-labelledby="sk-last-heading" style="border-top:2px solid rgba(255,210,63,0.35);">
+    <div class="sk-el-inner">
+      <div>
+        <span class="sk-el-eyebrow sk-el-eyebrow--dark">7-Day Greater Sydney Home Care</span>
+        <h2 id="sk-last-heading" class="sk-el-h1" style="font-size:clamp(26px,3.4vw,42px);">Ready to book your <strong>Sydney house clean?</strong></h2>
+        <p class="sk-el-hero-sub" style="margin-bottom:0;">Your selections stay synced with the top workbench—send your scope for a fast written quote within 15 minutes.</p>
+      </div>
+
+      <div class="sk-el-wb" id="sk-hs-bottom-wb" data-el-wb="bottom">
+        <div class="sk-el-wb-shell">
+          <div class="sk-el-wb-head">
+            <div class="sk-el-wb-top">
+              <h2 class="sk-el-wb-title">House Cleaning Estimate Workbench</h2>
+              <span class="sk-el-live-pill"><i></i>7 Days • Greater Sydney</span>
+            </div>
+            <div class="sk-el-stepper-nav" aria-label="Estimate steps">
+              <button type="button" class="sk-el-step-node is-current" data-step-nav="1"><span class="sk-el-step-n">1</span>Home</button>
+              <button type="button" class="sk-el-step-node" data-step-nav="2"><span class="sk-el-step-n">2</span>Frequency</button>
+              <button type="button" class="sk-el-step-node" data-step-nav="3"><span class="sk-el-step-n">3</span>Quote</button>
+            </div>
+          </div>
+
+          <form class="sk-el-form" novalidate>
+            <div class="sk-el-wb-body">
+              <p class="sk-el-error" role="alert"></p>
+
+              <div class="sk-el-pane is-active" data-el-step="1">
+                <div class="sk-el-cat-tabs" role="tablist" aria-label="House Cleaning Estimate Workbench categories">
+                  
+                  <button type="button" class="sk-el-cat-tab is-active" data-el-cat="home">
+                    <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <span>Home Size</span>
+                    <span class="sk-el-tab-count" data-cat-count="home">0</span>
+                  </button>
+                  <button type="button" class="sk-el-cat-tab" data-el-cat="deep">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    <span>Deep Reset</span>
+                    <span class="sk-el-tab-count" data-cat-count="deep">0</span>
+                  </button>
+                  <button type="button" class="sk-el-cat-tab" data-el-cat="soft">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                    <span>Carpet & Sofa</span>
+                    <span class="sk-el-tab-count" data-cat-count="soft">0</span>
+                  </button>
+                  <button type="button" class="sk-el-cat-tab" data-el-cat="glass">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+                    <span>Windows & Patio</span>
+                    <span class="sk-el-tab-count" data-cat-count="glass">0</span>
+                  </button>
+                </div>
+
+                <div class="sk-el-bundle-bar" aria-live="polite">
+                  <div><strong>Mix 2+ categories &amp; save $20</strong> — <span class="sk-el-bundle-sub">e.g. Home Clean + Inside Oven or Carpet Steam</span></div>
+                  <span class="sk-el-bundle-pill">Mix 2+</span>
+                </div>
+
+                <div class="sk-el-selected-tray">
+                  <span class="sk-el-selected-text"></span>
+                  <button type="button" class="sk-el-clear-btn">Clear all</button>
+                </div>
+
+                
+                <div class="sk-el-items-group is-active" data-el-panel="home">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-1b" data-cat="home" data-label="1–2 Bed Apartment House Clean" data-price="139">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">1–2 Bed Apartment</div><div class="sk-el-tile-rate">$139 + GST • Kitchen, bath & living</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-3b" data-cat="home" data-label="3 Bed, 2 Bath House Clean" data-price="189">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">3 Bed, 2 Bath Home</div><div class="sk-el-tile-rate">$189 + GST • Full family reset</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-4b" data-cat="home" data-label="4+ Bed Large House Clean" data-price="249">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">4+ Bed Large Home</div><div class="sk-el-tile-rate">$249 + GST • Multi-living & baths</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+                <div class="sk-el-items-group" data-el-panel="deep">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-spring" data-cat="deep" data-label="Spring Deep Clean Upgrade" data-price="79">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Spring Deep Upgrade</div><div class="sk-el-tile-rate">$79 + GST • Skirting, doors & fans</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-oven" data-cat="deep" data-label="Inside Oven & Racks Detail" data-price="69">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Inside Oven Detail</div><div class="sk-el-tile-rate">$69 + GST • Degreased & polished</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-fridge" data-cat="deep" data-label="Inside Fridge & Shelves Clean" data-price="45">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Inside Fridge Clean</div><div class="sk-el-tile-rate">$45 + GST • Sanitised & fresh</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+                <div class="sk-el-items-group" data-el-panel="soft">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-crp" data-cat="soft" data-label="Carpet Steam (1–3 Rooms)" data-price="99">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Carpet Steam (1–3 Rooms)</div><div class="sk-el-tile-rate">$99 + GST • 110°C extraction</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-sofa" data-cat="soft" data-label="3-Seater Lounge Steam Clean" data-price="119">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">3-Seater Lounge Steam</div><div class="sk-el-tile-rate">$119 + GST • Stain & odour lift</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-mat" data-cat="soft" data-label="Queen/King Mattress Sanitise" data-price="69">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Mattress Sanitise</div><div class="sk-el-tile-rate">$69 + GST • Dust-mite extraction</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+                <div class="sk-el-items-group" data-el-panel="glass">
+                  
+                  <div class="sk-el-tile" data-item-id="hs-win" data-cat="glass" data-label="Interior Windows & Sills" data-price="59">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Interior Window Glass</div><div class="sk-el-tile-rate">$59 + GST • Streak-free finish</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-balc" data-cat="glass" data-label="Balcony / Alfresco Sweep & Mop" data-price="49">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Balcony / Alfresco Mop</div><div class="sk-el-tile-rate">$49 + GST • Glass & cobwebs</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                  <div class="sk-el-tile" data-item-id="hs-walls" data-cat="glass" data-label="Wall Mark Spot Detailing" data-price="45">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Wall Mark Spot Clean</div><div class="sk-el-tile-rate">$45 + GST • Hallways & switches</div></div>
+                    <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
+                  </div>
+                </div>
+
+                <div class="sk-el-disclaimer">
+                  <strong>Upfront guide estimate:</strong> Standard guide pricing includes our commercial equipment and eco-safe detergents. Final quote confirmed upfront in writing.
+                </div>
+              </div>
+
+              <div class="sk-el-pane" data-el-step="2">
+                <div class="sk-el-field">
+                  <label>Cleaning Frequency</label>
+                  <div class="sk-el-choice-grid" data-choice-group="condition">
+                    <button type="button" class="sk-el-choice-btn is-selected" data-val="One-Off Deep Clean">One-Off Clean</button><button type="button" class="sk-el-choice-btn" data-val="Fortnightly Regular">Fortnightly</button><button type="button" class="sk-el-choice-btn" data-val="Weekly Regular">Weekly</button>
+                  </div>
+                </div>
+                <div class="sk-el-field">
+                  <label>Entry & Access</label>
+                  <div class="sk-el-choice-grid" data-choice-group="keys">
+                    <button type="button" class="sk-el-choice-btn is-selected" data-val="I Will Be Home">I’ll Be Home</button><button type="button" class="sk-el-choice-btn" data-val="Key Lockbox / Safe Spot">Lockbox / Key</button><button type="button" class="sk-el-choice-btn" data-val="Building Concierge">Concierge</button>
+                  </div>
+                </div>
+                <div class="sk-el-grid-2">
+                  <div class="sk-el-field">
+                    <label>Sydney Property Address *</label>
+                    <input type="text" class="sk-el-input" data-field="address" placeholder="e.g. 24 George St, Parramatta NSW 2150" required>
+                  </div>
+                  <div class="sk-el-field">
+                    <label>Preferred Date</label>
+                    <input type="date" class="sk-el-input" data-field="date">
+                  </div>
+                </div>
+              </div>
+
+              <div class="sk-el-pane" data-el-step="3">
+                <div class="sk-el-summary" data-el-summary></div>
+                <div class="sk-el-grid-2">
+                  <div class="sk-el-field">
+                    <label>Full Name *</label>
+                    <input type="text" class="sk-el-input" data-field="name" placeholder="Your name" required>
+                  </div>
+                  <div class="sk-el-field">
+                    <label>Phone Number *</label>
+                    <input type="tel" class="sk-el-input" data-field="phone" placeholder="04XX XXX XXX" required>
+                  </div>
+                </div>
+                <div class="sk-el-field">
+                  <label>Email Address *</label>
+                  <input type="email" class="sk-el-input" data-field="email" placeholder="you@email.com" required>
+                </div>
+                <div class="sk-el-field">
+                  <label>Home Priority Notes (pets, focus rooms, allergies, parking)</label>
+                  <textarea class="sk-el-textarea" data-field="notes" placeholder="e.g. Focus on master bathroom glass and kitchen splashback, 1 friendly dog..."></textarea>
+                </div>
+              </div>
+            </div>
+
+            <div class="sk-el-total-bar">
+              <div>
+                <span class="sk-el-total-sub" data-el-count-lbl>Select a clean or add-on above</span>
+                <div class="sk-el-total-num"><span data-el-ex>$0</span> <small>+ GST</small></div>
+                <span class="sk-el-total-incl">= <span data-el-incl>$0.00</span> incl. GST</span>
+              </div>
+              <div class="sk-el-nav-btns">
+                <button type="button" class="sk-el-back-btn" style="display:none;" aria-label="Back">←</button>
+                <button type="button" class="sk-el-next-btn">Next: Frequency →</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="sk-el-success" role="status">
+          <div style="width:54px;height:54px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px;font-weight:900;">✓</div>
+          <h3 style="margin:0 0 8px;font-size:21px;font-weight:900;color:#032524;">House Cleaning Quote Sent!</h3>
+          <p class="sk-el-success-text" style="margin:0 0 18px;font-size:14px;color:#475569;line-height:1.6;"></p>
+          <button type="button" class="sk-el-next-btn sk-el-reset-btn">Start Another Estimate</button>
+        </div></div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  "use strict";
+
+  var bgVid = document.getElementById("sk-el-bg-vid");
+  if (bgVid && window.innerWidth > 768) {
+    bgVid.muted = true; bgVid.playsInline = true; bgVid.play().catch(function () {});
+  }
+
+  var UNIFIED_SHEETS_CRM_URL =
+    "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+
+  var heroWb = document.getElementById("sk-hs-hero-wb");
+  var bottomWb = document.getElementById("sk-hs-bottom-wb");
+  var workbenches = [heroWb, bottomWb].filter(Boolean);
+
+  var state = {
+    step: 1,
+    activeCat: "home",
+    qtys: {},
+    condition: "One-Off Deep Clean",
+    keys: "I Will Be Home",
+    address: "",
+    date: "",
+    name: "",
+    phone: "",
+    email: "",
+    notes: ""
+  };
+
+  var ITEM_META = {"hs-1b":{"cat":"home","label":"1–2 Bed Apartment House Clean","price":139},"hs-3b":{"cat":"home","label":"3 Bed, 2 Bath House Clean","price":189},"hs-4b":{"cat":"home","label":"4+ Bed Large House Clean","price":249},"hs-spring":{"cat":"deep","label":"Spring Deep Clean Upgrade","price":79},"hs-oven":{"cat":"deep","label":"Inside Oven & Racks Detail","price":69},"hs-fridge":{"cat":"deep","label":"Inside Fridge & Shelves Clean","price":45},"hs-crp":{"cat":"soft","label":"Carpet Steam (1–3 Rooms)","price":99},"hs-sofa":{"cat":"soft","label":"3-Seater Lounge Steam Clean","price":119},"hs-mat":{"cat":"soft","label":"Queen/King Mattress Sanitise","price":69},"hs-win":{"cat":"glass","label":"Interior Windows & Sills","price":59},"hs-balc":{"cat":"glass","label":"Balcony / Alfresco Sweep & Mop","price":49},"hs-walls":{"cat":"glass","label":"Wall Mark Spot Detailing","price":45}};
+  var BUNDLE_DISCOUNT = 20;
+  var SERVICE_LABEL = "House Cleaning";
+  var STEP2_LABEL = "Frequency";
+  var BUNDLE_HINT = "e.g. Home Clean + Inside Oven or Carpet Steam";
+
+  function calcTotals() {
+    var base = 0, totalItems = 0, cats = {}, lines = [];
+    Object.keys(state.qtys).forEach(function (id) {
+      var q = state.qtys[id] || 0;
+      if (q > 0 && ITEM_META[id]) {
+        var m = ITEM_META[id];
+        base += m.price * q;
+        totalItems += q;
+        cats[m.cat] = (cats[m.cat] || 0) + q;
+        lines.push(q + "x " + m.label + " ($" + (m.price * q) + ")");
+      }
+    });
+    var catCount = Object.keys(cats).length;
+    var discount = catCount >= 2 ? BUNDLE_DISCOUNT : 0;
+    var exGst = Math.max(0, base - discount);
+    var gst = (exGst * 0.1).toFixed(2);
+    var inclGst = (exGst * 1.1).toFixed(2);
+    return { base: base, discount: discount, exGst: exGst, gst: gst, inclGst: inclGst, totalItems: totalItems, cats: cats, catCount: catCount, lines: lines };
+  }
+
+  function renderAllWorkbenches() {
+    var t = calcTotals();
+    workbenches.forEach(function (wb) {
+      wb.querySelectorAll(".sk-el-step-node").forEach(function (n) {
+        var s = Number(n.getAttribute("data-step-nav"));
+        n.classList.toggle("is-current", s === state.step);
+        n.classList.toggle("is-done", s < state.step);
+      });
+      wb.querySelectorAll(".sk-el-pane").forEach(function (p) {
+        p.classList.toggle("is-active", Number(p.getAttribute("data-el-step")) === state.step);
+      });
+      wb.querySelectorAll(".sk-el-cat-tab").forEach(function (tab) {
+        var c = tab.getAttribute("data-el-cat");
+        tab.classList.toggle("is-active", c === state.activeCat);
+        var ct = tab.querySelector("[data-cat-count]");
+        if (ct) {
+          var v = t.cats[c] || 0;
+          ct.textContent = String(v);
+          ct.classList.toggle("has-items", v > 0);
+        }
+      });
+      wb.querySelectorAll(".sk-el-items-group").forEach(function (g) {
+        g.classList.toggle("is-active", g.getAttribute("data-el-panel") === state.activeCat);
+      });
+      wb.querySelectorAll(".sk-el-tile").forEach(function (tile) {
+        var id = tile.getAttribute("data-item-id");
+        var q = state.qtys[id] || 0;
+        tile.classList.toggle("has-qty", q > 0);
+        var qEl = tile.querySelector(".sk-el-qty");
+        var mBtn = tile.querySelector(".sk-el-sminus");
+        if (qEl) qEl.textContent = String(q);
+        if (mBtn) mBtn.disabled = q <= 0;
+      });
+
+      var bBar = wb.querySelector(".sk-el-bundle-bar");
+      var bPill = wb.querySelector(".sk-el-bundle-pill");
+      var bSub = wb.querySelector(".sk-el-bundle-sub");
+      if (bBar && bPill) {
+        var unlocked = t.catCount >= 2;
+        bBar.classList.toggle("is-unlocked", unlocked);
+        bPill.classList.toggle("is-unlocked", unlocked);
+        bPill.textContent = unlocked ? "✓ -$" + BUNDLE_DISCOUNT + " Applied" : "Mix 2+";
+        if (bSub) bSub.textContent = unlocked ? "Bundle discount unlocked!" : BUNDLE_HINT;
+      }
+
+      var tray = wb.querySelector(".sk-el-selected-tray");
+      var trayTxt = wb.querySelector(".sk-el-selected-text");
+      if (tray && trayTxt) {
+        tray.classList.toggle("is-visible", t.totalItems > 0);
+        trayTxt.textContent = t.lines.join(" • ");
+      }
+
+      wb.querySelectorAll('[data-choice-group="condition"] .sk-el-choice-btn').forEach(function (b) {
+        b.classList.toggle("is-selected", b.getAttribute("data-val") === state.condition);
+      });
+      wb.querySelectorAll('[data-choice-group="keys"] .sk-el-choice-btn').forEach(function (b) {
+        b.classList.toggle("is-selected", b.getAttribute("data-val") === state.keys);
+      });
+
+      ["address", "date", "name", "phone", "email", "notes"].forEach(function (f) {
+        var inp = wb.querySelector('[data-field="' + f + '"]');
+        if (inp && document.activeElement !== inp && inp.value !== state[f]) inp.value = state[f];
+      });
+
+      var sum = wb.querySelector("[data-el-summary]");
+      if (sum) {
+        sum.innerHTML =
+          "<strong>Selected Scope (" + t.totalItems + "):</strong> " + (t.lines.join(", ") || "None") +
+          "<br><strong>Schedule &amp; Access:</strong> " + state.condition + " • " + state.keys +
+          (state.address ? " • " + state.address : "") +
+          (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Bundle Discount: -$" + BUNDLE_DISCOUNT + "</span>" : "") +
+          "<br><strong>Guide Total:</strong> $" + t.exGst + " + GST ($" + t.inclGst + " incl. GST)";
+      }
+
+      var cLbl = wb.querySelector("[data-el-count-lbl]");
+      var exEl = wb.querySelector("[data-el-ex]");
+      var inEl = wb.querySelector("[data-el-incl]");
+      if (cLbl) cLbl.textContent = t.totalItems > 0 ? t.totalItems + " item" + (t.totalItems > 1 ? "s" : "") + " selected" : "Select a clean or add-on above";
+      if (exEl) exEl.textContent = "$" + t.exGst;
+      if (inEl) inEl.textContent = "$" + t.inclGst;
+
+      var backBtn = wb.querySelector(".sk-el-back-btn");
+      var nextBtn = wb.querySelector(".sk-el-next-btn");
+      if (backBtn) backBtn.style.display = state.step > 1 ? "inline-flex" : "none";
+      if (nextBtn) nextBtn.textContent = state.step === 1 ? "Next: " + STEP2_LABEL + " →" : (state.step === 2 ? "Next: Details →" : "Send Quote Request →");
+    });
+  }
+
+  workbenches.forEach(function (wb) {
+    var errEl = wb.querySelector(".sk-el-error");
+    function setErr(msg) {
+      if (!errEl) return;
+      errEl.textContent = msg || "";
+      errEl.classList.toggle("is-visible", Boolean(msg));
+    }
+
+    wb.querySelectorAll(".sk-el-cat-tab").forEach(function (tab) {
+      tab.addEventListener("click", function () { state.activeCat = tab.getAttribute("data-el-cat"); setErr(""); renderAllWorkbenches(); });
+    });
+
+    wb.querySelectorAll(".sk-el-tile").forEach(function (tile) {
+      var id = tile.getAttribute("data-item-id");
+      var minus = tile.querySelector(".sk-el-sminus");
+      var plus = tile.querySelector(".sk-el-splus");
+      if (plus) plus.addEventListener("click", function () { state.qtys[id] = Math.min(10, (state.qtys[id] || 0) + 1); setErr(""); renderAllWorkbenches(); });
+      if (minus) minus.addEventListener("click", function () { state.qtys[id] = Math.max(0, (state.qtys[id] || 0) - 1); renderAllWorkbenches(); });
+    });
+
+    var clearBtn = wb.querySelector(".sk-el-clear-btn");
+    if (clearBtn) clearBtn.addEventListener("click", function () { state.qtys = {}; renderAllWorkbenches(); });
+
+    wb.querySelectorAll(".sk-el-choice-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var grp = btn.parentNode.getAttribute("data-choice-group");
+        if (grp === "condition") state.condition = btn.getAttribute("data-val");
+        if (grp === "keys") state.keys = btn.getAttribute("data-val");
+        renderAllWorkbenches();
+      });
+    });
+
+    wb.querySelectorAll("[data-field]").forEach(function (inp) {
+      inp.addEventListener("input", function () { state[inp.getAttribute("data-field")] = inp.value; setErr(""); renderAllWorkbenches(); });
+    });
+
+    wb.querySelectorAll(".sk-el-step-node").forEach(function (node) {
+      node.addEventListener("click", function () {
+        var target = Number(node.getAttribute("data-step-nav"));
+        if (target < state.step) { state.step = target; setErr(""); renderAllWorkbenches(); }
+      });
+    });
+
+    var backBtn = wb.querySelector(".sk-el-back-btn");
+    var nextBtn = wb.querySelector(".sk-el-next-btn");
+    if (backBtn) backBtn.addEventListener("click", function () { if (state.step > 1) { state.step--; setErr(""); renderAllWorkbenches(); } });
+
+    if (nextBtn) nextBtn.addEventListener("click", function () {
+      var t = calcTotals();
+      if (state.step === 1) {
+        if (t.totalItems === 0) return setErr("Please select at least 1 package or add-on.");
+        state.step = 2; setErr(""); renderAllWorkbenches(); return;
+      }
+      if (state.step === 2) {
+        if (!state.address.trim()) return setErr("Please enter your Sydney property address.");
+        state.step = 3; setErr(""); renderAllWorkbenches(); return;
+      }
+      if (!state.name.trim()) return setErr("Please enter your full name.");
+      if (!state.phone.trim()) return setErr("Please enter your phone number.");
+      if (!state.email.trim() || state.email.indexOf("@") === -1) return setErr("Please enter a valid email address.");
+
+      setErr("");
+      nextBtn.disabled = true; nextBtn.textContent = "Sending...";
+
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var payload = {
+        timestamp: sydneyTime,
+        source: SERVICE_LABEL + " Workbench (" + (wb.getAttribute("data-el-wb") || "page") + ")",
+        service: SERVICE_LABEL,
+        items: t.lines.join(" | "),
+        total_items: t.totalItems,
+        base_subtotal: t.base,
+        bundle_discount: t.discount,
+        floor_access: state.condition,
+        floor_fee: 0,
+        van_parking: state.keys,
+        when_needed: state.date || "Flexible",
+        address: state.address.trim(),
+        additional_info: state.notes.trim() || "None provided",
+        subtotal_ex_gst: t.exGst,
+        gst_amount: t.gst,
+        total_incl_gst: t.inclGst,
+        full_name: state.name.trim(),
+        phone: state.phone.trim(),
+        email: state.email.trim(),
+        page_url: window.location.href
+      };
+
+      fetch(UNIFIED_SHEETS_CRM_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      })
+      .then(function () {
+        workbenches.forEach(function (w) {
+          var sh = w.querySelector(".sk-el-wb-shell");
+          var sc = w.querySelector(".sk-el-success");
+          var st = w.querySelector(".sk-el-success-text");
+          if (sh) sh.style.display = "none";
+          if (st) st.innerHTML = "Thank you, <strong>" + state.name.trim() + "</strong>! Your request has been received. Our Sydney team will contact you on <strong>" + state.phone.trim() + "</strong> within 15–30 minutes.<div class='sk-ty-box'><strong>Selected Services &amp; Add-Ons:</strong> " + t.lines.join(", ") + (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Bundle Discount Applied: -$" + t.discount + "</span>" : "") + "<div class='sk-ty-total'>Final Price: $" + t.exGst + " + GST ($" + t.gst + " GST) = <span style='color:#0a5f5e;'>$" + t.inclGst + " incl. GST</span></div></div>";
+          if (sc) sc.classList.add("is-active");
+        });
+      })
+      .catch(function () { setErr("Unable to send right now. Please call 02 9070 3139."); })
+      .finally(function () { nextBtn.disabled = false; renderAllWorkbenches(); });
+    });
+
+    var resetBtn = wb.querySelector(".sk-el-reset-btn");
+    if (resetBtn) resetBtn.addEventListener("click", function () {
+      state.step = 1; state.qtys = {};
+      workbenches.forEach(function (w) {
+        var sh = w.querySelector(".sk-el-wb-shell");
+        var sc = w.querySelector(".sk-el-success");
+        if (sh) sh.style.display = "block";
+        if (sc) sc.classList.remove("is-active");
+      });
+      renderAllWorkbenches();
+    });
+  });
+
+  /* 2. BOOKING CALCULATOR (#sk-condition-quote) -> UNIFIED SHEETS/EMAIL/CRM */
+  (function initBookingCalculator() {
+    var bkForm = document.getElementById("sk-bk-form");
+    if (!bkForm) return;
+    var sizeSel = document.getElementById("sk-bk-size");
+    var condSel = document.getElementById("sk-bk-cond");
+    var liveEst = document.getElementById("sk-bk-live-est");
+    var liveCond = document.getElementById("sk-bk-live-cond");
+    var addonCondLbl = document.getElementById("sk-bk-addon-cond-lbl");
+    var noteEst = document.getElementById("sk-bk-note-est");
+    var noteIncl = document.getElementById("sk-bk-note-incl");
+    var addonsGrid = document.getElementById("sk-bk-addons-grid");
+    var viewAllBtn = document.getElementById("sk-bk-viewall");
+    var dateInp = document.getElementById("sk-bk-date");
+    var timeSel = document.getElementById("sk-bk-time");
+    var addrInp = document.getElementById("sk-bk-address");
+    var locBtn = document.getElementById("sk-bk-loc-btn");
+    var addrStatus = document.getElementById("sk-bk-addr-status");
+    var nameInp = document.getElementById("sk-bk-name");
+    var phoneInp = document.getElementById("sk-bk-phone");
+    var emailInp = document.getElementById("sk-bk-email");
+    var notesInp = document.getElementById("sk-bk-notes");
+    var errEl = document.getElementById("sk-bk-error");
+    var submitBtn = document.getElementById("sk-bk-submit");
+    var doneBox = document.getElementById("sk-bk-done");
+    var doneText = document.getElementById("sk-bk-done-text");
+    var resetBtn = document.getElementById("sk-bk-reset");
+    var accWrap = document.getElementById("sk-bk-acc");
+    var accBtn = document.getElementById("sk-bk-acc-btn");
+
+    if (accBtn && accWrap) accBtn.addEventListener("click", function () {
+      var open = accWrap.classList.toggle("is-open");
+      accBtn.setAttribute("aria-expanded", String(open));
+    });
+    if (viewAllBtn && addonsGrid) viewAllBtn.addEventListener("click", function () {
+      var open = addonsGrid.classList.toggle("show-all");
+      viewAllBtn.textContent = open ? "Show fewer" : "View all (" + 8 + ")";
+    });
+    if (dateInp) {
+      var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+      var mp = {}; parts.forEach(function (p) { mp[p.type] = p.value; });
+      dateInp.min = mp.year + "-" + mp.month + "-" + mp.day;
+      dateInp.addEventListener("click", function () {
+        if (typeof dateInp.showPicker === "function") { try { dateInp.showPicker(); } catch (_) {} }
+      });
+    }
+
+    var bkQtys = {};
+    var addonEls = Array.prototype.slice.call(bkForm.querySelectorAll("[data-bk-addon]"));
+
+    function calcBk() {
+      var sizeOpt = sizeSel && sizeSel.options[sizeSel.selectedIndex];
+      var basePrice = sizeOpt ? Number(sizeOpt.getAttribute("data-price") || 0) : 0;
+      var condOpt = condSel && condSel.options[condSel.selectedIndex];
+      var mult = condOpt ? Number(condOpt.getAttribute("data-mult") || 1) : 1;
+      var condName = condOpt ? condOpt.value : "Standard condition";
+      var propTotal = Math.round(basePrice * mult);
+      var addonsTotal = 0, lines = [];
+      if (basePrice > 0 && sizeOpt) lines.push(sizeOpt.value + " ($" + propTotal + ")");
+
+      addonEls.forEach(function (el) {
+        var key = el.getAttribute("data-bk-addon");
+        var lbl = el.getAttribute("data-label");
+        var price = Number(el.getAttribute("data-price") || 0);
+        var q = bkQtys[key] || 0;
+        var qtyEl = el.querySelector(".sk-bk-qty");
+        var chk = el.querySelector(".sk-bk-chk");
+        if (qtyEl) qtyEl.textContent = String(q);
+        if (chk) chk.checked = q > 0;
+        el.classList.toggle("is-active", q > 0);
+        if (q > 0) { addonsTotal += q * price; lines.push(q + "x " + lbl + " ($" + (q * price) + ")"); }
+      });
+
+      var exGst = propTotal + addonsTotal;
+      var gst = (exGst * 0.1).toFixed(2);
+      var inclGst = (exGst * 1.1).toFixed(2);
+      if (liveEst) liveEst.textContent = "$" + exGst + " + GST";
+      if (liveCond) liveCond.textContent = condName;
+      if (addonCondLbl) addonCondLbl.textContent = condName;
+      if (noteEst) noteEst.textContent = "$" + exGst + " + GST";
+      if (noteIncl) noteIncl.textContent = "$" + inclGst + " incl. GST";
+      return { base: basePrice, exGst: exGst, gst: gst, inclGst: inclGst, condName: condName, lines: lines };
+    }
+
+    if (sizeSel) sizeSel.addEventListener("change", calcBk);
+    if (condSel) condSel.addEventListener("change", calcBk);
+    addonEls.forEach(function (el) {
+      var key = el.getAttribute("data-bk-addon");
+      var chk = el.querySelector(".sk-bk-chk");
+      var minus = el.querySelector(".sk-bk-minus");
+      var plus = el.querySelector(".sk-bk-plus");
+      if (chk) chk.addEventListener("change", function () { bkQtys[key] = chk.checked ? Math.max(1, bkQtys[key] || 0) : 0; calcBk(); });
+      if (plus) plus.addEventListener("click", function () { bkQtys[key] = Math.min(15, (bkQtys[key] || 0) + 1); calcBk(); });
+      if (minus) minus.addEventListener("click", function () { bkQtys[key] = Math.max(0, (bkQtys[key] || 0) - 1); calcBk(); });
+    });
+
+    if (locBtn && addrInp) {
+      locBtn.addEventListener("click", function () {
+        if (!navigator.geolocation) {
+          if (addrStatus) { addrStatus.textContent = "Location unavailable—please type your Sydney address."; addrStatus.className = "sk-bk-addr-status is-visible is-error"; }
+          return;
+        }
+        locBtn.disabled = true; locBtn.textContent = "Locating...";
+        navigator.geolocation.getCurrentPosition(function (pos) {
+          fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+              var a = (d && d.address) || {};
+              var st = [a.house_number, a.road].filter(Boolean).join(" ");
+              var sub = a.suburb || a.town || a.city || "";
+              var pc = a.postcode || "";
+              addrInp.value = [st, [sub, "NSW", pc].filter(Boolean).join(" ")].filter(Boolean).join(", ") || (d && d.display_name) || "";
+              if (addrStatus) { addrStatus.textContent = "Location filled — edit unit or street number if needed."; addrStatus.className = "sk-bk-addr-status is-visible"; }
+            })
+            .catch(function () {
+              if (addrStatus) { addrStatus.textContent = "Unable to detect street address—please enter manually."; addrStatus.className = "sk-bk-addr-status is-visible is-error"; }
+            })
+            .finally(function () { locBtn.disabled = false; locBtn.textContent = "Use my location"; });
+        }, function () {
+          if (addrStatus) { addrStatus.textContent = "Location permission denied—please enter your address."; addrStatus.className = "sk-bk-addr-status is-visible is-error"; }
+          locBtn.disabled = false; locBtn.textContent = "Use my location";
+        }, { timeout: 9000 });
+      });
+    }
+
+    bkForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var res = calcBk();
+      function fail(msg, el) {
+        if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
+        if (el && el.focus) el.focus();
+      }
+      if (!sizeSel || !sizeSel.value) return fail("Please select your property size.", sizeSel);
+      if (!addrInp || !addrInp.value.trim()) return fail("Please enter your property address.", addrInp);
+      if (!nameInp || !nameInp.value.trim()) return fail("Please enter your name.", nameInp);
+      if (!phoneInp || !phoneInp.value.trim()) return fail("Please enter your phone number.", phoneInp);
+      if (!emailInp || !emailInp.value.trim() || emailInp.value.indexOf("@") === -1) return fail("Please enter a valid email address.", emailInp);
+
+      if (errEl) errEl.classList.remove("is-visible");
+      submitBtn.disabled = true; submitBtn.textContent = "Submitting...";
+
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var payload = {
+        timestamp: sydneyTime,
+        source: "Book " + SERVICE_LABEL + " Form",
+        service: SERVICE_LABEL + " (" + sizeSel.value + ")",
+        items: res.lines.join(" | "),
+        total_items: res.lines.length,
+        base_subtotal: res.base,
+        bundle_discount: 0,
+        floor_access: res.condName,
+        floor_fee: 0,
+        van_parking: timeSel ? timeSel.value : "",
+        when_needed: (dateInp && dateInp.value ? dateInp.value + " • " : "") + (timeSel ? timeSel.value : ""),
+        address: addrInp.value.trim(),
+        additional_info: (notesInp && notesInp.value.trim()) || "None provided",
+        subtotal_ex_gst: res.exGst,
+        gst_amount: res.gst,
+        total_incl_gst: res.inclGst,
+        full_name: nameInp.value.trim(),
+        phone: phoneInp.value.trim(),
+        email: emailInp.value.trim(),
+        page_url: window.location.href
+      };
+
+      fetch(UNIFIED_SHEETS_CRM_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      })
+      .then(function () {
+        bkForm.style.display = "none";
+        if (doneText) doneText.innerHTML = "Thank you, <strong>" + nameInp.value.trim() + "</strong>! Your booking request has been received. We will confirm your slot on <strong>" + phoneInp.value.trim() + "</strong> within 15–30 minutes.<div class='sk-ty-box'><strong>Selected Scope &amp; Add-Ons:</strong> " + res.lines.join(", ") + "<br><strong>Condition:</strong> " + res.condName + "<div class='sk-ty-total'>Final Price: $" + res.exGst + " + GST ($" + res.gst + " GST) = <span style='color:#0a5f5e;'>$" + res.inclGst + " incl. GST</span></div></div>";
+        if (doneBox) doneBox.classList.add("is-visible");
+      })
+      .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
+      .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Submit Booking Request →"; });
+    });
+
+    if (resetBtn) resetBtn.addEventListener("click", function () {
+      bkForm.reset(); bkQtys = {}; calcBk();
+      if (doneBox) doneBox.classList.remove("is-visible");
+      bkForm.style.display = "block";
+    });
+    calcBk();
+  })();
+
+  /* 3. ROOM CHECKLIST TABS */
+  var chkTabs = Array.prototype.slice.call(document.querySelectorAll("[data-chk-tab]"));
+  var chkPanels = Array.prototype.slice.call(document.querySelectorAll("[data-chk-panel]"));
+  chkTabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      var target = tab.getAttribute("data-chk-tab");
+      chkTabs.forEach(function (t) { t.classList.toggle("is-active", t === tab); });
+      chkPanels.forEach(function (p) { p.classList.toggle("is-active", p.getAttribute("data-chk-panel") === target); });
+    });
+  });
+
+  /* 4. BEFORE / AFTER SLIDER */
+  var BA_DATA = [{"pill":"Hallway Reset","title":"Hallway, Skirting & Floor Clean","meta":"Greater Sydney • Detailed Home Reset","desc":"Lifted stubborn scuff marks, edge dust, and dull floor film to restore a bright, fresh home entry.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp"},{"pill":"Door & Frame Detail","title":"Door Panel & Handle Detailing","meta":"Greater Sydney • High-Touch Sanitise","desc":"Removed everyday fingerprints, scuffs, and dust along painted doors and handles safely.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-after-d.webp"}];
+  var baRange = document.getElementById("sk-eba-range");
+  var baBwrap = document.getElementById("sk-eba-bwrap");
+  var baLine = document.getElementById("sk-eba-line");
+  var baBefore = document.getElementById("sk-eba-before");
+  var baAfter = document.getElementById("sk-eba-after");
+  var baTitle = document.getElementById("sk-eba-title");
+  var baMeta = document.getElementById("sk-eba-meta");
+  var baDesc = document.getElementById("sk-eba-desc");
+  var baPills = Array.prototype.slice.call(document.querySelectorAll("#sk-eba-pills .sk-ba-pill"));
+
+  function setBaSplit(v) {
+    var pct = Math.max(0, Math.min(100, Number(v)));
+    if (baRange) baRange.value = String(pct);
+    if (baBwrap) baBwrap.style.clipPath = "inset(0 " + (100 - pct) + "% 0 0)";
+    if (baLine) baLine.style.left = pct + "%";
+  }
+  if (baRange) {
+    baRange.addEventListener("input", function () { setBaSplit(baRange.value); });
+    baRange.addEventListener("change", function () { setBaSplit(baRange.value); });
+  }
+  baPills.forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      var idx = Number(pill.getAttribute("data-ba-idx") || 0);
+      var item = BA_DATA[idx] || BA_DATA[0];
+      baPills.forEach(function (p) { p.classList.toggle("is-active", p === pill); });
+      if (baBefore) baBefore.src = item.before;
+      if (baAfter) baAfter.src = item.after;
+      if (baTitle) baTitle.textContent = item.title;
+      if (baMeta) baMeta.textContent = item.meta;
+      if (baDesc) baDesc.textContent = item.desc;
+      setBaSplit(50);
+    });
+  });
+
+  /* 5. SPOTLIGHT FAQS */
+  var fqRoot = document.getElementById("sk-hs-faqs");
+  if (fqRoot) {
+    var FAQS = [{"tag":"Equipment","q":"Do I need to supply any cleaning products or a vacuum?","a":"No—our Sydney crew arrives fully equipped with commercial HEPA vacuums, microfibre cloths, and eco-safe, surface-matched detergents.","fact":"All Equipment & Eco-Safe Products Included"},{"tag":"Regular Plans","q":"Can I book weekly or fortnightly cleaning with no lock-in contract?","a":"Yes! Regular home clients enjoy consistent scheduling with zero lock-in contracts—you can pause, skip, or reschedule anytime with notice.","fact":"Zero Lock-In Contracts • Flexible Rescheduling"},{"tag":"Pets & Kids","q":"Are your cleaning products safe for children and indoor pets?","a":"Yes. We use low-tox, biodegradable solutions for everyday surfaces and never leave harsh chemical residue on kitchen benches or floors.","fact":"Child-Safe & Pet-Friendly Solutions"},{"tag":"Access","q":"Do I need to be home while the crew cleans?","a":"Not at all. Many Sydney clients provide a lockbox code, spare key, or concierge access so they can come home to a freshly cleaned house.","fact":"Police-Checked Crew • Lockbox Friendly"},{"tag":"Add-Ons","q":"Can I add inside oven, fridge, or carpet steam to my house clean?","a":"Yes—mix any two categories in the workbench above to unlock an automatic $20 bundle saving and get everything done in one visit.","fact":"$20 Multi-Category Bundle Discount"}];
+    var fqItems = Array.prototype.slice.call(fqRoot.querySelectorAll(".sk-fq-item"));
+    var stTag = fqRoot.querySelector("#sk-fq-stage-tag");
+    var stStep = fqRoot.querySelector("#sk-fq-stage-step");
+    var stQ = fqRoot.querySelector("#sk-fq-stage-q");
+    var stA = fqRoot.querySelector("#sk-fq-stage-a");
+    var stFact = fqRoot.querySelector("#sk-fq-stage-fact");
+    fqItems.forEach(function (item, idx) {
+      var btn = item.querySelector(".sk-fq-btn");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var isMob = window.innerWidth <= 900;
+        if (isMob && item.classList.contains("is-active")) {
+          item.classList.remove("is-active");
+          btn.setAttribute("aria-selected", "false"); btn.setAttribute("aria-expanded", "false");
+          return;
+        }
+        fqItems.forEach(function (el, i) {
+          var a = i === idx;
+          el.classList.toggle("is-active", a);
+          var b = el.querySelector(".sk-fq-btn");
+          if (b) { b.setAttribute("aria-selected", a ? "true" : "false"); b.setAttribute("aria-expanded", a ? "true" : "false"); }
+        });
+        var d = FAQS[idx] || FAQS[0];
+        if (stTag) stTag.textContent = d.tag;
+        if (stStep) stStep.textContent = "0" + (idx + 1) + " / 0" + FAQS.length;
+        if (stQ) stQ.textContent = d.q;
+        if (stA) stA.textContent = d.a;
+        if (stFact) stFact.textContent = d.fact;
+      });
+    });
+  }
+
+  renderAllWorkbenches();
+})();
+</script>
+
+<!-- SK-EOL-HERO-SCALE-START -->
+<style>
+  body section.sk-el-hero,
+  body #sk-eol-page .sk-el-hero,
+  body #sk-hs-page .sk-el-hero,
+  body #sk-ab-page .sk-el-hero,
+  body #sk-eol-bottom,
+  body #sk-hs-bottom,
+  body #sk-ab-bottom {
+    padding-top: clamp(44px, 5vw, 68px) !important;
+    padding-bottom: clamp(44px, 5vw, 68px) !important;
+  }
+  @media (min-width: 960px) {
+    body section.sk-el-hero .sk-el-inner,
+    body #sk-eol-page .sk-el-inner,
+    body #sk-hs-page .sk-el-inner,
+    body #sk-ab-page .sk-el-inner {
+      display: grid !important;
+      grid-template-columns: minmax(0, 520px) minmax(0, 1fr) !important;
+      max-width: 1220px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      gap: clamp(28px, 3.8vw, 52px) !important;
+      align-items: start !important;
+    }
+    body section.sk-el-hero .sk-el-inner > .sk-el-wb,
+    body #sk-eol-page .sk-el-inner > .sk-el-wb,
+    body #sk-hs-page .sk-el-inner > .sk-el-wb,
+    body #sk-ab-page .sk-el-inner > .sk-el-wb {
+      grid-column: 1 !important;
+      grid-row: 1 !important;
+      order: 1 !important;
+      width: 100% !important;
+      max-width: 520px !important;
+      margin: 0 !important;
+    }
+    body section.sk-el-hero .sk-el-inner > div:not(.sk-el-wb),
+    body #sk-eol-page .sk-el-inner > div:not(.sk-el-wb),
+    body #sk-hs-page .sk-el-inner > div:not(.sk-el-wb),
+    body #sk-ab-page .sk-el-inner > div:not(.sk-el-wb) {
+      grid-column: 2 !important;
+      grid-row: 1 !important;
+      order: 2 !important;
+      min-width: 0 !important;
+    }
+    body section.sk-el-hero .sk-el-trust-grid,
+    body #sk-eol-page .sk-el-trust-grid,
+    body #sk-hs-page .sk-el-trust-grid,
+    body #sk-ab-page .sk-el-trust-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 10px !important;
+    }
+  }
+</style>
+<!-- SK-EOL-HERO-SCALE-END -->

@@ -1,0 +1,1650 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS — ORIGINAL UNIFIED SITE FOOTER
+     6 Services in Exact Navbar Priority Order • Original Credential Pills
+     • Conditional Terms & Conditions • Elementor-Safe Floating Call / Quote Bar
+     ========================================================================== -->
+<style>
+  #sk-footer, #sk-footer *, #sk-footer *::before, #sk-footer *::after {
+    box-sizing: border-box;
+  }
+
+  #sk-footer {
+    width: 100%;
+    max-width: 100%;
+    position: relative;
+    background: radial-gradient(circle at 88% 12%, rgba(255, 210, 63, 0.1) 0%, transparent 42%),
+                linear-gradient(160deg, #021c1b 0%, #032524 58%, #063b3a 100%);
+    color: #cde3e0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding: clamp(40px, 5.5vw, 68px) clamp(16px, 4vw, 48px) 26px;
+    border-top: 2px solid rgba(255, 210, 63, 0.38);
+    overflow-x: clip;
+  }
+
+  body:not(.elementor-editor-active):not(.elementor-editor-preview) #sk-footer {
+    width: 100vw;
+    max-width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+  }
+
+  #sk-footer a {
+    color: #e6f4f1;
+    text-decoration: none;
+    transition: color 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+  }
+
+  #sk-footer a:hover {
+    color: #ffd23f;
+  }
+
+  #sk-footer .sk-footer-inner {
+    max-width: 1220px;
+    margin: 0 auto;
+  }
+
+  /* ORIGINAL TOP CREDENTIAL & DISPATCH RIBBON (NO COPIED SCALLOPED SEALS) */
+  #sk-footer .sk-ft-ribbon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 14px 18px;
+    margin-bottom: clamp(28px, 4vw, 42px);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 210, 63, 0.24);
+  }
+
+  #sk-footer .sk-ft-live {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+    font-weight: 800;
+    color: #ffffff;
+  }
+
+  #sk-footer .sk-ft-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+    flex-shrink: 0;
+  }
+
+  #sk-footer .sk-ft-pills {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  #sk-footer .sk-ft-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(2, 28, 27, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #d1fae5;
+    font-size: 11.5px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  #sk-footer .sk-ft-pill svg {
+    width: 13px;
+    height: 13px;
+    stroke: #ffd23f;
+    fill: none;
+    stroke-width: 2.3;
+    flex-shrink: 0;
+  }
+
+  /* 4-COLUMN ARCHITECTURAL GRID */
+  #sk-footer .sk-columns {
+    display: grid;
+    grid-template-columns: 1.25fr 1.05fr 0.95fr 1.25fr;
+    gap: clamp(24px, 3.8vw, 46px);
+    align-items: start;
+  }
+
+  #sk-footer .sk-brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  #sk-footer .sk-logo-box {
+    width: 54px;
+    height: 54px;
+    border-radius: 13px;
+    background: #ffffff;
+    padding: 3px;
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+  }
+
+  #sk-footer .sk-logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+  }
+
+  #sk-footer .sk-brand-title {
+    display: block;
+    font-size: 18px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  #sk-footer .sk-brand-sub {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    color: #ffd23f;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-top: 2px;
+  }
+
+  #sk-footer .sk-blurb {
+    margin: 0 0 14px;
+    max-width: 320px;
+    line-height: 1.62;
+    font-size: 13.6px;
+    color: #b9d7d4;
+  }
+
+  #sk-footer .sk-hq-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 12px;
+    font-weight: 700;
+    color: #d1fae5;
+  }
+
+  #sk-footer h3 {
+    color: #ffffff;
+    font-size: 14.5px;
+    line-height: 1.3;
+    margin: 2px 0 14px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  #sk-footer h3::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 2px;
+    background: #ffd23f;
+    display: inline-block;
+  }
+
+  #sk-footer ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 9px;
+  }
+
+  #sk-footer li {
+    font-size: 13.8px;
+    line-height: 1.48;
+    margin: 0;
+  }
+
+  #sk-footer ul li a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 600;
+    color: #cde3e0;
+  }
+
+  #sk-footer ul li a:hover {
+    color: #ffd23f;
+    transform: translateX(3px);
+  }
+
+  #sk-footer .sk-ft-tag {
+    font-size: 9.5px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(255, 210, 63, 0.18);
+    border: 1px solid rgba(255, 210, 63, 0.45);
+    color: #ffd23f;
+  }
+
+  /* COLUMN 4: DISPATCH CARD */
+  #sk-footer .sk-dispatch-card {
+    background: rgba(2, 28, 27, 0.72);
+    border: 1.5px solid rgba(255, 210, 63, 0.28);
+    border-radius: 18px;
+    padding: 18px 20px;
+  }
+
+  #sk-footer .sk-contact-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  #sk-footer .sk-contact-item {
+    font-size: 13.5px;
+    line-height: 1.48;
+    color: #cde3e0;
+    margin: 0;
+  }
+
+  #sk-footer .sk-contact-item strong {
+    color: #ffffff;
+    font-weight: 800;
+  }
+
+  #sk-footer .sk-footer-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  #sk-footer .sk-book {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 42px !important;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important;
+    color: #021c1b !important;
+    font-size: 13.2px !important;
+    font-weight: 900 !important;
+    padding: 9px 14px !important;
+    border-radius: 999px !important;
+    box-shadow: 0 6px 18px rgba(255, 159, 28, 0.28) !important;
+    white-space: nowrap !important;
+  }
+
+  #sk-footer .sk-book:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 24px rgba(255, 159, 28, 0.42) !important;
+    color: #021c1b !important;
+  }
+
+  #sk-footer .sk-call-pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 42px !important;
+    background: rgba(255, 255, 255, 0.09) !important;
+    border: 1px solid rgba(255, 255, 255, 0.26) !important;
+    color: #ffffff !important;
+    font-size: 13.2px !important;
+    font-weight: 800 !important;
+    padding: 9px 14px !important;
+    border-radius: 999px !important;
+    white-space: nowrap !important;
+  }
+
+  #sk-footer .sk-call-pill:hover {
+    background: #ffffff !important;
+    color: #032524 !important;
+  }
+
+  /* ACCEPTED PAYMENTS STRIP (POWERED BY SQUARE AUSTRALIA) */
+  #sk-footer .sk-pay-bar {
+    margin-top: 32px;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  #sk-footer .sk-pay-meta {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12.2px;
+    font-weight: 800;
+    color: #e6f4f1;
+  }
+
+  #sk-footer .sk-pay-meta svg {
+    width: 15px;
+    height: 15px;
+    stroke: #ffd23f;
+    fill: none;
+    stroke-width: 2.2;
+    flex-shrink: 0;
+  }
+
+  #sk-footer .sk-pay-sq {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(255, 210, 63, 0.15);
+    border: 1px solid rgba(255, 210, 63, 0.42);
+    color: #ffd23f;
+    font-size: 10.8px;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+  }
+
+  #sk-footer .sk-pay-cards {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  #sk-footer .sk-pay-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    min-width: 50px;
+    padding: 0 9px;
+    border-radius: 7px;
+    background: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.22);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    color: #0f172a;
+    line-height: 1;
+  }
+
+  #sk-footer .sk-pay-badge--visa { color: #1a1f71; font-style: italic; font-size: 12.5px; }
+  #sk-footer .sk-pay-badge--amex { background: #006fcf; color: #ffffff; border-color: #3898ec; font-size: 10.5px; }
+  #sk-footer .sk-pay-badge--eftpos { background: #004b87; color: #ffffff; border-color: #2563eb; font-size: 11px; text-transform: lowercase; }
+  #sk-footer .sk-pay-badge--apple { background: #0f172a; color: #ffffff; border-color: rgba(255,255,255,0.28); }
+  #sk-footer .sk-pay-badge--gpay { color: #1e293b; }
+  #sk-footer .sk-pay-badge svg { display: block; height: 18px; width: auto; }
+
+  /* BOTTOM LEGAL BAR */
+  #sk-footer .sk-legal {
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    margin-top: 34px;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12.4px;
+    color: #96b8b5;
+  }
+
+  #sk-footer .sk-legal a {
+    color: #cde3e0;
+    font-weight: 700;
+  }
+
+  #sk-footer .sk-legal a:hover {
+    color: #ffd23f;
+  }
+
+  /* Strictly enforce conditional footer T&C link visibility */
+  #sk-footer [data-tc-slot][hidden],
+  #sk-footer [data-tc-visibility="hidden"] {
+    display: none !important;
+  }
+
+  /* Prevent flash of duplicate theme/builder footers on T&C pages */
+  body:not(.elementor-editor-active):not(.elementor-editor-preview)[class*="terms-and-conditions"] footer:not(#sk-footer),
+  body:not(.elementor-editor-active):not(.elementor-editor-preview)[class*="terms-and-conditions"] [data-elementor-type="footer"]:not(:has(#sk-footer)),
+  body:not(.elementor-editor-active):not(.elementor-editor-preview)[class*="terms-and-conditions"] .elementor-location-footer:not(:has(#sk-footer)) {
+    display: none !important;
+  }
+
+  @media (max-width: 1024px) {
+    #sk-footer .sk-columns {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    #sk-footer {
+      padding: 32px 16px 24px;
+    }
+    #sk-footer .sk-ft-ribbon {
+      padding: 12px 14px;
+      margin-bottom: 24px;
+    }
+    #sk-footer .sk-columns {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    #sk-footer .sk-blurb {
+      max-width: 100%;
+    }
+    #sk-footer ul li a {
+      padding: 2px 0;
+    }
+    #sk-footer .sk-legal {
+      margin-top: 24px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+    }
+  }
+</style>
+
+<footer id="sk-footer" role="contentinfo">
+  <div class="sk-footer-inner">
+
+    <!-- ORIGINAL TOP DISPATCH & CREDENTIAL RIBBON -->
+    <div class="sk-ft-ribbon" role="region" aria-label="Squeaky Kleaners Service Credentials">
+      <div class="sk-ft-live">
+        <span class="sk-ft-dot" aria-hidden="true"></span>
+        <span>Greater Sydney Mobile Dispatch • 7 Days (7am – 8pm)</span>
+      </div>
+      <div class="sk-ft-pills">
+        <span class="sk-ft-pill">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          $10M Insured
+        </span>
+        <span class="sk-ft-pill">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+          Police-Checked Crew
+        </span>
+        <span class="sk-ft-pill">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+          72-Hr Free Re-Clean
+        </span>
+        <span class="sk-ft-pill">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          ABN &amp; GST Registered
+        </span>
+      </div>
+    </div>
+
+    <div class="sk-columns">
+
+      <!-- Column 1: Brand & Mission -->
+      <div>
+        <a class="sk-brand-lockup" href="https://squeakykleaners.com.au/" aria-label="Squeaky Kleaners Home">
+          <span class="sk-logo-box">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/10/squeaky_kleaners_mascot_logo.jpg" alt="Squeaky Kleaners Sydney logo" loading="lazy">
+          </span>
+          <span>
+            <span class="sk-brand-title">Squeaky Kleaners</span>
+            <span class="sk-brand-sub">Sydney’s Checklist Specialists</span>
+          </span>
+        </a>
+        <p class="sk-blurb">
+          Checklist-audited cleaning, 110°C steam restoration, rotary hard-floor care, and EPA-sorted rubbish removal across Greater Sydney.
+        </p>
+        <div class="sk-hq-note">
+          <span>200A Marion St, Bankstown NSW 2200</span>
+        </div>
+      </div>
+
+      <!-- Column 2: 6 Main Services (Exact Navbar Priority Order) -->
+      <div>
+        <h3>Our Services</h3>
+        <ul>
+          <li>
+            <a href="https://squeakykleaners.com.au/junk-rubbish-removal/">
+              <span>Junk &amp; Rubbish Removal</span>
+              <span class="sk-ft-tag">Most Booked</span>
+            </a>
+          </li>
+          <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/">End of Lease &amp; Residential</a></li>
+          <li><a href="https://squeakykleaners.com.au/carpet-upholstery/">Carpet &amp; Upholstery</a></li>
+          <li><a href="https://squeakykleaners.com.au/hard-floors/">Hard Floors &amp; Exterior</a></li>
+          <li><a href="https://squeakykleaners.com.au/oven-bbq-cleaning/">Oven &amp; BBQ Cleaning</a></li>
+          <li><a href="https://squeakykleaners.com.au/commercial-strata/">Commercial &amp; Strata</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Company & Quick Links (Conditional T&C Link Slots) -->
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="https://squeakykleaners.com.au/services/">All Services Directory</a></li>
+          <li><a href="https://squeakykleaners.com.au/results/">Before &amp; After Results</a></li>
+          <li><a href="https://squeakykleaners.com.au/reviews/">Client Reviews</a></li>
+          <li><a href="https://squeakykleaners.com.au/about/">About Us</a></li>
+          <li><a href="https://squeakykleaners.com.au/get-a-quote/">Get a Quote</a></li>
+          <li data-tc-slot="main" data-tc-visibility="visible">
+            <a href="https://squeakykleaners.com.au/terms-and-conditions/" data-sk-tc-link="main">Terms &amp; Conditions</a>
+          </li>
+          <li data-tc-slot="end-of-lease-cleaning" data-tc-visibility="hidden" hidden>
+            <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=end-of-lease-cleaning" data-sk-tc-link="end-of-lease-cleaning">End of Lease Terms &amp; Conditions</a>
+          </li>
+          <li data-tc-slot="house-cleaning" data-tc-visibility="hidden" hidden>
+            <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning" data-sk-tc-link="house-cleaning">House Cleaning Terms &amp; Conditions</a>
+          </li>
+          <li data-tc-slot="airbnb-cleaning" data-tc-visibility="hidden" hidden>
+            <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=airbnb-cleaning" data-sk-tc-link="airbnb-cleaning">Airbnb Terms &amp; Conditions</a>
+          </li>
+          <li><a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Direct Sydney Dispatch Card -->
+      <div class="sk-dispatch-card">
+        <h3>Sydney Dispatch</h3>
+        <div class="sk-contact-row">
+          <p class="sk-contact-item"><strong>Phone:</strong> <a href="tel:0290703139">02 9070 3139</a></p>
+          <p class="sk-contact-item"><strong>SMS Quotes:</strong> <a href="sms:0420141070" aria-label="Send an SMS to 0420 141 070">0420 141 070</a></p>
+          <p class="sk-contact-item"><strong>Email:</strong> <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></p>
+          <p class="sk-contact-item"><strong>Coverage:</strong> Greater Sydney Metro</p>
+        </div>
+        <div class="sk-footer-actions">
+          <a class="sk-book" href="https://squeakykleaners.com.au/get-a-quote/" id="sk-footer-quote-link">Instant Quote →</a>
+          <a class="sk-call-pill" href="tel:0290703139">Call Now</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ACCEPTED PAYMENT CARDS (SQUARE AUSTRALIA) -->
+    <div class="sk-pay-bar" role="region" aria-label="Accepted Payment Methods">
+      <div class="sk-pay-meta">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span>Cards &amp; Tap-to-Pay Accepted</span>
+        <span class="sk-pay-sq">Powered by Square</span>
+      </div>
+      <div class="sk-pay-cards">
+        <span class="sk-pay-badge sk-pay-badge--visa" title="Visa Credit &amp; Debit">VISA</span>
+        <span class="sk-pay-badge" title="Mastercard Credit &amp; Debit" aria-label="Mastercard">
+          <svg viewBox="0 0 36 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="13" cy="11" r="8" fill="#eb001b"/>
+            <circle cx="23" cy="11" r="8" fill="#f79e1b" fill-opacity="0.9"/>
+          </svg>
+        </span>
+        <span class="sk-pay-badge sk-pay-badge--amex" title="American Express">AMEX</span>
+        <span class="sk-pay-badge sk-pay-badge--eftpos" title="Australian eftpos Debit">eftpos</span>
+        <span class="sk-pay-badge sk-pay-badge--apple" title="Apple Pay">Apple Pay</span>
+        <span class="sk-pay-badge sk-pay-badge--gpay" title="Google Pay">G Pay</span>
+      </div>
+    </div>
+
+    <div class="sk-legal">
+      <span>© 2026 Squeaky Kleaners Pty Ltd • ABN: 69 671 705 552</span>
+      <span><a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a> • Greater Sydney, NSW • 7 Days a Week</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ==========================================================================
+     GLOBAL FLOATING CALL BUTTON (DESKTOP BOTTOM-RIGHT) & MOBILE POP-UP BAR
+     ========================================================================== -->
+<div id="sk-global-floating-cta" class="sk-gfc-root" aria-live="polite">
+  <style>
+    @keyframes sk-gfc-pulse {
+      0%, 100% {
+        box-shadow: 0 10px 24px rgba(10, 95, 94, 0.34), 0 0 0 0 rgba(255, 210, 63, 0.45);
+      }
+      50% {
+        box-shadow: 0 14px 30px rgba(10, 95, 94, 0.46), 0 0 0 9px rgba(255, 210, 63, 0);
+      }
+    }
+
+    #sk-global-floating-cta.sk-gfc-root,
+    #sk-global-floating-cta.sk-gfc-root *,
+    #sk-global-floating-cta.sk-gfc-root *::before,
+    #sk-global-floating-cta.sk-gfc-root *::after {
+      box-sizing: border-box;
+      text-decoration: none !important;
+    }
+
+    body.elementor-editor-active #sk-global-floating-cta,
+    body.elementor-editor-preview #sk-global-floating-cta {
+      display: none !important;
+    }
+
+    #sk-global-floating-cta .sk-gfc-desktop-call {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 2147483620;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #0a5f5e;
+      color: #ffd23f !important;
+      border: 2px solid #ffd23f;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      animation: sk-gfc-pulse 2.6s ease-in-out infinite;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    #sk-global-floating-cta .sk-gfc-desktop-call:hover,
+    #sk-global-floating-cta .sk-gfc-desktop-call:focus-visible {
+      background: #032524;
+      color: #ffffff !important;
+      transform: translateY(-3px) scale(1.04);
+    }
+
+    #sk-global-floating-cta .sk-gfc-desktop-call svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    #sk-global-floating-cta .sk-gfc-mobile-bar {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      #sk-global-floating-cta .sk-gfc-desktop-call {
+        display: none !important;
+      }
+
+      #sk-global-floating-cta .sk-gfc-mobile-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 2147483620;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+        background: rgba(3, 37, 36, 0.96);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-top: 1.5px solid rgba(255, 210, 63, 0.45);
+        box-shadow: 0 -10px 28px rgba(3, 37, 36, 0.28);
+        visibility: hidden;
+        opacity: 0;
+        transform: translate3d(0, 100%, 0);
+        pointer-events: none;
+        transition: transform 0.16s ease-out, opacity 0.16s ease-out, visibility 0s linear 0.16s;
+        will-change: transform, opacity;
+      }
+
+      #sk-global-floating-cta .sk-gfc-mobile-bar.is-visible {
+        visibility: visible;
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+        pointer-events: auto;
+        transition: transform 0.16s ease-out, opacity 0.16s ease-out, visibility 0s linear 0s;
+      }
+    }
+
+    #sk-global-floating-cta .sk-gfc-m-call {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 7px !important;
+      height: 44px !important;
+      padding: 0 14px !important;
+      border-radius: 999px !important;
+      background: #0a5f5e !important;
+      border: 1.5px solid #ffd23f !important;
+      color: #ffffff !important;
+      font-size: 13.5px !important;
+      font-weight: 800 !important;
+      white-space: nowrap !important;
+    }
+
+    #sk-global-floating-cta .sk-gfc-m-quote {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 7px !important;
+      height: 44px !important;
+      padding: 0 14px !important;
+      border-radius: 999px !important;
+      background: #ff9f1c !important;
+      border: 1.5px solid #ff9f1c !important;
+      color: #021c1b !important;
+      font-size: 13.5px !important;
+      font-weight: 900 !important;
+      white-space: nowrap !important;
+    }
+
+    #sk-global-floating-cta .sk-gfc-mobile-bar svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #sk-global-floating-cta .sk-gfc-desktop-call,
+      #sk-global-floating-cta .sk-gfc-mobile-bar {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <a href="tel:0290703139" class="sk-gfc-desktop-call" aria-label="Call Squeaky Kleaners on 02 9070 3139" title="Call 02 9070 3139">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+  </a>
+
+  <div class="sk-gfc-mobile-bar" id="sk-gfc-mobile-bar" role="region" aria-label="Quick call and quote actions">
+    <a href="tel:0290703139" class="sk-gfc-m-call">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Call Now</span>
+    </a>
+
+    <a href="https://squeakykleaners.com.au/get-a-quote/" class="sk-gfc-m-quote" id="sk-gfc-m-quote-link">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+      </svg>
+      <span>Free Quote</span>
+    </a>
+  </div>
+</div>
+
+<script>
+  (function () {
+    "use strict";
+
+    function isEditorMode() {
+      return Boolean(
+        document.body && (
+          document.body.classList.contains("elementor-editor-active") ||
+          document.body.classList.contains("elementor-editor-preview")
+        )
+      ) || window.location.search.indexOf("elementor-preview") !== -1;
+    }
+
+    var STORAGE_KEY = "sk_tc_context_scope";
+    var MAIN_TC_URL = "https://squeakykleaners.com.au/terms-and-conditions/";
+
+    var SERVICE_MAP = {
+      "/end-of-lease-residential/end-of-lease-cleaning/": "end-of-lease-cleaning",
+      "/end-of-lease-residential/house-cleaning/": "house-cleaning",
+      "/end-of-lease-residential/airbnb-cleaning/": "airbnb-cleaning",
+      "/end-of-lease-residential-2/end-of-lease-cleaning/": "end-of-lease-cleaning",
+      "/end-of-lease-residential-2/house-cleaning/": "house-cleaning",
+      "/end-of-lease-residential-2/airbnb-cleaning/": "airbnb-cleaning"
+    };
+
+    var TC_PAGE_MAP = {
+      "/terms-and-conditions/end-of-lease-cleaning/": "end-of-lease-cleaning",
+      "/terms-and-conditions/house-cleaning/": "house-cleaning",
+      "/terms-and-conditions/airbnb-cleaning/": "airbnb-cleaning"
+    };
+
+    var QUERY_ALIASES = {
+      "main": "main",
+      "eol": "end-of-lease-cleaning",
+      "end-of-lease": "end-of-lease-cleaning",
+      "end-of-lease-cleaning": "end-of-lease-cleaning",
+      "house": "house-cleaning",
+      "house-cleaning": "house-cleaning",
+      "airbnb": "airbnb-cleaning",
+      "airbnb-cleaning": "airbnb-cleaning"
+    };
+
+    function normalizePath(pathname) {
+      if (!pathname) return "/";
+      var clean = pathname.split("?")[0].split("#")[0].toLowerCase();
+      return clean.endsWith("/") ? clean : clean + "/";
+    }
+
+    function getPageServiceScope() {
+      var path = normalizePath(window.location.pathname);
+      return SERVICE_MAP[path] || TC_PAGE_MAP[path] || null;
+    }
+
+    function isTermsPage() {
+      var path = normalizePath(window.location.pathname);
+      return path.indexOf("/terms-and-conditions/") === 0 || !!document.getElementById("sk-terms-system");
+    }
+
+    function setStoredScope(scope) {
+      try {
+        if (scope && scope !== "main") {
+          window.sessionStorage.setItem(STORAGE_KEY, scope);
+        } else {
+          window.sessionStorage.removeItem(STORAGE_KEY);
+        }
+      } catch (err) {}
+    }
+
+    function getStoredScope() {
+      try {
+        var saved = window.sessionStorage.getItem(STORAGE_KEY);
+        return QUERY_ALIASES[saved] || null;
+      } catch (err) {
+        return null;
+      }
+    }
+
+    function resolveActiveScope() {
+      var pageScope = getPageServiceScope();
+      if (pageScope) return pageScope;
+
+      if (isTermsPage()) {
+        var params = new URLSearchParams(window.location.search || "");
+        var q = (params.get("tc") || "").toLowerCase().trim();
+        if (QUERY_ALIASES[q]) {
+          setStoredScope(QUERY_ALIASES[q]);
+          return QUERY_ALIASES[q];
+        }
+        return getStoredScope() || "main";
+      }
+
+      return "main";
+    }
+
+    function syncFooterTermsLink() {
+      var footer = document.getElementById("sk-footer");
+      if (!footer) return;
+
+      var activeScope = resolveActiveScope();
+      var slots = footer.querySelectorAll("[data-tc-slot]");
+
+      for (var i = 0; i < slots.length; i++) {
+        var slot = slots[i];
+        var slotScope = slot.getAttribute("data-tc-slot");
+        var isMatch = slotScope === activeScope;
+        slot.hidden = !isMatch;
+        slot.setAttribute("data-tc-visibility", isMatch ? "visible" : "hidden");
+        slot.setAttribute("aria-hidden", String(!isMatch));
+      }
+
+      var links = footer.querySelectorAll("[data-sk-tc-link]");
+      for (var j = 0; j < links.length; j++) {
+        var link = links[j];
+        var linkScope = link.getAttribute("data-sk-tc-link") || "main";
+        if (!link.dataset.skTcBound) {
+          link.dataset.skTcBound = "true";
+          link.addEventListener("click", function () {
+            var clickedScope = this.getAttribute("data-sk-tc-link") || "main";
+            setStoredScope(clickedScope);
+          });
+        }
+        link.setAttribute(
+          "href",
+          linkScope === "main" ? MAIN_TC_URL : MAIN_TC_URL + "?tc=" + encodeURIComponent(linkScope)
+        );
+      }
+    }
+
+    function applyTermsVisibility() {
+      var system = document.getElementById("sk-terms-system");
+      if (!system) return;
+
+      var panels = system.querySelectorAll(".sk-tc-panel[data-tc-scope]");
+      if (!panels.length) return;
+
+      var activeScope = resolveActiveScope();
+      system.setAttribute("data-tc-active", activeScope);
+
+      for (var i = 0; i < panels.length; i++) {
+        var panel = panels[i];
+        var isMatch = panel.getAttribute("data-tc-scope") === activeScope;
+        panel.hidden = !isMatch;
+        panel.setAttribute("aria-hidden", String(!isMatch));
+      }
+    }
+
+    function dedupeFooters() {
+      if (isEditorMode()) return;
+      var skFooters = Array.prototype.slice.call(document.querySelectorAll("footer#sk-footer"));
+      if (!skFooters.length) return;
+
+      var primaryFooter = skFooters[skFooters.length - 1];
+      for (var i = 0; i < skFooters.length - 1; i++) {
+        skFooters[i].style.setProperty("display", "none", "important");
+        skFooters[i].setAttribute("aria-hidden", "true");
+      }
+
+      if (isTermsPage()) {
+        var selectors = [
+          "footer",
+          ".site-footer",
+          "#colophon",
+          '[data-elementor-type="footer"]',
+          ".elementor-location-footer"
+        ];
+        var candidates = document.querySelectorAll(selectors.join(","));
+        for (var j = 0; j < candidates.length; j++) {
+          var el = candidates[j];
+          if (el === primaryFooter) continue;
+          if (primaryFooter.contains(el) || el.contains(primaryFooter)) continue;
+          el.style.setProperty("display", "none", "important");
+          el.setAttribute("aria-hidden", "true");
+        }
+      }
+    }
+
+    var root = document.getElementById("sk-global-floating-cta");
+    if (!isEditorMode() && root && root.parentElement !== document.body && document.body) {
+      document.body.appendChild(root);
+    }
+
+    var primaryFormSelectors = [
+      "#sk-jrr-hero-wb",
+      "#sk-eol-hero-wb",
+      "#sk-hs-hero-wb",
+      "#sk-air-hero-wb",
+      "#sk-hfe-hero-wb",
+      "#sk-com-hero-wb",
+      "#sk-cu-hero-wb",
+      "#sk-ov-hero-wb",
+      "#sk-home-quote",
+      "#sk-cat-hero .sk-quote-box",
+      "#sk-condition-quote",
+      "#sk-quote-calculator",
+      "#sk-quote-form",
+      "#sk-services-hero",
+      'form[id*="hero-q-form"]',
+      "form.elementor-form"
+    ];
+
+    var finalFormSelectors = [
+      "#sk-jrr-final-conversion",
+      "#sk-hfe-final-cta",
+      "#sk-com-final-conversion",
+      "#sk-end-quote",
+      "#sk-booking-section",
+      "#sk-final-conversion",
+      "#sk-cu-final-conversion",
+      "#sk-com-scope-quote",
+      "#sk-guarantee-cta",
+      "#sk-footer"
+    ];
+
+    function collectElements(selectors) {
+      var found = [];
+      var seen = [];
+      selectors.forEach(function (sel) {
+        document.querySelectorAll(sel).forEach(function (el) {
+          if (root && root.contains(el)) return;
+          if (seen.indexOf(el) === -1) {
+            seen.push(el);
+            found.push(el);
+          }
+        });
+      });
+      return found;
+    }
+
+    var primaryForms = collectElements(primaryFormSelectors);
+    var finalForms = collectElements(finalFormSelectors);
+
+    function findOnPageQuoteTarget() {
+      return (
+        document.getElementById("sk-jrr-hero-wb") ||
+        document.getElementById("sk-eol-hero-wb") ||
+        document.getElementById("sk-hs-hero-wb") ||
+        document.getElementById("sk-air-hero-wb") ||
+        document.getElementById("sk-hfe-hero-wb") ||
+        document.getElementById("sk-com-hero-wb") ||
+        document.getElementById("sk-cu-hero-wb") ||
+        document.getElementById("sk-ov-hero-wb") ||
+        document.getElementById("sk-booking-section") ||
+        document.getElementById("sk-home-quote") ||
+        document.getElementById("sk-quote-calculator") ||
+        primaryForms[0] ||
+        null
+      );
+    }
+
+    var footerQuoteBtn = document.getElementById("sk-footer-quote-link");
+    if (footerQuoteBtn) {
+      footerQuoteBtn.addEventListener("click", function (e) {
+        var onPageQuote = findOnPageQuoteTarget();
+        if (onPageQuote) {
+          e.preventDefault();
+          onPageQuote.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    }
+
+    var bar = document.getElementById("sk-gfc-mobile-bar");
+    var quoteLink = document.getElementById("sk-gfc-m-quote-link");
+    var targetAnchor = findOnPageQuoteTarget();
+
+    if (quoteLink && targetAnchor && targetAnchor.id) {
+      quoteLink.setAttribute("href", "#" + targetAnchor.id);
+      quoteLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        targetAnchor.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+
+    function isElementInViewport(el, vh) {
+      var r = el.getBoundingClientRect();
+      return r.height > 0 && r.top < vh - 24 && r.bottom > 24;
+    }
+
+    function hasScrolledPastAny(elements) {
+      for (var i = 0; i < elements.length; i++) {
+        var r = elements[i].getBoundingClientRect();
+        if (r.height > 0 && r.bottom < 0) return true;
+      }
+      return false;
+    }
+
+    var ticking = false;
+    var currentVisible = null;
+
+    function setVisible(show) {
+      if (!bar || currentVisible === show) return;
+      currentVisible = show;
+      bar.classList.toggle("is-visible", show);
+    }
+
+    function evaluateBar() {
+      ticking = false;
+      if (!bar || isEditorMode()) return;
+      if (window.innerWidth > 900) {
+        setVisible(false);
+        return;
+      }
+      var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+      for (var i = 0; i < finalForms.length; i++) {
+        if (isElementInViewport(finalForms[i], vh)) {
+          setVisible(false);
+          return;
+        }
+      }
+      var pastPrimary = hasScrolledPastAny(primaryForms);
+      var pastFinal = hasScrolledPastAny(finalForms);
+      var anyFormOnPage = primaryForms.length > 0 || finalForms.length > 0;
+      if (!anyFormOnPage) {
+        setVisible((window.scrollY || window.pageYOffset || 0) > 120);
+        return;
+      }
+      setVisible(pastPrimary || pastFinal);
+    }
+
+    function requestEval() {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(evaluateBar);
+      }
+    }
+
+    function initAll() {
+      syncFooterTermsLink();
+      applyTermsVisibility();
+      dedupeFooters();
+      primaryForms = collectElements(primaryFormSelectors);
+      finalForms = collectElements(finalFormSelectors);
+      evaluateBar();
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initAll);
+    } else {
+      initAll();
+    }
+
+    window.addEventListener("popstate", initAll);
+    window.addEventListener("scroll", requestEval, { passive: true });
+    window.addEventListener("resize", initAll, { passive: true });
+    window.addEventListener("load", initAll);
+  })();
+</script>
+
+<!-- SK-FOOTER-HERO-VID-START -->
+<style>
+  #sk-hero { position: relative !important; overflow: hidden !important; }
+  #sk-hero > *:not(.sk-hero-vid-bg-layer) { position: relative; z-index: 2; }
+  #sk-hero .sk-hero-vid-bg-layer { position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
+  #sk-hero .sk-hero-bg-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
+  #sk-hero .sk-hero-vid-scrim-dark {
+    position: absolute; inset: 0;
+    background: linear-gradient(100deg, rgba(3, 37, 36, 0.80) 0%, rgba(8, 75, 66, 0.68) 54%, rgba(3, 37, 36, 0.56) 100%);
+  }
+</style>
+<script>
+  (function(){
+    var hero = document.getElementById('sk-hero');
+    if (hero && !hero.querySelector('.sk-hero-vid-bg-layer')) {
+      var layer = document.createElement('div');
+      layer.className = 'sk-hero-vid-bg-layer';
+      layer.setAttribute('aria-hidden', 'true');
+      layer.innerHTML = '<video class="sk-hero-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="sk-hero-vid-scrim-dark"></div>';
+      hero.insertBefore(layer, hero.firstChild);
+      var v = layer.querySelector('video');
+      if (v) { v.muted = true; v.playsInline = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+    }
+  })();
+</script>
+<!-- SK-FOOTER-HERO-VID-END -->
+
+<!-- ==========================================================================
+     SK-GLOBAL-CALENDAR-START: BRANDED SQUEAKY KLEANERS DATE PICKER MODAL
+     Applies automatically to every <input type="date"> across the entire site
+     ========================================================================== -->
+<style>
+  #sk-cal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 2147483645;
+    background: rgba(2, 28, 27, 0.62);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  #sk-cal-backdrop.is-open { display: flex; }
+  #sk-cal-backdrop *, #sk-cal-backdrop *::before, #sk-cal-backdrop *::after { box-sizing: border-box; }
+
+  .sk-cal-modal {
+    width: 100%;
+    max-width: 372px;
+    background: #ffffff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 28px 68px rgba(2, 28, 27, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    animation: sk-cal-pop 0.16s ease-out;
+  }
+  @keyframes sk-cal-pop {
+    from { opacity: 0; transform: scale(0.95) translateY(8px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  .sk-cal-head {
+    background: linear-gradient(135deg, #021c1b 0%, #032524 100%);
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sk-cal-eyebrow {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 900;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: #ffd23f;
+    margin-bottom: 3px;
+  }
+  .sk-cal-display {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+  }
+  #sk-cal-backdrop .sk-cal-close {
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    border: none !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    color: #ffffff !important;
+    font-size: 18px !important;
+    line-height: 1 !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0;
+  }
+  #sk-cal-backdrop .sk-cal-close:hover { background: rgba(255, 255, 255, 0.24) !important; }
+
+  .sk-cal-body { padding: 16px 18px 14px; }
+
+  .sk-cal-quick {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  #sk-cal-backdrop .sk-cal-qpill {
+    flex: 1 1 auto !important;
+    padding: 7px 9px !important;
+    border-radius: 999px !important;
+    border: none !important;
+    background: #e6f4f1 !important;
+    color: #0a5f5e !important;
+    font-size: 11.8px !important;
+    font-weight: 800 !important;
+    cursor: pointer !important;
+    white-space: nowrap !important;
+    transition: all 0.15s ease !important;
+  }
+  #sk-cal-backdrop .sk-cal-qpill:hover {
+    background: #0a5f5e !important;
+    color: #ffffff !important;
+  }
+
+  .sk-cal-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  #sk-cal-backdrop .sk-cal-arrow {
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    border-radius: 10px !important;
+    border: 1px solid #e2e8f0 !important;
+    background: #f1f5f9 !important;
+    color: #032524 !important;
+    font-size: 16px !important;
+    font-weight: 900 !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0;
+  }
+  #sk-cal-backdrop .sk-cal-arrow:hover { background: #e6f4f1 !important; border-color: #0a5f5e !important; }
+
+  .sk-cal-selects { display: flex; align-items: center; gap: 7px; flex: 1; justify-content: center; }
+  .sk-cal-sel {
+    height: 34px;
+    padding: 0 10px;
+    border-radius: 999px;
+    border: 1.5px solid #e2e8f0;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 13px;
+    font-weight: 800;
+    font-family: inherit;
+    cursor: pointer;
+    outline: none;
+  }
+  .sk-cal-sel:focus { border-color: #0a5f5e; }
+
+  .sk-cal-dow {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    text-align: center;
+    font-size: 10.8px;
+    font-weight: 800;
+    color: #64748b;
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+  }
+
+  .sk-cal-days {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+  }
+  #sk-cal-backdrop .sk-cal-day {
+    height: 38px !important;
+    padding: 0 !important;
+    border-radius: 11px !important;
+    border: 2px solid transparent !important;
+    background: transparent !important;
+    color: #0f172a !important;
+    font-size: 13.2px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.14s ease !important;
+  }
+  #sk-cal-backdrop .sk-cal-day:hover:not(:disabled) {
+    background: #e6f4f1 !important;
+    color: #032524 !important;
+  }
+  #sk-cal-backdrop .sk-cal-day.is-out {
+    color: #cbd5e1 !important;
+    font-weight: 600 !important;
+  }
+  #sk-cal-backdrop .sk-cal-day:disabled {
+    color: #cbd5e1 !important;
+    cursor: not-allowed !important;
+    opacity: 0.55 !important;
+  }
+  #sk-cal-backdrop .sk-cal-day.is-today {
+    border-color: rgba(10, 95, 94, 0.35) !important;
+    font-weight: 900 !important;
+  }
+  #sk-cal-backdrop .sk-cal-day.is-selected {
+    background: #0a5f5e !important;
+    border-color: #ffd23f !important;
+    color: #ffffff !important;
+    font-weight: 900 !important;
+    box-shadow: 0 4px 12px rgba(10, 95, 94, 0.32) !important;
+  }
+
+  .sk-cal-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 18px 16px;
+    border-top: 1px solid #f1f5f9;
+  }
+  #sk-cal-backdrop .sk-cal-clear {
+    background: transparent !important;
+    border: none !important;
+    padding: 6px 8px !important;
+    color: #64748b !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    cursor: pointer !important;
+  }
+  #sk-cal-backdrop .sk-cal-clear:hover { color: #dc2626 !important; }
+  #sk-cal-backdrop .sk-cal-confirm {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+    height: 40px !important;
+    padding: 0 22px !important;
+    border-radius: 12px !important;
+    border: none !important;
+    background: #0a5f5e !important;
+    color: #ffffff !important;
+    font-size: 13.8px !important;
+    font-weight: 900 !important;
+    cursor: pointer !important;
+    box-shadow: 0 6px 16px rgba(10, 95, 94, 0.28) !important;
+  }
+  #sk-cal-backdrop .sk-cal-confirm span { color: #ffd23f; font-weight: 900; }
+  #sk-cal-backdrop .sk-cal-confirm:hover { background: #032524 !important; }
+</style>
+
+<div id="sk-cal-backdrop" role="dialog" aria-modal="true" aria-label="Select Date" aria-hidden="true">
+  <div class="sk-cal-modal">
+    <div class="sk-cal-head">
+      <div>
+        <span class="sk-cal-eyebrow">Select Date</span>
+        <p class="sk-cal-display" id="sk-cal-display">Select a date</p>
+      </div>
+      <button type="button" class="sk-cal-close" id="sk-cal-close" aria-label="Close calendar">×</button>
+    </div>
+    <div class="sk-cal-body">
+      <div class="sk-cal-quick">
+        <button type="button" class="sk-cal-qpill" data-cal-quick="0">Today</button>
+        <button type="button" class="sk-cal-qpill" data-cal-quick="1">Tomorrow</button>
+        <button type="button" class="sk-cal-qpill" data-cal-quick="2">+2 Days</button>
+        <button type="button" class="sk-cal-qpill" data-cal-quick="7">Next Week</button>
+      </div>
+      <div class="sk-cal-nav">
+        <button type="button" class="sk-cal-arrow" id="sk-cal-prev" aria-label="Previous month">‹</button>
+        <div class="sk-cal-selects">
+          <select class="sk-cal-sel" id="sk-cal-month" aria-label="Month"></select>
+          <select class="sk-cal-sel" id="sk-cal-year" aria-label="Year"></select>
+        </div>
+        <button type="button" class="sk-cal-arrow" id="sk-cal-next" aria-label="Next month">›</button>
+      </div>
+      <div class="sk-cal-dow">
+        <span>SU</span><span>MO</span><span>TU</span><span>WE</span><span>TH</span><span>FR</span><span>SA</span>
+      </div>
+      <div class="sk-cal-days" id="sk-cal-days"></div>
+    </div>
+    <div class="sk-cal-foot">
+      <button type="button" class="sk-cal-clear" id="sk-cal-clear">Clear</button>
+      <button type="button" class="sk-cal-confirm" id="sk-cal-confirm"><span>✓</span> Confirm</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  if (window.__skGlobalCalInit) return;
+  window.__skGlobalCalInit = true;
+
+  function isEditor() {
+    return Boolean(document.body && (document.body.classList.contains("elementor-editor-active") || document.body.classList.contains("elementor-editor-preview")));
+  }
+
+  var backdrop = document.getElementById("sk-cal-backdrop");
+  if (!backdrop) return;
+  if (!isEditor() && backdrop.parentElement !== document.body && document.body) {
+    document.body.appendChild(backdrop);
+  }
+
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var SHORT_MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var SHORT_DAYS = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+
+  var displayEl = document.getElementById("sk-cal-display");
+  var monthSel = document.getElementById("sk-cal-month");
+  var yearSel = document.getElementById("sk-cal-year");
+  var daysEl = document.getElementById("sk-cal-days");
+  var prevBtn = document.getElementById("sk-cal-prev");
+  var nextBtn = document.getElementById("sk-cal-next");
+  var closeBtn = document.getElementById("sk-cal-close");
+  var clearBtn = document.getElementById("sk-cal-clear");
+  var confirmBtn = document.getElementById("sk-cal-confirm");
+
+  function getSydneyTodayISO() {
+    var parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit"
+    }).formatToParts(new Date());
+    var m = {}; parts.forEach(function (p) { m[p.type] = p.value; });
+    return m.year + "-" + m.month + "-" + m.day;
+  }
+
+  function toISO(y, m, d) {
+    return String(y).padStart(4, "0") + "-" + String(m + 1).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+  }
+
+  function parseISO(iso) {
+    if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return null;
+    var p = iso.split("-").map(Number);
+    return { y: p[0], m: p[1] - 1, d: p[2] };
+  }
+
+  function formatPretty(iso) {
+    var p = parseISO(iso);
+    if (!p) return "Select a date";
+    var dt = new Date(p.y, p.m, p.d);
+    return SHORT_DAYS[dt.getDay()] + ", " + p.d + " " + SHORT_MONTHS[p.m] + " " + p.y;
+  }
+
+  function addDaysISO(baseISO, offset) {
+    var p = parseISO(baseISO);
+    var dt = new Date(p.y, p.m, p.d + offset);
+    return toISO(dt.getFullYear(), dt.getMonth(), dt.getDate());
+  }
+
+  MONTHS.forEach(function (name, i) {
+    var opt = document.createElement("option");
+    opt.value = String(i);
+    opt.textContent = name;
+    monthSel.appendChild(opt);
+  });
+
+  var curYear = Number(getSydneyTodayISO().slice(0, 4));
+  for (var y = curYear; y <= curYear + 3; y++) {
+    var yopt = document.createElement("option");
+    yopt.value = String(y);
+    yopt.textContent = String(y);
+    yearSel.appendChild(yopt);
+  }
+
+  var activeInput = null;
+  var minISO = getSydneyTodayISO();
+  var selectedISO = minISO;
+  var viewYear = curYear;
+  var viewMonth = Number(minISO.slice(5, 7)) - 1;
+
+  function render() {
+    var todayISO = getSydneyTodayISO();
+    monthSel.value = String(viewMonth);
+    yearSel.value = String(viewYear);
+    displayEl.textContent = formatPretty(selectedISO);
+    daysEl.innerHTML = "";
+
+    var firstDow = new Date(viewYear, viewMonth, 1).getDay();
+    var daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+    var prevMonthDays = new Date(viewYear, viewMonth, 0).getDate();
+
+    for (var i = 0; i < 42; i++) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "sk-cal-day";
+      var cellY = viewYear, cellM = viewMonth, cellD = 1, isOut = false;
+
+      if (i < firstDow) {
+        isOut = true;
+        cellD = prevMonthDays - firstDow + i + 1;
+        cellM = viewMonth - 1;
+        if (cellM < 0) { cellM = 11; cellY--; }
+      } else if (i >= firstDow + daysInMonth) {
+        isOut = true;
+        cellD = i - (firstDow + daysInMonth) + 1;
+        cellM = viewMonth + 1;
+        if (cellM > 11) { cellM = 0; cellY++; }
+      } else {
+        cellD = i - firstDow + 1;
+      }
+
+      var iso = toISO(cellY, cellM, cellD);
+      btn.textContent = String(cellD);
+      if (isOut) btn.classList.add("is-out");
+      if (iso === todayISO) btn.classList.add("is-today");
+      if (iso === selectedISO) btn.classList.add("is-selected");
+      if (minISO && iso < minISO) btn.disabled = true;
+
+      (function (targetIso, targetY, targetM) {
+        btn.addEventListener("click", function () {
+          selectedISO = targetIso;
+          viewYear = targetY;
+          viewMonth = targetM;
+          render();
+        });
+      })(iso, cellY, cellM);
+
+      daysEl.appendChild(btn);
+    }
+  }
+
+  function openFor(input) {
+    if (isEditor() || !input) return;
+    activeInput = input;
+    var todayISO = getSydneyTodayISO();
+    minISO = input.min || todayISO;
+    selectedISO = parseISO(input.value) ? input.value : todayISO;
+    if (minISO && selectedISO < minISO) selectedISO = minISO;
+    var p = parseISO(selectedISO);
+    viewYear = p.y;
+    viewMonth = p.m;
+    render();
+    backdrop.classList.add("is-open");
+    backdrop.setAttribute("aria-hidden", "false");
+  }
+
+  function closeModal() {
+    backdrop.classList.remove("is-open");
+    backdrop.setAttribute("aria-hidden", "true");
+    activeInput = null;
+  }
+
+  function applyValue(iso) {
+    if (!activeInput) return;
+    activeInput.value = iso || "";
+    activeInput.dispatchEvent(new Event("input", { bubbles: true }));
+    activeInput.dispatchEvent(new Event("change", { bubbles: true }));
+    closeModal();
+  }
+
+  prevBtn.addEventListener("click", function () {
+    viewMonth--;
+    if (viewMonth < 0) { viewMonth = 11; viewYear--; }
+    render();
+  });
+  nextBtn.addEventListener("click", function () {
+    viewMonth++;
+    if (viewMonth > 11) { viewMonth = 0; viewYear++; }
+    render();
+  });
+  monthSel.addEventListener("change", function () { viewMonth = Number(monthSel.value); render(); });
+  yearSel.addEventListener("change", function () { viewYear = Number(yearSel.value); render(); });
+
+  backdrop.querySelectorAll("[data-cal-quick]").forEach(function (qBtn) {
+    qBtn.addEventListener("click", function () {
+      var off = Number(qBtn.getAttribute("data-cal-quick") || 0);
+      selectedISO = addDaysISO(getSydneyTodayISO(), off);
+      var p = parseISO(selectedISO);
+      viewYear = p.y;
+      viewMonth = p.m;
+      render();
+    });
+  });
+
+  clearBtn.addEventListener("click", function () { applyValue(""); });
+  confirmBtn.addEventListener("click", function () { applyValue(selectedISO); });
+  closeBtn.addEventListener("click", closeModal);
+  backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeModal(); });
+
+  // Intercept every <input type="date"> click/touch across the entire site (capture phase beats showPicker)
+  function interceptDateTrigger(e) {
+    if (isEditor()) return;
+    var target = e.target;
+    if (!target || !target.closest) return;
+    var dateInput = target.matches('input[type="date"]') ? target : null;
+    if (!dateInput) {
+      var iconWrap = target.closest(".sk-q-date-icon-btn");
+      if (iconWrap) dateInput = iconWrap.querySelector('input[type="date"]');
+    }
+    if (!dateInput) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    openFor(dateInput);
+  }
+
+  document.addEventListener("click", interceptDateTrigger, true);
+  document.addEventListener("mousedown", function (e) {
+    if (isEditor()) return;
+    if (e.target && e.target.matches && e.target.matches('input[type="date"]')) {
+      e.preventDefault();
+    }
+  }, true);
+})();
+</script>
+<!-- SK-GLOBAL-CALENDAR-END -->

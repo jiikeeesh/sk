@@ -1,0 +1,1143 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS — GET A QUOTE & DIRECT CONTACT PAGE (COMPLETE REDESIGN)
+     Brand-Matched Dark-Teal/Gold System • Preserved Form Details • Sheets + CRM Sync
+     ========================================================================== -->
+
+<style>
+  /* Remove WordPress / Elementor top & bottom gaps */
+  header,
+  .site-header,
+  .elementor-location-header {
+    margin-bottom: 0 !important;
+  }
+  .entry-header,
+  .page-header,
+  .ast-archive-description {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  main:has(.sk-qt-page),
+  .site-main:has(.sk-qt-page),
+  .site-content:has(.sk-qt-page),
+  .entry-content:has(.sk-qt-page),
+  .page-content:has(.sk-qt-page),
+  .elementor-section:has(.sk-qt-page),
+  .elementor-container:has(.sk-qt-page),
+  .elementor-column:has(.sk-qt-page),
+  .elementor-widget-wrap:has(.sk-qt-page),
+  .elementor-widget-html:has(.sk-qt-page),
+  .elementor-widget-container:has(> .sk-qt-page),
+  .e-con:has(.sk-qt-page),
+  .e-con-inner:has(.sk-qt-page) {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  body:has(.sk-qt-page) .site-footer,
+  body:has(.sk-qt-page) .elementor-location-footer {
+    margin-top: 0 !important;
+  }
+
+  .sk-qt-page {
+    --sk-teal-deep: #021c1b;
+    --sk-teal-dark: #032524;
+    --sk-teal-mid: #0a5f5e;
+    --sk-teal-soft: #e6f4f1;
+    --sk-teal-tint: #f0f9f7;
+    --sk-gold: #ffd23f;
+    --sk-orange: #ff9f1c;
+    --sk-orange-hover: #f38b00;
+    --sk-green: #10b981;
+    --sk-ink: #0f172a;
+    --sk-body: #334155;
+    --sk-muted: #64748b;
+    --sk-surface: #f8fafc;
+    --sk-border: #e2e8f0;
+
+    position: relative;
+    width: 100vw;
+    max-width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    overflow-x: clip;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--sk-ink);
+    background: #ffffff;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+  }
+  .sk-qt-page *, .sk-qt-page *::before, .sk-qt-page *::after { box-sizing: border-box; }
+  .sk-qt-inner { max-width: 1220px; margin: 0 auto; width: 100%; }
+
+  /* ========================================================================
+     HERO SECTION
+     ======================================================================== */
+  #sk-services-hero {
+    position: relative;
+    width: 100%;
+    padding: clamp(46px, 6vw, 84px) clamp(16px, 4vw, 48px);
+    color: #ffffff;
+    background: var(--sk-teal-dark);
+    overflow: hidden;
+  }
+  .sk-hero-video-wrap { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+  .sk-hero-video { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
+  .sk-hero-overlay {
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background:
+      radial-gradient(circle at 16% 20%, rgba(10, 95, 94, 0.45) 0%, transparent 54%),
+      radial-gradient(circle at 86% 85%, rgba(255, 210, 63, 0.1) 0%, transparent 50%),
+      linear-gradient(115deg, rgba(2, 28, 27, 0.94) 0%, rgba(3, 37, 36, 0.85) 55%, rgba(3, 37, 36, 0.78) 100%);
+  }
+
+  .sk-hero-container {
+    position: relative; z-index: 2; max-width: 1220px; margin: 0 auto;
+    display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, 480px);
+    gap: clamp(30px, 4.8vw, 60px); align-items: center;
+  }
+
+  .sk-hero-crumb { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; color: #99f6e4; margin-bottom: 14px; }
+  .sk-hero-crumb a { color: #ffffff; text-decoration: none; opacity: 0.82; }
+  .sk-hero-crumb a:hover { color: var(--sk-gold); opacity: 1; }
+
+  .sk-hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255, 210, 63, 0.12); border: 1px solid rgba(255, 210, 63, 0.42);
+    color: var(--sk-gold); font-size: 11px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.08em; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px;
+  }
+  .sk-hero-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sk-green); box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.25); flex-shrink: 0; }
+
+  .sk-hero-title {
+    font-size: clamp(30px, 4vw, 48px); font-weight: 900; line-height: 1.09; letter-spacing: -0.028em;
+    color: #ffffff; margin: 0 0 16px;
+  }
+  .sk-hero-title span { color: var(--sk-gold); }
+
+  .sk-hero-sub {
+    font-size: clamp(15px, 1.35vw, 17px); line-height: 1.64; color: #d1fae5;
+    margin: 0 0 26px; max-width: 560px;
+  }
+
+  /* 4 Brand-Matched Glass Trust Tiles */
+  .sk-svg-badges-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 540px; margin-bottom: 24px; }
+  .sk-svg-badge {
+    display: flex; align-items: center; gap: 12px;
+    background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 14px; padding: 12px 14px;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .sk-svg-badge:hover { border-color: rgba(255, 210, 63, 0.48); background: rgba(255, 255, 255, 0.09); }
+  .sk-badge-ico {
+    width: 36px; height: 36px; border-radius: 10px; background: rgba(255, 210, 63, 0.14);
+    border: 1px solid rgba(255, 210, 63, 0.35); color: var(--sk-gold);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-badge-ico svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .sk-badge-text { display: flex; flex-direction: column; }
+  .sk-badge-title { font-size: 13px; font-weight: 800; color: #ffffff; line-height: 1.2; }
+  .sk-badge-sub { font-size: 11px; font-weight: 600; color: #a7f3d0; margin-top: 2px; }
+
+  /* Quick Call / SMS Bar */
+  .sk-hero-call-bar {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap; max-width: 540px;
+    padding: 12px 14px; border-radius: 16px; background: rgba(2, 28, 27, 0.54);
+    border: 1px solid rgba(153, 246, 228, 0.2);
+  }
+  .sk-hero-call-btn {
+    display: inline-flex !important; align-items: center !important; gap: 7px !important;
+    background: var(--sk-orange) !important; color: var(--sk-teal-dark) !important;
+    font-size: 13.5px !important; font-weight: 900 !important; padding: 10px 18px !important;
+    border-radius: 999px !important; text-decoration: none !important; white-space: nowrap !important;
+  }
+  .sk-hero-call-btn:hover { background: var(--sk-orange-hover) !important; }
+  .sk-hero-sms-btn {
+    display: inline-flex !important; align-items: center !important; gap: 7px !important;
+    background: rgba(255, 255, 255, 0.1) !important; border: 1px solid rgba(255, 255, 255, 0.26) !important;
+    color: #ffffff !important; font-size: 13px !important; font-weight: 800 !important; padding: 9px 16px !important;
+    border-radius: 999px !important; text-decoration: none !important; white-space: nowrap !important;
+  }
+  .sk-hero-sms-btn:hover { background: #ffffff !important; color: var(--sk-teal-dark) !important; }
+
+  /* ========================================================================
+     REDESIGNED QUOTE FORM CARD (ALL ORIGINAL FIELDS & IDS PRESERVED)
+     ======================================================================== */
+  .sk-quote-box {
+    position: relative; background: #ffffff; color: var(--sk-ink);
+    border-radius: 24px; overflow: hidden;
+    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 210, 63, 0.28);
+    max-width: 480px; width: 100%; justify-self: end;
+  }
+  .sk-q-head {
+    background: linear-gradient(135deg, #021c1b 0%, var(--sk-teal-dark) 58%, #074443 100%);
+    color: #ffffff; padding: 18px 22px 16px; border-bottom: 2px solid rgba(255, 210, 63, 0.35);
+  }
+  .sk-q-head-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; }
+  .sk-q-title { font-size: 19px; font-weight: 900; color: #ffffff; margin: 0; letter-spacing: -0.015em; }
+  .sk-fast-reply-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(255, 210, 63, 0.14); color: var(--sk-gold);
+    border: 1px solid rgba(255, 210, 63, 0.38); border-radius: 999px;
+    padding: 4px 10px; font-size: 10.5px; font-weight: 800; white-space: nowrap;
+  }
+  .sk-fast-pulse-dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; flex-shrink: 0; }
+  .sk-q-sub { font-size: 12px; color: #a7f3d0; margin: 0; font-weight: 600; }
+
+  .sk-q-body { padding: 18px 22px 20px; }
+  .sk-q-field { margin-bottom: 12px; }
+  .sk-q-field label { display: block; font-size: 12px; font-weight: 800; color: var(--sk-teal-dark); margin-bottom: 5px; }
+
+  /* Enhanced Responsive "Choose a Service" Dropdown */
+  .sk-svc-dropdown { position: relative; width: 100%; }
+  .sk-svc-native-hidden {
+    position: absolute !important; width: 1px !important; height: 1px !important;
+    padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+    clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; pointer-events: none !important;
+  }
+  #sk-services-hero .sk-svc-trigger {
+    display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 10px !important;
+    width: 100% !important; min-height: 42px !important; padding: 8px 13px !important;
+    border: 1.5px solid #cbd5e1 !important; border-radius: 11px !important;
+    background: var(--sk-surface) !important; color: var(--sk-ink) !important;
+    font-family: inherit !important; font-size: 13.5px !important; font-weight: 600 !important;
+    line-height: 1.3 !important; text-align: left !important; cursor: pointer !important; transition: all .16s ease !important;
+  }
+  #sk-services-hero .sk-svc-trigger:hover,
+  #sk-services-hero .sk-svc-trigger:focus-visible,
+  #sk-services-hero .sk-svc-dropdown.is-open .sk-svc-trigger {
+    background: #ffffff !important; border-color: var(--sk-teal-mid) !important;
+    box-shadow: 0 0 0 3px rgba(10, 95, 94, 0.12) !important; outline: none !important;
+  }
+  .sk-svc-trigger-text { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sk-svc-trigger-text.is-placeholder { color: #64748b; font-weight: 500; }
+  .sk-svc-chevron { width: 16px; height: 16px; stroke: var(--sk-teal-mid); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; transition: transform .2s ease; }
+  .sk-svc-dropdown.is-open .sk-svc-chevron { transform: rotate(180deg); }
+
+  .sk-svc-panel {
+    display: none; position: absolute; top: calc(100% + 6px); left: 0; right: 0; width: 100%;
+    max-height: 300px; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+    background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 13px;
+    box-shadow: 0 18px 42px rgba(3, 37, 36, 0.22); z-index: 50; padding: 6px 0;
+  }
+  .sk-svc-dropdown.is-open .sk-svc-panel { display: block; }
+  .sk-svc-group + .sk-svc-group { margin-top: 4px; border-top: 1px solid #e2e8f0; padding-top: 4px; }
+  .sk-svc-cat { padding: 8px 14px 6px; background: #f0f9f7; color: var(--sk-teal-dark); font-size: 12.5px; font-weight: 900; letter-spacing: .01em; user-select: none; }
+  #sk-services-hero .sk-svc-opt {
+    display: flex !important; align-items: center !important; width: 100% !important; min-height: 38px !important;
+    padding: 7px 14px 7px 22px !important; border: none !important; background: #ffffff !important;
+    color: #1e293b !important; font-family: inherit !important; font-size: 13px !important; font-weight: 600 !important;
+    line-height: 1.35 !important; text-align: left !important; cursor: pointer !important; transition: all .14s ease !important;
+  }
+  #sk-services-hero .sk-svc-opt:hover, #sk-services-hero .sk-svc-opt:focus-visible { background: #e6f4f1 !important; color: #032524 !important; outline: none !important; }
+  #sk-services-hero .sk-svc-opt.is-selected { background: #d1fae5 !important; color: #032524 !important; font-weight: 800 !important; }
+
+  /* Address Label Row + Use My Current Location Button */
+  .sk-q-label-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 5px; flex-wrap: wrap; }
+  .sk-q-label-row label { margin-bottom: 0; }
+  #sk-services-hero .sk-loc-btn {
+    display: inline-flex !important; align-items: center !important; gap: 5px !important;
+    padding: 4px 10px !important; margin: 0 !important; border-radius: 999px !important;
+    border: 1px solid rgba(10, 95, 94, 0.28) !important; background: var(--sk-teal-soft) !important;
+    color: var(--sk-teal-mid) !important; font-family: inherit !important; font-size: 11px !important;
+    font-weight: 800 !important; line-height: 1.2 !important; cursor: pointer !important; transition: all .16s ease !important;
+  }
+  #sk-services-hero .sk-loc-btn:hover:not(:disabled) { background: var(--sk-teal-dark) !important; color: var(--sk-gold) !important; border-color: var(--sk-teal-dark) !important; }
+  #sk-services-hero .sk-loc-btn:disabled { opacity: 0.65 !important; cursor: wait !important; }
+  #sk-services-hero .sk-loc-btn svg { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2.3; flex-shrink: 0; }
+  .sk-address-status { display: none; margin-top: 5px; font-size: 11.5px; font-weight: 600; line-height: 1.35; color: var(--sk-teal-mid); }
+  .sk-address-status.is-visible { display: block; }
+  .sk-address-status.is-error { color: #dc2626; }
+
+  .sk-q-input, .sk-q-textarea {
+    width: 100%; padding: 0 13px; border: 1.5px solid #cbd5e1; border-radius: 11px;
+    font-size: 13.5px; font-weight: 600; color: var(--sk-ink); background: var(--sk-surface);
+    font-family: inherit; outline: none; transition: all .16s ease;
+  }
+  .sk-q-input { height: 42px; }
+  .sk-q-textarea { min-height: 68px; padding: 9px 13px; resize: vertical; line-height: 1.45; }
+  .sk-q-input:focus, .sk-q-textarea:focus { background: #ffffff; border-color: var(--sk-teal-mid); box-shadow: 0 0 0 3px rgba(10, 95, 94, 0.12); }
+
+  /* Combined Preferred Date */
+  .sk-q-date-combo { position: relative; display: flex; align-items: center; width: 100%; }
+  .sk-q-date-combo .sk-q-input { padding-right: 42px; }
+  .sk-q-date-icon-btn {
+    position: absolute; right: 5px; top: 50%; transform: translateY(-50%);
+    width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center;
+    border-radius: 8px; color: var(--sk-teal-mid); cursor: pointer; overflow: hidden; transition: background .16s ease;
+  }
+  .sk-q-date-icon-btn:hover { background: var(--sk-teal-soft); }
+  .sk-q-date-icon-btn svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.1; pointer-events: none; }
+  .sk-q-date-native-overlay {
+    position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer;
+    border: 0; padding: 0; margin: 0; z-index: 2;
+  }
+  .sk-q-date-native-overlay::-webkit-calendar-picker-indicator {
+    position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; opacity: 0; cursor: pointer;
+  }
+
+  .sk-q-grid-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+  .sk-q-error { display: none; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; font-size: 12px; font-weight: 700; color: #dc2626; margin: 0 0 10px; }
+  .sk-q-error.is-visible { display: block; }
+  .sk-q-terms { font-size: 11px; color: var(--sk-muted); line-height: 1.42; margin: 6px 0 12px; }
+  .sk-q-terms a { color: var(--sk-teal-mid); font-weight: 700; text-decoration: underline; }
+
+  #sk-services-hero .sk-q-btn {
+    width: 100% !important; height: 48px !important; border: none !important; border-radius: 999px !important;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important;
+    color: var(--sk-teal-dark) !important; font-size: 14.5px !important; font-weight: 900 !important;
+    cursor: pointer !important; box-shadow: 0 8px 20px rgba(255, 159, 28, 0.32) !important;
+    transition: transform .16s ease, box-shadow .16s ease !important;
+  }
+  #sk-services-hero .sk-q-btn:hover:not(:disabled) { transform: translateY(-1px) !important; box-shadow: 0 12px 26px rgba(255, 159, 28, 0.42) !important; }
+  #sk-services-hero .sk-q-btn:disabled { opacity: 0.65 !important; cursor: not-allowed !important; }
+  .sk-q-foot { text-align: center; font-size: 11.5px; color: var(--sk-muted); font-weight: 600; margin: 10px 0 0; }
+
+  .sk-q-done { display: none; text-align: center; padding: 28px 10px; }
+  .sk-q-done.is-visible { display: block; }
+  #sk-services-hero .sk-q-reset {
+    padding: 10px 20px !important; border: none !important; border-radius: 999px !important;
+    background: var(--sk-teal-dark) !important; color: var(--sk-gold) !important;
+    font-size: 13px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+
+  /* ========================================================================
+     REDESIGNED DIRECT CONTACT HUB (#direct-contact)
+     ======================================================================== */
+  .sk-contact-band {
+    background: #f8fafc;
+    padding: clamp(54px, 6.5vw, 84px) clamp(16px, 4vw, 48px);
+    border-top: 1px solid var(--sk-border);
+  }
+  .sk-contact-head {
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+  .sk-contact-eyebrow {
+    display: inline-flex; font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase;
+    color: var(--sk-teal-mid); background: var(--sk-teal-soft); border: 1px solid rgba(10, 95, 94, 0.2);
+    padding: 6px 13px; border-radius: 999px; margin-bottom: 10px;
+  }
+  .sk-contact-title { font-size: clamp(24px, 3vw, 36px); font-weight: 900; color: var(--sk-teal-dark); margin: 0; letter-spacing: -0.025em; }
+  .sk-contact-title span { color: var(--sk-teal-mid); }
+  .sk-contact-sub { margin: 0; font-size: 15px; color: var(--sk-muted); max-width: 460px; line-height: 1.55; }
+
+  .sk-contact-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .sk-contact-card {
+    background: #ffffff; border: 1.5px solid var(--sk-border); border-radius: 20px; overflow: hidden;
+    display: flex; flex-direction: column; box-shadow: 0 10px 26px rgba(3, 37, 36, 0.05);
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .sk-contact-card:hover { border-color: var(--sk-teal-mid); transform: translateY(-2px); }
+  .sk-ccard-head {
+    background: linear-gradient(135deg, #021c1b 0%, var(--sk-teal-dark) 62%, #074443 100%);
+    color: #ffffff; padding: 16px 20px; display: flex; align-items: center; gap: 11px;
+    border-bottom: 2px solid rgba(255, 210, 63, 0.35);
+  }
+  .sk-ccard-ico {
+    width: 34px; height: 34px; border-radius: 10px; background: rgba(255, 210, 63, 0.16);
+    border: 1px solid rgba(255, 210, 63, 0.4); color: var(--sk-gold);
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-ccard-ico svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .sk-ccard-head h3 { margin: 0; font-size: 16px; font-weight: 900; color: #ffffff; }
+
+  .sk-ccard-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1 1 auto; }
+  .sk-ccard-row {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+    padding-bottom: 9px; border-bottom: 1px solid #f1f5f9; font-size: 13.5px; line-height: 1.45;
+  }
+  .sk-ccard-row:last-of-type { border-bottom: none; padding-bottom: 0; }
+  .sk-ccard-lbl { color: var(--sk-muted); font-weight: 700; flex-shrink: 0; }
+  .sk-ccard-val { color: var(--sk-teal-dark); font-weight: 800; text-align: right; }
+  .sk-ccard-val a { color: var(--sk-teal-mid); text-decoration: none; font-weight: 800; }
+  .sk-ccard-val a:hover { text-decoration: underline; color: var(--sk-teal-dark); }
+
+  .sk-ccard-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
+  .sk-ccard-btn {
+    flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 9px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 800; text-decoration: none;
+    background: var(--sk-teal-dark); color: var(--sk-gold) !important; white-space: nowrap;
+  }
+  .sk-ccard-btn.is-soft { background: var(--sk-teal-soft); color: var(--sk-teal-dark) !important; border: 1px solid rgba(10, 95, 94, 0.2); }
+  .sk-area-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+  .sk-area-chips span { font-size: 11px; font-weight: 800; background: var(--sk-teal-soft); color: var(--sk-teal-mid); padding: 4px 9px; border-radius: 999px; }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .sk-hero-container { grid-template-columns: 1fr; max-width: 680px; }
+    .sk-quote-box { max-width: 100%; justify-self: stretch; }
+    .sk-svg-badges-row, .sk-hero-call-bar { max-width: 100%; }
+  }
+  @media (max-width: 960px) { .sk-contact-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 768px) {
+    .sk-hero-video-wrap { display: none !important; }
+    .sk-hero-overlay { background: linear-gradient(160deg, #021c1b 0%, #032524 60%, #063d3b 100%); }
+  }
+  @media (max-width: 580px) {
+    .sk-svg-badges-row, .sk-q-grid-2 { grid-template-columns: 1fr; }
+    .sk-q-body { padding: 16px 16px 18px; }
+    .sk-q-input, .sk-q-textarea { font-size: 16px; }
+    #sk-services-hero .sk-svc-trigger { min-height: 44px !important; font-size: 15px !important; }
+    #sk-services-hero .sk-svc-opt { min-height: 42px !important; }
+  }
+
+  /* SK-LEFT-ALIGN-START */
+
+  #sk-services-hero { padding-top: clamp(58px, 6.5vw, 88px) !important; }
+  @media (min-width: 960px) {
+    .sk-hero-container { grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr) !important; }
+    .sk-hero-container > .sk-quote-box { order: 1 !important; margin-left: 0 !important; margin-right: auto !important; }
+    .sk-hero-container > .sk-hero-left { order: 2 !important; }
+  }
+  /* SK-LEFT-ALIGN-END */
+</style>
+
+<div class="sk-qt-page">
+
+  <!-- ======================================================================
+       HERO + QUOTE FORM
+       ====================================================================== -->
+  <section id="sk-services-hero" aria-label="Squeaky Kleaners Instant Quote and Booking">
+    <div class="sk-hero-video-wrap" aria-hidden="true">
+      <video id="sk-hero-bg-video" class="sk-hero-video" autoplay muted loop playsinline preload="metadata">
+        <source src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" type="video/quicktime">
+      </video>
+    </div>
+    <div class="sk-hero-overlay" aria-hidden="true"></div>
+
+    <div class="sk-hero-container">
+      <!-- LEFT COLUMN -->
+      <div class="sk-hero-left">
+        <nav class="sk-hero-crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Get a Quote &amp; Contact</span>
+        </nav>
+
+        <div>
+          <span class="sk-hero-eyebrow">
+            <span class="sk-hero-dot"></span>
+            <span>15–30 Min Written Quote • Greater Sydney Dispatch</span>
+          </span>
+        </div>
+
+        <h1 class="sk-hero-title">
+          Get Your Fixed <span>Cleaning or Clear-Out Quote</span> in 60 Seconds.
+        </h1>
+
+        <p class="sk-hero-sub">
+          Choose your service, preferred date, and Sydney address on the right—our Bankstown dispatch team will call or SMS within 15–30 minutes with an upfront, checklist-backed quote.
+        </p>
+
+        <div class="sk-svg-badges-row">
+          <div class="sk-svg-badge">
+            <span class="sk-badge-ico"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+            <div class="sk-badge-text"><span class="sk-badge-title">4.9★ Google Rated</span><span class="sk-badge-sub">350+ Verified Reviews</span></div>
+          </div>
+          <div class="sk-svg-badge">
+            <span class="sk-badge-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div class="sk-badge-text"><span class="sk-badge-title">Police Checked</span><span class="sk-badge-sub">$10M Liability Insured</span></div>
+          </div>
+          <div class="sk-svg-badge">
+            <span class="sk-badge-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <div class="sk-badge-text"><span class="sk-badge-title">100% Bond Back</span><span class="sk-badge-sub">72-Hr Free Re-Clean</span></div>
+          </div>
+          <div class="sk-svg-badge">
+            <span class="sk-badge-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></span>
+            <div class="sk-badge-text"><span class="sk-badge-title">Upfront Pricing</span><span class="sk-badge-sub">GST Tax Invoice Included</span></div>
+          </div>
+        </div>
+
+        <div class="sk-hero-call-bar">
+          <a href="tel:0290703139" class="sk-hero-call-btn">Call 02 9070 3139</a>
+          <a href="sms:0420141070" class="sk-hero-sms-btn">SMS 0420 141 070</a>
+          <a href="#direct-contact" class="sk-hero-sms-btn">Dispatch Details ↓</a>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: QUOTE FORM (ALL ORIGINAL FIELDS & IDS PRESERVED) -->
+      <div class="sk-quote-box" id="sk-quote-calculator">
+        <div class="sk-q-head">
+          <div class="sk-q-head-top">
+            <h2 class="sk-q-title">Request a Quote</h2>
+            <span class="sk-fast-reply-pill"><span class="sk-fast-pulse-dot"></span><span>15–30 Min Reply</span></span>
+          </div>
+          <p class="sk-q-sub">Call-out based on service • Official ABN GST tax invoice included</p>
+        </div>
+
+        <div class="sk-q-body">
+          <form id="sk-quote-form" novalidate>
+
+            <!-- SERVICE (Navbar Priority Order — All Option Values Preserved) -->
+            <div class="sk-q-field">
+              <label for="sk-service-trigger" id="sk-service-label">Choose a service *</label>
+              <div class="sk-svc-dropdown" id="sk-service-dropdown">
+                <select id="sk-service-select" class="sk-svc-native-hidden" tabindex="-1" aria-hidden="true" required>
+                  <option value="" selected disabled>Choose a service...</option>
+
+                  <optgroup label="Junk & Rubbish Removal">
+                    <option value="Rubbish Removal">Rubbish Removal</option>
+                    <option value="Household & Furniture Removal">Household &amp; Furniture Removal</option>
+                    <option value="End-of-Lease Rubbish Removal">End-of-Lease Rubbish Removal</option>
+                    <option value="Green & Garden Waste Removal">Green &amp; Garden Waste Removal</option>
+                  </optgroup>
+
+                  <optgroup label="End of Lease & Residential">
+                    <option value="End of Lease Cleaning">End of Lease Cleaning</option>
+                    <option value="House Cleaning">House Cleaning</option>
+                    <option value="Air Bnb Cleaning">Air Bnb Cleaning</option>
+                    <option value="Oven & BBQ Cleaning">Oven &amp; BBQ Cleaning</option>
+                  </optgroup>
+
+                  <optgroup label="Carpet & Upholstery">
+                    <option value="Carpet Cleaning">Carpet Cleaning</option>
+                    <option value="Couch Cleaning Services">Couch Cleaning Services</option>
+                    <option value="Upholstery Cleaning Services">Upholstery Cleaning Services</option>
+                    <option value="Mattress Cleaning">Mattress Cleaning</option>
+                    <option value="Rug Cleaning Services">Rug Cleaning Services</option>
+                  </optgroup>
+
+                  <optgroup label="Hard Floors & Exterior">
+                    <option value="Floor Cleaning">Floor Cleaning</option>
+                    <option value="Floor Stripping & Sealing">Floor Stripping &amp; Sealing</option>
+                    <option value="Tile & Grout Cleaning">Tile &amp; Grout Cleaning</option>
+                    <option value="High Pressure Cleaning">High Pressure Cleaning</option>
+                    <option value="Window Cleaning">Window Cleaning</option>
+                  </optgroup>
+
+                  <optgroup label="Commercial & Strata">
+                    <option value="Commercial Cleaning">Commercial Cleaning</option>
+                    <option value="Commercial Kitchen Cleaning">Commercial Kitchen Cleaning</option>
+                    <option value="Office Cleaning">Office Cleaning</option>
+                    <option value="Strata Cleaning">Strata Cleaning</option>
+                    <option value="Builders Cleaning">Builders Cleaning</option>
+                  </optgroup>
+                </select>
+
+                <button type="button" id="sk-service-trigger" class="sk-svc-trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="sk-service-panel" aria-labelledby="sk-service-label sk-service-trigger-text">
+                  <span id="sk-service-trigger-text" class="sk-svc-trigger-text is-placeholder">Choose a service...</span>
+                  <svg class="sk-svc-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </button>
+                <div id="sk-service-panel" class="sk-svc-panel" role="listbox" aria-labelledby="sk-service-label"></div>
+              </div>
+            </div>
+
+            <!-- NAME & PHONE -->
+            <div class="sk-q-grid-2">
+              <div class="sk-q-field">
+                <label for="sk-name">Name *</label>
+                <input type="text" id="sk-name" class="sk-q-input" placeholder="Your name" autocomplete="name" required>
+              </div>
+              <div class="sk-q-field">
+                <label for="sk-phone">Phone number *</label>
+                <input type="tel" id="sk-phone" class="sk-q-input" placeholder="04XX XXX XXX" autocomplete="tel" required>
+              </div>
+            </div>
+
+            <!-- EMAIL & PREFERRED DATE -->
+            <div class="sk-q-grid-2">
+              <div class="sk-q-field">
+                <label for="sk-email">Email *</label>
+                <input type="email" id="sk-email" class="sk-q-input" placeholder="you@email.com" autocomplete="email" required>
+              </div>
+              <div class="sk-q-field">
+                <label for="sk-date-manual">Preferred Date *</label>
+                <div class="sk-q-date-combo">
+                  <input type="text" id="sk-date-manual" class="sk-q-input" placeholder="DD/MM/YYYY" inputmode="text" autocomplete="off" required>
+                  <div class="sk-q-date-icon-btn" id="sk-date-icon-wrap" title="Pick from calendar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    <input type="date" id="sk-date-picker" class="sk-q-date-native-overlay" aria-label="Pick Preferred Date from Calendar">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ADDRESS + USE MY LOCATION -->
+            <div class="sk-q-field">
+              <div class="sk-q-label-row">
+                <label for="sk-address">Address *</label>
+                <button type="button" id="sk-use-location-btn" class="sk-loc-btn" aria-label="Use my current location to fill address">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Use my location</span>
+                </button>
+              </div>
+              <input type="text" id="sk-address" class="sk-q-input" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address" aria-describedby="sk-address-status" required>
+              <span id="sk-address-status" class="sk-address-status" role="status" aria-live="polite"></span>
+            </div>
+
+            <!-- ADDITIONAL DETAILS -->
+            <div class="sk-q-field">
+              <label for="sk-details">Additional details</label>
+              <textarea id="sk-details" class="sk-q-textarea" placeholder="Rooms, sizes, stains, access or parking notes..."></textarea>
+            </div>
+
+            <p class="sk-q-error" id="sk-q-error" role="alert">Please complete all required fields.</p>
+
+            <p class="sk-q-terms">
+              By requesting this quote, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/">Terms &amp; Conditions</a>.
+            </p>
+
+            <button type="submit" class="sk-q-btn" id="sk-q-submit">Get an Instant Quote</button>
+            <p class="sk-q-foot">No payment required now • Greater Sydney dispatch</p>
+          </form>
+
+          <!-- SUCCESS STATE -->
+          <div class="sk-q-done" id="sk-quote-success" role="status">
+            <div style="width:52px;height:52px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px;font-weight:900;">✓</div>
+            <h3 style="margin:0 0 8px;font-size:20px;font-weight:900;color:#032524;">Quote Request Submitted!</h3>
+            <p id="sk-success-text" style="margin:0 0 18px;font-size:13.5px;color:#475569;line-height:1.58;"></p>
+            <button type="button" class="sk-q-reset" id="sk-reset-calc">Send Another Request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       DIRECT CONTACT HUB (#direct-contact)
+       ====================================================================== -->
+  <section class="sk-contact-band" id="direct-contact" aria-labelledby="sk-contact-heading">
+    <div class="sk-qt-inner">
+      <div class="sk-contact-head">
+        <div>
+          <span class="sk-contact-eyebrow">Direct Dispatch &amp; Contact Hub</span>
+          <h2 id="sk-contact-heading" class="sk-contact-title">Reach our Sydney team <span>directly.</span></h2>
+        </div>
+        <p class="sk-contact-sub">Prefer to call, text photos of your space or rubbish load, or email your agent checklist? We reply 7 days a week.</p>
+      </div>
+
+      <div class="sk-contact-grid">
+        <!-- Card 1: Direct Dispatch -->
+        <article class="sk-contact-card">
+          <div class="sk-ccard-head">
+            <span class="sk-ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <h3>Direct Dispatch Contact</h3>
+          </div>
+          <div class="sk-ccard-body">
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Phone</span><span class="sk-ccard-val"><a href="tel:0290703139">02 9070 3139</a></span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">SMS Photos</span><span class="sk-ccard-val"><a href="sms:0420141070">0420 141 070</a></span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Email</span><span class="sk-ccard-val"><a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Hours</span><span class="sk-ccard-val">7:00 AM – 8:00 PM • 7 Days</span></div>
+            <div class="sk-ccard-actions">
+              <a href="tel:0290703139" class="sk-ccard-btn">Call Now</a>
+              <a href="sms:0420141070" class="sk-ccard-btn is-soft">SMS Photo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Business & Hub Details -->
+        <article class="sk-contact-card">
+          <div class="sk-ccard-head">
+            <span class="sk-ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <h3>Business &amp; Sydney Hub</h3>
+          </div>
+          <div class="sk-ccard-body">
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Company</span><span class="sk-ccard-val">Squeaky Kleaners Pty Ltd</span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">ABN</span><span class="sk-ccard-val">69 671 705 552 (GST Reg.)</span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Headquarters</span><span class="sk-ccard-val">200A Marion St, Bankstown NSW 2200</span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Coverage</span><span class="sk-ccard-val">Greater Sydney Metro</span></div>
+            <div class="sk-area-chips">
+              <span>Bankstown &amp; South-West</span>
+              <span>Inner West &amp; CBD</span>
+              <span>Eastern &amp; North Shore</span>
+              <span>Parramatta &amp; West</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Insurance & Booking Terms -->
+        <article class="sk-contact-card">
+          <div class="sk-ccard-head">
+            <span class="sk-ccard-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3>Insurance &amp; Booking Terms</h3>
+          </div>
+          <div class="sk-ccard-body">
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Insurance</span><span class="sk-ccard-val">$10M Public Liability Cover</span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Warranty</span><span class="sk-ccard-val">72-Hr Free Re-Clean Guarantee</span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Call-Out</span><span class="sk-ccard-val">Based on selected service</span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Deposit</span><span class="sk-ccard-val">Upfront deposit locks your slot</span></div>
+            <div class="sk-ccard-actions">
+              <a href="https://squeakykleaners.com.au/terms-and-conditions/" class="sk-ccard-btn is-soft">View Booking Terms →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ==========================================================================
+     JAVASCRIPT — PRESERVED FORM VALIDATION, LOCATION & UNIFIED SHEETS + CRM SYNC
+     ========================================================================== -->
+<script>
+(function () {
+  "use strict";
+
+  const bgVid = document.getElementById("sk-hero-bg-video");
+  if (bgVid && window.innerWidth > 768) {
+    bgVid.muted = true;
+    bgVid.playsInline = true;
+    bgVid.play().catch(() => {});
+  }
+
+  // Primary Unified v2 Apps Script (Google Sheet + Email to info@squeakykleaners.com.au + CRM D1)
+  const UNIFIED_SHEETS_CRM_URL =
+    "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+
+  // Existing Contact Form Apps Script (kept in parallel so nothing existing breaks)
+  const LEGACY_GOOGLE_SCRIPT_URL =
+    "https://script.google.com/macros/s/AKfycbwxdZdO_ZBc2Fk9-0HaSgDODl1-3VV1G3KM7OcSdbpNA5BaTkmJa6gixaGdOHRgoDwP/exec";
+
+  const form = document.getElementById("sk-quote-form");
+  if (!form) return;
+
+  const serviceSelect = document.getElementById("sk-service-select");
+  const svcDropdown = document.getElementById("sk-service-dropdown");
+  const svcTrigger = document.getElementById("sk-service-trigger");
+  const svcTriggerText = document.getElementById("sk-service-trigger-text");
+  const svcPanel = document.getElementById("sk-service-panel");
+  const nameInput = document.getElementById("sk-name");
+  const phoneInput = document.getElementById("sk-phone");
+  const emailInput = document.getElementById("sk-email");
+
+  const datePickerInp = document.getElementById("sk-date-picker");
+  const dateManualInp = document.getElementById("sk-date-manual");
+
+  const addressInput = document.getElementById("sk-address");
+  const useLocationBtn = document.getElementById("sk-use-location-btn");
+  const addressStatus = document.getElementById("sk-address-status");
+  const detailsInput = document.getElementById("sk-details");
+
+  const errorEl = document.getElementById("sk-q-error");
+  const submitBtn = document.getElementById("sk-q-submit");
+
+  const successBox = document.getElementById("sk-quote-success");
+  const successText = document.getElementById("sk-success-text");
+  const resetBtn = document.getElementById("sk-reset-calc");
+
+  /* BUILD & SYNC RESPONSIVE "CHOOSE A SERVICE" DROPDOWN */
+  const customOptionBtns = [];
+
+  function setDropdownOpen(open) {
+    if (!svcDropdown || !svcTrigger) return;
+    svcDropdown.classList.toggle("is-open", open);
+    svcTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open && svcPanel) {
+      const activeBtn = svcPanel.querySelector(".sk-svc-opt.is-selected");
+      if (activeBtn) activeBtn.scrollIntoView({ block: "nearest" });
+    }
+  }
+
+  function syncServiceDropdownUI() {
+    const val = serviceSelect ? serviceSelect.value : "";
+    if (svcTriggerText) {
+      svcTriggerText.textContent = val || "Choose a service...";
+      svcTriggerText.classList.toggle("is-placeholder", !val);
+    }
+    customOptionBtns.forEach(function (btn) {
+      const isMatch = btn.getAttribute("data-value") === val;
+      btn.classList.toggle("is-selected", isMatch);
+      btn.setAttribute("aria-selected", isMatch ? "true" : "false");
+    });
+  }
+
+  if (serviceSelect && svcPanel && svcTrigger) {
+    serviceSelect.querySelectorAll("optgroup").forEach(function (group) {
+      const groupWrap = document.createElement("div");
+      groupWrap.className = "sk-svc-group";
+      groupWrap.setAttribute("role", "group");
+      groupWrap.setAttribute("aria-label", group.label);
+
+      const catHeader = document.createElement("div");
+      catHeader.className = "sk-svc-cat";
+      catHeader.textContent = group.label;
+      groupWrap.appendChild(catHeader);
+
+      group.querySelectorAll("option").forEach(function (opt) {
+        const optBtn = document.createElement("button");
+        optBtn.type = "button";
+        optBtn.className = "sk-svc-opt";
+        optBtn.setAttribute("role", "option");
+        optBtn.setAttribute("aria-selected", "false");
+        optBtn.setAttribute("data-value", opt.value);
+        optBtn.textContent = opt.textContent.trim();
+
+        optBtn.addEventListener("click", function () {
+          serviceSelect.value = opt.value;
+          syncServiceDropdownUI();
+          errorEl.classList.remove("is-visible");
+          setDropdownOpen(false);
+          svcTrigger.focus();
+        });
+
+        customOptionBtns.push(optBtn);
+        groupWrap.appendChild(optBtn);
+      });
+
+      svcPanel.appendChild(groupWrap);
+    });
+
+    svcTrigger.addEventListener("click", function () {
+      setDropdownOpen(!svcDropdown.classList.contains("is-open"));
+    });
+
+    svcTrigger.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" || e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        setDropdownOpen(true);
+        const target = svcPanel.querySelector(".sk-svc-opt.is-selected") || customOptionBtns[0];
+        if (target) target.focus();
+      } else if (e.key === "Escape") {
+        setDropdownOpen(false);
+      }
+    });
+
+    svcPanel.addEventListener("keydown", function (e) {
+      const idx = customOptionBtns.indexOf(document.activeElement);
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        const next = customOptionBtns[idx + 1] || customOptionBtns[0];
+        if (next) next.focus();
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        const prev = customOptionBtns[idx - 1] || customOptionBtns[customOptionBtns.length - 1];
+        if (prev) prev.focus();
+      } else if (e.key === "Escape") {
+        e.preventDefault();
+        setDropdownOpen(false);
+        svcTrigger.focus();
+      } else if (e.key === "Tab") {
+        setDropdownOpen(false);
+      }
+    });
+
+    document.addEventListener("click", function (e) {
+      if (svcDropdown && !svcDropdown.contains(e.target)) setDropdownOpen(false);
+    });
+  }
+
+  /* USE MY CURRENT LOCATION */
+  const AU_STATE_ABBR = {
+    "new south wales": "NSW",
+    "victoria": "VIC",
+    "queensland": "QLD",
+    "western australia": "WA",
+    "south australia": "SA",
+    "tasmania": "TAS",
+    "australian capital territory": "ACT",
+    "northern territory": "NT"
+  };
+
+  function setAddressStatus(message, isError) {
+    if (!addressStatus) return;
+    if (!message) {
+      addressStatus.textContent = "";
+      addressStatus.classList.remove("is-visible", "is-error");
+      return;
+    }
+    addressStatus.textContent = message;
+    addressStatus.classList.add("is-visible");
+    addressStatus.classList.toggle("is-error", Boolean(isError));
+  }
+
+  function formatAustralianAddress(data) {
+    const addr = (data && data.address) || {};
+    const street = [addr.house_number, addr.road].filter(Boolean).join(" ");
+    const suburb = addr.suburb || addr.town || addr.city_district || addr.village || addr.city || "";
+    const rawState = addr.state || "";
+    const state = AU_STATE_ABBR[rawState.toLowerCase()] || rawState;
+    const postcode = addr.postcode || "";
+    const locality = [suburb, state, postcode].filter(Boolean).join(" ");
+    return [street, locality].filter(Boolean).join(", ") || (data && data.display_name) || "";
+  }
+
+  if (useLocationBtn && addressInput) {
+    const defaultBtnHTML = useLocationBtn.innerHTML;
+    useLocationBtn.addEventListener("click", function () {
+      if (!navigator.geolocation) {
+        setAddressStatus("Location services are not supported on this browser. Please enter your address manually.", true);
+        addressInput.focus();
+        return;
+      }
+      useLocationBtn.disabled = true;
+      const labelSpan = useLocationBtn.querySelector("span");
+      if (labelSpan) labelSpan.textContent = "Locating...";
+      setAddressStatus("Detecting your current address...", false);
+
+      navigator.geolocation.getCurrentPosition(
+        function (position) {
+          const url =
+            "https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" +
+            encodeURIComponent(position.coords.latitude) +
+            "&lon=" +
+            encodeURIComponent(position.coords.longitude) +
+            "&addressdetails=1";
+          fetch(url, { headers: { Accept: "application/json" } })
+            .then(function (res) { if (!res.ok) throw new Error("Geocode failed"); return res.json(); })
+            .then(function (data) {
+              const formatted = formatAustralianAddress(data);
+              if (formatted) {
+                addressInput.value = formatted;
+                setAddressStatus("Location filled — you can edit your street or unit number if needed.", false);
+                errorEl.classList.remove("is-visible");
+              } else {
+                setAddressStatus("Couldn't match an exact street address. Please enter it manually.", true);
+                addressInput.focus();
+              }
+            })
+            .catch(function () {
+              setAddressStatus("Unable to look up your street address. Please enter it manually.", true);
+              addressInput.focus();
+            })
+            .finally(function () {
+              useLocationBtn.disabled = false;
+              useLocationBtn.innerHTML = defaultBtnHTML;
+            });
+        },
+        function (err) {
+          let msg = "Unable to detect location. Please enter your address manually.";
+          if (err && err.code === 1) msg = "Location permission was denied. Please enter your address manually.";
+          else if (err && err.code === 3) msg = "Location request timed out. Please enter your address manually.";
+          setAddressStatus(msg, true);
+          useLocationBtn.disabled = false;
+          useLocationBtn.innerHTML = defaultBtnHTML;
+          addressInput.focus();
+        },
+        { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
+      );
+    });
+
+    addressInput.addEventListener("input", function () {
+      if (addressStatus && addressStatus.classList.contains("is-error")) setAddressStatus("", false);
+    });
+  }
+
+  /* DATE FUNCTIONS */
+  function getTodayISO() {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit"
+    }).formatToParts(new Date());
+    const v = {};
+    parts.forEach(function (part) { v[part.type] = part.value; });
+    return v.year + "-" + v.month + "-" + v.day;
+  }
+
+  function formatDisplayDate(isoDate) {
+    if (!isoDate) return "";
+    const parts = isoDate.split("-");
+    return parts.length === 3 ? parts[2] + "/" + parts[1] + "/" + parts[0] : "";
+  }
+
+  function parseManualDate(text) {
+    const raw = text.trim();
+    const dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
+    const ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
+    let day, month, year;
+    if (dmy) { day = Number(dmy[1]); month = Number(dmy[2]); year = Number(dmy[3]); }
+    else if (ymd) { year = Number(ymd[1]); month = Number(ymd[2]); day = Number(ymd[3]); }
+    else return null;
+    if (year < 1000 || year > 9999 || month < 1 || month > 12) return null;
+    const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    if (day < 1 || day > daysInMonth) return null;
+    return String(year).padStart(4, "0") + "-" + String(month).padStart(2, "0") + "-" + String(day).padStart(2, "0");
+  }
+
+  function updateMinimumDate() {
+    if (datePickerInp) datePickerInp.min = getTodayISO();
+  }
+  updateMinimumDate();
+
+  if (datePickerInp && dateManualInp) {
+    const dateIconWrap = document.getElementById("sk-date-icon-wrap");
+
+    function openNativeDatePicker() {
+      updateMinimumDate();
+      if (typeof datePickerInp.showPicker === "function") {
+        try {
+          datePickerInp.showPicker();
+          return;
+        } catch (_) {}
+      }
+      datePickerInp.focus();
+    }
+
+    if (dateIconWrap) {
+      dateIconWrap.addEventListener("click", function (e) {
+        if (e.target !== datePickerInp) openNativeDatePicker();
+      });
+    }
+    datePickerInp.addEventListener("click", function () {
+      openNativeDatePicker();
+    });
+
+    function syncFromDatePicker() {
+      const val = datePickerInp.value;
+      if (val && /^\d{4}-\d{2}-\d{2}$/.test(val)) {
+        const parts = val.split("-");
+        dateManualInp.value = parts[2] + "/" + parts[1] + "/" + parts[0];
+      }
+      errorEl.classList.remove("is-visible");
+    }
+
+    datePickerInp.addEventListener("change", syncFromDatePicker);
+    datePickerInp.addEventListener("input", syncFromDatePicker);
+
+    dateManualInp.addEventListener("input", function () {
+      const raw = dateManualInp.value.trim();
+      const parsed = parseManualDate(raw);
+      if (parsed && parsed >= getTodayISO()) datePickerInp.value = parsed;
+      else if (!raw) datePickerInp.value = "";
+      errorEl.classList.remove("is-visible");
+    });
+
+    dateManualInp.addEventListener("blur", function () {
+      const parsed = parseManualDate(dateManualInp.value);
+      if (parsed && parsed >= getTodayISO()) {
+        dateManualInp.value = formatDisplayDate(parsed);
+        datePickerInp.value = parsed;
+      }
+    });
+  }
+
+  /* URL ?service= PRE-SELECTION */
+  serviceSelect.value = "";
+  try {
+    const svcParam = new URLSearchParams(window.location.search).get("service");
+    if (svcParam) {
+      for (let i = 0; i < serviceSelect.options.length; i++) {
+        const option = serviceSelect.options[i];
+        if (option.value && option.value.toLowerCase() === svcParam.toLowerCase()) {
+          serviceSelect.selectedIndex = i;
+          break;
+        }
+      }
+    }
+  } catch (_) {}
+  syncServiceDropdownUI();
+
+  function showError(message, element) {
+    errorEl.textContent = message;
+    errorEl.classList.add("is-visible");
+    if (element && typeof element.focus === "function") element.focus();
+  }
+
+  /* SUBMIT TO UNIFIED SHEETS + EMAIL + CRM SCRIPT (AND LEGACY SCRIPT IN PARALLEL) */
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const service = serviceSelect.value.trim();
+    const name = nameInput.value.trim();
+    const phone = phoneInput.value.trim();
+    const email = emailInput.value.trim();
+    const manualDate = dateManualInp.value.trim();
+    const date = parseManualDate(manualDate);
+    const address = addressInput.value.trim();
+    const details = detailsInput.value.trim();
+
+    if (!service) { showError("Please choose a service.", svcTrigger || serviceSelect); return; }
+    if (!name) { showError("Please enter your name.", nameInput); return; }
+    if (!phone) { showError("Please enter your phone number.", phoneInput); return; }
+    if (!email || !emailInput.checkValidity()) { showError("Please enter a valid email address.", emailInput); return; }
+    if (!manualDate) { showError("Please enter or select your preferred date.", dateManualInp); return; }
+    if (!date) { showError("Please enter a valid date in DD/MM/YYYY format.", dateManualInp); return; }
+    if (date < getTodayISO()) { showError("Please select today or a future date.", dateManualInp); return; }
+    if (!address) { showError("Please enter your address.", addressInput); return; }
+
+    errorEl.classList.remove("is-visible");
+    submitBtn.textContent = "Sending...";
+    submitBtn.disabled = true;
+
+    const displayDate = formatDisplayDate(date);
+    const sydneyTime = new Date().toLocaleString("en-AU", {
+      timeZone: "Australia/Sydney",
+      year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+    });
+
+    // 1) Unified v2 Apps Script JSON payload -> Google Sheet + Email (info@squeakykleaners.com.au) + CRM D1
+    const unifiedPayload = {
+      timestamp: sydneyTime,
+      source: "Get a Quote / Contact Page",
+      service: service,
+      items: service + " (Preferred Date: " + displayDate + ")",
+      total_items: 1,
+      base_subtotal: 0,
+      bundle_discount: 0,
+      floor_access: "Preferred Date: " + displayDate,
+      floor_fee: 0,
+      van_parking: "Direct Quote Form",
+      when_needed: displayDate,
+      address: address,
+      additional_info: details || "None provided",
+      subtotal_ex_gst: 0,
+      gst_amount: "0.00",
+      total_incl_gst: "0.00",
+      full_name: name,
+      phone: phone,
+      email: email,
+      preferred_date: date,
+      page_url: window.location.href
+    };
+
+    // 2) Legacy URLSearchParams payload
+    const legacyPayload = new URLSearchParams({
+      service: service,
+      name: name,
+      phone: phone,
+      email: email,
+      preferred_date: date,
+      address: address,
+      details: details || "None provided",
+      page_url: window.location.href
+    });
+
+    const unifiedReq = fetch(UNIFIED_SHEETS_CRM_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(unifiedPayload)
+    });
+
+    const legacyReq = fetch(LEGACY_GOOGLE_SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      body: legacyPayload
+    }).catch(function () {});
+
+    Promise.all([unifiedReq, legacyReq])
+      .then(function () {
+        form.style.display = "none";
+        successText.textContent =
+          "Thanks " + name + "! Your quote request for " + service +
+          " (" + displayDate + ") has been submitted. We will contact you on " + phone + ".";
+        successBox.classList.add("is-visible");
+      })
+      .catch(function () {
+        showError("Unable to send your request. Please try again.", submitBtn);
+      })
+      .finally(function () {
+        submitBtn.textContent = "Get an Instant Quote";
+        submitBtn.disabled = false;
+      });
+  });
+
+  /* RESET FORM */
+  resetBtn.addEventListener("click", function () {
+    form.reset();
+    serviceSelect.value = "";
+    syncServiceDropdownUI();
+    datePickerInp.value = "";
+    dateManualInp.value = "";
+    setAddressStatus("", false);
+    updateMinimumDate();
+    errorEl.classList.remove("is-visible");
+    successBox.classList.remove("is-visible");
+    form.style.display = "block";
+  });
+})();
+</script>

@@ -1,0 +1,1979 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS — JUNK & RUBBISH REMOVAL (COMPLETE REMODEL)
+     Wide 2-Pane Synced Workbench • 4 Navbar-Anchored Sections + 9-Service Grid
+     Skip Bin vs Us • Interactive Before/After Slider • Carpet Spotlight FAQs
+     Unified Sheets + Email + CRM D1 Sync • ?sub=rubbish|furniture|garden|construction
+     ========================================================================== -->
+
+<style>
+  /* Remove WordPress / Elementor top & bottom gaps */
+  main:has(#sk-jrr-page),
+  .site-main:has(#sk-jrr-page),
+  .site-content:has(#sk-jrr-page),
+  .entry-content:has(#sk-jrr-page),
+  .page-content:has(#sk-jrr-page),
+  .elementor-section:has(#sk-jrr-page),
+  .e-con:has(#sk-jrr-page),
+  .elementor-widget-html:has(#sk-jrr-page),
+  .elementor-widget-container:has(> #sk-jrr-page) {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  .entry-header:has(~ * #sk-jrr-page),
+  .page-header:has(~ * #sk-jrr-page),
+  .elementor-widget-container:has(> #sk-jrr-page) > p:empty {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body:has(#sk-jrr-page) .site-footer,
+  body:has(#sk-jrr-page) .elementor-location-footer {
+    margin-top: 0 !important;
+  }
+
+  #sk-jrr-page {
+    --sk-teal-deep: #021c1b;
+    --sk-teal-dark: #032524;
+    --sk-teal-mid: #0a5f5e;
+    --sk-teal-soft: #e6f4f1;
+    --sk-teal-tint: #f0f9f7;
+    --sk-gold: #ffd23f;
+    --sk-orange: #ff9f1c;
+    --sk-orange-hover: #f38b00;
+    --sk-green: #10b981;
+    --sk-ink: #0f172a;
+    --sk-body: #334155;
+    --sk-muted: #475569;
+    --sk-surface: #f8fafc;
+    --sk-border: #e2e8f0;
+
+    position: relative;
+    width: 100vw;
+    max-width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    overflow-x: clip;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--sk-ink);
+    background: #ffffff;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+  }
+  #sk-jrr-page *, #sk-jrr-page *::before, #sk-jrr-page *::after { box-sizing: border-box; }
+  #sk-jrr-page a { text-decoration: none; }
+
+  .sk-jr-wrap { max-width: 1200px; margin: 0 auto; width: 100%; }
+  .sk-jr-sec { padding: clamp(54px, 6.8vw, 86px) clamp(16px, 4vw, 48px); }
+  .sk-jr-eyebrow {
+    display: inline-flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 800;
+    letter-spacing: .09em; text-transform: uppercase; color: var(--sk-teal-mid);
+    background: var(--sk-teal-soft); border: 1px solid rgba(10,95,94,0.22);
+    padding: 6px 13px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .sk-jr-eyebrow--dark { color: var(--sk-gold); background: rgba(255,210,63,0.12); border-color: rgba(255,210,63,0.42); }
+  .sk-jr-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sk-green); box-shadow: 0 0 0 3px rgba(16,185,129,0.28); flex-shrink: 0; }
+  .sk-jr-h2 { font-size: clamp(26px, 3.5vw, 42px); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; color: var(--sk-teal-dark); margin: 0 0 12px; }
+  .sk-jr-h2 span { color: var(--sk-teal-mid); }
+  .sk-jr-lead { font-size: 15.5px; line-height: 1.62; color: var(--sk-muted); margin: 0; max-width: 60ch; }
+
+  .sk-jr-btn-primary {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: var(--sk-teal-dark) !important;
+    font-size: 14.5px !important; font-weight: 900 !important; padding: 13px 24px !important; border-radius: 999px !important;
+    box-shadow: 0 10px 24px rgba(255,159,28,0.34) !important; transition: all .18s ease !important; white-space: nowrap !important;
+  }
+  .sk-jr-btn-primary:hover { transform: translateY(-2px) !important; box-shadow: 0 14px 28px rgba(255,159,28,0.46) !important; }
+  .sk-jr-btn-ghost {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important;
+    background: rgba(255,255,255,0.08) !important; border: 1.5px solid rgba(255,255,255,0.3) !important;
+    color: #ffffff !important; font-size: 14.5px !important; font-weight: 800 !important; padding: 12px 22px !important;
+    border-radius: 999px !important; backdrop-filter: blur(6px); transition: all .18s ease !important; white-space: nowrap !important;
+  }
+  .sk-jr-btn-ghost:hover { background: #ffffff !important; color: var(--sk-teal-dark) !important; border-color: #ffffff !important; }
+
+  /* ========================================================================
+     SECTION 1 & 6: HERO + WIDE 2-PANE JUNK & RUBBISH WORKBENCH
+     ======================================================================== */
+  .sk-jr-hero {
+    position: relative; background: var(--sk-teal-dark); color: #ffffff;
+    padding: clamp(44px, 5.8vw, 76px) clamp(16px, 4vw, 48px);
+    overflow: hidden;
+  }
+  .sk-jr-vid-layer { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .sk-jr-vid-layer video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
+  .sk-jr-vid-scrim {
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background:
+      radial-gradient(circle at 14% 20%, rgba(10,95,94,0.46) 0%, transparent 55%),
+      linear-gradient(115deg, rgba(2,28,27,0.95) 0%, rgba(3,37,36,0.88) 54%, rgba(3,37,36,0.8) 100%);
+  }
+  @media (max-width: 768px) {
+    .sk-jr-vid-layer, .sk-jr-vid-layer video { display: none !important; }
+    .sk-jr-vid-scrim { background: linear-gradient(160deg, #021c1b 0%, #032524 60%, #063d3b 100%); }
+  }
+
+  .sk-jr-inner, .sk-jr-inner > *, .sk-jr-wb, .sk-jr-wb > *, .sk-jr-wb form,
+  .sk-jr-wb-body, .sk-jr-pane, .sk-jr-items-group, .sk-jr-tile, .sk-jr-tile-info, .sk-jr-tile-info > div {
+    min-width: 0 !important; max-width: 100% !important; box-sizing: border-box !important;
+  }
+
+  .sk-jr-inner {
+    position: relative; z-index: 2; max-width: 1180px; margin: 0 auto;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px;
+  }
+  .sk-jr-crumb { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; color: #99f6e4; margin-bottom: 14px; flex-wrap: wrap; }
+  .sk-jr-crumb a { color: #ffffff; opacity: 0.82; }
+  .sk-jr-crumb a:hover { color: var(--sk-gold); opacity: 1; }
+  .sk-jr-h1 { font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.08; letter-spacing: -0.028em; color: #ffffff; margin: 0 0 14px; max-width: 820px; }
+  .sk-jr-h1 strong { color: var(--sk-gold); font-weight: 900; }
+  .sk-jr-hero-sub { font-size: clamp(15px, 1.35vw, 17px); line-height: 1.62; color: #d1fae5; margin: 0 0 20px; max-width: 720px; }
+  .sk-jr-hero-actions { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; margin-bottom: 20px; }
+
+  .sk-jr-trust-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .sk-jr-trust-tile {
+    display: flex; align-items: center; gap: 11px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 14px; padding: 11px 14px; backdrop-filter: blur(8px);
+  }
+  .sk-jr-trust-ico {
+    width: 34px; height: 34px; border-radius: 10px; background: rgba(255,210,63,0.14);
+    border: 1px solid rgba(255,210,63,0.38); color: var(--sk-gold);
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-jr-trust-ico svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .sk-jr-trust-tile strong { display: block; font-size: 13px; font-weight: 800; color: #ffffff; line-height: 1.2; }
+  .sk-jr-trust-tile small { display: block; font-size: 11px; font-weight: 600; color: #a7f3d0; margin-top: 2px; }
+
+  /* Wide 2-Pane Workbench Shell */
+  .sk-jr-wb {
+    width: 100%; border-radius: 22px; background: #ffffff; color: var(--sk-ink);
+    border: 2px solid rgba(255,210,63,0.5); overflow: hidden;
+    box-shadow: 0 28px 68px rgba(0,0,0,0.44), 0 0 0 1px rgba(10,95,94,0.35);
+  }
+  .sk-jr-wb-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    background:
+      radial-gradient(circle at 92% 15%, rgba(255,210,63,0.2) 0%, transparent 45%),
+      linear-gradient(125deg, #021c1b 0%, #043433 60%, #0a5f5e 100%);
+    color: #ffffff; padding: 16px 22px; border-bottom: 3px solid var(--sk-gold);
+  }
+  .sk-jr-wb-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .sk-jr-wb-title { margin: 0; font-size: clamp(16.5px, 2vw, 20px); font-weight: 900; color: #ffffff; }
+  .sk-jr-live-pill {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 800; color: var(--sk-gold);
+    background: rgba(255,210,63,0.14); border: 1px solid rgba(255,210,63,0.38); padding: 4px 10px; border-radius: 999px;
+  }
+  .sk-jr-live-pill i { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; display: inline-block; }
+
+  .sk-jr-stepper-nav { display: grid; grid-template-columns: repeat(3, minmax(0, auto)); gap: 6px; }
+  #sk-jrr-page .sk-jr-step-node {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 6px !important;
+    padding: 6px 12px !important; border-radius: 999px !important;
+    background: rgba(255,255,255,0.08) !important; border: 1px solid rgba(255,255,255,0.14) !important;
+    color: #94a3b8 !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important; white-space: nowrap !important;
+  }
+  #sk-jrr-page .sk-jr-step-node.is-done { background: rgba(45,212,191,0.16) !important; border-color: rgba(45,212,191,0.4) !important; color: #a7f3d0 !important; }
+  #sk-jrr-page .sk-jr-step-node.is-current { background: var(--sk-gold) !important; border-color: var(--sk-gold) !important; color: var(--sk-teal-dark) !important; }
+  .sk-jr-step-n { width: 17px; height: 17px; border-radius: 50%; background: rgba(0,0,0,0.16); display: inline-flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 900; }
+
+  .sk-jr-wb-body { padding: 18px 22px 16px; background: #f5fbf9; }
+  .sk-jr-pane { display: none; }
+  .sk-jr-pane.is-active { display: block; }
+  .sk-jr-pane[data-jr-step="1"].is-active {
+    display: grid; grid-template-columns: 210px minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto; column-gap: 18px; align-items: start;
+  }
+
+  /* Left Vertical Category Rail */
+  .sk-jr-cat-tabs {
+    grid-column: 1; grid-row: 1 / span 4;
+    display: flex; flex-direction: column; gap: 7px;
+    background: #021c1b; padding: 11px; border-radius: 16px;
+    box-shadow: inset 0 2px 10px rgba(0,0,0,0.4);
+  }
+  #sk-jrr-page .sk-jr-cat-tab {
+    width: 100% !important; display: flex !important; align-items: center !important; justify-content: flex-start !important; gap: 9px !important;
+    padding: 10px 11px !important; border-radius: 11px !important;
+    border: 1px solid rgba(255,255,255,0.08) !important; background: rgba(255,255,255,0.05) !important;
+    color: #cceae3 !important; font-size: 12.6px !important; font-weight: 800 !important; text-align: left !important; cursor: pointer !important;
+  }
+  #sk-jrr-page .sk-jr-cat-tab svg { width: 15px; height: 15px; stroke: var(--sk-gold); fill: none; stroke-width: 2; flex-shrink: 0; }
+  #sk-jrr-page .sk-jr-cat-tab:hover { background: rgba(255,255,255,0.12) !important; color: #ffffff !important; }
+  #sk-jrr-page .sk-jr-cat-tab.is-active {
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important;
+    border-color: #ffe066 !important; color: #021c1b !important; box-shadow: 0 5px 14px rgba(255,159,28,0.35) !important;
+  }
+  #sk-jrr-page .sk-jr-cat-tab.is-active svg { stroke: #021c1b; }
+  .sk-jr-tab-count {
+    margin-left: auto; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px;
+    background: #021c1b; color: var(--sk-gold); font-size: 10px; font-weight: 900;
+    display: none; align-items: center; justify-content: center;
+  }
+  .sk-jr-tab-count.has-items { display: inline-flex; }
+
+  .sk-jr-pane[data-jr-step="1"] .sk-jr-bundle-bar,
+  .sk-jr-pane[data-jr-step="1"] .sk-jr-selected-tray,
+  .sk-jr-pane[data-jr-step="1"] .sk-jr-items-group,
+  .sk-jr-pane[data-jr-step="1"] .sk-jr-disclaimer { grid-column: 2; }
+
+  .sk-jr-bundle-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: linear-gradient(110deg, #032524 0%, #0a5f5e 100%);
+    border: 1px solid rgba(255,210,63,0.35); border-left: 4px solid var(--sk-gold);
+    border-radius: 12px; padding: 9px 13px; color: #ffffff; margin-bottom: 12px; font-size: 12px;
+  }
+  .sk-jr-bundle-bar.is-unlocked { background: linear-gradient(110deg, #065f46 0%, #10b981 100%); border-color: #34d399; }
+  .sk-jr-bundle-pill {
+    font-size: 10.5px; font-weight: 900; padding: 4px 10px; border-radius: 999px;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%); color: #021c1b; white-space: nowrap;
+  }
+  .sk-jr-bundle-pill.is-unlocked { background: #ffffff; color: #065f46; }
+
+  .sk-jr-selected-tray {
+    display: none; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--sk-teal-soft); border: 1px solid rgba(10,95,94,0.22);
+    border-radius: 10px; padding: 7px 11px; margin-bottom: 10px; font-size: 11.5px; font-weight: 700; color: var(--sk-teal-dark);
+  }
+  .sk-jr-selected-tray.is-visible { display: flex; }
+  #sk-jrr-page .sk-jr-clear-btn { background: transparent !important; border: none !important; padding: 2px 6px !important; color: #dc2626 !important; font-size: 11px !important; font-weight: 800 !important; cursor: pointer !important; white-space: nowrap !important; }
+
+  /* 3-Column Interactive Load/Item Tile Grid */
+  .sk-jr-items-group { display: none; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 12px; }
+  .sk-jr-items-group.is-active { display: grid; }
+  .sk-jr-tile {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    background: #ffffff; border: 1.5px solid #cde4de; border-radius: 14px; padding: 12px 12px 10px;
+    box-shadow: 0 4px 12px rgba(3,37,36,0.05); transition: all .16s ease;
+  }
+  .sk-jr-tile:hover { transform: translateY(-2px); border-color: var(--sk-teal-mid); }
+  .sk-jr-tile.has-qty {
+    border-color: var(--sk-teal-dark); background: linear-gradient(145deg, #e3f5f0 0%, #f7fdfb 100%);
+    box-shadow: 0 8px 20px rgba(3,37,36,0.13), inset 0 0 0 1px rgba(255,210,63,0.5);
+  }
+  .sk-jr-tile-name { font-size: 12.8px; font-weight: 900; color: var(--sk-teal-dark); line-height: 1.24; }
+  .sk-jr-tile-rate { font-size: 10.8px; font-weight: 700; color: var(--sk-teal-mid); margin-top: 3px; line-height: 1.3; }
+  .sk-jr-stepper {
+    display: grid; grid-template-columns: 38px minmax(0, 1fr) 38px; align-items: center;
+    background: #eaf4f1; border: 1px solid #c4dfd8; border-radius: 9px; padding: 3px; width: 100%; overflow: hidden;
+  }
+  #sk-jrr-page .sk-jr-sbtn {
+    width: 100% !important; min-width: 0 !important; max-width: 100% !important; height: 30px !important;
+    padding: 0 !important; margin: 0 !important; line-height: 1 !important;
+    border-radius: 7px !important; border: none !important;
+    font-size: 16px !important; font-weight: 900 !important; cursor: pointer !important;
+    display: inline-flex !important; align-items: center !important; justify-content: center !important;
+  }
+  #sk-jrr-page .sk-jr-sminus { background: #ffffff !important; color: var(--sk-teal-dark) !important; }
+  #sk-jrr-page .sk-jr-sminus:disabled { opacity: 0.35 !important; cursor: not-allowed !important; }
+  #sk-jrr-page .sk-jr-splus { background: linear-gradient(135deg, #032524 0%, #0a5f5e 100%) !important; color: var(--sk-gold) !important; }
+  .sk-jr-tile.has-qty .sk-jr-splus { background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important; }
+  .sk-jr-qty { text-align: center; font-size: 13.5px; font-weight: 900; color: var(--sk-teal-dark); }
+
+  .sk-jr-disclaimer {
+    background: rgba(10,95,94,0.05); border-left: 3px solid var(--sk-teal-mid);
+    border-radius: 0 8px 8px 0; padding: 6px 10px; color: var(--sk-body); font-size: 11px; line-height: 1.45;
+  }
+
+  /* Step 2 & 3 Form Controls */
+  .sk-jr-pane[data-jr-step="2"].is-active,
+  .sk-jr-pane[data-jr-step="3"].is-active { max-width: 780px; margin: 0 auto; }
+  .sk-jr-field { margin-bottom: 12px; }
+  .sk-jr-field label { display: block; font-size: 12px; font-weight: 800; color: var(--sk-teal-dark); margin-bottom: 5px; }
+  .sk-jr-input, .sk-jr-textarea {
+    width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 11px;
+    font-size: 13.5px; font-weight: 600; color: var(--sk-ink); background: #ffffff; font-family: inherit; outline: none;
+  }
+  .sk-jr-input { height: 42px; }
+  .sk-jr-textarea { min-height: 64px; padding: 8px 12px; resize: vertical; }
+  .sk-jr-input:focus, .sk-jr-textarea:focus { border-color: var(--sk-teal-mid); box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+  .sk-jr-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sk-jr-choice-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  #sk-jrr-page .sk-jr-choice-btn {
+    padding: 9px 10px !important; border-radius: 10px !important; border: 1.5px solid #cbd5e1 !important;
+    background: #ffffff !important; color: var(--sk-teal-dark) !important; font-size: 12px !important; font-weight: 800 !important; cursor: pointer !important; text-align: left !important;
+  }
+  #sk-jrr-page .sk-jr-choice-btn.is-selected { background: var(--sk-teal-dark) !important; border-color: var(--sk-teal-dark) !important; color: var(--sk-gold) !important; }
+  .sk-jr-error { display: none; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
+  .sk-jr-error.is-visible { display: block; }
+  .sk-jr-summary { background: #ffffff; border: 1.5px solid #cde4de; border-radius: 13px; padding: 12px 14px; margin-bottom: 12px; font-size: 12.2px; color: var(--sk-body); line-height: 1.5; }
+  .sk-jr-success { display: none; text-align: center; padding: 36px 20px; background: #ffffff; }
+  .sk-jr-success.is-active { display: block; }
+
+  /* Obsidian-Teal Command Dock Footer */
+  .sk-jr-total-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    background: linear-gradient(125deg, #021c1b 0%, #043231 100%);
+    border-top: 2px solid rgba(255,210,63,0.45); padding: 14px 20px; color: #ffffff;
+  }
+  .sk-jr-total-sub { font-size: 10.5px; font-weight: 700; color: #99f6e4; display: block; }
+  .sk-jr-total-num { font-size: 26px; font-weight: 900; color: var(--sk-gold); line-height: 1.1; }
+  .sk-jr-total-num small { font-size: 11px; color: #d1fae5; font-weight: 700; }
+  .sk-jr-total-incl { font-size: 10.5px; font-weight: 700; color: #a7f3d0; display: block; }
+  .sk-jr-nav-btns { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  #sk-jrr-page .sk-jr-back-btn {
+    width: 40px !important; height: 42px !important; padding: 0 !important; border-radius: 11px !important;
+    background: rgba(255,255,255,0.1) !important; border: 1px solid rgba(255,255,255,0.28) !important;
+    color: #ffffff !important; font-size: 16px !important; font-weight: 900 !important; cursor: pointer !important;
+  }
+  #sk-jrr-page .sk-jr-next-btn {
+    height: 44px !important; padding: 0 22px !important; border-radius: 999px !important; border: none !important;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important;
+    font-size: 13.5px !important; font-weight: 900 !important; cursor: pointer !important;
+    box-shadow: 0 8px 20px rgba(255,159,28,0.36) !important; white-space: nowrap !important;
+  }
+
+  /* ========================================================================
+     SECTION 2: UNIFIED 4-SERVICE INTERACTIVE CARD GRID + ALL 9 DIRECTORY
+     ======================================================================== */
+  .sk-svc4-sec { background: linear-gradient(180deg, #f0f9f7 0%, #ffffff 100%); border-bottom: 1px solid var(--sk-border); padding: clamp(50px, 6vw, 78px) clamp(16px, 4vw, 48px); }
+  .sk-svc4-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-bottom: 24px; }
+  .sk-svc4-pills { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  #sk-jrr-page .sk-svc4-pill {
+    display: inline-flex !important; align-items: center !important; gap: 6px !important;
+    padding: 8px 14px !important; border-radius: 999px !important;
+    background: #ffffff !important; border: 1.5px solid #cbd5e1 !important;
+    color: var(--sk-teal-dark) !important; font-size: 12.5px !important; font-weight: 800 !important;
+    cursor: pointer !important; transition: all .18s ease !important; text-decoration: none !important;
+  }
+  #sk-jrr-page .sk-svc4-pill:hover,
+  #sk-jrr-page .sk-svc4-pill.is-active {
+    background: var(--sk-teal-dark) !important; border-color: var(--sk-teal-dark) !important;
+    color: var(--sk-gold) !important; box-shadow: 0 6px 16px rgba(3,37,36,0.16) !important;
+  }
+
+  .sk-svc4-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+  .sk-svc4-card {
+    background: #ffffff; border: 1.5px solid #d5ebe5; border-radius: 22px; overflow: hidden;
+    display: flex; flex-direction: column; scroll-margin-top: 120px;
+    box-shadow: 0 12px 30px rgba(3,37,36,0.06); transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+  }
+  .sk-svc4-card:hover { transform: translateY(-4px); border-color: var(--sk-teal-mid); box-shadow: 0 20px 44px rgba(3,37,36,0.12); }
+  .sk-svc4-card.is-focused {
+    border-color: var(--sk-teal-dark);
+    box-shadow: 0 22px 48px rgba(3,37,36,0.18), 0 0 0 3px rgba(255,210,63,0.75);
+  }
+  .sk-svc4-card.is-dimmed { opacity: 0.45; transform: scale(0.99); }
+
+  .sk-svc4-media { position: relative; aspect-ratio: 16 / 9; background: #021c1b; overflow: hidden; }
+  .sk-svc4-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .42s ease; }
+  .sk-svc4-card:hover .sk-svc4-media img { transform: scale(1.05); }
+  .sk-svc4-media::after {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(2,28,27,0.14) 0%, rgba(2,28,27,0.02) 45%, rgba(2,28,27,0.62) 100%);
+    pointer-events: none;
+  }
+  .sk-svc4-badge {
+    position: absolute; top: 12px; left: 12px; z-index: 2; padding: 5px 11px; border-radius: 999px;
+    background: rgba(2,28,27,0.88); border: 1px solid rgba(255,210,63,0.52);
+    color: var(--sk-gold); font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em;
+  }
+  .sk-svc4-rate {
+    position: absolute; bottom: 12px; right: 12px; z-index: 2; padding: 6px 13px; border-radius: 999px;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%); color: #021c1b;
+    font-size: 12.5px; font-weight: 900; box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  }
+
+  .sk-svc4-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+  .sk-svc4-title { margin: 0 0 8px; font-size: clamp(19px, 1.9vw, 22px); font-weight: 900; line-height: 1.18; color: var(--sk-teal-dark); letter-spacing: -0.02em; }
+  .sk-svc4-title span { color: var(--sk-teal-mid); }
+  .sk-svc4-desc { margin: 0 0 14px; font-size: 13.8px; line-height: 1.56; color: var(--sk-body); }
+
+  .sk-svc4-list { list-style: none; margin: 0 0 18px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 12px; }
+  .sk-svc4-list li { display: flex; align-items: flex-start; gap: 7px; font-size: 12.6px; line-height: 1.38; font-weight: 700; color: var(--sk-ink); }
+  .sk-svc4-tick { width: 18px; height: 18px; border-radius: 5px; background: var(--sk-teal-soft); color: var(--sk-teal-mid); font-size: 10.5px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+
+  .sk-svc4-foot { margin-top: auto; padding-top: 14px; border-top: 1px solid #e6f0ed; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .sk-svc4-cta {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 18px; border-radius: 999px;
+    background: linear-gradient(135deg, #032524 0%, #0a5f5e 100%); color: var(--sk-gold) !important;
+    font-size: 13px; font-weight: 900; transition: all .18s ease;
+  }
+  .sk-svc4-cta:hover { background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%); color: #021c1b !important; }
+  .sk-svc4-call { font-size: 12.8px; font-weight: 800; color: var(--sk-teal-mid) !important; }
+  .sk-svc4-call:hover { color: var(--sk-teal-dark) !important; text-decoration: underline; }
+
+  /* Compact All-9 Rubbish Services Grid */
+  .sk-jr-9-sec { background: #ffffff; border-bottom: 1px solid var(--sk-border); }
+  .sk-jr-9-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+  .sk-jr-9-card {
+    background: var(--sk-surface); border: 1.5px solid var(--sk-border); border-radius: 16px; overflow: hidden;
+    display: flex; align-items: center; gap: 12px; padding: 10px 12px; transition: all .18s ease;
+  }
+  .sk-jr-9-card:hover { border-color: var(--sk-teal-mid); background: #ffffff; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(3,37,36,0.08); }
+  .sk-jr-9-card img { width: 72px; height: 72px; border-radius: 11px; object-fit: cover; flex-shrink: 0; }
+  .sk-jr-9-card h3 { margin: 0 0 3px; font-size: 14px; font-weight: 900; color: var(--sk-teal-dark); line-height: 1.25; }
+  .sk-jr-9-card p { margin: 0 0 4px; font-size: 11.8px; line-height: 1.38; color: var(--sk-muted); }
+  .sk-jr-9-rate { font-size: 11.5px; font-weight: 900; color: var(--sk-teal-mid); }
+
+  /* ========================================================================
+     SECTION 3: MERGED SKIP BIN VS US + ACCESS & EPA FLOATING ISLANDS
+     ======================================================================== */
+  .sk-adv-sec { background: var(--sk-teal-tint); border-bottom: 1px solid #d5ebe5; }
+  .sk-adv-grid { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr); gap: clamp(24px, 4vw, 44px); align-items: start; margin-top: 26px; }
+  .sk-comp-card { background: #ffffff; border: 1.5px solid #cde5df; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 32px rgba(3,37,36,0.07); }
+  .sk-comp-head { background: linear-gradient(135deg, #021c1b 0%, #032524 62%, #074443 100%); color: #ffffff; padding: 17px 22px; border-bottom: 2px solid rgba(255,210,63,0.38); }
+  .sk-comp-head h3 { margin: 0; font-size: 18px; font-weight: 900; color: #ffffff; }
+  .sk-comp-head h3 span { color: var(--sk-gold); }
+  .sk-comp-cols { display: grid; grid-template-columns: 1fr 1fr; }
+  .sk-comp-col { padding: 18px 20px; }
+  .sk-comp-col--us { background: #f0f9f7; border-left: 1.5px solid #cde5df; }
+  .sk-comp-col-title { font-size: 11.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 11px; color: #64748b; }
+  .sk-comp-col--us .sk-comp-col-title { color: var(--sk-teal-mid); }
+  .sk-comp-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+  .sk-comp-list li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.44; color: var(--sk-body); font-weight: 600; }
+  .sk-comp-x { color: #dc2626; font-weight: 900; flex-shrink: 0; }
+  .sk-comp-ok { color: var(--sk-teal-mid); font-weight: 900; flex-shrink: 0; }
+
+  .sk-isl-2x2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .sk-island-card { background: #ffffff; border: 1.5px solid #d5ebe5; border-radius: 18px; padding: 18px; box-shadow: 0 8px 22px rgba(3,37,36,0.05); }
+  .sk-island-tag { display: inline-block; padding: 4px 10px; border-radius: 8px; background: var(--sk-teal-dark); color: var(--sk-gold); font-size: 10.5px; font-weight: 900; margin-bottom: 9px; }
+  .sk-island-card h3 { margin: 0 0 6px; font-size: 15.5px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-island-card p { margin: 0; font-size: 13.2px; line-height: 1.52; color: var(--sk-muted); }
+
+  /* ========================================================================
+     SECTION 3B: HOW PROPERTY ACCESS SHAPES YOUR QUOTE + WHAT TO KNOW GUIDE
+     ======================================================================== */
+  .sk-guide-sec { background: #ffffff; border-bottom: 1px solid var(--sk-border); }
+  .sk-acc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+  .sk-acc-card {
+    background: var(--sk-surface); border: 1.5px solid #d5ebe5; border-radius: 18px; padding: 20px;
+    display: flex; flex-direction: column; gap: 8px; transition: all .18s ease;
+  }
+  .sk-acc-card:hover { border-color: var(--sk-teal-mid); background: #ffffff; transform: translateY(-2px); box-shadow: 0 12px 26px rgba(3,37,36,0.08); }
+  .sk-acc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .sk-acc-num { width: 30px; height: 30px; border-radius: 9px; background: var(--sk-teal-dark); color: var(--sk-gold); font-size: 12px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sk-acc-pill { font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .05em; padding: 4px 10px; border-radius: 999px; background: var(--sk-teal-soft); color: var(--sk-teal-mid); }
+  .sk-acc-card h3 { margin: 4px 0 0; font-size: 16.5px; font-weight: 900; color: var(--sk-teal-dark); line-height: 1.25; }
+  .sk-acc-card p { margin: 0; font-size: 13.4px; line-height: 1.54; color: var(--sk-body); }
+
+  .sk-know-wrap { margin-top: 34px; padding-top: 30px; border-top: 1.5px dashed #cbd5e1; }
+  .sk-know-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+  .sk-know-card { border-radius: 20px; padding: 22px; border: 1.5px solid #d5ebe5; }
+  .sk-know-card--yes { background: linear-gradient(145deg, #f0f9f7 0%, #ffffff 100%); border-color: #b7ded4; }
+  .sk-know-card--no { background: linear-gradient(145deg, #fffbeb 0%, #ffffff 100%); border-color: #fde68a; }
+  .sk-know-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .sk-know-ico { width: 32px; height: 32px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900; flex-shrink: 0; }
+  .sk-know-card--yes .sk-know-ico { background: var(--sk-teal-dark); color: var(--sk-gold); }
+  .sk-know-card--no .sk-know-ico { background: #dc2626; color: #ffffff; }
+  .sk-know-head h3 { margin: 0; font-size: 17px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-know-head small { display: block; font-size: 11.5px; font-weight: 700; color: var(--sk-muted); }
+  .sk-know-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .sk-know-tag { padding: 6px 11px; border-radius: 999px; font-size: 12.2px; font-weight: 800; line-height: 1.25; }
+  .sk-know-card--yes .sk-know-tag { background: #ffffff; border: 1px solid #b7ded4; color: var(--sk-teal-dark); }
+  .sk-know-card--no .sk-know-tag { background: #ffffff; border: 1px solid #fcd34d; color: #92400e; }
+
+  .sk-know-rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+  .sk-know-rule { background: linear-gradient(135deg, #021c1b 0%, #032524 100%); color: #ffffff; border-radius: 14px; padding: 14px 16px; border: 1px solid rgba(255,210,63,0.3); }
+  .sk-know-rule strong { display: block; font-size: 13.5px; font-weight: 900; color: var(--sk-gold); margin-bottom: 4px; }
+  .sk-know-rule span { display: block; font-size: 12.4px; line-height: 1.48; color: #d1fae5; }
+
+  /* ========================================================================
+     SECTION 4: INTERACTIVE BEFORE / AFTER RUBBISH PROOF STUDIO
+     ======================================================================== */
+  .sk-ba-sec { background: #ffffff; border-bottom: 1px solid var(--sk-border); }
+  .sk-ba-stage { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); background: linear-gradient(135deg, #021c1b 0%, #032524 62%, #074443 100%); border: 1.5px solid rgba(255,210,63,0.36); border-radius: 24px; overflow: hidden; box-shadow: 0 22px 50px rgba(3,37,36,0.18); margin-top: 24px; }
+  .sk-split-box { position: relative; aspect-ratio: 16 / 10; min-height: 320px; background: #021c1b; overflow: hidden; user-select: none; touch-action: pan-y; cursor: ew-resize; }
+  .sk-split-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .sk-split-before-wrap { position: absolute; inset: 0; width: 100%; height: 100%; overflow: hidden; clip-path: inset(0 50% 0 0); }
+  .sk-split-pill { position: absolute; top: 14px; z-index: 4; padding: 5px 11px; border-radius: 999px; font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .07em; pointer-events: none; }
+  .sk-split-pill--b { left: 14px; background: rgba(15,23,42,0.82); color: #ffffff; }
+  .sk-split-pill--a { right: 14px; background: rgba(3,37,36,0.9); color: var(--sk-gold); border: 1px solid rgba(255,210,63,0.5); }
+  .sk-split-line { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--sk-gold); transform: translateX(-50%); z-index: 5; pointer-events: none; }
+  .sk-split-handle { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 42px; height: 42px; border-radius: 50%; background: var(--sk-gold); color: var(--sk-teal-dark); border: 3px solid #032524; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 900; }
+  .sk-split-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 6; }
+
+  .sk-ba-info { padding: clamp(22px, 3vw, 30px); color: #ffffff; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+  .sk-ba-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+  #sk-jrr-page .sk-ba-pill {
+    padding: 7px 11px !important; border-radius: 999px !important; border: 1px solid rgba(255,255,255,0.22) !important;
+    background: rgba(255,255,255,0.07) !important; color: #d1fae5 !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-jrr-page .sk-ba-pill.is-active { background: var(--sk-gold) !important; border-color: var(--sk-gold) !important; color: var(--sk-teal-dark) !important; }
+  .sk-ba-info h3 { margin: 14px 0 6px; font-size: 21px; font-weight: 900; color: #ffffff; }
+  .sk-ba-info p { margin: 0; font-size: 13.8px; line-height: 1.58; color: #d1fae5; }
+
+  /* ========================================================================
+     SECTION 5: CARPET SPOTLIGHT STYLE FAQS
+     ======================================================================== */
+  .sk-fq-sec { background: #f8fafc; color: #0f172a; padding: clamp(54px, 6.8vw, 86px) clamp(16px, 4vw, 48px); }
+  .sk-fq-wrap { max-width: 1200px; margin: 0 auto; }
+  .sk-fq-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 30px; }
+  .sk-fq-head-left { max-width: 660px; }
+  .sk-fq-eyebrow { display: inline-flex; font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: #0a5f5e; background: #e6f4f1; border: 1px solid rgba(10,95,94,0.2); padding: 6px 13px; border-radius: 999px; margin-bottom: 12px; }
+  .sk-fq-title { font-size: clamp(26px, 3.4vw, 40px); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; color: #032524; margin: 0 0 10px; }
+  .sk-fq-title span { color: #0a5f5e; }
+  .sk-fq-sub { margin: 0; font-size: 15px; line-height: 1.6; color: #475569; }
+  .sk-fq-count-badge { font-size: 12px; font-weight: 800; color: #032524; background: #ffffff; border: 1.5px solid #cbd5e1; padding: 8px 16px; border-radius: 999px; white-space: nowrap; }
+
+  .sk-fq-console { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); gap: 22px; align-items: stretch; }
+  .sk-fq-list { display: flex; flex-direction: column; gap: 10px; }
+  .sk-fq-item { background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 16px; overflow: hidden; transition: all .18s ease; }
+  .sk-fq-item.is-active { border-color: #032524; box-shadow: 0 10px 26px rgba(3,37,36,0.09); }
+  .sk-fq-sec .sk-fq-btn { width: 100% !important; padding: 15px 16px !important; background: transparent !important; border: none !important; display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; text-align: left !important; cursor: pointer !important; }
+  .sk-fq-btn-left { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .sk-fq-num { width: 30px; height: 30px; border-radius: 9px; background: #e6f4f1; color: #0a5f5e; font-size: 11.5px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sk-fq-item.is-active .sk-fq-num { background: #032524; color: #ffd23f; }
+  .sk-fq-q-meta { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .07em; color: #0a5f5e; margin-bottom: 2px; }
+  .sk-fq-q-text { display: block; font-size: 14.2px; font-weight: 800; color: #032524; line-height: 1.32; }
+  .sk-fq-arrow { width: 28px; height: 28px; border-radius: 50%; background: #f1f5f9; color: #475569; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sk-fq-arrow svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 2.4; }
+  .sk-fq-item.is-active .sk-fq-arrow { background: #032524; color: #ffd23f; }
+  .sk-fq-mobile-answer { display: none; padding: 0 16px 16px; font-size: 13.8px; line-height: 1.6; color: #475569; }
+  .sk-fq-mobile-fact { display: inline-block; margin-top: 10px; font-size: 11.5px; font-weight: 800; color: #0a5f5e; background: #e6f4f1; padding: 5px 11px; border-radius: 999px; }
+
+  .sk-fq-stage { background: linear-gradient(145deg, #021c1b 0%, #032524 62%, #074443 100%); color: #ffffff; border-radius: 22px; padding: 30px 28px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 24px 54px rgba(2,28,27,0.28); border: 1.5px solid rgba(255,210,63,0.28); }
+  .sk-fq-stage-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+  .sk-fq-stage-tag { font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; color: #ffd23f; background: rgba(255,210,63,0.14); border: 1px solid rgba(255,210,63,0.4); padding: 5px 12px; border-radius: 999px; }
+  .sk-fq-stage-step { font-size: 12px; font-weight: 800; color: #99f6e4; }
+  .sk-fq-stage-q { font-size: clamp(20px, 2.2vw, 25px); font-weight: 900; line-height: 1.22; color: #ffffff; margin: 0 0 14px; }
+  .sk-fq-stage-a { font-size: 15px; line-height: 1.65; color: #d1fae5; margin: 0 0 20px; }
+  .sk-fq-glance { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 12px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16); font-size: 12.5px; font-weight: 700; color: #ffffff; }
+  .sk-fq-glance .dot { width: 8px; height: 8px; border-radius: 50%; background: #ffd23f; flex-shrink: 0; }
+  .sk-fq-stage-foot { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.14); }
+  .sk-fq-foot-label { margin: 0 0 12px; font-size: 13px; font-weight: 700; color: #99f6e4; }
+  .sk-fq-foot-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .sk-fq-cta-quote { display: inline-flex; align-items: center; justify-content: center; padding: 11px 20px; border-radius: 999px; background: #ff9f1c; color: #032524 !important; font-size: 13.5px; font-weight: 900; }
+  .sk-fq-cta-call { display: inline-flex; align-items: center; justify-content: center; padding: 10px 18px; border-radius: 999px; background: rgba(255,255,255,0.1); border: 1.5px solid rgba(255,255,255,0.28); color: #ffffff !important; font-size: 13.5px; font-weight: 800; }
+  .sk-fq-mobile-cta { display: none; margin-top: 18px; background: #032524; border-radius: 16px; padding: 18px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .sk-jr-trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sk-jr-items-group.is-active, .sk-jr-9-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sk-adv-grid, .sk-ba-stage, .sk-know-grid { grid-template-columns: 1fr; }
+    .sk-acc-grid, .sk-know-rules { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 900px) {
+    .sk-fq-console { grid-template-columns: 1fr; }
+    .sk-fq-stage { display: none; }
+    .sk-fq-item.is-active .sk-fq-mobile-answer { display: block; }
+    .sk-fq-item.is-active .sk-fq-arrow { transform: rotate(90deg); }
+    .sk-fq-mobile-cta { display: block; }
+  }
+  @media (max-width: 860px) {
+    .sk-svc4-grid { grid-template-columns: 1fr; }
+    .sk-jr-hero { padding: 32px 12px 40px; }
+    .sk-jr-wb { border-radius: 18px; }
+    .sk-jr-wb-head { padding: 14px 14px 12px; gap: 10px; }
+    .sk-jr-wb-top { width: 100%; justify-content: space-between; }
+    .sk-jr-stepper-nav { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+    #sk-jrr-page .sk-jr-step-node { padding: 6px 4px !important; font-size: 11px !important; }
+    .sk-jr-wb-body { padding: 12px 12px 10px; }
+    .sk-jr-pane[data-jr-step="1"].is-active { display: block; }
+    .sk-jr-cat-tabs { flex-direction: row; flex-wrap: wrap; gap: 6px; padding: 7px; border-radius: 13px; margin-bottom: 10px; }
+    #sk-jrr-page .sk-jr-cat-tab { width: auto !important; flex: 1 1 calc(33.333% - 6px) !important; justify-content: center !important; padding: 8px 6px !important; font-size: 11.5px !important; }
+    .sk-jr-items-group.is-active { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .sk-jr-tile:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .sk-jr-total-bar { padding: 11px 12px; gap: 8px; }
+    .sk-jr-total-num { font-size: 21px; }
+    #sk-jrr-page .sk-jr-next-btn { padding: 0 16px !important; height: 40px !important; font-size: 13px !important; }
+  }
+  @media (max-width: 600px) {
+    .sk-jr-grid-2, .sk-jr-choice-grid, .sk-svc4-list, .sk-comp-cols, .sk-isl-2x2, .sk-jr-9-grid { grid-template-columns: 1fr; }
+    .sk-comp-col--us { border-left: none; border-top: 1.5px solid #cde5df; }
+    .sk-jr-input, .sk-jr-textarea { font-size: 16px; }
+  }
+  @media (max-width: 400px) {
+    .sk-jr-trust-grid, .sk-jr-items-group.is-active { grid-template-columns: 1fr; }
+    #sk-jrr-page .sk-jr-cat-tab { flex: 1 1 calc(50% - 6px) !important; }
+  }
+
+  /* SK-LEFT-ALIGN-START */
+
+  #sk-jrr-page .sk-jr-hero { padding-top: clamp(56px, 6.2vw, 84px) !important; }
+  @media (min-width: 1081px) {
+    #sk-jrr-page .sk-jr-inner {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr) !important;
+      gap: clamp(24px, 3.6vw, 48px) !important;
+      align-items: start !important;
+    }
+    #sk-jrr-page .sk-jr-inner > .sk-jr-wb { order: 1 !important; }
+    #sk-jrr-page .sk-jr-inner > div:not(.sk-jr-wb) { order: 2 !important; }
+    #sk-jrr-page .sk-jr-trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+    #sk-jrr-page .sk-jr-pane[data-jr-step="1"].is-active { display: block !important; }
+    #sk-jrr-page .sk-jr-cat-tabs { flex-direction: row !important; flex-wrap: wrap !important; gap: 6px !important; padding: 8px !important; margin-bottom: 10px !important; }
+    #sk-jrr-page .sk-jr-cat-tab { width: auto !important; flex: 1 1 calc(33.333% - 6px) !important; justify-content: center !important; padding: 8px 6px !important; font-size: 11.6px !important; }
+    #sk-jrr-page .sk-jr-items-group.is-active { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 9px !important; }
+    #sk-jrr-page .sk-jr-tile:last-child:nth-child(odd) { grid-column: 1 / -1 !important; }
+    #sk-jrr-page .sk-jr-bundle-bar, #sk-jrr-page .sk-jr-selected-tray { margin-bottom: 10px !important; }
+    #sk-jrr-page .sk-jr-disclaimer { margin-top: 10px !important; }
+  }
+  /* SK-LEFT-ALIGN-END */
+
+  /* SK-QUOTE-ONLY-CARD-START */
+  .sk-gq-card {
+    background: #ffffff; color: #0f172a; border-radius: 22px; padding: 22px 24px 20px;
+    border: 2px solid rgba(255,210,63,0.58); box-shadow: 0 24px 56px rgba(0,0,0,0.36);
+    width: 100%; max-width: 520px; margin-left: 0; text-align: left;
+  }
+  .sk-gq-pill {
+    display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px;
+    background: #032524; color: #ffd23f; font-size: 11px; font-weight: 900; margin-bottom: 10px;
+  }
+  .sk-gq-pill i { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; display: inline-block; box-shadow: 0 0 0 3px rgba(34,197,94,0.3); }
+  .sk-gq-title { margin: 0; font-size: 21px; font-weight: 900; color: #032524; letter-spacing: -0.02em; }
+  .sk-gq-sub { margin: 4px 0 14px; font-size: 12.2px; color: #64748b; font-weight: 600; }
+  .sk-gq-field { margin-bottom: 10px; }
+  .sk-gq-field label { display: block; font-size: 11.8px; font-weight: 800; color: #032524; margin-bottom: 4px; }
+  .sk-gq-lrow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+  .sk-gq-lrow label { margin-bottom: 0; }
+  .sk-gq-loc-btn {
+    padding: 3px 9px !important; border-radius: 999px !important; border: 1px solid rgba(10,95,94,0.3) !important;
+    background: #e6f4f1 !important; color: #0a5f5e !important; font-size: 10.8px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  .sk-gq-loc-btn:hover { background: #0a5f5e !important; color: #ffffff !important; }
+  .sk-gq-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .sk-gq-input, .sk-gq-select, .sk-gq-textarea {
+    width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 10px;
+    font-size: 13.4px; font-weight: 600; color: #0f172a; background: #ffffff; font-family: inherit; outline: none;
+  }
+  .sk-gq-input, .sk-gq-select { height: 41px; }
+  .sk-gq-textarea { min-height: 60px; padding: 8px 12px; resize: vertical; }
+  .sk-gq-input:focus, .sk-gq-select:focus, .sk-gq-textarea:focus { border-color: #0a5f5e; box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+  .sk-gq-err { display: none; margin: 0 0 9px; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; }
+  .sk-gq-err.is-visible { display: block; }
+  .sk-gq-astat { display: none; margin-top: 4px; font-size: 11px; font-weight: 700; color: #0a5f5e; }
+  .sk-gq-astat.is-visible { display: block; }
+  .sk-gq-astat.is-error { color: #dc2626; }
+  .sk-gq-submit {
+    width: 100% !important; height: 45px !important; border: none !important; border-radius: 12px !important;
+    background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important;
+    font-size: 14.5px !important; font-weight: 900 !important; cursor: pointer !important;
+    box-shadow: 0 8px 20px rgba(255,159,28,0.32) !important;
+  }
+  .sk-gq-submit:disabled { opacity: 0.65 !important; cursor: not-allowed !important; }
+  .sk-gq-foot { text-align: center; font-size: 11.2px; color: #64748b; margin: 9px 0 0; }
+  .sk-gq-done { display: none; text-align: center; padding: 26px 10px; }
+  .sk-gq-done.is-visible { display: block; }
+  .sk-gq-reset {
+    padding: 10px 18px !important; border-radius: 999px !important; border: 1.5px solid #cbd5e1 !important;
+    background: #ffffff !important; color: #032524 !important; font-size: 13px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  @media (max-width: 1080px) { .sk-gq-card { max-width: 100%; } }
+  @media (max-width: 600px) { .sk-gq-grid2 { grid-template-columns: 1fr; } .sk-gq-input, .sk-gq-select, .sk-gq-textarea { font-size: 16px; } }
+  /* SK-QUOTE-ONLY-CARD-END */
+</style>
+
+<div id="sk-jrr-page">
+
+  <!-- ======================================================================
+       SECTION 1: HERO + TOP WIDE 2-PANE JUNK & RUBBISH WORKBENCH
+       ====================================================================== -->
+  <section id="sk-cat-hero" class="sk-jr-hero" aria-labelledby="sk-jrr-hero-title">
+    <div class="sk-jr-vid-layer" aria-hidden="true">
+      <video id="sk-jr-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="sk-jr-vid-scrim" aria-hidden="true"></div>
+
+    <div class="sk-jr-inner">
+      <div>
+        <nav class="sk-jr-crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span>/</span>
+          <a href="https://squeakykleaners.com.au/services/">Services</a><span>/</span>
+          <span>Junk &amp; Rubbish Removal</span>
+        </nav>
+        <div>
+          <span class="sk-jr-eyebrow sk-jr-eyebrow--dark">
+            <span class="sk-jr-dot" aria-hidden="true"></span>
+            <span>Same-Day Sydney Trucks • Two-Person Hand Loading • EPA Sorted</span>
+          </span>
+        </div>
+        <h1 id="sk-jrr-hero-title" class="sk-jr-h1">
+          Fast Hand-Loaded <strong>Junk &amp; Rubbish Removal</strong> Across Sydney
+        </h1>
+        <p class="sk-jr-hero-sub">
+          Point at what goes—our two-person crew lifts, loads, sweeps up, and sorts your household clutter, old furniture, green waste, or renovation debris for lawful NSW EPA recycling. No skip-bin permits needed.
+        </p>
+
+        <div class="sk-jr-hero-actions">
+          <a href="#sk-jrr-hero-wb" class="sk-jr-btn-primary">Estimate My Load ↓</a>
+          <a href="tel:0290703139" class="sk-jr-btn-ghost">Call 02 9070 3139</a>
+          <a href="sms:0420141070" class="sk-jr-btn-ghost">SMS Load Photo</a>
+        </div>
+
+        <div class="sk-jr-trust-grid">
+          <div class="sk-jr-trust-tile">
+            <span class="sk-jr-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+            <div><strong>Same-Day Trucks</strong><small>7 Days Across Sydney</small></div>
+          </div>
+          <div class="sk-jr-trust-tile">
+            <span class="sk-jr-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><strong>No Skip Permits</strong><small>We Load &amp; Sweep Clean</small></div>
+          </div>
+          <div class="sk-jr-trust-tile">
+            <span class="sk-jr-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></span>
+            <div><strong>EPA Sorted</strong><small>Recycled &amp; Lawful Tip</small></div>
+          </div>
+          <div class="sk-jr-trust-tile">
+            <span class="sk-jr-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span>
+            <div><strong>Upfront Pricing</strong><small>GST Tax Invoice Included</small></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOP WIDE 2-PANE JUNK & RUBBISH WORKBENCH -->
+      <div class="sk-jr-wb sk-gq-card" id="sk-jrr-hero-wb" data-gq-card="hero">
+        <div class="sk-gq-pill"><i></i><span>15-Min Fast Reply • Greater Sydney Live</span></div>
+        <h2 class="sk-gq-title">Get a Free Quote</h2>
+        <p class="sk-gq-sub">Same-day Sydney trucks • Two-person hand loading • Clear written quote</p>
+        <form class="sk-gq-form" novalidate>
+          <div class="sk-gq-field">
+            <label>Choose a Service *</label>
+            <select class="sk-gq-select" data-gq="service" required>
+              <option value="" selected disabled>Choose a service...</option>
+              <option value="General & Hard Rubbish Removal" data-cat-key="rubbish">General & Hard Rubbish Removal</option>
+            <option value="Household & Furniture Removal" data-cat-key="furniture">Household & Furniture Removal</option>
+            <option value="End-of-Lease Rubbish Removal" data-cat-key="furniture">End-of-Lease Rubbish Removal</option>
+            <option value="Green & Garden Waste Removal" data-cat-key="garden">Green & Garden Waste Removal</option>
+            <option value="Construction & Renovation Waste" data-cat-key="construction">Construction & Renovation Waste</option>
+            <option value="Cardboard, E-Waste or Single Item Pickup" data-cat-key="singles">Cardboard, E-Waste or Single Item Pickup</option>
+            </select>
+          </div>
+          <div class="sk-gq-grid2">
+            <div class="sk-gq-field">
+              <label>Full Name *</label>
+              <input type="text" class="sk-gq-input" data-gq="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="sk-gq-field">
+              <label>Phone Number *</label>
+              <input type="tel" class="sk-gq-input" data-gq="phone" placeholder="04XX XXX XXX" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="sk-gq-grid2">
+            <div class="sk-gq-field">
+              <label>Email Address *</label>
+              <input type="email" class="sk-gq-input" data-gq="email" placeholder="you@email.com" autocomplete="email" required>
+            </div>
+            <div class="sk-gq-field">
+              <label>Preferred Date *</label>
+              <input type="date" class="sk-gq-input" data-gq="date" required>
+            </div>
+          </div>
+          <div class="sk-gq-field">
+            <div class="sk-gq-lrow">
+              <label>Sydney Property Address *</label>
+              <button type="button" class="sk-gq-loc-btn">Use my location</button>
+            </div>
+            <input type="text" class="sk-gq-input" data-gq="address" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address" required>
+            <span class="sk-gq-astat" role="status" aria-live="polite"></span>
+          </div>
+          <div class="sk-gq-field">
+            <label>Load Details (or SMS photos to 0420 141 070)</label>
+            <textarea class="sk-gq-textarea" data-gq="notes" placeholder="e.g. Old lounge, mattress, garage boxes, green waste, driveway access..."></textarea>
+          </div>
+          <p class="sk-gq-err" role="alert"></p>
+          <button type="submit" class="sk-gq-submit">Get My Free Quote →</button>
+          <p class="sk-gq-foot">No payment required now • Official ABN GST tax invoice included</p>
+        </form>
+        <div class="sk-gq-done" role="status">
+          <div style="width:50px;height:50px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:25px;font-weight:900;">✓</div>
+          <h3 style="margin:0 0 6px;font-size:19px;font-weight:900;color:#032524;">Quote Request Received!</h3>
+          <p class="sk-gq-done-text" style="margin:0 0 16px;font-size:13.5px;color:#475569;line-height:1.58;"></p>
+          <button type="button" class="sk-gq-reset">Send Another Request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 2: ALL 4 CORE REMOVAL SERVICES IN ONE INTERACTIVE CARD SECTION
+       ====================================================================== -->
+  <section id="sk-jrr-services" class="sk-svc4-sec" aria-labelledby="sk-svc4-heading">
+    <div class="sk-jr-wrap">
+      <div class="sk-svc4-head">
+        <div>
+          <span class="sk-jr-eyebrow">4 Core Clearance Divisions • Hand-Loaded Across Sydney</span>
+          <h2 id="sk-svc4-heading" class="sk-jr-h2">What our trucks <span>clear &amp; recycle.</span></h2>
+          <p class="sk-jr-lead">Pick a division to highlight inclusions, or tap any card to pre-load that exact category into your instant estimate.</p>
+        </div>
+        <div class="sk-svc4-pills" role="tablist" aria-label="Highlight a rubbish removal division">
+          <button type="button" class="sk-svc4-pill is-active" data-svc4-filter="all">All 4 Core</button>
+          <button type="button" class="sk-svc4-pill" data-svc4-filter="rubbish">01 Rubbish</button>
+          <button type="button" class="sk-svc4-pill" data-svc4-filter="furniture">02 Furniture &amp; EOL</button>
+          <button type="button" class="sk-svc4-pill" data-svc4-filter="garden">03 Green Waste</button>
+          <button type="button" class="sk-svc4-pill" data-svc4-filter="construction">04 Construction</button>
+          <a href="#sk-jrr-all9" class="sk-svc4-pill">All 9 Services ↓</a>
+        </div>
+      </div>
+
+      <div class="sk-svc4-grid">
+        <!-- CARD 01: RUBBISH & HARD WASTE -->
+        <article id="sk-jrr-rubbish" class="sk-svc4-card" data-svc4-card="rubbish">
+          <div class="sk-svc4-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp" alt="General and Hard Rubbish Removal Sydney" loading="lazy">
+            <span class="sk-svc4-badge">01 • Most Booked</span>
+            <span class="sk-svc4-rate">From $69 + GST</span>
+          </div>
+          <div class="sk-svc4-body">
+            <h3 class="sk-svc4-title">Hard Rubbish &amp; <span>Garage Clearances</span></h3>
+            <p class="sk-svc4-desc">Skip waiting for council clean-ups. Our two-person crew hand-loads garage clutter, cardboard cartons, and e-waste straight from where it sits and sweeps clean.</p>
+            <ul class="sk-svc4-list">
+              <li><span class="sk-svc4-tick">✓</span><span>Garage, shed &amp; spare room clear-outs</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Cardboard cartons &amp; packaging piles</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>TVs, monitors, printers &amp; e-waste</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Pay only for exact truck volume used</span></li>
+            </ul>
+            <div class="sk-svc4-foot">
+              <a href="#sk-jrr-hero-wb" class="sk-svc4-cta" data-select-cat="rubbish">Price Rubbish Load ↑</a>
+              <a href="tel:0290703139" class="sk-svc4-call">Call 02 9070 3139</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 02: FURNITURE & END-OF-LEASE -->
+        <article id="sk-jrr-furniture" class="sk-svc4-card" data-svc4-card="furniture">
+          <div class="sk-svc4-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/furniture.webp" alt="Household Furniture and End-of-Lease Rubbish Removal Sydney" loading="lazy">
+            <span class="sk-svc4-badge">02 • Heavy Lifting Included</span>
+            <span class="sk-svc4-rate">From $119 + GST</span>
+          </div>
+          <div class="sk-svc4-body">
+            <h3 class="sk-svc4-title">Bulky Furniture, <span>End-of-Lease &amp; Estates</span></h3>
+            <p class="sk-svc4-desc">Careful two-person removal of lounges, mattresses, fridges, and move-out leftovers down lifts or stairs—easily bundled with your Bond Clean on one GST invoice.</p>
+            <ul class="sk-svc4-list">
+              <li><span class="sk-svc4-tick">✓</span><span>Sofas, beds, mattresses &amp; wardrobes</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>End-of-lease leftovers before handover</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Respectful deceased estate clearances</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Fridges, washers &amp; heavy whitegoods</span></li>
+            </ul>
+            <div class="sk-svc4-foot">
+              <a href="#sk-jrr-hero-wb" class="sk-svc4-cta" data-select-cat="furniture">Price Furniture Pickup ↑</a>
+              <a href="tel:0290703139" class="sk-svc4-call">Call 02 9070 3139</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 03: GREEN & GARDEN WASTE -->
+        <article id="sk-jrr-garden" class="sk-svc4-card" data-svc4-card="garden">
+          <div class="sk-svc4-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_uucprmuucprmuucp.jpeg" alt="Green and Garden Waste Removal Sydney" loading="lazy">
+            <span class="sk-svc4-badge">03 • 100% Green Recycled</span>
+            <span class="sk-svc4-rate">From $99 + GST</span>
+          </div>
+          <div class="sk-svc4-body">
+            <h3 class="sk-svc4-title">Green Waste, <span>Branches &amp; Yard Clear-Outs</span></h3>
+            <p class="sk-svc4-desc">Storm debris, pruned branches, palm fronds, and hedge clippings loaded directly from your backyard and diverted to licensed Sydney mulch-recycling facilities.</p>
+            <ul class="sk-svc4-list">
+              <li><span class="sk-svc4-tick">✓</span><span>Tree branches, logs &amp; storm debris</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Palm fronds, hedges &amp; bagged leaves</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Old garden pots &amp; outdoor BBQs</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Rake &amp; sweep tidy-up before we leave</span></li>
+            </ul>
+            <div class="sk-svc4-foot">
+              <a href="#sk-jrr-hero-wb" class="sk-svc4-cta" data-select-cat="garden">Price Green Waste ↑</a>
+              <a href="tel:0290703139" class="sk-svc4-call">Call 02 9070 3139</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 04: CONSTRUCTION & RENOVATION -->
+        <article id="sk-jrr-construction" class="sk-svc4-card" data-svc4-card="construction">
+          <div class="sk-svc4-media">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_ni1k35ni1k35ni1k.jpeg" alt="Construction and Renovation Waste Removal Sydney" loading="lazy">
+            <span class="sk-svc4-badge">04 • Reno &amp; Site Offcuts</span>
+            <span class="sk-svc4-rate">From $149 + GST</span>
+          </div>
+          <div class="sk-svc4-body">
+            <h3 class="sk-svc4-title">Light Construction, <span>Strip-Out &amp; Reno Waste</span></h3>
+            <p class="sk-svc4-desc">Keep tradies moving and tight Sydney job sites clear without council skip permits—timber offcuts, kitchen cabinetry, tiles, carpet rolls, and pallets cleared fast.</p>
+            <ul class="sk-svc4-list">
+              <li><span class="sk-svc4-tick">✓</span><span>Timber scraps &amp; gyprock offcuts</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Old kitchen cabinets &amp; bathroom tiles</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Pulled-up carpet rolls &amp; underlay</span></li>
+              <li><span class="sk-svc4-tick">✓</span><span>Tight loading-dock &amp; inner-city access</span></li>
+            </ul>
+            <div class="sk-svc4-foot">
+              <a href="#sk-jrr-hero-wb" class="sk-svc4-cta" data-select-cat="construction">Price Reno Waste ↑</a>
+              <a href="tel:0290703139" class="sk-svc4-call">Call 02 9070 3139</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL 9 RUBBISH REMOVAL SERVICES QUICK DIRECTORY -->
+  <section id="sk-jrr-all9" class="sk-jr-sec sk-jr-9-sec" aria-labelledby="sk-9-heading">
+    <div class="sk-jr-wrap">
+      <span class="sk-jr-eyebrow">Complete 9-Service Directory • Greater Sydney</span>
+      <h2 id="sk-9-heading" class="sk-jr-h2">All 9 Junk &amp; Rubbish <span>Removal Services</span></h2>
+      <p class="sk-jr-lead">Every pickup includes two-person loading, sweep-up, and lawful NSW EPA sorting.</p>
+
+      <div class="sk-jr-9-grid">
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="singles"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Cardboard.webp" alt="Cardboard removal" loading="lazy"><div><h3>Cardboard Removal</h3><p>Moving boxes &amp; flat-packed cartons</p><span class="sk-jr-9-rate">From $69 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="construction"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Rubbish-Removal-Crew-scaled.jpeg" alt="Commercial rubbish removal" loading="lazy"><div><h3>Commercial Rubbish</h3><p>Offices, retail &amp; hospitality waste</p><span class="sk-jr-9-rate">From $129 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="furniture"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/deceased.webp" alt="Deceased estate clearance" loading="lazy"><div><h3>Deceased Estate</h3><p>Respectful home &amp; room clearances</p><span class="sk-jr-9-rate">From $149 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="singles"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/electronic.webp" alt="Electronic waste disposal" loading="lazy"><div><h3>E-Waste Disposal</h3><p>TVs, computers, printers &amp; cables</p><span class="sk-jr-9-rate">From $69 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="furniture"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/furniture.webp" alt="Furniture removal" loading="lazy"><div><h3>Furniture Removal</h3><p>Sofas, beds, mattresses &amp; desks</p><span class="sk-jr-9-rate">From $119 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="rubbish"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/garage.webp" alt="Garage cleanups" loading="lazy"><div><h3>Garage Cleanups</h3><p>Stored clutter, tools &amp; old boxes</p><span class="sk-jr-9-rate">From $129 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="garden"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_uucprmuucprmuucp.jpeg" alt="Green waste removal" loading="lazy"><div><h3>Green Waste Removal</h3><p>Branches, palms &amp; yard clippings</p><span class="sk-jr-9-rate">From $99 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="rubbish"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp" alt="Hard rubbish removal" loading="lazy"><div><h3>Hard Rubbish Pickup</h3><p>General bulky household junk</p><span class="sk-jr-9-rate">From $99 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="construction"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_ni1k35ni1k35ni1k.jpeg" alt="Light construction waste" loading="lazy"><div><h3>Light Construction</h3><p>Timber offcuts, tiles &amp; reno debris</p><span class="sk-jr-9-rate">From $149 + GST →</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3: MERGED SKIP BIN VS HAND-LOADED + ACCESS & EPA ISLANDS
+       ====================================================================== -->
+  <section id="sk-jrr-advantage" class="sk-jr-sec sk-adv-sec" aria-labelledby="sk-jrr-adv-heading">
+    <div class="sk-jr-wrap">
+      <span class="sk-jr-eyebrow">Why Hand-Loaded Beats Skip Bins</span>
+      <h2 id="sk-jrr-adv-heading" class="sk-jr-h2">No permits, no heavy lifting, <span>gone in one visit.</span></h2>
+      <p class="sk-jr-lead">Skip bins sit on your driveway for days and still leave you doing all the lifting. Our mobile Sydney crews handle everything start to finish.</p>
+
+      <div class="sk-adv-grid">
+        <div class="sk-comp-card">
+          <div class="sk-comp-head">
+            <h3>Hiring a Skip Bin vs. <span>Squeaky Kleaners</span></h3>
+          </div>
+          <div class="sk-comp-cols">
+            <div class="sk-comp-col">
+              <p class="sk-comp-col-title">Skip Bin Hire</p>
+              <ul class="sk-comp-list">
+                <li><span class="sk-comp-x">✕</span><span>You do 100% of the heavy lifting yourself</span></li>
+                <li><span class="sk-comp-x">✕</span><span>Council permits needed for street placement</span></li>
+                <li><span class="sk-comp-x">✕</span><span>Blocks driveways &amp; neighbours dump in your bin</span></li>
+                <li><span class="sk-comp-x">✕</span><span>Pay full flat bin fee even if only half full</span></li>
+                <li><span class="sk-comp-x">✕</span><span>Sits outside your home for 3–7 days</span></li>
+              </ul>
+            </div>
+            <div class="sk-comp-col sk-comp-col--us">
+              <p class="sk-comp-col-title">Squeaky Kleaners</p>
+              <ul class="sk-comp-list">
+                <li><span class="sk-comp-ok">✓</span><span>Two-person crew lifts &amp; loads from any room</span></li>
+                <li><span class="sk-comp-ok">✓</span><span>Zero council permits or scratched driveways</span></li>
+                <li><span class="sk-comp-ok">✓</span><span>Load-and-go in 20–60 minutes on the same day</span></li>
+                <li><span class="sk-comp-ok">✓</span><span>Pay only for the exact truck space you use</span></li>
+                <li><span class="sk-comp-ok">✓</span><span>Swept clean &amp; sorted for NSW EPA recycling</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-isl-2x2">
+          <article class="sk-island-card">
+            <span class="sk-island-tag">ACCESS</span>
+            <h3>Stairs, Lifts &amp; Tight Streets</h3>
+            <p>Our agile Sydney trucks access narrow Inner West lanes, apartment loading docks, and steep driveways where skip trucks cannot fit.</p>
+          </article>
+          <article class="sk-island-card">
+            <span class="sk-island-tag">EPA SORTED</span>
+            <h3>Responsible NSW Disposal</h3>
+            <p>Metal, cardboard, timber, e-waste, and green waste are separated for recycling—keeping usable material out of Sydney landfill.</p>
+          </article>
+          <article class="sk-island-card">
+            <span class="sk-island-tag">PHOTO QUOTE</span>
+            <h3>15-Min SMS Photo Quotes</h3>
+            <p>Not sure how many cubic metres you have? Text a quick photo of your pile to 0420 141 070 for a fast upfront price range.</p>
+          </article>
+          <article class="sk-island-card">
+            <span class="sk-island-tag">BUNDLES</span>
+            <h3>Clear + Clean Together</h3>
+            <p>Moving out? Combine rubbish removal with End-of-Lease cleaning and 110°C carpet steam on one schedule and one GST invoice.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3B: HOW PROPERTY ACCESS SHAPES YOUR QUOTE + WHAT TO KNOW
+       ====================================================================== -->
+  <section id="sk-jrr-access-guide" class="sk-jr-sec sk-guide-sec" aria-labelledby="sk-jrr-acc-heading">
+    <div class="sk-jr-wrap">
+      <span class="sk-jr-eyebrow">Transparent Sydney Pickup Guide</span>
+      <h2 id="sk-jrr-acc-heading" class="sk-jr-h2">How <span>property access</span> shapes your quote.</h2>
+      <p class="sk-jr-lead">Where your rubbish sits and how close our truck can park affects loading time—never surprise fees. Here is how we price every Sydney property type upfront:</p>
+
+      <div class="sk-acc-grid">
+        <article class="sk-acc-card">
+          <div class="sk-acc-top">
+            <span class="sk-acc-num">01</span>
+            <span class="sk-acc-pill">Fastest • Base Rate</span>
+          </div>
+          <h3>Ground, Garage &amp; Kerbside</h3>
+          <p>Direct truck-to-pile loading from driveways, garages, front yards, or ground-floor rooms. Quickest turnaround with standard volume pricing and zero extra access fees.</p>
+        </article>
+
+        <article class="sk-acc-card">
+          <div class="sk-acc-top">
+            <span class="sk-acc-num">02</span>
+            <span class="sk-acc-pill">Strata &amp; Lifts</span>
+          </div>
+          <h3>Apartments &amp; Loading Docks</h3>
+          <p>We bring padded trolleys and corner protection for apartment lifts and basements. Simply book the service lift if required and let us know your basement clearance height.</p>
+        </article>
+
+        <article class="sk-acc-card">
+          <div class="sk-acc-top">
+            <span class="sk-acc-num">03</span>
+            <span class="sk-acc-pill">Confirmed Upfront</span>
+          </div>
+          <h3>Stairs, Terraces &amp; Long Carry</h3>
+          <p>Multi-flight walk-ups, narrow Inner West lanes, or steep rear yards take extra crew lifting time. Any stair or long-carry allowance is always confirmed in writing before we load.</p>
+        </article>
+      </div>
+
+      <div class="sk-know-wrap">
+        <span class="sk-jr-eyebrow">Before the Truck Arrives</span>
+        <h2 class="sk-jr-h2" style="margin-top:4px;">What to know about <span>rubbish removal.</span></h2>
+        <p class="sk-jr-lead">Quick check of what our trucks load every day vs. NSW EPA restricted hazardous materials.</p>
+
+        <div class="sk-know-grid">
+          <div class="sk-know-card sk-know-card--yes">
+            <div class="sk-know-head">
+              <span class="sk-know-ico" aria-hidden="true">✓</span>
+              <div>
+                <h3>What We Take (Hand-Loaded)</h3>
+                <small>Sorted for recycling &amp; lawful NSW EPA disposal</small>
+              </div>
+            </div>
+            <div class="sk-know-tags">
+              <span class="sk-know-tag">Sofas &amp; Lounges</span>
+              <span class="sk-know-tag">Beds &amp; Mattresses</span>
+              <span class="sk-know-tag">Fridges &amp; Whitegoods</span>
+              <span class="sk-know-tag">Garage &amp; Shed Clutter</span>
+              <span class="sk-know-tag">Cardboard &amp; Boxes</span>
+              <span class="sk-know-tag">TVs &amp; E-Waste</span>
+              <span class="sk-know-tag">Branches &amp; Green Waste</span>
+              <span class="sk-know-tag">Timber, Tiles &amp; Reno Offcuts</span>
+              <span class="sk-know-tag">End-of-Lease Leftovers</span>
+              <span class="sk-know-tag">Office &amp; Commercial Junk</span>
+            </div>
+          </div>
+
+          <div class="sk-know-card sk-know-card--no">
+            <div class="sk-know-head">
+              <span class="sk-know-ico" aria-hidden="true">✕</span>
+              <div>
+                <h3>What We Cannot Legally Take</h3>
+                <small>NSW EPA hazardous waste regulations</small>
+              </div>
+            </div>
+            <div class="sk-know-tags">
+              <span class="sk-know-tag">Asbestos / Fibro Sheeting</span>
+              <span class="sk-know-tag">Wet Paint Tins</span>
+              <span class="sk-know-tag">Gas Cylinders &amp; LPG Bottles</span>
+              <span class="sk-know-tag">Fuel, Oils &amp; Solvents</span>
+              <span class="sk-know-tag">Liquid Chemicals &amp; Acids</span>
+              <span class="sk-know-tag">Medical / Bio-Waste</span>
+              <span class="sk-know-tag">Loose Soil / Heavy Concrete (Call First)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sk-know-rules">
+          <div class="sk-know-rule">
+            <strong>1. Don’t Drag Anything Outside</strong>
+            <span>Leave items right where they sit—our two-person crew carries from any room and sweeps clean.</span>
+          </div>
+          <div class="sk-know-rule">
+            <strong>2. Price Confirmed Before Loading</strong>
+            <span>You only pay for the exact truck volume used, including labour and NSW EPA tip fees.</span>
+          </div>
+          <div class="sk-know-rule">
+            <strong>3. Fast 15-Min Photo Quote</strong>
+            <span>Unsure about load size or access? SMS a quick photo to 0420 141 070 for an instant guide price.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 4: INTERACTIVE BEFORE / AFTER RUBBISH PROOF STUDIO
+       ====================================================================== -->
+  <section id="sk-jrr-before-after" class="sk-jr-sec sk-ba-sec" aria-labelledby="sk-jr-ba-heading">
+    <div class="sk-jr-wrap">
+      <span class="sk-jr-eyebrow">Before / After Proof • Real Sydney Clearances</span>
+      <h2 id="sk-jr-ba-heading" class="sk-jr-h2">Drag to see <span>real Sydney clear-outs.</span></h2>
+      <p class="sk-jr-lead">Slide across real garage, room, furniture, green waste, and renovation jobs cleared and swept by our crews.</p>
+
+      <div class="sk-ba-stage">
+        <div class="sk-split-box">
+          <img id="sk-jba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-after.jpg" alt="After rubbish removal">
+          <div class="sk-split-before-wrap" id="sk-jba-bwrap">
+            <img id="sk-jba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-before.jpg" alt="Before rubbish removal">
+          </div>
+          <span class="sk-split-pill sk-split-pill--b">Before</span>
+          <span class="sk-split-pill sk-split-pill--a">After</span>
+          <div class="sk-split-line" id="sk-jba-line"><div class="sk-split-handle" aria-hidden="true">⇄</div></div>
+          <input type="range" id="sk-jba-range" class="sk-split-range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+        </div>
+
+        <div class="sk-ba-info" aria-live="polite">
+          <div>
+            <div class="sk-ba-pills" id="sk-jba-pills">
+              <button type="button" class="sk-ba-pill is-active" data-ba-idx="0">Garage Clear-Out</button>
+              <button type="button" class="sk-ba-pill" data-ba-idx="1">Room Rubbish</button>
+              <button type="button" class="sk-ba-pill" data-ba-idx="2">Furniture</button>
+              <button type="button" class="sk-ba-pill" data-ba-idx="3">Green Waste</button>
+              <button type="button" class="sk-ba-pill" data-ba-idx="4">Reno Debris</button>
+            </div>
+            <h3 id="sk-jba-title">Full Garage &amp; Household Clear-Out</h3>
+            <p id="sk-jba-meta" style="color:#99f6e4;font-weight:700;margin-bottom:8px;">Bankstown NSW • Loaded &amp; Swept</p>
+            <p id="sk-jba-desc">Hand-loaded household junk and clutter cleared in a single visit, swept spotless, and sorted for lawful NSW EPA disposal.</p>
+          </div>
+          <a href="#sk-jrr-hero-wb" class="sk-jr-btn-primary" id="sk-jba-quote" data-select-cat="rubbish" style="width:100%;">Quote Similar Load ↑</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 5: JUNK & RUBBISH FAQS (EXACT CARPET SPOTLIGHT STYLE)
+       ====================================================================== -->
+  <section id="sk-jrr-faqs" class="sk-fq-sec" aria-labelledby="sk-fq-heading">
+    <div class="sk-fq-wrap">
+      <header class="sk-fq-head">
+        <div class="sk-fq-head-left">
+          <span class="sk-fq-eyebrow">Junk &amp; Rubbish Removal FAQs</span>
+          <h2 id="sk-fq-heading" class="sk-fq-title">Straight answers, <span>before the truck arrives.</span></h2>
+          <p class="sk-fq-sub">Everything you need to know about volume pricing, what we can and cannot take, same-day pickups, and bundling with bond cleans.</p>
+        </div>
+        <span class="sk-fq-count-badge">5 Common Questions</span>
+      </header>
+
+      <div class="sk-fq-console" id="sk-fq-console">
+        <div class="sk-fq-list" role="tablist">
+          <div class="sk-fq-item is-active" data-fq-idx="0">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="true" aria-expanded="true">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">01</span><span><span class="sk-fq-q-meta">Volume Pricing</span><span class="sk-fq-q-text">How is rubbish removal priced—do I pay for tip fees separately?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Pricing is based on load volume (cubic metres) and item type, and includes two-person loading labour, sweep-up, and NSW EPA tip/recycling fees. We always confirm the exact upfront price on site before loading a single item.<div><span class="sk-fq-mobile-fact">Labour + Tip Fees Included • Confirmed Before Loading</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="1">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">02</span><span><span class="sk-fq-q-meta">Same-Day Pickup</span><span class="sk-fq-q-text">Can you do same-day rubbish or furniture removal across Sydney?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Yes—our Bankstown-dispatched trucks operate 7 days a week across Greater Sydney with morning and afternoon same-day slots whenever available. Call 02 9070 3139 or SMS a photo to 0420 141 070 for fastest dispatch.<div><span class="sk-fq-mobile-fact">7-Day Sydney Trucks • Same-Day Slots Available</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="2">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">03</span><span><span class="sk-fq-q-meta">Restricted Items</span><span class="sk-fq-q-text">Are there any hazardous items your trucks cannot legally take?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">For NSW EPA safety compliance, we cannot transport asbestos, wet paint tins, gas cylinders, liquid chemicals, fuels, or medical bio-waste. Almost all household furniture, mattresses, whitegoods, cardboard, e-waste, green waste, and light reno debris are welcome.<div><span class="sk-fq-mobile-fact">No Asbestos / Liquid Chemicals / Gas Bottles</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="3">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">04</span><span><span class="sk-fq-q-meta">Access &amp; Lifting</span><span class="sk-fq-q-text">Do I have to carry my rubbish to the kerb before you arrive?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Not at all. Leave everything right where it is—inside bedrooms, garages, apartments, or backyards. Just let us know if there are stairs or lift bookings so our crew brings the right trolleys and protection.<div><span class="sk-fq-mobile-fact">Full-Service Hand Loading From Any Room</span></div></div>
+          </div>
+
+          <div class="sk-fq-item" data-fq-idx="4">
+            <button type="button" class="sk-fq-btn" role="tab" aria-selected="false" aria-expanded="false">
+              <span class="sk-fq-btn-left"><span class="sk-fq-num">05</span><span><span class="sk-fq-q-meta">Move-Out Bundles</span><span class="sk-fq-q-text">Can I bundle rubbish removal with End-of-Lease or Carpet Cleaning?</span></span></span>
+              <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
+            </button>
+            <div class="sk-fq-mobile-answer">Yes! Many Sydney tenants and homeowners book rubbish clearance first, followed immediately by our End-of-Lease clean and 110°C carpet steam—saving hours of coordination and receiving one official ABN GST tax invoice.<div><span class="sk-fq-mobile-fact">One Crew • Clear + Clean Same Day • Bundle Savings</span></div></div>
+          </div>
+        </div>
+
+        <aside class="sk-fq-stage" aria-live="polite">
+          <div>
+            <div class="sk-fq-stage-top">
+              <span class="sk-fq-stage-tag" id="sk-fq-stage-tag">Volume Pricing</span>
+              <span class="sk-fq-stage-step" id="sk-fq-stage-step">01 / 05</span>
+            </div>
+            <h3 class="sk-fq-stage-q" id="sk-fq-stage-q">How is rubbish removal priced—do I pay for tip fees separately?</h3>
+            <p class="sk-fq-stage-a" id="sk-fq-stage-a">Pricing is based on load volume (cubic metres) and item type, and includes two-person loading labour, sweep-up, and NSW EPA tip/recycling fees. We always confirm the exact upfront price on site before loading a single item.</p>
+            <div class="sk-fq-glance"><span class="dot" aria-hidden="true"></span><span id="sk-fq-stage-fact">Labour + Tip Fees Included • Confirmed Before Loading</span></div>
+          </div>
+          <div class="sk-fq-stage-foot">
+            <p class="sk-fq-foot-label">Ready to clear your space today?</p>
+            <div class="sk-fq-foot-btns">
+              <a href="#sk-jrr-final-conversion" class="sk-fq-cta-quote">Estimate My Load ↓</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="sk-fq-mobile-cta">
+        <p class="sk-fq-foot-label">Ready to clear your space today?</p>
+        <div class="sk-fq-foot-btns">
+          <a href="#sk-jrr-final-conversion" class="sk-fq-cta-quote">Estimate My Load ↓</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 6: BOTTOM SYNCED WIDE 2-PANE JUNK & RUBBISH WORKBENCH
+       ====================================================================== -->
+  <section id="sk-jrr-final-conversion" class="sk-jr-hero" aria-labelledby="sk-jrr-last-conv-heading" style="border-top:2px solid rgba(255,210,63,0.35);">
+    <div class="sk-jr-inner">
+      <div>
+        <span class="sk-jr-eyebrow sk-jr-eyebrow--dark">Same-Day Greater Sydney Trucks</span>
+        <h2 id="sk-jrr-last-conv-heading" class="sk-jr-h1" style="font-size:clamp(26px,3.4vw,42px);">
+          Clear your space today with <strong>upfront volume pricing.</strong>
+        </h2>
+        <p class="sk-jr-hero-sub" style="margin-bottom:0;">
+          Your selections stay synced with the top workbench—lock in your pickup slot or SMS a quick load photo to 0420 141 070.
+        </p>
+      </div>
+
+      <!-- BOTTOM WORKBENCH (STATIC HTML EMBEDDED BELOW) -->
+      <div class="sk-jr-wb sk-gq-card" id="sk-jrr-bottom-wb" data-gq-card="bottom">
+        <div class="sk-gq-pill"><i></i><span>15-Min Fast Reply • Greater Sydney Live</span></div>
+        <h2 class="sk-gq-title">Get a Free Quote</h2>
+        <p class="sk-gq-sub">Same-day Sydney trucks • Two-person hand loading • Clear written quote</p>
+        <form class="sk-gq-form" novalidate>
+          <div class="sk-gq-field">
+            <label>Choose a Service *</label>
+            <select class="sk-gq-select" data-gq="service" required>
+              <option value="" selected disabled>Choose a service...</option>
+              <option value="General & Hard Rubbish Removal" data-cat-key="rubbish">General & Hard Rubbish Removal</option>
+            <option value="Household & Furniture Removal" data-cat-key="furniture">Household & Furniture Removal</option>
+            <option value="End-of-Lease Rubbish Removal" data-cat-key="furniture">End-of-Lease Rubbish Removal</option>
+            <option value="Green & Garden Waste Removal" data-cat-key="garden">Green & Garden Waste Removal</option>
+            <option value="Construction & Renovation Waste" data-cat-key="construction">Construction & Renovation Waste</option>
+            <option value="Cardboard, E-Waste or Single Item Pickup" data-cat-key="singles">Cardboard, E-Waste or Single Item Pickup</option>
+            </select>
+          </div>
+          <div class="sk-gq-grid2">
+            <div class="sk-gq-field">
+              <label>Full Name *</label>
+              <input type="text" class="sk-gq-input" data-gq="name" placeholder="Your name" autocomplete="name" required>
+            </div>
+            <div class="sk-gq-field">
+              <label>Phone Number *</label>
+              <input type="tel" class="sk-gq-input" data-gq="phone" placeholder="04XX XXX XXX" autocomplete="tel" required>
+            </div>
+          </div>
+          <div class="sk-gq-grid2">
+            <div class="sk-gq-field">
+              <label>Email Address *</label>
+              <input type="email" class="sk-gq-input" data-gq="email" placeholder="you@email.com" autocomplete="email" required>
+            </div>
+            <div class="sk-gq-field">
+              <label>Preferred Date *</label>
+              <input type="date" class="sk-gq-input" data-gq="date" required>
+            </div>
+          </div>
+          <div class="sk-gq-field">
+            <div class="sk-gq-lrow">
+              <label>Sydney Property Address *</label>
+              <button type="button" class="sk-gq-loc-btn">Use my location</button>
+            </div>
+            <input type="text" class="sk-gq-input" data-gq="address" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address" required>
+            <span class="sk-gq-astat" role="status" aria-live="polite"></span>
+          </div>
+          <div class="sk-gq-field">
+            <label>Load Details (or SMS photos to 0420 141 070)</label>
+            <textarea class="sk-gq-textarea" data-gq="notes" placeholder="e.g. Old lounge, mattress, garage boxes, green waste, driveway access..."></textarea>
+          </div>
+          <p class="sk-gq-err" role="alert"></p>
+          <button type="submit" class="sk-gq-submit">Get My Free Quote →</button>
+          <p class="sk-gq-foot">No payment required now • Official ABN GST tax invoice included</p>
+        </form>
+        <div class="sk-gq-done" role="status">
+          <div style="width:50px;height:50px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:25px;font-weight:900;">✓</div>
+          <h3 style="margin:0 0 6px;font-size:19px;font-weight:900;color:#032524;">Quote Request Received!</h3>
+          <p class="sk-gq-done-text" style="margin:0 0 16px;font-size:13.5px;color:#475569;line-height:1.58;"></p>
+          <button type="button" class="sk-gq-reset">Send Another Request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var bgVid = document.getElementById("sk-jr-bg-vid");
+  if (bgVid && window.innerWidth > 768) {
+    bgVid.muted = true; bgVid.playsInline = true; bgVid.play().catch(function () {});
+  }
+
+  /* 1. SHARED STATE FOR TOP & BOTTOM JUNK WORKBENCHES + UNIFIED SHEETS/CRM SYNC */
+  var UNIFIED_SHEETS_CRM_URL =
+    "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+  var LEGACY_JUNK_SCRIPT_URL =
+    "https://script.google.com/macros/s/AKfycbzspL2Y5cKBAAd6LDCVDQsv6TYacEvEl1eLwHy059-3Snry0CgnLwyMB9SeYPx9zgDF/exec";
+
+  var heroWb = document.getElementById("sk-jrr-hero-wb");
+  var bottomWb = document.getElementById("sk-jrr-bottom-wb");
+  var workbenches = [heroWb, bottomWb].filter(Boolean);
+
+  var state = {
+    step: 1,
+    activeCat: "rubbish",
+    qtys: {},
+    access: "Ground / Garage / Kerbside",
+    urgency: "Same-Day / ASAP",
+    address: "",
+    date: "",
+    name: "",
+    phone: "",
+    email: "",
+    notes: ""
+  };
+
+  var ITEM_META = {
+    "rub-mini": { cat: "rubbish", label: "Mini Load (up to 1m³)", price: 99 },
+    "rub-quarter": { cat: "rubbish", label: "Quarter Truck (2–3m³)", price: 199 },
+    "rub-half": { cat: "rubbish", label: "Half Truck (5–6m³)", price: 369 },
+    "fur-basic": { cat: "furniture", label: "Furniture Pickup (2–3 items)", price: 119 },
+    "fur-eol": { cat: "furniture", label: "End-of-Lease Clear-Out", price: 169 },
+    "fur-estate": { cat: "furniture", label: "Deceased Estate / Full Room", price: 249 },
+    "grd-sm": { cat: "garden", label: "Small Garden Pile (1–2m³)", price: 99 },
+    "grd-md": { cat: "garden", label: "Medium Yard Load (3–4m³)", price: 189 },
+    "grd-lg": { cat: "garden", label: "Large Yard Clear-Out (5–6m³)", price: 299 },
+    "con-light": { cat: "construction", label: "Light Reno Offcuts (1–2m³)", price: 149 },
+    "con-med": { cat: "construction", label: "Kitchen / Bath Strip-Out", price: 279 },
+    "con-com": { cat: "construction", label: "Commercial / Office Waste", price: 229 },
+    "sng-cardboard": { cat: "singles", label: "Cardboard & Boxes Pickup", price: 69 },
+    "sng-ewaste": { cat: "singles", label: "E-Waste / Fridge / TV", price: 69 },
+    "sng-mattress": { cat: "singles", label: "Mattress / Single Sofa", price: 89 }
+  };
+
+  function calcTotals() {
+    var base = 0, totalItems = 0, cats = {}, lines = [];
+    Object.keys(state.qtys).forEach(function (id) {
+      var q = state.qtys[id] || 0;
+      if (q > 0 && ITEM_META[id]) {
+        var m = ITEM_META[id];
+        base += m.price * q;
+        totalItems += q;
+        cats[m.cat] = (cats[m.cat] || 0) + q;
+        lines.push(q + "x " + m.label + " ($" + (m.price * q) + ")");
+      }
+    });
+    var catCount = Object.keys(cats).length;
+    var discount = catCount >= 2 ? 20 : 0;
+    var exGst = Math.max(0, base - discount);
+    var gst = (exGst * 0.1).toFixed(2);
+    var inclGst = (exGst * 1.1).toFixed(2);
+    return { base: base, discount: discount, exGst: exGst, gst: gst, inclGst: inclGst, totalItems: totalItems, cats: cats, catCount: catCount, lines: lines };
+  }
+
+  function renderAllWorkbenches() {
+    var t = calcTotals();
+    workbenches.forEach(function (wb) {
+      wb.querySelectorAll(".sk-jr-step-node").forEach(function (n) {
+        var s = Number(n.getAttribute("data-step-nav"));
+        n.classList.toggle("is-current", s === state.step);
+        n.classList.toggle("is-done", s < state.step);
+      });
+      wb.querySelectorAll(".sk-jr-pane").forEach(function (p) {
+        p.classList.toggle("is-active", Number(p.getAttribute("data-jr-step")) === state.step);
+      });
+      wb.querySelectorAll(".sk-jr-cat-tab").forEach(function (tab) {
+        var c = tab.getAttribute("data-jr-cat");
+        tab.classList.toggle("is-active", c === state.activeCat);
+        var ct = tab.querySelector("[data-cat-count]");
+        if (ct) {
+          var v = t.cats[c] || 0;
+          ct.textContent = String(v);
+          ct.classList.toggle("has-items", v > 0);
+        }
+      });
+      wb.querySelectorAll(".sk-jr-items-group").forEach(function (g) {
+        g.classList.toggle("is-active", g.getAttribute("data-jr-panel") === state.activeCat);
+      });
+      wb.querySelectorAll(".sk-jr-tile").forEach(function (tile) {
+        var id = tile.getAttribute("data-item-id");
+        var q = state.qtys[id] || 0;
+        tile.classList.toggle("has-qty", q > 0);
+        var qEl = tile.querySelector(".sk-jr-qty");
+        var mBtn = tile.querySelector(".sk-jr-sminus");
+        if (qEl) qEl.textContent = String(q);
+        if (mBtn) mBtn.disabled = q <= 0;
+      });
+
+      var bBar = wb.querySelector(".sk-jr-bundle-bar");
+      var bPill = wb.querySelector(".sk-jr-bundle-pill");
+      var bSub = wb.querySelector(".sk-jr-bundle-sub");
+      if (bBar && bPill) {
+        var unlocked = t.catCount >= 2;
+        bBar.classList.toggle("is-unlocked", unlocked);
+        bPill.classList.toggle("is-unlocked", unlocked);
+        bPill.textContent = unlocked ? "✓ -$20 Applied" : "Mix 2+";
+        if (bSub) bSub.textContent = unlocked ? "Multi-load bundle discount unlocked!" : "e.g. Household Junk + Green Waste or Furniture";
+      }
+
+      var tray = wb.querySelector(".sk-jr-selected-tray");
+      var trayTxt = wb.querySelector(".sk-jr-selected-text");
+      if (tray && trayTxt) {
+        tray.classList.toggle("is-visible", t.totalItems > 0);
+        trayTxt.textContent = t.lines.join(" • ");
+      }
+
+      wb.querySelectorAll('[data-choice-group="access"] .sk-jr-choice-btn').forEach(function (b) {
+        b.classList.toggle("is-selected", b.getAttribute("data-val") === state.access);
+      });
+      wb.querySelectorAll('[data-choice-group="urgency"] .sk-jr-choice-btn').forEach(function (b) {
+        b.classList.toggle("is-selected", b.getAttribute("data-val") === state.urgency);
+      });
+
+      ["address", "date", "name", "phone", "email", "notes"].forEach(function (f) {
+        var inp = wb.querySelector('[data-field="' + f + '"]');
+        if (inp && document.activeElement !== inp && inp.value !== state[f]) inp.value = state[f];
+      });
+
+      var sum = wb.querySelector("[data-jr-summary]");
+      if (sum) {
+        sum.innerHTML =
+          "<strong>Selected Load (" + t.totalItems + "):</strong> " + (t.lines.join(", ") || "None") +
+          "<br><strong>Access &amp; Timing:</strong> " + state.access + " • " + state.urgency +
+          (state.address ? " • " + state.address : "") +
+          (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Multi-Load Discount: -$20</span>" : "") +
+          "<br><strong>Guide Total:</strong> $" + t.exGst + " + GST ($" + t.inclGst + " incl. GST)";
+      }
+
+      var cLbl = wb.querySelector("[data-jr-count-lbl]");
+      var exEl = wb.querySelector("[data-jr-ex]");
+      var inEl = wb.querySelector("[data-jr-incl]");
+      if (cLbl) cLbl.textContent = t.totalItems > 0 ? t.totalItems + " item" + (t.totalItems > 1 ? "s" : "") + " selected" : "Select a load size or item above";
+      if (exEl) exEl.textContent = "$" + t.exGst;
+      if (inEl) inEl.textContent = "$" + t.inclGst;
+
+      var backBtn = wb.querySelector(".sk-jr-back-btn");
+      var nextBtn = wb.querySelector(".sk-jr-next-btn");
+      if (backBtn) backBtn.style.display = state.step > 1 ? "inline-flex" : "none";
+      if (nextBtn) nextBtn.textContent = state.step === 1 ? "Next: Access →" : (state.step === 2 ? "Next: Details →" : "Send Rubbish Quote →");
+    });
+  }
+
+  workbenches.forEach(function (wb) {
+    var errEl = wb.querySelector(".sk-jr-error");
+    function setErr(msg) {
+      if (!errEl) return;
+      errEl.textContent = msg || "";
+      errEl.classList.toggle("is-visible", Boolean(msg));
+    }
+
+    wb.querySelectorAll(".sk-jr-cat-tab").forEach(function (tab) {
+      tab.addEventListener("click", function () { state.activeCat = tab.getAttribute("data-jr-cat") || "rubbish"; setErr(""); renderAllWorkbenches(); });
+    });
+
+    wb.querySelectorAll(".sk-jr-tile").forEach(function (tile) {
+      var id = tile.getAttribute("data-item-id");
+      var minus = tile.querySelector(".sk-jr-sminus");
+      var plus = tile.querySelector(".sk-jr-splus");
+      if (plus) plus.addEventListener("click", function () { state.qtys[id] = Math.min(10, (state.qtys[id] || 0) + 1); setErr(""); renderAllWorkbenches(); });
+      if (minus) minus.addEventListener("click", function () { state.qtys[id] = Math.max(0, (state.qtys[id] || 0) - 1); renderAllWorkbenches(); });
+    });
+
+    var clearBtn = wb.querySelector(".sk-jr-clear-btn");
+    if (clearBtn) clearBtn.addEventListener("click", function () { state.qtys = {}; renderAllWorkbenches(); });
+
+    wb.querySelectorAll(".sk-jr-choice-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var grp = btn.parentNode.getAttribute("data-choice-group");
+        if (grp === "access") state.access = btn.getAttribute("data-val");
+        if (grp === "urgency") state.urgency = btn.getAttribute("data-val");
+        renderAllWorkbenches();
+      });
+    });
+
+    wb.querySelectorAll("[data-field]").forEach(function (inp) {
+      inp.addEventListener("input", function () { state[inp.getAttribute("data-field")] = inp.value; setErr(""); renderAllWorkbenches(); });
+    });
+
+    wb.querySelectorAll(".sk-jr-step-node").forEach(function (node) {
+      node.addEventListener("click", function () {
+        var target = Number(node.getAttribute("data-step-nav"));
+        if (target < state.step) { state.step = target; setErr(""); renderAllWorkbenches(); }
+      });
+    });
+
+    var backBtn = wb.querySelector(".sk-jr-back-btn");
+    var nextBtn = wb.querySelector(".sk-jr-next-btn");
+    if (backBtn) backBtn.addEventListener("click", function () { if (state.step > 1) { state.step--; setErr(""); renderAllWorkbenches(); } });
+
+    if (nextBtn) nextBtn.addEventListener("click", function () {
+      var t = calcTotals();
+      if (state.step === 1) {
+        if (t.totalItems === 0) return setErr("Please add at least 1 rubbish load or single item.");
+        state.step = 2; setErr(""); renderAllWorkbenches(); return;
+      }
+      if (state.step === 2) {
+        if (!state.address.trim()) return setErr("Please enter your Sydney pickup address.");
+        state.step = 3; setErr(""); renderAllWorkbenches(); return;
+      }
+      if (!state.name.trim()) return setErr("Please enter your name.");
+      if (!state.phone.trim()) return setErr("Please enter your phone number.");
+      if (!state.email.trim() || state.email.indexOf("@") === -1) return setErr("Please enter a valid email address.");
+
+      setErr("");
+      nextBtn.disabled = true; nextBtn.textContent = "Sending...";
+
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var payload = {
+        timestamp: sydneyTime,
+        source: "Junk & Rubbish Workbench (" + (wb.getAttribute("data-jr-wb") || "page") + ")",
+        service: "Junk & Rubbish Removal (" + state.activeCat + ")",
+        items: t.lines.join(" | "),
+        total_items: t.totalItems,
+        base_subtotal: t.base,
+        bundle_discount: t.discount,
+        floor_access: state.access,
+        floor_fee: 0,
+        van_parking: state.urgency,
+        when_needed: state.date || state.urgency,
+        address: state.address.trim(),
+        additional_info: state.notes.trim() || "None provided",
+        subtotal_ex_gst: t.exGst,
+        gst_amount: t.gst,
+        total_incl_gst: t.inclGst,
+        full_name: state.name.trim(),
+        phone: state.phone.trim(),
+        email: state.email.trim(),
+        page_url: window.location.href
+      };
+
+      var legacyPayload = new URLSearchParams({
+        service: "Junk & Rubbish Removal (" + state.activeCat + ")",
+        items: t.lines.join(", "),
+        name: state.name.trim(),
+        phone: state.phone.trim(),
+        email: state.email.trim(),
+        preferred_date: state.date || state.urgency,
+        address: state.address.trim(),
+        details: state.notes.trim() || "None provided",
+        page_url: window.location.href
+      });
+
+      var r1 = fetch(UNIFIED_SHEETS_CRM_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload)
+      });
+      var r2 = fetch(LEGACY_JUNK_SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        body: legacyPayload
+      }).catch(function () {});
+
+      Promise.all([r1, r2])
+        .then(function () {
+          workbenches.forEach(function (w) {
+            var sh = w.querySelector(".sk-jr-wb-shell");
+            var sc = w.querySelector(".sk-jr-success");
+            var st = w.querySelector(".sk-jr-success-text");
+            if (sh) sh.style.display = "none";
+            if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Junk & Rubbish estimate ($" + t.exGst + " + GST) has been submitted. Our Bankstown dispatch team will call or SMS you on " + state.phone.trim() + " within 15 minutes.";
+            if (sc) sc.classList.add("is-active");
+          });
+        })
+        .catch(function () { setErr("Unable to send right now. Please call 02 9070 3139."); })
+        .finally(function () { nextBtn.disabled = false; renderAllWorkbenches(); });
+    });
+
+    var resetBtn = wb.querySelector(".sk-jr-reset-btn");
+    if (resetBtn) resetBtn.addEventListener("click", function () {
+      state.step = 1; state.qtys = {};
+      workbenches.forEach(function (w) {
+        var sh = w.querySelector(".sk-jr-wb-shell");
+        var sc = w.querySelector(".sk-jr-success");
+        if (sh) sh.style.display = "block";
+        if (sc) sc.classList.remove("is-active");
+      });
+      renderAllWorkbenches();
+    });
+  });
+
+  /* 2. SYNC WORKBENCH CATEGORY WHEN CLICKING ANY CTA OR NAVBAR ?sub= */
+  var VALID_CATS = ["rubbish", "furniture", "garden", "construction", "singles"];
+  var CAT_SECTION_MAP = {
+    rubbish: "sk-jrr-rubbish",
+    furniture: "sk-jrr-furniture",
+    garden: "sk-jrr-garden",
+    construction: "sk-jrr-construction"
+  };
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest("[data-select-cat]") : null;
+    if (!btn) return;
+    var cat = btn.getAttribute("data-select-cat");
+    if (cat && VALID_CATS.indexOf(cat) >= 0) {
+      state.activeCat = cat; state.step = 1; renderAllWorkbenches();
+    }
+  });
+
+  /* 3. INTERACTIVE BEFORE / AFTER RUBBISH SLIDER */
+  var BA_DATA = [
+    { cat: "rubbish", title: "Full Garage & Household Clear-Out", meta: "Bankstown NSW • Loaded & Swept", desc: "Hand-loaded household junk and clutter cleared in a single visit, swept spotless, and sorted for lawful NSW EPA disposal.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk-after.jpg" },
+    { cat: "rubbish", title: "Room Rubbish & Clutter Clearance", meta: "Auburn NSW • Full Load & Sweep", desc: "Complete interior room clearance removing unwanted boxes, clutter, and leftover tenancy items.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/room-rubbish-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/room-rubbish-after.jpg" },
+    { cat: "furniture", title: "Old Furniture Removal & Disposal", meta: "Blacktown NSW • Pre-Inspection Load", desc: "Two-person heavy lifting of bulky sofas, beds, and unwanted furniture with zero wall scuffs.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/furniture-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Furniture-after.jpg" },
+    { cat: "garden", title: "Green & Garden Waste Removal", meta: "Kogarah NSW • Branches & Yard Waste", desc: "Fast loading of pruned branches, palm fronds, and garden waste—diverted to green mulch recycling.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/green-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/green-after.jpg" },
+    { cat: "construction", title: "Light Renovation Debris Clearance", meta: "Penrith NSW • Timber, Boxes & Offcuts", desc: "Cleared timber offcuts, packaging, and renovation leftovers ready for final handover.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/renovation-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/renovation-after.jpg" }
+  ];
+
+  var baRange = document.getElementById("sk-jba-range");
+  var baBwrap = document.getElementById("sk-jba-bwrap");
+  var baLine = document.getElementById("sk-jba-line");
+  var baBefore = document.getElementById("sk-jba-before");
+  var baAfter = document.getElementById("sk-jba-after");
+  var baTitle = document.getElementById("sk-jba-title");
+  var baMeta = document.getElementById("sk-jba-meta");
+  var baDesc = document.getElementById("sk-jba-desc");
+  var baQuote = document.getElementById("sk-jba-quote");
+  var baPills = Array.prototype.slice.call(document.querySelectorAll("#sk-jba-pills .sk-ba-pill"));
+
+  function setBaSplit(v) {
+    var pct = Math.max(0, Math.min(100, Number(v)));
+    if (baRange) baRange.value = String(pct);
+    if (baBwrap) baBwrap.style.clipPath = "inset(0 " + (100 - pct) + "% 0 0)";
+    if (baLine) baLine.style.left = pct + "%";
+  }
+  if (baRange) {
+    baRange.addEventListener("input", function () { setBaSplit(baRange.value); });
+    baRange.addEventListener("change", function () { setBaSplit(baRange.value); });
+  }
+  baPills.forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      var idx = Number(pill.getAttribute("data-ba-idx") || 0);
+      var item = BA_DATA[idx] || BA_DATA[0];
+      baPills.forEach(function (p) { p.classList.toggle("is-active", p === pill); });
+      if (baBefore) baBefore.src = item.before;
+      if (baAfter) baAfter.src = item.after;
+      if (baTitle) baTitle.textContent = item.title;
+      if (baMeta) baMeta.textContent = item.meta;
+      if (baDesc) baDesc.textContent = item.desc;
+      if (baQuote) baQuote.setAttribute("data-select-cat", item.cat);
+      setBaSplit(50);
+    });
+  });
+
+  /* 4. SPOTLIGHT FAQS */
+  var fqRoot = document.getElementById("sk-jrr-faqs");
+  if (fqRoot) {
+    var FAQS = [
+      { tag: "Volume Pricing", q: "How is rubbish removal priced—do I pay for tip fees separately?", a: "Pricing is based on load volume (cubic metres) and item type, and includes two-person loading labour, sweep-up, and NSW EPA tip/recycling fees. We always confirm the exact upfront price on site before loading a single item.", fact: "Labour + Tip Fees Included • Confirmed Before Loading" },
+      { tag: "Same-Day Pickup", q: "Can you do same-day rubbish or furniture removal across Sydney?", a: "Yes—our Bankstown-dispatched trucks operate 7 days a week across Greater Sydney with morning and afternoon same-day slots whenever available. Call 02 9070 3139 or SMS a photo to 0420 141 070 for fastest dispatch.", fact: "7-Day Sydney Trucks • Same-Day Slots Available" },
+      { tag: "Restricted Items", q: "Are there any hazardous items your trucks cannot legally take?", a: "For NSW EPA safety compliance, we cannot transport asbestos, wet paint tins, gas cylinders, liquid chemicals, fuels, or medical bio-waste. Almost all household furniture, mattresses, whitegoods, cardboard, e-waste, green waste, and light reno debris are welcome.", fact: "No Asbestos / Liquid Chemicals / Gas Bottles" },
+      { tag: "Access & Lifting", q: "Do I have to carry my rubbish to the kerb before you arrive?", a: "Not at all. Leave everything right where it is—inside bedrooms, garages, apartments, or backyards. Just let us know if there are stairs or lift bookings so our crew brings the right trolleys and protection.", fact: "Full-Service Hand Loading From Any Room" },
+      { tag: "Move-Out Bundles", q: "Can I bundle rubbish removal with End-of-Lease or Carpet Cleaning?", a: "Yes! Many Sydney tenants and homeowners book rubbish clearance first, followed immediately by our End-of-Lease clean and 110°C carpet steam—saving hours of coordination and receiving one official ABN GST tax invoice.", fact: "One Crew • Clear + Clean Same Day • Bundle Savings" }
+    ];
+    var fqItems = Array.prototype.slice.call(fqRoot.querySelectorAll(".sk-fq-item"));
+    var stTag = fqRoot.querySelector("#sk-fq-stage-tag");
+    var stStep = fqRoot.querySelector("#sk-fq-stage-step");
+    var stQ = fqRoot.querySelector("#sk-fq-stage-q");
+    var stA = fqRoot.querySelector("#sk-fq-stage-a");
+    var stFact = fqRoot.querySelector("#sk-fq-stage-fact");
+    fqItems.forEach(function (item, idx) {
+      var btn = item.querySelector(".sk-fq-btn");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var isMob = window.innerWidth <= 900;
+        if (isMob && item.classList.contains("is-active")) {
+          item.classList.remove("is-active");
+          btn.setAttribute("aria-selected", "false"); btn.setAttribute("aria-expanded", "false");
+          return;
+        }
+        fqItems.forEach(function (el, i) {
+          var a = i === idx;
+          el.classList.toggle("is-active", a);
+          var b = el.querySelector(".sk-fq-btn");
+          if (b) { b.setAttribute("aria-selected", a ? "true" : "false"); b.setAttribute("aria-expanded", a ? "true" : "false"); }
+        });
+        var d = FAQS[idx] || FAQS[0];
+        if (stTag) stTag.textContent = d.tag;
+        if (stStep) stStep.textContent = "0" + (idx + 1) + " / 0" + FAQS.length;
+        if (stQ) stQ.textContent = d.q;
+        if (stA) stA.textContent = d.a;
+        if (stFact) stFact.textContent = d.fact;
+      });
+    });
+  }
+
+  /* 5. INTERACTIVE 4-CARD SPOTLIGHT FILTER + NAVBAR ?sub= & HASH DEEP-LINKING */
+  var svc4Pills = Array.prototype.slice.call(document.querySelectorAll("[data-svc4-filter]"));
+  var svc4Cards = Array.prototype.slice.call(document.querySelectorAll("[data-svc4-card]"));
+
+  function highlightSvc4(cat) {
+    svc4Pills.forEach(function (p) {
+      p.classList.toggle("is-active", p.getAttribute("data-svc4-filter") === cat);
+    });
+    svc4Cards.forEach(function (card) {
+      var c = card.getAttribute("data-svc4-card");
+      if (cat === "all") {
+        card.classList.remove("is-focused", "is-dimmed");
+      } else {
+        card.classList.toggle("is-focused", c === cat);
+        card.classList.toggle("is-dimmed", c !== cat);
+      }
+    });
+  }
+
+  svc4Pills.forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      var target = pill.getAttribute("data-svc4-filter") || "all";
+      highlightSvc4(target);
+      if (target !== "all" && VALID_CATS.indexOf(target) >= 0) {
+        state.activeCat = target; state.step = 1; renderAllWorkbenches();
+      }
+    });
+  });
+
+  function applyNavbarRoute(shouldScroll) {
+    try {
+      var subParam = (new URLSearchParams(window.location.search).get("sub") || "").toLowerCase();
+      var hashId = (window.location.hash || "").replace(/^#/, "");
+      var matched = "";
+      if (VALID_CATS.indexOf(subParam) >= 0) matched = subParam;
+      else Object.keys(CAT_SECTION_MAP).forEach(function (k) { if (CAT_SECTION_MAP[k] === hashId) matched = k; });
+
+      if (matched) {
+        state.activeCat = matched; state.step = 1; renderAllWorkbenches();
+        if (CAT_SECTION_MAP[matched]) {
+          highlightSvc4(matched);
+          if (shouldScroll) {
+            var el = document.getElementById(CAT_SECTION_MAP[matched]);
+            if (el) setTimeout(function () { el.scrollIntoView({ behavior: "smooth", block: "center" }); }, 140);
+          }
+        }
+      }
+    } catch (_) {}
+  }
+
+  renderAllWorkbenches();
+  applyNavbarRoute(true);
+  window.addEventListener("hashchange", function () { applyNavbarRoute(false); });
+})();
+</script>
+
+<!-- SK-QUOTE-ONLY-JS-START -->
+<script>
+(function () {
+  "use strict";
+  var UNIFIED_URL = "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+  var LEGACY_URL = "https://script.google.com/macros/s/AKfycbzspL2Y5cKBAAd6LDCVDQsv6TYacEvEl1eLwHy059-3Snry0CgnLwyMB9SeYPx9zgDF/exec";
+  var DIVISION_NAME = "Junk & Rubbish Removal";
+  var cards = Array.prototype.slice.call(document.querySelectorAll("[data-gq-card]"));
+  if (!cards.length) return;
+
+  function todayISO() {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+    var m = {}; parts.forEach(function (p) { m[p.type] = p.value; });
+    return m.year + "-" + m.month + "-" + m.day;
+  }
+
+  cards.forEach(function (card) {
+    var form = card.querySelector(".sk-gq-form");
+    var svc = card.querySelector('[data-gq="service"]');
+    var nameI = card.querySelector('[data-gq="name"]');
+    var phoneI = card.querySelector('[data-gq="phone"]');
+    var emailI = card.querySelector('[data-gq="email"]');
+    var dateI = card.querySelector('[data-gq="date"]');
+    var addrI = card.querySelector('[data-gq="address"]');
+    var notesI = card.querySelector('[data-gq="notes"]');
+    var locBtn = card.querySelector(".sk-gq-loc-btn");
+    var astat = card.querySelector(".sk-gq-astat");
+    var errEl = card.querySelector(".sk-gq-err");
+    var subBtn = card.querySelector(".sk-gq-submit");
+    var doneBox = card.querySelector(".sk-gq-done");
+    var doneTxt = card.querySelector(".sk-gq-done-text");
+    var resetBtn = card.querySelector(".sk-gq-reset");
+
+    if (dateI) {
+      dateI.min = todayISO();
+      dateI.addEventListener("click", function () { if (typeof dateI.showPicker === "function") { try { dateI.showPicker(); } catch (_) {} } });
+    }
+
+    if (locBtn && addrI) {
+      locBtn.addEventListener("click", function () {
+        if (!navigator.geolocation) {
+          if (astat) { astat.textContent = "Location unavailable—please type your Sydney address."; astat.className = "sk-gq-astat is-visible is-error"; }
+          return;
+        }
+        locBtn.disabled = true; locBtn.textContent = "Locating...";
+        navigator.geolocation.getCurrentPosition(function (pos) {
+          fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+              var a = (d && d.address) || {};
+              var st = [a.house_number, a.road].filter(Boolean).join(" ");
+              var sub = a.suburb || a.town || a.city || "";
+              var pc = a.postcode || "";
+              addrI.value = [st, [sub, "NSW", pc].filter(Boolean).join(" ")].filter(Boolean).join(", ") || (d && d.display_name) || "";
+              if (astat) { astat.textContent = "Location filled — edit unit/street if needed."; astat.className = "sk-gq-astat is-visible"; }
+            })
+            .catch(function () { if (astat) { astat.textContent = "Could not detect address—please enter manually."; astat.className = "sk-gq-astat is-visible is-error"; } })
+            .finally(function () { locBtn.disabled = false; locBtn.textContent = "Use my location"; });
+        }, function () {
+          if (astat) { astat.textContent = "Location denied—please enter your Sydney address."; astat.className = "sk-gq-astat is-visible is-error"; }
+          locBtn.disabled = false; locBtn.textContent = "Use my location";
+        }, { timeout: 9000 });
+      });
+    }
+
+    if (form) form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      function fail(msg, el) {
+        if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
+        if (el && el.focus) el.focus();
+      }
+      var sv = svc ? svc.value.trim() : "";
+      var nm = nameI ? nameI.value.trim() : "";
+      var ph = phoneI ? phoneI.value.trim() : "";
+      var em = emailI ? emailI.value.trim() : "";
+      var dt = dateI ? dateI.value.trim() : "";
+      var ad = addrI ? addrI.value.trim() : "";
+      var nt = notesI ? notesI.value.trim() : "";
+
+      if (!sv) return fail("Please select a service.", svc);
+      if (!nm) return fail("Please enter your full name.", nameI);
+      if (!ph) return fail("Please enter your phone number.", phoneI);
+      if (!em || em.indexOf("@") === -1) return fail("Please enter a valid email address.", emailI);
+      if (!dt) return fail("Please choose your preferred date.", dateI);
+      if (!ad) return fail("Please enter your Sydney address.", addrI);
+
+      if (errEl) errEl.classList.remove("is-visible");
+      subBtn.disabled = true; subBtn.textContent = "Sending...";
+
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var payload = {
+        timestamp: sydneyTime,
+        source: DIVISION_NAME + " Get a Quote (" + (card.getAttribute("data-gq-card") || "page") + ")",
+        service: sv,
+        items: sv,
+        total_items: 1,
+        base_subtotal: 0,
+        bundle_discount: 0,
+        floor_access: "Quoted on request",
+        floor_fee: 0,
+        van_parking: "Not specified",
+        when_needed: dt,
+        address: ad,
+        additional_info: nt || "None provided",
+        subtotal_ex_gst: 0,
+        gst_amount: "0.00",
+        total_incl_gst: "0.00",
+        full_name: nm,
+        phone: ph,
+        email: em,
+        page_url: window.location.href
+      };
+
+      var reqs = [
+        fetch(UNIFIED_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) })
+      ];
+      if (LEGACY_URL) {
+        reqs.push(fetch(LEGACY_URL, {
+          method: "POST", mode: "no-cors",
+          body: new URLSearchParams({ service: sv, name: nm, phone: ph, email: em, preferred_date: dt, address: ad, details: nt || "None provided", page_url: window.location.href })
+        }).catch(function () {}));
+      }
+
+      Promise.all(reqs)
+        .then(function () {
+          form.style.display = "none";
+          if (doneTxt) doneTxt.innerHTML = "Thank you, <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> has been received. Our Sydney team will contact you on <strong>" + ph + "</strong> within 15–30 minutes with your clear written quote.";
+          if (doneBox) doneBox.classList.add("is-visible");
+        })
+        .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", subBtn); })
+        .finally(function () { subBtn.disabled = false; subBtn.textContent = "Get My Free Quote →"; });
+    });
+
+    if (resetBtn && form) resetBtn.addEventListener("click", function () {
+      form.reset();
+      if (doneBox) doneBox.classList.remove("is-visible");
+      form.style.display = "block";
+    });
+  });
+
+  // Pre-select matching service in dropdown when user clicks any [data-select-cat] button
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest ? e.target.closest("[data-select-cat]") : null;
+    if (!btn) return;
+    var cat = btn.getAttribute("data-select-cat");
+    if (!cat) return;
+    cards.forEach(function (card) {
+      var sel = card.querySelector('[data-gq="service"]');
+      if (!sel) return;
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].getAttribute("data-cat-key") === cat) {
+          sel.selectedIndex = i;
+          break;
+        }
+      }
+    });
+  });
+})();
+</script>
+<!-- SK-QUOTE-ONLY-JS-END -->
+
+<!-- SK-CAT4-LEFT-FINAL-START -->
+<style>
+  /* Unified Hero Scale — Matches End of Lease & Carpet (1220px / 520px Left / Start-Aligned) */
+  body #sk-junk-page .sk-jr-hero, body #sk-jr-hero, body #sk-jr-bottom, body section.sk-jr-hero {
+    padding-top: clamp(44px, 5vw, 68px) !important;
+    padding-bottom: clamp(44px, 5vw, 68px) !important;
+  }
+  @media (min-width: 960px) {
+    body #sk-junk-page .sk-jr-inner, body section.sk-jr-hero .sk-jr-inner, body #sk-jr-bottom .sk-jr-inner {
+      display: grid !important;
+      grid-template-columns: minmax(0, 520px) minmax(0, 1fr) !important;
+      max-width: 1220px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      gap: clamp(28px, 3.8vw, 52px) !important;
+      align-items: start !important;
+    }
+    body #sk-junk-page .sk-jr-inner > .sk-gq-card,
+    body section.sk-jr-hero .sk-jr-inner > .sk-gq-card,
+    body #sk-jr-bottom .sk-jr-inner > .sk-gq-card {
+      grid-column: 1 !important;
+      grid-row: 1 !important;
+      order: 1 !important;
+      width: 100% !important;
+      max-width: 520px !important;
+      margin: 0 !important;
+      justify-self: stretch !important;
+    }
+    body #sk-junk-page .sk-jr-inner > div:not(.sk-gq-card),
+    body section.sk-jr-hero .sk-jr-inner > div:not(.sk-gq-card),
+    body #sk-jr-bottom .sk-jr-inner > div:not(.sk-gq-card) {
+      grid-column: 2 !important;
+      grid-row: 1 !important;
+      order: 2 !important;
+      min-width: 0 !important;
+    }
+    body #sk-junk-page .sk-jr-trust-grid, body section.sk-jr-hero .sk-jr-trust-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 10px !important;
+    }
+  }
+  body .sk-gq-card {
+    padding: 18px 20px 16px !important;
+  }
+  body .sk-gq-card .sk-gq-grid2 {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  body .sk-gq-card .sk-gq-input,
+  body .sk-gq-card .sk-gq-select {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+  @media (max-width: 600px) {
+    body .sk-gq-card .sk-gq-grid2 {
+      grid-template-columns: 1fr !important;
+    }
+  }
+</style>
+<!-- SK-CAT4-LEFT-FINAL-END -->

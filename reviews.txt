@@ -1,0 +1,762 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS — CLIENT REVIEWS (ENHANCED REDESIGN)
+     Clean WordPress/Elementor Fragment • Filterable Reviews Wall (No Marquee)
+     Navbar-Priority Service Filters • Brand-Matched Dark-Teal & Gold System
+     ========================================================================== -->
+
+<style>
+  /* Remove WordPress / Elementor top & bottom gaps */
+  main:has(#sk-reviews-page),
+  .site-main:has(#sk-reviews-page),
+  .site-content:has(#sk-reviews-page),
+  .entry-content:has(#sk-reviews-page),
+  .page-content:has(#sk-reviews-page),
+  .elementor-section:has(#sk-reviews-page),
+  .e-con:has(#sk-reviews-page),
+  .elementor-widget-html:has(#sk-reviews-page),
+  .elementor-widget-container:has(> #sk-reviews-page) {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+  .entry-header:has(~ * #sk-reviews-page),
+  .page-header:has(~ * #sk-reviews-page),
+  .elementor-widget-container:has(> #sk-reviews-page) > p:empty {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body:has(#sk-reviews-page) .site-footer,
+  body:has(#sk-reviews-page) .elementor-location-footer {
+    margin-top: 0 !important;
+  }
+
+  #sk-reviews-page {
+    --sk-teal-deep: #021c1b;
+    --sk-teal-dark: #032524;
+    --sk-teal-mid: #0a5f5e;
+    --sk-teal-soft: #e6f4f1;
+    --sk-teal-tint: #f0f9f7;
+    --sk-gold: #ffd23f;
+    --sk-orange: #ff9f1c;
+    --sk-orange-hover: #f38b00;
+    --sk-green: #10b981;
+    --sk-ink: #0f172a;
+    --sk-body: #334155;
+    --sk-muted: #475569;
+    --sk-surface: #f8fafc;
+    --sk-border: #e2e8f0;
+
+    position: relative;
+    width: 100vw;
+    max-width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    overflow-x: clip;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--sk-ink);
+    background: #ffffff;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+  }
+  #sk-reviews-page *, #sk-reviews-page *::before, #sk-reviews-page *::after { box-sizing: border-box; }
+  #sk-reviews-page a { text-decoration: none; }
+
+  .sk-rv-wrap { max-width: 1220px; margin: 0 auto; width: 100%; }
+  .sk-rv-sec { padding: clamp(54px, 6.5vw, 86px) clamp(16px, 4vw, 48px); }
+  .sk-rv-eyebrow {
+    display: inline-flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 800;
+    letter-spacing: .09em; text-transform: uppercase; color: var(--sk-teal-mid);
+    background: var(--sk-teal-soft); border: 1px solid rgba(10,95,94,0.22);
+    padding: 6px 13px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .sk-rv-eyebrow--dark { color: var(--sk-gold); background: rgba(255,210,63,0.12); border-color: rgba(255,210,63,0.42); }
+  .sk-rv-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sk-green); box-shadow: 0 0 0 3px rgba(16,185,129,0.28); flex-shrink: 0; }
+  .sk-rv-h2 { font-size: clamp(26px, 3.5vw, 40px); font-weight: 900; line-height: 1.1; letter-spacing: -0.025em; color: var(--sk-teal-dark); margin: 0 0 12px; }
+  .sk-rv-h2 span { color: var(--sk-teal-mid); }
+  .sk-rv-lead { font-size: 15.5px; line-height: 1.62; color: var(--sk-muted); margin: 0; max-width: 58ch; }
+
+  .sk-rv-btn-primary {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important;
+    background: var(--sk-orange) !important; color: var(--sk-teal-dark) !important;
+    font-size: 14.5px !important; font-weight: 900 !important; padding: 13px 24px !important; border-radius: 999px !important;
+    box-shadow: 0 10px 24px rgba(255,159,28,0.34) !important; transition: all .18s ease !important; white-space: nowrap !important;
+  }
+  .sk-rv-btn-primary:hover { background: var(--sk-orange-hover) !important; transform: translateY(-2px) !important; }
+  .sk-rv-btn-ghost {
+    display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px !important;
+    background: rgba(255,255,255,0.08) !important; border: 1.5px solid rgba(255,255,255,0.3) !important;
+    color: #ffffff !important; font-size: 14.5px !important; font-weight: 800 !important; padding: 12px 22px !important;
+    border-radius: 999px !important; backdrop-filter: blur(6px); transition: all .18s ease !important; white-space: nowrap !important;
+  }
+  .sk-rv-btn-ghost:hover { background: #ffffff !important; color: var(--sk-teal-dark) !important; border-color: #ffffff !important; }
+
+  /* ========================================================================
+     SECTION 1: HERO + RATING BREAKDOWN CARD
+     ======================================================================== */
+  #sk-reviews-hero {
+    position: relative; background: var(--sk-teal-dark); color: #ffffff;
+    padding: clamp(46px, 6vw, 78px) clamp(16px, 4vw, 48px);
+    overflow: hidden;
+  }
+  .sk-rv-vid-layer { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+  .sk-rv-vid-layer video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
+  .sk-rv-vid-scrim {
+    position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background:
+      radial-gradient(circle at 14% 20%, rgba(10,95,94,0.46) 0%, transparent 55%),
+      linear-gradient(115deg, rgba(2,28,27,0.95) 0%, rgba(3,37,36,0.88) 54%, rgba(3,37,36,0.8) 100%);
+  }
+  @media (max-width: 768px) {
+    .sk-rv-vid-layer, .sk-rv-vid-layer video { display: none !important; }
+    .sk-rv-vid-scrim { background: linear-gradient(160deg, #021c1b 0%, #032524 60%, #063d3b 100%); }
+  }
+
+  .sk-rv-hero-grid {
+    position: relative; z-index: 2; max-width: 1220px; margin: 0 auto;
+    display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 420px);
+    gap: clamp(28px, 4.5vw, 56px); align-items: center;
+  }
+  .sk-rv-crumb { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; color: #99f6e4; margin-bottom: 14px; }
+  .sk-rv-crumb a { color: #ffffff; opacity: 0.82; }
+  .sk-rv-crumb a:hover { color: var(--sk-gold); opacity: 1; }
+  .sk-rv-h1 { font-size: clamp(30px, 4vw, 48px); font-weight: 900; line-height: 1.08; letter-spacing: -0.028em; color: #ffffff; margin: 0 0 14px; }
+  .sk-rv-h1 strong { color: var(--sk-gold); font-weight: 900; }
+  .sk-rv-hero-sub { font-size: clamp(15px, 1.35vw, 17px); line-height: 1.64; color: #d1fae5; margin: 0 0 24px; max-width: 560px; }
+  .sk-rv-hero-actions { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; }
+
+  /* Right Score Card */
+  .sk-score-card {
+    background: linear-gradient(145deg, rgba(10,95,94,0.44) 0%, rgba(2,28,27,0.88) 100%);
+    border: 1.5px solid rgba(255,210,63,0.38); border-radius: 24px; padding: 26px 24px;
+    box-shadow: 0 26px 60px rgba(0,0,0,0.42); backdrop-filter: blur(8px);
+  }
+  .sk-score-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.14); margin-bottom: 16px; }
+  .sk-score-big { font-size: 46px; font-weight: 900; line-height: 1; color: var(--sk-gold); letter-spacing: -0.03em; }
+  .sk-score-stars { color: var(--sk-gold); font-size: 16px; letter-spacing: 2px; margin-bottom: 4px; }
+  .sk-score-meta { font-size: 12.5px; font-weight: 700; color: #d1fae5; }
+  .sk-score-verified {
+    display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 800;
+    background: rgba(16,185,129,0.16); border: 1px solid rgba(52,211,153,0.4); color: #6ee7b7;
+    padding: 5px 11px; border-radius: 999px; white-space: nowrap;
+  }
+
+  .sk-bars { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+  .sk-bar-row { display: grid; grid-template-columns: 44px 1fr 38px; align-items: center; gap: 10px; font-size: 12px; font-weight: 800; color: #e2f5f2; }
+  .sk-bar-track { height: 8px; border-radius: 999px; background: rgba(255,255,255,0.12); overflow: hidden; }
+  .sk-bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #ffd23f, #ff9f1c); }
+
+  .sk-score-pills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .sk-score-pill {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 12px; padding: 10px 6px; text-align: center;
+  }
+  .sk-score-pill b { display: block; font-size: 15px; font-weight: 900; color: var(--sk-gold); line-height: 1.15; }
+  .sk-score-pill span { display: block; font-size: 10.5px; font-weight: 700; color: #d1fae5; margin-top: 2px; }
+
+  /* ========================================================================
+     SECTION 2: FEATURED REVIEW SPOTLIGHT + STAGGERED EDITORIAL WALL
+     ======================================================================== */
+  .sk-wall-sec { background: var(--sk-surface); border-bottom: 1px solid var(--sk-border); }
+  .sk-wall-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 24px; }
+
+  .sk-rv-tabs {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin-bottom: 26px; padding-bottom: 14px; border-bottom: 1.5px solid #e2e8f0;
+  }
+  #sk-reviews-page .sk-rv-tab {
+    display: inline-flex !important; align-items: center !important; gap: 7px !important;
+    padding: 9px 15px !important; border-radius: 999px !important;
+    background: #ffffff !important; border: 1.5px solid var(--sk-border) !important;
+    color: var(--sk-body) !important; font-size: 13px !important; font-weight: 800 !important;
+    cursor: pointer !important; transition: all .18s ease !important;
+  }
+  #sk-reviews-page .sk-rv-tab:hover { border-color: var(--sk-teal-mid) !important; background: var(--sk-teal-tint) !important; color: var(--sk-teal-dark) !important; }
+  #sk-reviews-page .sk-rv-tab.is-active {
+    background: var(--sk-teal-dark) !important; border-color: var(--sk-teal-dark) !important; color: #ffffff !important;
+    box-shadow: 0 8px 20px rgba(3,37,36,0.16) !important;
+  }
+  .sk-rv-tab-ct { font-size: 10.5px; font-weight: 900; padding: 2px 7px; border-radius: 999px; background: var(--sk-teal-soft); color: var(--sk-teal-mid); }
+  .sk-rv-tab.is-active .sk-rv-tab-ct { background: var(--sk-gold); color: var(--sk-teal-dark); }
+
+  /* Featured Client Story Spotlight */
+  .sk-rv-spotlight {
+    background: linear-gradient(135deg, #021c1b 0%, #032524 62%, #074443 100%);
+    border: 1.5px solid rgba(255,210,63,0.36); border-radius: 24px;
+    padding: clamp(24px, 3.6vw, 40px); color: #ffffff;
+    box-shadow: 0 22px 50px rgba(3,37,36,0.18); margin-bottom: 26px;
+    display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+    gap: clamp(20px, 3.5vw, 44px); align-items: center;
+  }
+  .sk-spot-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+  .sk-spot-pill {
+    display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px;
+    background: rgba(255,210,63,0.14); border: 1px solid rgba(255,210,63,0.45);
+    color: var(--sk-gold); font-size: 11px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em;
+  }
+  .sk-spot-stars { color: var(--sk-gold); font-size: 15px; letter-spacing: 2px; }
+  .sk-spot-quote {
+    margin: 0; font-size: clamp(18px, 2.1vw, 24px); font-weight: 800; line-height: 1.42;
+    color: #ffffff; letter-spacing: -0.015em;
+  }
+  .sk-spot-quote::before { content: "“"; color: var(--sk-gold); margin-right: 4px; }
+  .sk-spot-quote::after { content: "”"; color: var(--sk-gold); margin-left: 4px; }
+
+  .sk-spot-side {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 16px;
+  }
+  .sk-spot-author { display: flex; align-items: center; gap: 12px; }
+  .sk-spot-av {
+    width: 46px; height: 46px; border-radius: 14px; background: var(--sk-gold); color: var(--sk-teal-dark);
+    font-size: 15px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-spot-author strong { display: block; font-size: 16px; font-weight: 900; color: #ffffff; }
+  .sk-spot-author span { display: block; font-size: 12.5px; font-weight: 600; color: #99f6e4; margin-top: 2px; }
+  .sk-spot-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.14); }
+  #sk-reviews-page .sk-spot-btn {
+    padding: 8px 14px !important; border-radius: 999px !important;
+    border: 1px solid rgba(255,255,255,0.26) !important; background: rgba(255,255,255,0.08) !important;
+    color: #ffffff !important; font-size: 12.5px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-reviews-page .sk-spot-btn:hover { background: var(--sk-gold) !important; color: var(--sk-teal-dark) !important; border-color: var(--sk-gold) !important; }
+  .sk-spot-count { font-size: 12px; font-weight: 800; color: var(--sk-gold); }
+
+  /* Staggered 2-Column Compact Interchanging Wall (Shows 4 at a time + Smooth Fade Swap) */
+  .sk-rv-wall {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+    transition: opacity .32s ease, transform .32s ease;
+  }
+  .sk-rv-wall.is-swapping { opacity: 0.18; transform: translateY(6px); }
+  .sk-rv-pager {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-top: 20px; padding-top: 14px; border-top: 1px solid #e2e8f0;
+  }
+  .sk-rv-dots { display: inline-flex; align-items: center; gap: 7px; }
+  #sk-reviews-page .sk-rv-dot-btn {
+    width: 10px !important; height: 10px !important; padding: 0 !important; border-radius: 999px !important;
+    border: none !important; background: #cbd5e1 !important; cursor: pointer !important; transition: all .22s ease !important;
+  }
+  #sk-reviews-page .sk-rv-dot-btn.is-active { width: 28px !important; background: var(--sk-teal-dark) !important; }
+  .sk-rv-pager-right { display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  #sk-reviews-page .sk-rv-pager-btn {
+    padding: 7px 14px !important; border-radius: 999px !important; border: 1.5px solid #cbd5e1 !important;
+    background: #ffffff !important; color: var(--sk-teal-dark) !important; font-size: 12px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  #sk-reviews-page .sk-rv-pager-btn:hover { border-color: var(--sk-teal-mid) !important; background: var(--sk-teal-soft) !important; }
+  .sk-rv-status-pill { font-size: 11.5px; font-weight: 800; color: var(--sk-teal-mid); }
+  .sk-rv-row {
+    background: #ffffff; border: 1.5px solid var(--sk-border); border-left: 4px solid var(--sk-teal-mid);
+    border-radius: 16px; padding: 20px 22px; cursor: pointer;
+    display: flex; flex-direction: column; gap: 12px;
+    transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .sk-rv-row:hover { border-color: var(--sk-teal-dark); transform: translateY(-2px); box-shadow: 0 12px 28px rgba(3,37,36,0.08); }
+  .sk-rv-row.is-accent { background: var(--sk-teal-tint); border-color: #cde5df; border-left-color: var(--sk-orange); }
+  .sk-rv-row.is-featured { border-color: var(--sk-teal-dark); border-left-color: var(--sk-gold); box-shadow: 0 14px 30px rgba(3,37,36,0.12); }
+
+  .sk-rv-row-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .sk-rv-author { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  .sk-rv-avatar {
+    width: 36px; height: 36px; border-radius: 50%; background: var(--sk-teal-dark); color: var(--sk-gold);
+    font-size: 12.5px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-rv-name { margin: 0; font-size: 14.5px; font-weight: 900; color: var(--sk-teal-dark); line-height: 1.2; }
+  .sk-rv-loc { margin: 2px 0 0; font-size: 11.5px; font-weight: 600; color: #64748b; }
+  .sk-rv-service-pill {
+    display: inline-flex; align-items: center; gap: 5px;
+    background: var(--sk-teal-soft); border: 1px solid rgba(10,95,94,0.2); color: var(--sk-teal-mid);
+    font-size: 10.8px; font-weight: 800; padding: 4px 10px; border-radius: 999px; white-space: nowrap;
+  }
+  .sk-rv-quote { margin: 0; font-size: 14.2px; line-height: 1.62; color: var(--sk-body); font-weight: 500; }
+  .sk-rv-row-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px solid rgba(15,23,42,0.07); }
+  .sk-rv-stars { color: #f59e0b; font-size: 13.5px; letter-spacing: 1.5px; }
+  .sk-rv-g-meta { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 800; color: #15803d; }
+
+  /* ========================================================================
+     SECTION 3: WHAT CLIENTS HIGHLIGHT MOST (MERGED OVERVIEW STRIP)
+     ======================================================================== */
+  .sk-pillars-sec { background: #ffffff; border-bottom: 1px solid var(--sk-border); }
+  .sk-pillars-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+  .sk-pillar-card {
+    background: var(--sk-teal-tint); border: 1.5px solid #cde5df; border-radius: 20px; padding: 24px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .sk-pillar-ico {
+    width: 40px; height: 40px; border-radius: 12px; background: var(--sk-teal-dark); color: var(--sk-gold);
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .sk-pillar-ico svg { width: 19px; height: 19px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+  .sk-pillar-card h3 { margin: 2px 0 0; font-size: 17px; font-weight: 900; color: var(--sk-teal-dark); }
+  .sk-pillar-card p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--sk-muted); }
+
+  /* ========================================================================
+     SECTION 4: PRE-FOOTER CONVERSION BANNER (#sk-prefooter-cta)
+     ======================================================================== */
+  #sk-prefooter-cta {
+    background: linear-gradient(125deg, #021c1b 0%, #032524 58%, #0a5f5e 100%);
+    color: #ffffff; padding: clamp(48px, 6vw, 76px) clamp(16px, 4vw, 48px);
+    border-top: 2px solid rgba(255,210,63,0.35);
+  }
+  .sk-pf-inner { max-width: 1220px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 26px; flex-wrap: wrap; }
+  .sk-pf-copy { max-width: 640px; }
+  .sk-pf-copy h2 { margin: 0 0 10px; font-size: clamp(24px, 3.2vw, 38px); font-weight: 900; color: #ffffff; line-height: 1.12; }
+  .sk-pf-copy h2 span { color: var(--sk-gold); }
+  .sk-pf-copy p { margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: #d1fae5; }
+  .sk-pf-badges { display: flex; gap: 10px; flex-wrap: wrap; }
+  .sk-pf-badges span { font-size: 12px; font-weight: 800; background: rgba(255,255,255,0.09); border: 1px solid rgba(255,255,255,0.2); padding: 6px 12px; border-radius: 999px; color: #ffffff; }
+  .sk-pf-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .sk-rv-hero-grid { grid-template-columns: 1fr; max-width: 680px; }
+    .sk-rv-spotlight { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 820px) {
+    .sk-pillars-grid, .sk-rv-wall { grid-template-columns: 1fr; }
+  }
+</style>
+
+<div id="sk-reviews-page">
+
+  <!-- ======================================================================
+       SECTION 1: HERO + RATING BREAKDOWN CARD
+       ====================================================================== -->
+  <section id="sk-reviews-hero" aria-labelledby="sk-rev-hero-title">
+    <div class="sk-rv-vid-layer" aria-hidden="true">
+      <video id="sk-rv-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+    <div class="sk-rv-vid-scrim" aria-hidden="true"></div>
+
+    <div class="sk-rv-hero-grid">
+      <div>
+        <nav class="sk-rv-crumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Client Reviews</span>
+        </nav>
+
+        <div>
+          <span class="sk-rv-eyebrow sk-rv-eyebrow--dark">
+            <span class="sk-rv-dot" aria-hidden="true"></span>
+            <span>4.9 ★ Rated • 350+ Verified Sydney Jobs</span>
+          </span>
+        </div>
+
+        <h1 id="sk-rev-hero-title" class="sk-rv-h1">
+          Squeaky Kleaners <strong>Client Reviews</strong>
+        </h1>
+
+        <p class="sk-rv-hero-sub">
+          Unfiltered feedback from Greater Sydney tenants, homeowners, Airbnb hosts, strata committees, and commercial managers who trusted our crews with their bond cleans, carpets, floors, ovens, and rubbish clearances.
+        </p>
+
+        <div class="sk-rv-hero-actions">
+          <a href="/get-a-quote/" class="sk-rv-btn-primary">Request a Quote →</a>
+          <a href="tel:0290703139" class="sk-rv-btn-ghost">Call 02 9070 3139</a>
+          <a href="sms:0420141070" class="sk-rv-btn-ghost">SMS 0420 141 070</a>
+        </div>
+      </div>
+
+      <!-- Rating Breakdown Card -->
+      <aside class="sk-score-card" aria-label="Overall Sydney client rating summary">
+        <div class="sk-score-top">
+          <div style="display:flex;align-items:center;gap:14px;">
+            <span class="sk-score-big">4.9</span>
+            <div>
+              <div class="sk-score-stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+              <div class="sk-score-meta">350+ Verified Reviews</div>
+            </div>
+          </div>
+          <span class="sk-score-verified">✓ Google Verified</span>
+        </div>
+
+        <div class="sk-bars">
+          <div class="sk-bar-row"><span>5 ★</span><div class="sk-bar-track"><div class="sk-bar-fill" style="width:94%;"></div></div><span>94%</span></div>
+          <div class="sk-bar-row"><span>4 ★</span><div class="sk-bar-track"><div class="sk-bar-fill" style="width:5%;"></div></div><span>5%</span></div>
+          <div class="sk-bar-row"><span>3 ★</span><div class="sk-bar-track"><div class="sk-bar-fill" style="width:1%;"></div></div><span>1%</span></div>
+        </div>
+
+        <div class="sk-score-pills">
+          <div class="sk-score-pill"><b>350+</b><span>Bond Returns</span></div>
+          <div class="sk-score-pill"><b>72 Hr</b><span>Re-Clean Cover</span></div>
+          <div class="sk-score-pill"><b>$10M</b><span>Insured Crew</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 2: FILTERABLE VERIFIED REVIEWS WALL (NO MARQUEE!)
+       ====================================================================== -->
+  <section class="sk-rv-sec sk-wall-sec" id="sk-reviews-wall" aria-labelledby="sk-wall-heading">
+    <div class="sk-rv-wrap">
+      <div class="sk-wall-head">
+        <div>
+          <span class="sk-rv-eyebrow">Verified Greater Sydney Feedback</span>
+          <h2 id="sk-wall-heading" class="sk-rv-h2">Read reviews by <span>service category.</span></h2>
+        </div>
+        <p class="sk-rv-lead">
+          Filter real client feedback across our core Sydney services—no fast-scrolling banners or cut-off quotes.
+        </p>
+      </div>
+
+      <!-- Filter Tabs (Navbar Priority Order) -->
+      <div class="sk-rv-tabs" id="sk-rv-tabs" role="tablist" aria-label="Filter client reviews by service">
+        <button type="button" class="sk-rv-tab is-active" data-filter="all" aria-selected="true">All Reviews <span class="sk-rv-tab-ct">16</span></button>
+        <button type="button" class="sk-rv-tab" data-filter="junk" aria-selected="false">Junk &amp; Rubbish <span class="sk-rv-tab-ct">3</span></button>
+        <button type="button" class="sk-rv-tab" data-filter="eol" aria-selected="false">End of Lease &amp; Home <span class="sk-rv-tab-ct">4</span></button>
+        <button type="button" class="sk-rv-tab" data-filter="carpet" aria-selected="false">Carpet &amp; Upholstery <span class="sk-rv-tab-ct">2</span></button>
+        <button type="button" class="sk-rv-tab" data-filter="floors" aria-selected="false">Hard Floors &amp; Exterior <span class="sk-rv-tab-ct">3</span></button>
+        <button type="button" class="sk-rv-tab" data-filter="commercial" aria-selected="false">Commercial &amp; Strata <span class="sk-rv-tab-ct">4</span></button>
+      </div>
+
+      <!-- Featured Client Story Spotlight -->
+      <div class="sk-rv-spotlight" id="sk-rv-spotlight" aria-live="polite">
+        <div>
+          <div class="sk-spot-top">
+            <span class="sk-spot-pill" id="sk-spot-service">✓ Verified End-of-Lease Rubbish Removal</span>
+            <span class="sk-spot-stars" aria-label="5 out of 5 stars">★★★★★</span>
+          </div>
+          <blockquote class="sk-spot-quote" id="sk-spot-quote">
+            Bundled our bond clean with garage rubbish removal in one booking. Old mattresses, broken shelves, and boxes gone in 30 minutes—saved us hiring a skip bin!
+          </blockquote>
+        </div>
+
+        <div class="sk-spot-side">
+          <div class="sk-spot-author">
+            <span class="sk-spot-av" id="sk-spot-av">PD</span>
+            <div>
+              <strong id="sk-spot-name">Priya D.</strong>
+              <span id="sk-spot-loc">Lakemba, NSW • 3 days ago</span>
+            </div>
+          </div>
+          <div class="sk-spot-nav">
+            <button type="button" class="sk-spot-btn" id="sk-spot-prev">← Prev</button>
+            <span class="sk-spot-count" id="sk-spot-count">01 / 16</span>
+            <button type="button" class="sk-spot-btn" id="sk-spot-next">Next →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact 2x2 Interchanging Wall (4 Reviews at a Time) -->
+      <div class="sk-rv-wall" id="sk-rv-grid"></div>
+
+      <div class="sk-rv-pager" id="sk-rv-pager">
+        <div class="sk-rv-dots" id="sk-rv-dots" aria-label="Review pages"></div>
+        <div class="sk-rv-pager-right">
+          <span class="sk-rv-status-pill" id="sk-rv-status">Auto-interchanging • Hover to pause</span>
+          <button type="button" class="sk-rv-pager-btn" id="sk-rv-pause">Pause</button>
+          <button type="button" class="sk-rv-pager-btn" id="sk-rv-next-set">Next 4 →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3: WHAT CLIENTS HIGHLIGHT MOST (MERGED OVERVIEW)
+       ====================================================================== -->
+  <section class="sk-rv-sec sk-pillars-sec" id="sk-reviews-intro" aria-labelledby="sk-pillars-heading">
+    <div class="sk-rv-wrap">
+      <span class="sk-rv-eyebrow">Why Sydney Clients Book Again</span>
+      <h2 id="sk-pillars-heading" class="sk-rv-h2">Three standards our crews <span>never compromise on.</span></h2>
+      <p class="sk-rv-lead">
+        Whether it’s a bond inspection in Parramatta, a strata complex in Hurstville, or a same-day garage clear-out in Bankstown, the same three details come up in review after review.
+      </p>
+
+      <div class="sk-pillars-grid">
+        <article class="sk-pillar-card">
+          <span class="sk-pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+          <h3>Checklist Thoroughness</h3>
+          <p>Kitchens, ovens, shower glass, window tracks, skirtings, and high-touch points are worked through methodically against real-estate checklists—backed by our 72-hour free re-clean cover.</p>
+        </article>
+        <article class="sk-pillar-card">
+          <span class="sk-pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <h3>Upfront Communication</h3>
+          <p>Written scopes and pricing are confirmed before work begins—if anything on site differs on arrival, our crew talks it through first with zero hidden extras and an instant ABN GST tax invoice.</p>
+        </article>
+        <article class="sk-pillar-card">
+          <span class="sk-pillar-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+          <h3>One-Crew Convenience</h3>
+          <p>Clients save hours by bundling end-of-lease cleaning, 110°C carpet steam extraction, pressure washing, oven detailing, and rubbish removal into a single coordinated Sydney dispatch.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 4: PRE-FOOTER CONVERSION BANNER
+       ====================================================================== -->
+  <section id="sk-prefooter-cta" aria-labelledby="sk-pf-heading">
+    <div class="sk-pf-inner">
+      <div class="sk-pf-copy">
+        <span class="sk-rv-eyebrow sk-rv-eyebrow--dark" style="margin-bottom:10px;">Greater Sydney • 7 Days a Week</span>
+        <h2 id="sk-pf-heading">Ready for <span>5-star service</span> at your property?</h2>
+        <p>Request an upfront quote online in 60 seconds, call our Bankstown dispatch desk, or text photos for a fast 15-minute written estimate.</p>
+        <div class="sk-pf-badges">
+          <span>✓ Upfront Written Quotes</span>
+          <span>✓ $10M Public Liability Insured</span>
+          <span>✓ 72-Hr Free Re-Clean Guarantee</span>
+        </div>
+      </div>
+      <div class="sk-pf-btns">
+        <a href="/get-a-quote/" class="sk-rv-btn-primary">Request a Quote →</a>
+        <a href="tel:0290703139" class="sk-rv-btn-ghost">Call 02 9070 3139</a>
+        <a href="sms:0420141070" class="sk-rv-btn-ghost">SMS Photo</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var bgVid = document.getElementById("sk-rv-bg-vid");
+  if (bgVid && window.innerWidth > 768) {
+    bgVid.muted = true;
+    bgVid.playsInline = true;
+    bgVid.play().catch(function () {});
+  }
+
+  var GOOGLE_G_SVG =
+    '<svg viewBox="0 0 24 24" width="18" height="18" aria-label="Google Review" role="img">' +
+    '<path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>' +
+    '<path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>' +
+    '<path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>' +
+    '<path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>' +
+    '</svg>';
+
+  var REVIEWS = [
+    { cat: "junk", initials: "PD", name: "Priya D.", location: "Lakemba, NSW", time: "3 days ago", service: "End-of-Lease Rubbish Removal", quote: "Bundled our bond clean with garage rubbish removal in one booking. Old mattresses, broken shelves, and boxes gone in 30 minutes—saved us hiring a skip bin!" },
+    { cat: "junk", initials: "CH", name: "Chris H.", location: "Epping, NSW", time: "1 week ago", service: "Household & Furniture Removal", quote: "Cleared out an entire deceased estate garage and spare room respectfully and quickly. They even swept the garage floor clean before leaving." },
+    { cat: "junk", initials: "IM", name: "Ibrahim M.", location: "Punchbowl, NSW", time: "2 days ago", service: "Bond Clean + Junk Clearance", quote: "The 5-in-1 service is a game changer. One $10M insured company cleaned the house, steam cleaned the carpets, pressure washed the courtyard, and hauled away unwanted furniture!" },
+
+    { cat: "eol", initials: "SM", name: "Sarah M.", location: "Bankstown, NSW", time: "4 days ago", service: "End of Lease Clean", quote: "Full bond returned without a single query from our real estate agent! The team arrived on time, followed the inspection checklist to the letter, and left the oven sparkling." },
+    { cat: "eol", initials: "JK", name: "James K.", location: "Parramatta, NSW", time: "1 week ago", service: "Bond Clean + Carpet Steam", quote: "Booked our 2-bedroom unit in Parramatta with 110°C carpet steam included. One crew handled the whole lot in a single visit and emailed the receipt straight over." },
+    { cat: "eol", initials: "EW", name: "Emily W.", location: "Marrickville, NSW", time: "2 weeks ago", service: "House Deep Cleaning", quote: "Booked a spring deep clean before hosting family. They tackled bathroom grout, window tracks, ceiling fans, and the rangehood filter. Zero call-out fee and transparent pricing." },
+    { cat: "eol", initials: "AT", name: "Andrew T.", location: "Bondi Beach, NSW", time: "3 days ago", service: "Airbnb Turnover", quote: "We rely on Squeaky Kleaners for tight same-day guest turnarounds in Bondi. Beds, bathrooms, balcony glass, and restocking are done fast and our 5-star rating hasn't dropped." },
+
+    { cat: "carpet", initials: "NB", name: "Natalie B.", location: "Cronulla, NSW", time: "6 days ago", service: "Carpet Steam Cleaning", quote: "Their 110°C hot water steam extraction lifted coffee and pet stains out of our cream bedroom carpets that another company told us were permanent. Dried fast too!" },
+    { cat: "carpet", initials: "OS", name: "Omar S.", location: "Greenacre, NSW", time: "2 weeks ago", service: "Couch & Lounge Cleaning", quote: "Our 6-seater fabric modular lounge looks and smells brand new. Safe, non-toxic products so our toddler was straight back on it that evening." },
+
+    { cat: "floors", initials: "LN", name: "Liam N.", location: "Chatswood, NSW", time: "4 days ago", service: "Floor Stripping & Sealing", quote: "Our clinic's vinyl flooring was dull and scuffed. They stripped the old polish back and applied fresh commercial sealer—looks like a brand-new floor." },
+    { cat: "floors", initials: "VK", name: "Vanessa K.", location: "Miranda, NSW", time: "2 weeks ago", service: "Tile & Grout Scrubbing", quote: "Rotary scrubbing brought our kitchen and bathroom floor grout back to its original light colour. Saved us thousands on re-grouting!" },
+    { cat: "floors", initials: "SC", name: "Sam C.", location: "Revesby, NSW", time: "1 week ago", service: "High Pressure Washing", quote: "Blasted years of black moss and oil stains off our concrete driveway, side pathway, and sandstone patio before our auction." },
+
+    { cat: "commercial", initials: "DP", name: "Daniel P.", location: "Hurstville, NSW", time: "5 days ago", service: "Strata Scheme Cleaning", quote: "Our strata committee switched to Squeaky Kleaners for our 42-unit complex. Lobbies, stairwells, lift tracks, and bin rooms are spotless every week, with full SWMS compliance." },
+    { cat: "commercial", initials: "KH", name: "Karen H.", location: "Sydney CBD, NSW", time: "2 weeks ago", service: "Office Maintenance", quote: "Reliable after-hours commercial cleaners who actually pay attention to detail. Desks, meeting room glass, kitchenettes, and washrooms are fresh every Monday morning." },
+    { cat: "commercial", initials: "BT", name: "Ben T.", location: "Liverpool, NSW", time: "1 week ago", service: "Builders Handover Clean", quote: "Brought them in after a full shopfit renovation. They removed fine plaster dust from every ledge, polished the shopfront glass, and had us ready for council handover on schedule." },
+    { cat: "commercial", initials: "RS", name: "Dr. Rina S.", location: "Burwood, NSW", time: "3 weeks ago", service: "Medical & Retail Hygiene", quote: "Strict hygiene compliance is non-negotiable for our dental clinic. Their $10M insured team uses hospital-grade sanitisers and never misses a high-touch surface." }
+  ];
+
+  var grid = document.getElementById("sk-rv-grid");
+  var wallSec = document.getElementById("sk-reviews-wall");
+  var tabs = Array.prototype.slice.call(document.querySelectorAll("#sk-rv-tabs .sk-rv-tab"));
+  var spotSvc = document.getElementById("sk-spot-service");
+  var spotQuote = document.getElementById("sk-spot-quote");
+  var spotAv = document.getElementById("sk-spot-av");
+  var spotName = document.getElementById("sk-spot-name");
+  var spotLoc = document.getElementById("sk-spot-loc");
+  var spotCount = document.getElementById("sk-spot-count");
+  var spotPrev = document.getElementById("sk-spot-prev");
+  var spotNext = document.getElementById("sk-spot-next");
+  var dotsEl = document.getElementById("sk-rv-dots");
+  var pauseBtn = document.getElementById("sk-rv-pause");
+  var nextSetBtn = document.getElementById("sk-rv-next-set");
+  var statusEl = document.getElementById("sk-rv-status");
+  if (!grid) return;
+
+  var PAGE_SIZE = 4;
+  var currentList = REVIEWS;
+  var spotIdx = 0;
+  var pageIdx = 0;
+  var isPaused = false;
+  var isHovered = false;
+  var timerId = null;
+
+  function pad2(n) { return n < 10 ? "0" + n : String(n); }
+  function totalPages() { return Math.max(1, Math.ceil(currentList.length / PAGE_SIZE)); }
+
+  function updateSpotlight(globalIdx) {
+    if (!currentList.length) return;
+    spotIdx = (globalIdx + currentList.length) % currentList.length;
+    var r = currentList[spotIdx];
+    if (spotSvc) spotSvc.textContent = "✓ Verified " + r.service;
+    if (spotQuote) spotQuote.textContent = r.quote;
+    if (spotAv) spotAv.textContent = r.initials;
+    if (spotName) spotName.textContent = r.name;
+    if (spotLoc) spotLoc.textContent = r.location + " • " + r.time;
+    if (spotCount) spotCount.textContent = pad2(spotIdx + 1) + " / " + pad2(currentList.length);
+    grid.querySelectorAll(".sk-rv-row").forEach(function (el) {
+      el.classList.toggle("is-featured", Number(el.getAttribute("data-gidx")) === spotIdx);
+    });
+  }
+
+  function renderDots() {
+    if (!dotsEl) return;
+    dotsEl.innerHTML = "";
+    var tp = totalPages();
+    for (var i = 0; i < tp; i++) {
+      (function (p) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "sk-rv-dot-btn" + (p === pageIdx ? " is-active" : "");
+        b.setAttribute("aria-label", "Show review set " + (p + 1));
+        b.addEventListener("click", function () { showPage(p, true); });
+        dotsEl.appendChild(b);
+      })(i);
+    }
+  }
+
+  function renderVisibleSlice() {
+    grid.innerHTML = "";
+    var start = pageIdx * PAGE_SIZE;
+    var slice = currentList.slice(start, start + PAGE_SIZE);
+
+    slice.forEach(function (r, localIdx) {
+      var gIdx = start + localIdx;
+      var card = document.createElement("article");
+      card.className = "sk-rv-row" + (localIdx === 1 || localIdx === 2 ? " is-accent" : "") + (gIdx === spotIdx ? " is-featured" : "");
+      card.setAttribute("data-gidx", String(gIdx));
+
+      var head = document.createElement("div");
+      head.className = "sk-rv-row-head";
+
+      var author = document.createElement("div");
+      author.className = "sk-rv-author";
+      var av = document.createElement("div");
+      av.className = "sk-rv-avatar";
+      av.setAttribute("aria-hidden", "true");
+      av.textContent = r.initials;
+      var metaWrap = document.createElement("div");
+      var nm = document.createElement("h3");
+      nm.className = "sk-rv-name";
+      nm.textContent = r.name;
+      var loc = document.createElement("p");
+      loc.className = "sk-rv-loc";
+      loc.textContent = r.location + " • " + r.time;
+      metaWrap.appendChild(nm);
+      metaWrap.appendChild(loc);
+      author.appendChild(av);
+      author.appendChild(metaWrap);
+
+      var pill = document.createElement("span");
+      pill.className = "sk-rv-service-pill";
+      pill.textContent = "✓ " + r.service;
+
+      head.appendChild(author);
+      head.appendChild(pill);
+
+      var bq = document.createElement("blockquote");
+      bq.className = "sk-rv-quote";
+      bq.textContent = "“" + r.quote + "”";
+
+      var foot = document.createElement("div");
+      foot.className = "sk-rv-row-foot";
+      var stars = document.createElement("span");
+      stars.className = "sk-rv-stars";
+      stars.setAttribute("aria-label", "5 out of 5 stars");
+      stars.textContent = "★★★★★";
+      var gMeta = document.createElement("span");
+      gMeta.className = "sk-rv-g-meta";
+      gMeta.innerHTML = GOOGLE_G_SVG + "<span>Google Verified</span>";
+      foot.appendChild(stars);
+      foot.appendChild(gMeta);
+
+      card.appendChild(head);
+      card.appendChild(bq);
+      card.appendChild(foot);
+
+      card.addEventListener("click", function () { updateSpotlight(gIdx); });
+      grid.appendChild(card);
+    });
+
+    renderDots();
+  }
+
+  function showPage(nextPage, animate) {
+    var tp = totalPages();
+    pageIdx = ((nextPage % tp) + tp) % tp;
+    spotIdx = pageIdx * PAGE_SIZE;
+
+    if (animate) {
+      grid.classList.add("is-swapping");
+      setTimeout(function () {
+        renderVisibleSlice();
+        updateSpotlight(spotIdx);
+        grid.classList.remove("is-swapping");
+      }, 220);
+    } else {
+      renderVisibleSlice();
+      updateSpotlight(spotIdx);
+    }
+  }
+
+  function startAutoRotate() {
+    if (timerId) clearInterval(timerId);
+    timerId = setInterval(function () {
+      if (isPaused || isHovered) return;
+      if (totalPages() > 1) {
+        showPage(pageIdx + 1, true);
+      } else if (currentList.length > 1) {
+        updateSpotlight(spotIdx + 1);
+      }
+    }, 5500);
+  }
+
+  if (wallSec) {
+    wallSec.addEventListener("mouseenter", function () { isHovered = true; });
+    wallSec.addEventListener("mouseleave", function () { isHovered = false; });
+  }
+  if (pauseBtn) {
+    pauseBtn.addEventListener("click", function () {
+      isPaused = !isPaused;
+      pauseBtn.textContent = isPaused ? "Resume" : "Pause";
+      if (statusEl) statusEl.textContent = isPaused ? "Paused" : "Auto-interchanging • Hover to pause";
+    });
+  }
+  if (nextSetBtn) {
+    nextSetBtn.addEventListener("click", function () {
+      if (totalPages() > 1) showPage(pageIdx + 1, true);
+      else updateSpotlight(spotIdx + 1);
+    });
+  }
+  if (spotPrev) {
+    spotPrev.addEventListener("click", function () {
+      var prevIdx = (spotIdx - 1 + currentList.length) % currentList.length;
+      var targetPage = Math.floor(prevIdx / PAGE_SIZE);
+      if (targetPage !== pageIdx) { pageIdx = targetPage; renderVisibleSlice(); }
+      updateSpotlight(prevIdx);
+    });
+  }
+  if (spotNext) {
+    spotNext.addEventListener("click", function () {
+      var nextIdx = (spotIdx + 1) % currentList.length;
+      var targetPage = Math.floor(nextIdx / PAGE_SIZE);
+      if (targetPage !== pageIdx) { pageIdx = targetPage; renderVisibleSlice(); }
+      updateSpotlight(nextIdx);
+    });
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      var key = tab.getAttribute("data-filter") || "all";
+      tabs.forEach(function (t) {
+        var a = t === tab;
+        t.classList.toggle("is-active", a);
+        t.setAttribute("aria-selected", a ? "true" : "false");
+      });
+      currentList = key === "all" ? REVIEWS : REVIEWS.filter(function (r) { return r.cat === key; });
+      showPage(0, false);
+    });
+  });
+
+  showPage(0, false);
+  startAutoRotate();
+})();
+</script>
