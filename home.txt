@@ -105,12 +105,12 @@
     overflow: hidden;
   }
   .sk-hm-vid-layer { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
-  .sk-hm-vid-layer video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; }
+  .sk-hm-vid-layer video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; display: block; opacity: 1; }
   .sk-hm-vid-scrim {
     position: absolute; inset: 0; z-index: 1; pointer-events: none;
     background:
-      radial-gradient(circle at 14% 20%, rgba(10,95,94,0.46) 0%, transparent 55%),
-      linear-gradient(115deg, rgba(2,28,27,0.95) 0%, rgba(3,37,36,0.88) 54%, rgba(3,37,36,0.8) 100%);
+      radial-gradient(circle at 20% 25%, rgba(10,95,94,0.26) 0%, transparent 55%),
+      linear-gradient(115deg, rgba(2,28,27,0.46) 0%, rgba(3,37,36,0.52) 52%, rgba(3,37,36,0.62) 100%);
   }
   @media (max-width: 768px) {
     .sk-hm-vid-layer, .sk-hm-vid-layer video { display: none !important; }
@@ -613,13 +613,50 @@
 
   /* SK-LEFT-ALIGN-START */
 
-  .sk-hm-hero, .sk-hm-final { padding-top: clamp(58px, 6.5vw, 88px) !important; }
+  .sk-hm-hero, .sk-hm-final {
+    padding-top: clamp(48px, 5.5vw, 76px) !important;
+    padding-bottom: clamp(48px, 5.5vw, 76px) !important;
+  }
+  #sk-home-hero .sk-q-card {
+    background: rgba(255, 255, 255, 0.84) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1.5px solid rgba(255, 210, 63, 0.48) !important;
+  }
+  #sk-home-hero .sk-q-input,
+  #sk-home-hero .sk-q-textarea,
+  #sk-home-hero .sk-svc-trigger {
+    background: rgba(255, 255, 255, 0.9) !important;
+  }
+  #sk-home-hero .sk-hm-h1,
+  #sk-home-hero .sk-hm-hero-sub {
+    text-shadow: 0 2px 14px rgba(2, 28, 27, 0.55);
+  }
   @media (min-width: 960px) {
-    .sk-hm-hero-grid, .sk-hm-final-grid { grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr) !important; }
+    .sk-hm-hero-grid, .sk-hm-final-grid {
+      max-width: 1220px !important;
+      width: 100% !important;
+      grid-template-columns: minmax(0, 480px) minmax(0, 1fr) !important;
+      gap: clamp(28px, 3.8vw, 52px) !important;
+      align-items: start !important;
+    }
     .sk-hm-hero-grid > .sk-q-card,
-    .sk-hm-final-grid > .sk-q-card { order: 1 !important; margin-left: 0 !important; margin-right: auto !important; }
+    .sk-hm-final-grid > .sk-q-card {
+      order: 1 !important;
+      width: 100% !important;
+      max-width: 480px !important;
+      margin-top: 14px !important;
+      margin-left: 0 !important;
+      margin-right: auto !important;
+      justify-self: stretch !important;
+    }
     .sk-hm-hero-grid > div:not(.sk-q-card),
-    .sk-hm-final-grid > div:not(.sk-q-card) { order: 2 !important; }
+    .sk-hm-final-grid > div:not(.sk-q-card) {
+      order: 2 !important;
+      min-width: 0 !important;
+    }
+    .sk-hm-hero .sk-hm-h1 { font-size: clamp(28px, 3.4vw, 46px) !important; }
+    .sk-hm-hero .sk-hm-trust-grid { max-width: 100% !important; }
   }
   .sk-q-card { margin-left: 0 !important; }
   /* SK-LEFT-ALIGN-END */
@@ -695,7 +732,10 @@
        ====================================================================== -->
   <section class="sk-hm-hero" id="sk-home-hero" aria-labelledby="sk-hm-h1">
     <div class="sk-hm-vid-layer" aria-hidden="true">
-      <video id="sk-hm-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata"></video>
+      <video id="sk-hm-bg-vid" autoplay muted loop playsinline preload="auto">
+        <source src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" type="video/mp4">
+        <source src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" type="video/quicktime">
+      </video>
     </div>
     <div class="sk-hm-vid-scrim" aria-hidden="true"></div>
 

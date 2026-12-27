@@ -1959,6 +1959,7 @@
       var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
+        service_section: "End of Lease & Residential",
         source: "End of Lease Workbench (" + (wb.getAttribute("data-el-wb") || "page") + ")",
         service: "End of Lease Cleaning",
         items: t.lines.join(" | "),
@@ -2254,8 +2255,9 @@
       var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
+        service_section: "End of Lease & Residential",
         source: "Book End of Lease Cleaning Form",
-        service: "End of Lease Cleaning (" + sizeSel.value + ")",
+        service: "End of Lease Cleaning",
         items: res.lines.join(" | "),
         total_items: res.lines.length,
         base_subtotal: res.base,

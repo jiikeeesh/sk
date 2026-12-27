@@ -803,8 +803,8 @@
                 </div>
                 <div class="sk-el-items-group" data-el-panel="detail">
                   
-                  <div class="sk-el-tile" data-item-id="air-oven" data-cat="detail" data-label="Guest Oven / BBQ Degrease" data-price="59">
-                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Oven / BBQ Quick Degrease</div><div class="sk-el-tile-rate">$59 + GST • Post-stay grease lift</div></div>
+                  <div class="sk-el-tile" data-item-id="air-oven" data-cat="detail" data-label="Guest Kitchen & Grill Wipe" data-price="59">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Kitchen &amp; Grill Quick Degrease</div><div class="sk-el-tile-rate">$59 + GST • Post-stay grease lift</div></div>
                     <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
                   </div>
                   <div class="sk-el-tile" data-item-id="air-balc" data-cat="detail" data-label="Balcony Glass & Outdoor Table" data-price="45">
@@ -1027,8 +1027,8 @@
                 <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Urgent spill/stain lift</span><span class="sk-bk-addon-rate">$69 per spot</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon is-extra" data-bk-addon="oven" data-label="Oven / BBQ degrease" data-price="59">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Oven / BBQ degrease</span><span class="sk-bk-addon-rate">$59 per unit</span></span></label>
+              <div class="sk-bk-addon is-extra" data-bk-addon="oven" data-label="Guest kitchen & grill degrease" data-price="59">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Kitchen &amp; grill degrease</span><span class="sk-bk-addon-rate">$59 per unit</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
               <div class="sk-bk-addon is-extra" data-bk-addon="fridge" data-label="Fridge clear & sanitise" data-price="29">
@@ -1442,8 +1442,8 @@
                 </div>
                 <div class="sk-el-items-group" data-el-panel="detail">
                   
-                  <div class="sk-el-tile" data-item-id="air-oven" data-cat="detail" data-label="Guest Oven / BBQ Degrease" data-price="59">
-                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Oven / BBQ Quick Degrease</div><div class="sk-el-tile-rate">$59 + GST • Post-stay grease lift</div></div>
+                  <div class="sk-el-tile" data-item-id="air-oven" data-cat="detail" data-label="Guest Kitchen & Grill Wipe" data-price="59">
+                    <div class="sk-el-tile-info"><div class="sk-el-tile-name">Kitchen &amp; Grill Quick Degrease</div><div class="sk-el-tile-rate">$59 + GST • Post-stay grease lift</div></div>
                     <div class="sk-el-stepper"><button type="button" class="sk-el-sbtn sk-el-sminus" disabled>−</button><span class="sk-el-qty">0</span><button type="button" class="sk-el-sbtn sk-el-splus">+</button></div>
                   </div>
                   <div class="sk-el-tile" data-item-id="air-balc" data-cat="detail" data-label="Balcony Glass & Outdoor Table" data-price="45">
@@ -1579,7 +1579,7 @@
     notes: ""
   };
 
-  var ITEM_META = {"air-1b":{"cat":"listing","label":"Studio / 1 Bed Airbnb Turnover","price":119},"air-2b":{"cat":"listing","label":"2 Bed Airbnb Turnover Clean","price":159},"air-3b":{"cat":"listing","label":"3+ Bed Holiday Home Turnover","price":219},"air-bed":{"cat":"linen","label":"Strip & Hotel-Stage Bed (Host Linen)","price":22},"air-wash":{"cat":"linen","label":"Wash & Dry Linen Load On-Site","price":29},"air-stock":{"cat":"linen","label":"Toiletries, Coffee & Welcome Restock","price":19},"air-oven":{"cat":"detail","label":"Guest Oven / BBQ Degrease","price":59},"air-balc":{"cat":"detail","label":"Balcony Glass & Outdoor Table","price":45},"air-fridge":{"cat":"detail","label":"Guest Fridge Clear & Sanitise","price":29},"air-stain":{"cat":"soft","label":"Urgent Carpet / Sofa Spill Extract","price":69},"air-sofa":{"cat":"soft","label":"Lounge Steam & Deodorise","price":109},"air-mat":{"cat":"soft","label":"Mattress Steam Sanitise","price":65}};
+  var ITEM_META = {"air-1b":{"cat":"listing","label":"Studio / 1 Bed Airbnb Turnover","price":119},"air-2b":{"cat":"listing","label":"2 Bed Airbnb Turnover Clean","price":159},"air-3b":{"cat":"listing","label":"3+ Bed Holiday Home Turnover","price":219},"air-bed":{"cat":"linen","label":"Strip & Hotel-Stage Bed (Host Linen)","price":22},"air-wash":{"cat":"linen","label":"Wash & Dry Linen Load On-Site","price":29},"air-stock":{"cat":"linen","label":"Toiletries, Coffee & Welcome Restock","price":19},"air-oven":{"cat":"detail","label":"Guest Kitchen & Grill Wipe","price":59},"air-balc":{"cat":"detail","label":"Balcony Glass & Outdoor Table","price":45},"air-fridge":{"cat":"detail","label":"Guest Fridge Clear & Sanitise","price":29},"air-stain":{"cat":"soft","label":"Urgent Carpet / Sofa Spill Extract","price":69},"air-sofa":{"cat":"soft","label":"Lounge Steam & Deodorise","price":109},"air-mat":{"cat":"soft","label":"Mattress Steam Sanitise","price":65}};
   var BUNDLE_DISCOUNT = 20;
   var SERVICE_LABEL = "Airbnb Cleaning";
   var STEP2_LABEL = "Window";
@@ -1760,6 +1760,7 @@
       var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
+        service_section: "End of Lease & Residential",
         source: SERVICE_LABEL + " Workbench (" + (wb.getAttribute("data-el-wb") || "page") + ")",
         service: SERVICE_LABEL,
         items: t.lines.join(" | "),
@@ -1958,8 +1959,9 @@
       var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
+        service_section: "End of Lease & Residential",
         source: "Book " + SERVICE_LABEL + " Form",
-        service: SERVICE_LABEL + " (" + sizeSel.value + ")",
+        service: SERVICE_LABEL,
         items: res.lines.join(" | "),
         total_items: res.lines.length,
         base_subtotal: res.base,

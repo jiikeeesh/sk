@@ -1761,6 +1761,7 @@
       var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
+        service_section: "End of Lease & Residential",
         source: SERVICE_LABEL + " Workbench (" + (wb.getAttribute("data-el-wb") || "page") + ")",
         service: SERVICE_LABEL,
         items: t.lines.join(" | "),
@@ -1959,8 +1960,9 @@
       var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
+        service_section: "End of Lease & Residential",
         source: "Book " + SERVICE_LABEL + " Form",
-        service: SERVICE_LABEL + " (" + sizeSel.value + ")",
+        service: SERVICE_LABEL,
         items: res.lines.join(" | "),
         total_items: res.lines.length,
         base_subtotal: res.base,
