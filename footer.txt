@@ -322,10 +322,14 @@
     border-radius: 16px;
     background: rgba(255, 255, 255, 0.05);
     border: 1px solid rgba(255, 255, 255, 0.13);
+    width: fit-content;
+    max-width: 100%;
+    margin: 22px auto 0;
+    padding: 10px 18px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 14px;
+    justify-content: center;
+    gap: 16px;
     flex-wrap: wrap;
   }
 
@@ -391,12 +395,14 @@
   #sk-footer .sk-pay-badge--eftpos { background: #004b87; color: #ffffff; border-color: #2563eb; font-size: 11px; text-transform: lowercase; }
   #sk-footer .sk-pay-badge--apple { background: #0f172a; color: #ffffff; border-color: rgba(255,255,255,0.28); }
   #sk-footer .sk-pay-badge--gpay { color: #1e293b; }
+  #sk-footer .sk-pay-badge--qr { background: #032524; color: #ffffff; border-color: rgba(255,210,63,0.55); gap: 5px; }
+  #sk-footer .sk-pay-badge--qr svg { width: 14px; height: 14px; stroke: #ffd23f; fill: none; stroke-width: 2.1; }
   #sk-footer .sk-pay-badge svg { display: block; height: 18px; width: auto; }
 
   /* BOTTOM LEGAL BAR */
   #sk-footer .sk-legal {
     border-top: 1px solid rgba(255, 255, 255, 0.14);
-    margin-top: 34px;
+    margin-top: 22px;
     padding-top: 18px;
     display: flex;
     justify-content: space-between;
@@ -577,7 +583,7 @@
     <div class="sk-pay-bar" role="region" aria-label="Accepted Payment Methods">
       <div class="sk-pay-meta">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        <span>Cards &amp; Tap-to-Pay Accepted</span>
+        <span>Cards &amp; QR Accepted</span>
         <span class="sk-pay-sq">Powered by Square</span>
       </div>
       <div class="sk-pay-cards">
@@ -592,6 +598,10 @@
         <span class="sk-pay-badge sk-pay-badge--eftpos" title="Australian eftpos Debit">eftpos</span>
         <span class="sk-pay-badge sk-pay-badge--apple" title="Apple Pay">Apple Pay</span>
         <span class="sk-pay-badge sk-pay-badge--gpay" title="Google Pay">G Pay</span>
+        <span class="sk-pay-badge sk-pay-badge--qr" title="QR Code Payment">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3m-7 7h3"/></svg>
+          <span>QR Pay</span>
+        </span>
       </div>
     </div>
 

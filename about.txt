@@ -1010,19 +1010,20 @@
   </section>
 
   <!-- ACCEPTED PAYMENTS BAND (POWERED BY SQUARE) -->
-  <section style="background:#f0f9f7;border-top:1px solid #d5ebe5;padding:22px clamp(16px,4vw,48px);" aria-label="Accepted Payment Methods">
-    <div style="max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
+  <section style="background:#f0f9f7;border-top:1px solid #d5ebe5;padding:14px 16px;" aria-label="Accepted Payment Methods">
+    <div style="max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
       <div style="display:flex;align-items:center;gap:9px;font-size:13px;font-weight:800;color:#032524;">
-        <span>Cards &amp; Contactless Accepted</span>
+        <span>Cards &amp; QR Accepted</span>
         <span style="padding:3px 10px;border-radius:999px;background:#032524;color:#ffd23f;font-size:11px;font-weight:900;">Powered by Square</span>
       </div>
-      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+      <div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:center;">
         <span style="display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:50px;padding:0 9px;border-radius:7px;background:#ffffff;border:1px solid #cbd5e1;color:#1a1f71;font-style:italic;font-size:12.5px;font-weight:900;">VISA</span>
         <span style="display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:50px;padding:0 9px;border-radius:7px;background:#ffffff;border:1px solid #cbd5e1;" aria-label="Mastercard"><svg style="height:17px;width:auto;display:block;" viewBox="0 0 36 22"><circle cx="13" cy="11" r="8" fill="#eb001b"/><circle cx="23" cy="11" r="8" fill="#f79e1b" fill-opacity="0.9"/></svg></span>
         <span style="display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:50px;padding:0 9px;border-radius:7px;background:#006fcf;color:#ffffff;font-size:10.5px;font-weight:900;">AMEX</span>
         <span style="display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:50px;padding:0 9px;border-radius:7px;background:#004b87;color:#ffffff;font-size:11px;font-weight:900;">eftpos</span>
         <span style="display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:56px;padding:0 9px;border-radius:7px;background:#0f172a;color:#ffffff;font-size:11px;font-weight:900;">Apple Pay</span>
         <span style="display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:50px;padding:0 9px;border-radius:7px;background:#ffffff;border:1px solid #cbd5e1;color:#1e293b;font-size:11px;font-weight:900;">G Pay</span>
+        <span style="display:inline-flex;align-items:center;justify-content:center;gap:5px;height:30px;padding:0 10px;border-radius:7px;background:#032524;border:1px solid rgba(255,210,63,0.55);color:#ffffff;font-size:11px;font-weight:900;"><svg style="width:13px;height:13px;stroke:#ffd23f;fill:none;stroke-width:2.1;" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3m-7 7h3"/></svg><span>QR Pay</span></span>
       </div>
     </div>
   </section>

@@ -780,8 +780,8 @@
           </div>
         </div>
 
-        <div class="sk-hm-pay-strip" role="region" aria-label="Accepted payment cards via Square">
-          <span class="sk-hm-pay-lbl"><span>Cards Accepted</span><span class="sk-hm-pay-sq">Square</span></span>
+        <div class="sk-hm-pay-strip" role="region" aria-label="Accepted payment cards and QR via Square">
+          <span class="sk-hm-pay-lbl"><span>Cards &amp; QR Accepted</span><span class="sk-hm-pay-sq">Square</span></span>
           <div class="sk-hm-pay-logos">
             <span class="sk-hm-pbadge sk-hm-pbadge--visa">VISA</span>
             <span class="sk-hm-pbadge" aria-label="Mastercard"><svg viewBox="0 0 36 22"><circle cx="13" cy="11" r="8" fill="#eb001b"/><circle cx="23" cy="11" r="8" fill="#f79e1b" fill-opacity="0.9"/></svg></span>
@@ -789,6 +789,7 @@
             <span class="sk-hm-pbadge sk-hm-pbadge--eftpos">eftpos</span>
             <span class="sk-hm-pbadge sk-hm-pbadge--apple">Apple Pay</span>
             <span class="sk-hm-pbadge">G Pay</span>
+            <span class="sk-hm-pbadge" style="background:#032524;color:#ffffff;border:1px solid rgba(255,210,63,0.55);gap:4px;"><svg style="width:12px;height:12px;stroke:#ffd23f;fill:none;stroke-width:2.1;" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zm4 4h3v3h-3zm0-4h3m-7 7h3"/></svg>QR Pay</span>
           </div>
         </div>
       </div>
