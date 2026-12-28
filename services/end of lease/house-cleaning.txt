@@ -1239,7 +1239,7 @@
           <div>
             <div class="sk-ba-pills" id="sk-eba-pills">
               <button type="button" class="sk-ba-pill is-active" data-ba-idx="0">Hallway Reset</button>
-              <button type="button" class="sk-ba-pill" data-ba-idx="1">Door & Frame Detail</button>
+              <button type="button" class="sk-ba-pill" data-ba-idx="1">Living Room Reset</button>
             </div>
             <h3 id="sk-eba-title">Hallway, Skirting & Floor Clean</h3>
             <p id="sk-eba-meta" style="color:#99f6e4;font-weight:700;margin-bottom:8px;">Greater Sydney • Detailed Home Reset</p>
@@ -1992,7 +1992,7 @@
   });
 
   /* 4. BEFORE / AFTER SLIDER */
-  var BA_DATA = [{"pill":"Hallway Reset","title":"Hallway, Skirting & Floor Clean","meta":"Greater Sydney • Detailed Home Reset","desc":"Lifted stubborn scuff marks, edge dust, and dull floor film to restore a bright, fresh home entry.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp"},{"pill":"Door & Frame Detail","title":"Door Panel & Handle Detailing","meta":"Greater Sydney • High-Touch Sanitise","desc":"Removed everyday fingerprints, scuffs, and dust along painted doors and handles safely.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-before.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-after.webp"}];
+  var BA_DATA = [{"pill":"Hallway Reset","title":"Hallway, Skirting & Floor Clean","meta":"Greater Sydney • Detailed Home Reset","desc":"Lifted stubborn scuff marks, edge dust, and dull floor film to restore a bright, fresh home entry.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp"},{"pill":"Living Room Reset","title":"Living Room & Floor Deep Reset","meta":"Greater Sydney • High-Touch Sanitise","desc":"Detailed living area floors, skirting boards, and window tracks for a bright, fresh Sydney home.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg"}];
   var baRange = document.getElementById("sk-eba-range");
   var baBwrap = document.getElementById("sk-eba-bwrap");
   var baLine = document.getElementById("sk-eba-line");
@@ -2580,3 +2580,30 @@
 </style>
 <!-- SK-Q60-BRAND-POLISH-END -->
 <!-- SK-CHK-ALL-STYLE --><style>.sk-chk-panel.is-active + .sk-chk-panel.is-active { margin-top: 22px; padding-top: 22px; border-top: 1.5px solid #e2e8f0; }</style>
+
+<!-- SK-BA-IMG-FALLBACK-START -->
+<script>
+(function(){
+  ["sk-eba-before","sk-eba-after"].forEach(function(id){
+    var img = document.getElementById(id);
+    if (!img) return;
+    var isAfter = id === "sk-eba-after";
+    var exts = [".jpeg", ".png", "-scaled.jpg", ".webp"];
+    img.addEventListener("error", function(){
+      var step = Number(img.getAttribute("data-fb-step") || 0);
+      var base = img.getAttribute("data-fb-base") || img.src.replace(/\.(jpg|jpeg|png|webp)$/i, "");
+      if (!img.getAttribute("data-fb-base")) img.setAttribute("data-fb-base", base);
+      if (step < exts.length) {
+        img.setAttribute("data-fb-step", String(step + 1));
+        img.src = base + exts[step];
+      } else if (step === exts.length) {
+        img.setAttribute("data-fb-step", String(step + 1));
+        img.src = isAfter
+          ? "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg"
+          : "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg";
+      }
+    });
+  });
+})();
+</script>
+<!-- SK-BA-IMG-FALLBACK-END -->

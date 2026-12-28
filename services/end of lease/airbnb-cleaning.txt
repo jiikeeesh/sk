@@ -679,6 +679,7 @@
         <nav class="sk-el-crumb" aria-label="Breadcrumb">
           <a href="/">Home</a><span>/</span>
           <a href="https://squeakykleaners.com.au/services/">Services</a><span>/</span>
+          <a href="https://squeakykleaners.com.au/end-of-lease-residential/">End of Lease &amp; Residential</a><span>/</span>
           <span>Airbnb Cleaning</span>
         </nav>
         <div>
@@ -999,7 +1000,7 @@
       </div>
 
       <div class="sk-keys-banner">
-        <img class="sk-keys-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/couch-after-clean.webp" alt="Freshly staged Airbnb lounge and upholstery Sydney" loading="lazy">
+        <img class="sk-keys-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-k-after.webp" alt="Freshly staged Airbnb lounge and upholstery Sydney" loading="lazy">
         <div>
           <h3>Photo-Verified <span>5-Star Guest Handover</span> Every Stay</h3>
           <p>Managing multiple Sydney listings? We send completion photos, flag guest damage immediately, and provide clean monthly ABN GST invoices.</p>
@@ -2072,6 +2073,7 @@
   body #sk-eol-page .sk-el-hero,
   body #sk-hs-page .sk-el-hero,
   body #sk-ab-page .sk-el-hero,
+  body #sk-air-page .sk-el-hero,
   body #sk-eol-bottom,
   body #sk-hs-bottom,
   body #sk-ab-bottom {
@@ -2082,7 +2084,8 @@
     body section.sk-el-hero .sk-el-inner,
     body #sk-eol-page .sk-el-inner,
     body #sk-hs-page .sk-el-inner,
-    body #sk-ab-page .sk-el-inner {
+    body #sk-ab-page .sk-el-inner,
+    body #sk-air-page .sk-el-inner {
       display: grid !important;
       grid-template-columns: minmax(0, 520px) minmax(0, 1fr) !important;
       max-width: 1220px !important;
@@ -2094,7 +2097,8 @@
     body section.sk-el-hero .sk-el-inner > .sk-el-wb,
     body #sk-eol-page .sk-el-inner > .sk-el-wb,
     body #sk-hs-page .sk-el-inner > .sk-el-wb,
-    body #sk-ab-page .sk-el-inner > .sk-el-wb {
+    body #sk-ab-page .sk-el-inner > .sk-el-wb,
+    body #sk-air-page .sk-el-inner > .sk-el-wb {
       grid-column: 1 !important;
       grid-row: 1 !important;
       order: 1 !important;
@@ -2105,7 +2109,8 @@
     body section.sk-el-hero .sk-el-inner > div:not(.sk-el-wb),
     body #sk-eol-page .sk-el-inner > div:not(.sk-el-wb),
     body #sk-hs-page .sk-el-inner > div:not(.sk-el-wb),
-    body #sk-ab-page .sk-el-inner > div:not(.sk-el-wb) {
+    body #sk-ab-page .sk-el-inner > div:not(.sk-el-wb),
+    body #sk-air-page .sk-el-inner > div:not(.sk-el-wb) {
       grid-column: 2 !important;
       grid-row: 1 !important;
       order: 2 !important;
@@ -2114,7 +2119,8 @@
     body section.sk-el-hero .sk-el-trust-grid,
     body #sk-eol-page .sk-el-trust-grid,
     body #sk-hs-page .sk-el-trust-grid,
-    body #sk-ab-page .sk-el-trust-grid {
+    body #sk-ab-page .sk-el-trust-grid,
+    body #sk-air-page .sk-el-trust-grid {
       display: grid !important;
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
       gap: 10px !important;

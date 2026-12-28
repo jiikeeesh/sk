@@ -1335,9 +1335,9 @@
 
       <div class="sk-ba-stage">
         <div class="sk-split-box">
-          <img id="sk-eba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-after.webp" alt="After end of lease door and frame cleaning Sydney">
+          <img id="sk-eba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg" alt="After end of lease door and frame cleaning Sydney">
           <div class="sk-split-before-wrap" id="sk-eba-bwrap">
-            <img id="sk-eba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-before.webp" alt="Before end of lease door cleaning Sydney">
+            <img id="sk-eba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg" alt="Before end of lease door cleaning Sydney">
           </div>
           <span class="sk-split-pill sk-split-pill--b">Before</span>
           <span class="sk-split-pill sk-split-pill--a">After</span>
@@ -1348,12 +1348,12 @@
         <div class="sk-ba-info" aria-live="polite">
           <div>
             <div class="sk-ba-pills" id="sk-eba-pills">
-              <button type="button" class="sk-ba-pill is-active" data-ba-idx="0">Door & Frame Detail</button>
+              <button type="button" class="sk-ba-pill is-active" data-ba-idx="0">Vacate Room Reset</button>
               <button type="button" class="sk-ba-pill" data-ba-idx="1">Hallway & Skirting</button>
             </div>
-            <h3 id="sk-eba-title">Door, Handle & Frame Detailing</h3>
+            <h3 id="sk-eba-title">Full Vacate Room & Floor Reset</h3>
             <p id="sk-eba-meta" style="color:#99f6e4;font-weight:700;margin-bottom:8px;">Greater Sydney • Passed Final Inspection</p>
-            <p id="sk-eba-desc">Removed built-up hand marks, scuffs, and dust along panels and frames without dulling the paintwork.</p>
+            <p id="sk-eba-desc">Complete empty-property floor, skirting, and window-frame reset ready for final real-estate handover.</p>
           </div>
           <a href="#sk-eol-hero-wb" class="sk-el-btn-primary" style="width:100%;">Quote My Bond Clean ↑</a>
         </div>
@@ -1936,7 +1936,7 @@
 
   /* 2. INTERACTIVE BEFORE / AFTER END OF LEASE SLIDER */
   var BA_DATA = [
-    { title: "Door, Handle & Frame Detailing", meta: "Greater Sydney • Passed Final Inspection", desc: "Removed built-up hand marks, scuffs, and dust along panels and frames without dulling the paintwork.", before:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-before.webp",after:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-after.webp" },
+    { title: "Full Vacate Room & Floor Reset", meta: "Greater Sydney • Passed Final Inspection", desc: "Complete empty-property floor, skirting, and window-frame reset ready for final real-estate handover.", before:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg",after:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg" },
     { title: "Hallway, Skirting & Floor Reset", meta: "Greater Sydney • Agency Walkthrough Ready", desc: "Detailed skirting boards, edges, and hallway flooring so the property shines from the moment the front door opens.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp" }
   ];
 
@@ -2911,3 +2911,30 @@
 </style>
 <!-- SK-Q60-BRAND-POLISH-END -->
 <!-- SK-CHK-ALL-STYLE --><style>.sk-chk-panel.is-active + .sk-chk-panel.is-active { margin-top: 22px; padding-top: 22px; border-top: 1.5px solid #e2e8f0; }</style>
+
+<!-- SK-BA-IMG-FALLBACK-START -->
+<script>
+(function(){
+  ["sk-eba-before","sk-eba-after"].forEach(function(id){
+    var img = document.getElementById(id);
+    if (!img) return;
+    var isAfter = id === "sk-eba-after";
+    var exts = [".jpeg", ".png", "-scaled.jpg", ".webp"];
+    img.addEventListener("error", function(){
+      var step = Number(img.getAttribute("data-fb-step") || 0);
+      var base = img.getAttribute("data-fb-base") || img.src.replace(/\.(jpg|jpeg|png|webp)$/i, "");
+      if (!img.getAttribute("data-fb-base")) img.setAttribute("data-fb-base", base);
+      if (step < exts.length) {
+        img.setAttribute("data-fb-step", String(step + 1));
+        img.src = base + exts[step];
+      } else if (step === exts.length) {
+        img.setAttribute("data-fb-step", String(step + 1));
+        img.src = isAfter
+          ? "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg"
+          : "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg";
+      }
+    });
+  });
+})();
+</script>
+<!-- SK-BA-IMG-FALLBACK-END -->
