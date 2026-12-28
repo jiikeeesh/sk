@@ -1698,6 +1698,118 @@
     margin-top: 8px; padding-top: 8px; border-top: 1px dashed #99d5c9;
     font-size: 15px; font-weight: 900; color: #032524;
   }
+  /* === COMPACT BOOKING + 5 AUTO-COLLAPSING SUBCATEGORIES (HERO & BOTTOM) === */
+  #sk-cc-hero-calc .sk-cc-acc-stack,
+  #sk-mattress-calc .sk-cc-acc-stack {
+    display: flex; flex-direction: column; gap: 7px; margin-bottom: 10px;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-item,
+  #sk-mattress-calc .sk-cc-acc-item {
+    border: 1.5px solid #cde4de; border-radius: 13px; background: #ffffff; overflow: hidden;
+    transition: border-color .2s ease, box-shadow .2s ease;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open,
+  #sk-mattress-calc .sk-cc-acc-item.is-open {
+    border-color: #0a5f5e; box-shadow: 0 8px 20px rgba(3,37,36,0.09);
+  }
+  #sk-cc-hero-calc .sk-cc-acc-head,
+  #sk-mattress-calc .sk-cc-acc-head {
+    width: 100% !important; display: flex !important; align-items: center !important;
+    justify-content: space-between !important; gap: 10px !important;
+    padding: 10px 12px !important; margin: 0 !important; border: none !important;
+    background: #f5fbf9 !important; color: #032524 !important; cursor: pointer !important;
+    text-align: left !important; font-family: inherit !important; transition: background .18s ease;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open > .sk-cc-acc-head,
+  #sk-mattress-calc .sk-cc-acc-item.is-open > .sk-cc-acc-head {
+    background: linear-gradient(125deg, #032524 0%, #0a5f5e 100%) !important; color: #ffffff !important;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-head-left,
+  #sk-mattress-calc .sk-cc-acc-head-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  #sk-cc-hero-calc .sk-cc-acc-ico,
+  #sk-mattress-calc .sk-cc-acc-ico {
+    width: 32px; height: 32px; border-radius: 9px; background: #e6f4f1; color: #0a5f5e;
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-ico svg,
+  #sk-mattress-calc .sk-cc-acc-ico svg {
+    width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2;
+    stroke-linecap: round; stroke-linejoin: round;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open .sk-cc-acc-ico,
+  #sk-mattress-calc .sk-cc-acc-item.is-open .sk-cc-acc-ico { background: rgba(255,210,63,0.2); color: #ffd23f; }
+  #sk-cc-hero-calc .sk-cc-acc-title,
+  #sk-mattress-calc .sk-cc-acc-title { display: block; font-size: 13.2px; font-weight: 900; line-height: 1.2; color: #032524; }
+  #sk-cc-hero-calc .sk-cc-acc-sub,
+  #sk-mattress-calc .sk-cc-acc-sub { display: block; font-size: 10.8px; font-weight: 600; line-height: 1.25; color: #64748b; margin-top: 2px; }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open .sk-cc-acc-title,
+  #sk-mattress-calc .sk-cc-acc-item.is-open .sk-cc-acc-title { color: #ffffff; }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open .sk-cc-acc-sub,
+  #sk-mattress-calc .sk-cc-acc-item.is-open .sk-cc-acc-sub { color: #a7f3d0; }
+  #sk-cc-hero-calc .sk-cc-acc-right,
+  #sk-mattress-calc .sk-cc-acc-right { display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0; }
+  #sk-cc-hero-calc .sk-cc-acc-head .sk-cc-tab-count,
+  #sk-mattress-calc .sk-cc-acc-head .sk-cc-tab-count {
+    position: static !important; transform: none !important; margin: 0 !important;
+    min-width: 22px; height: 22px; padding: 0 7px; border-radius: 999px;
+    background: #0a5f5e; color: #ffffff; font-size: 11px; font-weight: 900;
+    display: none; align-items: center; justify-content: center;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-head .sk-cc-tab-count.has-items,
+  #sk-mattress-calc .sk-cc-acc-head .sk-cc-tab-count.has-items { display: inline-flex !important; }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open .sk-cc-tab-count,
+  #sk-mattress-calc .sk-cc-acc-item.is-open .sk-cc-tab-count { background: #ffd23f; color: #021c1b; }
+  #sk-cc-hero-calc .sk-cc-acc-toggle-ico,
+  #sk-mattress-calc .sk-cc-acc-toggle-ico {
+    width: 24px; height: 24px; border-radius: 50%; background: #e6f4f1; color: #0a5f5e;
+    font-size: 16px; font-weight: 900; line-height: 1;
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open .sk-cc-acc-toggle-ico,
+  #sk-mattress-calc .sk-cc-acc-item.is-open .sk-cc-acc-toggle-ico { background: #ffd23f; color: #021c1b; }
+  #sk-cc-hero-calc .sk-cc-acc-body,
+  #sk-mattress-calc .sk-cc-acc-body { display: none; padding: 9px 10px; background: #ffffff; border-top: 1px solid #e2e8f0; }
+  #sk-cc-hero-calc .sk-cc-acc-item.is-open > .sk-cc-acc-body,
+  #sk-mattress-calc .sk-cc-acc-item.is-open > .sk-cc-acc-body { display: block; }
+  #sk-cc-hero-calc .sk-cc-acc-body .sk-cc-items-group,
+  #sk-mattress-calc .sk-cc-acc-body .sk-cc-items-group { display: grid !important; grid-template-columns: 1fr !important; gap: 7px !important; }
+  #sk-cc-hero-calc .sk-cc-item-row,
+  #sk-mattress-calc .sk-cc-item-row { margin: 0 !important; padding: 9px 10px !important; border-radius: 11px !important; border: 1.5px solid #e2e8f0 !important; background: #f8fafc !important; }
+  #sk-cc-hero-calc .sk-cc-item-row.has-qty,
+  #sk-mattress-calc .sk-cc-item-row.has-qty { border-color: #0a5f5e !important; background: #e6f4f1 !important; }
+  #sk-cc-hero-calc .sk-cc-est-banner,
+  #sk-mattress-calc .sk-cc-est-banner {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    padding: 10px 14px; margin-bottom: 9px; border-radius: 12px;
+    background: linear-gradient(135deg, #021c1b 0%, #0a5f5e 100%);
+    border: 1.5px solid rgba(255,210,63,0.68); color: #e6f4f1;
+    box-shadow: 0 8px 18px rgba(3,37,36,0.18);
+  }
+  #sk-cc-hero-calc .sk-cc-est-label,
+  #sk-mattress-calc .sk-cc-est-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: #a7f3d0; }
+  #sk-cc-hero-calc .sk-cc-est-val,
+  #sk-mattress-calc .sk-cc-est-val { font-size: clamp(20px, 2.2vw, 24px); font-weight: 900; color: #ffd23f; letter-spacing: -0.02em; line-height: 1.1; }
+  #sk-cc-hero-calc .sk-cc-est-val small,
+  #sk-mattress-calc .sk-cc-est-val small { font-size: 12px; font-weight: 800; color: #d1fae5; }
+  #sk-cc-hero-calc .sk-cc-total-num,
+  #sk-mattress-calc .sk-cc-total-num { font-size: clamp(26px, 2.8vw, 32px) !important; line-height: 1.08 !important; }
+  #sk-cc-hero-calc .sk-cc-total-num small,
+  #sk-mattress-calc .sk-cc-total-num small { font-size: 13px !important; font-weight: 800 !important; }
+  #sk-cc-hero-calc .sk-cc-date-row,
+  #sk-mattress-calc .sk-cc-date-row { margin-bottom: 10px; }
+  #sk-cc-hero-calc .sk-cc-hint,
+  #sk-mattress-calc .sk-cc-hint { margin: 0 0 8px; font-size: 11.4px; font-weight: 600; color: #475569; line-height: 1.35; }
+  @media (max-width: 600px) {
+    #sk-cc-hero-calc .sk-cc-acc-head,
+    #sk-mattress-calc .sk-cc-acc-head { padding: 10px 11px !important; }
+    #sk-cc-hero-calc .sk-cc-acc-title,
+    #sk-mattress-calc .sk-cc-acc-title { font-size: 13px; }
+    #sk-cc-hero-calc .sk-cc-acc-sub,
+    #sk-mattress-calc .sk-cc-acc-sub { font-size: 10.5px; }
+    #sk-cc-hero-calc .sk-cc-step-btn,
+    #sk-mattress-calc .sk-cc-step-btn { min-width: 32px !important; height: 32px !important; }
+  }
+  /* === END COMPACT BOOKING REDESIGN === */
   /* SK-LEFT-ALIGN-END */
 </style>
 
@@ -1796,14 +1908,14 @@
       <div id="cc-hero-form-shell">
         <div class="sk-cc-calc-head">
           <div class="sk-cc-calc-top">
-            <h2 class="sk-cc-calc-title">Instant Price Calculator</h2>
+            <h2 class="sk-cc-calc-title">Instant Quote &amp; Booking</h2>
             <span class="sk-cc-live-pill"><i></i>7 Days • Sydney</span>
           </div>
 
           <div class="sk-cc-stepper-nav" aria-label="Calculator steps">
             <button type="button" class="sk-cc-step-node is-current" data-step-nav="1"><span class="sk-cc-step-n">1</span>Items</button>
-            <button type="button" class="sk-cc-step-node" data-step-nav="2"><span class="sk-cc-step-n">2</span>Access</button>
-            <button type="button" class="sk-cc-step-node" data-step-nav="3"><span class="sk-cc-step-n">3</span>Quote</button>
+            <button type="button" class="sk-cc-step-node" data-step-nav="2"><span class="sk-cc-step-n">2</span>Details</button>
+            <button type="button" class="sk-cc-step-node" data-step-nav="3"><span class="sk-cc-step-n">3</span>Book</button>
           </div>
         </div>
 
@@ -1823,42 +1935,21 @@
           <div class="sk-cc-calc-body">
             <p class="sk-cc-error-msg" id="cc-hero-error" role="alert"></p>
 
-            <!-- STEP 1: ITEM STEPPERS (MATTRESS ACTIVE BY DEFAULT) -->
+            <!-- STEP 1: COMPACT STARTING ESTIMATE + 5 COLLAPSIBLE SUBCATEGORIES -->
             <div class="sk-cc-pane is-active" data-cc-step="1">
-              <div class="sk-cc-cat-tabs" id="cc-hero-cat-tabs">
-                <button type="button" class="sk-cc-cat-tab is-active" data-cc-cat="mattress">
-                  <span class="sk-cc-tab-count" data-cat-count="mattress">0</span>
-                  <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h4v4H6z"/><path d="M13 10h5M13 14h5"/></svg>
-                  <span>Mattress</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="carpet">
-                  <span class="sk-cc-tab-count" data-cat-count="carpet">0</span>
-                  <svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 12h10M7 15h10"/><path d="M2 8h1M2 12h1M2 16h1M21 8h1M21 12h1M21 16h1"/></svg>
-                  <span>Carpet</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="couch">
-                  <span class="sk-cc-tab-count" data-cat-count="couch">0</span>
-                  <svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2M6 13h12"/></svg>
-                  <span>Couch</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="upholstery">
-                  <span class="sk-cc-tab-count" data-cat-count="upholstery">0</span>
-                  <svg viewBox="0 0 24 24"><path d="M7 11V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5"/><path d="M5 11a2 2 0 0 1 2 2v4h10v-4a2 2 0 0 1 2-2"/><path d="M7 17v3M17 17v3"/></svg>
-                  <span>Upholstery</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="rug">
-                  <span class="sk-cc-tab-count" data-cat-count="rug">0</span>
-                  <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><rect x="8" y="6" width="8" height="12" rx="0.5"/><path d="M5 6H3M5 12H3M5 18H3M19 6h2M19 12h2M19 18h2"/></svg>
-                  <span>Rug</span>
-                </button>
+              <div class="sk-cc-est-banner" aria-live="polite">
+                <span class="sk-cc-est-label">Starting Estimate</span>
+                <span class="sk-cc-est-val" id="cc-hero-start-est">$0 <small>+ GST</small></span>
               </div>
+
+              <p class="sk-cc-hint">Tap any subcategory below to add items, then continue to pick your date and send your booking request.</p>
 
               <div class="sk-cc-bundle-bar" id="cc-hero-bundle-bar" aria-live="polite">
                 <div class="sk-cc-bundle-left">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0a5f5e" stroke-width="2.2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/></svg>
                   <div>
-                    <strong>Mix 2+ categories &amp; save $15</strong>
-                    <span id="cc-hero-bundle-sub">e.g. Mattress + Carpet in one visit</span>
+                    <strong>Combine 2+ subcategories &amp; save $15</strong>
+                    <span id="cc-hero-bundle-sub">e.g. Carpet + Couch in one visit</span>
                   </div>
                 </div>
                 <span class="sk-cc-bundle-pill" id="cc-hero-bundle-pill">Mix 2+</span>
@@ -1869,169 +1960,232 @@
                 <button type="button" class="sk-cc-clear-btn" id="cc-hero-clear-items">Clear all</button>
               </div>
 
-              <!-- Group 1: Mattress (Active by Default) -->
-              <div class="sk-cc-items-group is-active" data-cc-panel="mattress">
-                <div class="sk-cc-item-row" data-item-id="mat-single" data-cat="mattress" data-label="Single / King Single Mattress" data-price="75">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Single / King Single Mattress</div><div class="sk-cc-item-rate">$75 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Single / King Single Mattress">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Single / King Single Mattress">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="mat-queen" data-cat="mattress" data-label="Double / Queen Mattress" data-price="95">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Double / Queen Mattress</div><div class="sk-cc-item-rate">$95 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Double / Queen Mattress">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Double / Queen Mattress">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="mat-king" data-cat="mattress" data-label="King / Super King Mattress" data-price="115">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
-                    <div><div class="sk-cc-item-name">King / Super King Mattress</div><div class="sk-cc-item-rate">$115 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease King / Super King Mattress">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase King / Super King Mattress">+</button></div>
-                </div>
-              </div>
-
-              <!-- Group 2: Carpet -->
-              <div class="sk-cc-items-group" data-cc-panel="carpet">
-                <div class="sk-cc-item-row" data-item-id="bedrooms" data-cat="carpet" data-label="Bedrooms" data-price="30">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M2 18v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6"/><path d="M2 14h20"/><path d="M6 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M12 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M4 18v2M20 18v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Bedrooms</div><div class="sk-cc-item-rate" id="cc-hero-bedroom-rate">1–3 rooms $99 • 4 = $129 • 5 = $149</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Bedrooms">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Bedrooms">+</button>
-                  </div>
-                </div>
-
-                <div class="sk-cc-item-row" data-item-id="extra-room" data-cat="carpet" data-label="Extra room (study, rumpus)" data-price="30">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
-                    <div><div class="sk-cc-item-name">Extra room (study, rumpus)</div><div class="sk-cc-item-rate">from $30</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Extra room">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Extra room">+</button>
-                  </div>
-                </div>
-
-                <div class="sk-cc-item-row" data-item-id="living-only" data-cat="carpet" data-label="Living room only" data-price="50">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
-                    <div><div class="sk-cc-item-name">Living room only</div><div class="sk-cc-item-rate">$50</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Living room only">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Living room only">+</button>
+              <div class="sk-cc-acc-stack" id="cc-hero-acc-stack">
+                <!-- 1. Carpet Cleaning -->
+                <div class="sk-cc-acc-item" data-cc-acc="carpet">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 12h10M7 15h10"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Carpet Cleaning</span>
+                        <span class="sk-cc-acc-sub">Steam extraction for bedrooms, lounges, hallways &amp; stairs</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="carpet">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group is-active" data-cc-panel="carpet">
+                      <div class="sk-cc-item-row" data-item-id="bedrooms" data-cat="carpet" data-label="Standard Bedrooms" data-price="30">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M2 18v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6"/><path d="M2 14h20"/><path d="M6 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M12 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M4 18v2M20 18v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Standard Bedrooms</div><div class="sk-cc-item-rate" id="cc-hero-bedroom-rate">1–3 rooms $99 • 4 = $129 • 5 = $149</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Standard Bedrooms" disabled>−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Standard Bedrooms">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="extra-room" data-cat="carpet" data-label="Study, Rumpus or Extra Room" data-price="30">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
+                          <div><div class="sk-cc-item-name">Study, Rumpus or Extra Room</div><div class="sk-cc-item-rate">from $30</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Study, Rumpus or Extra Room">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Study, Rumpus or Extra Room">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="living-only" data-cat="carpet" data-label="Lounge / Living Area" data-price="50">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
+                          <div><div class="sk-cc-item-name">Lounge / Living Area</div><div class="sk-cc-item-rate">$50</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Lounge / Living Area">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Lounge / Living Area">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="living-dining" data-cat="carpet" data-label="Open-Plan Lounge &amp; Dining" data-price="70">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
+                          <div><div class="sk-cc-item-name">Open-Plan Lounge &amp; Dining</div><div class="sk-cc-item-rate">$70</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Open-Plan Lounge and Dining">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Open-Plan Lounge and Dining">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="hallway" data-cat="carpet" data-label="Hallway or Stair Run" data-price="20">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4V4"/><path d="M4 20h16"/></svg></span>
+                          <div><div class="sk-cc-item-name">Hallway or Stair Run</div><div class="sk-cc-item-rate">from $20</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Hallway or Stair Run">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Hallway or Stair Run">+</button></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
 
-                <div class="sk-cc-item-row" data-item-id="living-dining" data-cat="carpet" data-label="Living + dining (combined)" data-price="70">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
-                    <div><div class="sk-cc-item-name">Living + dining (combined)</div><div class="sk-cc-item-rate">$70</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Living + dining">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Living + dining">+</button>
+                <!-- 2. Couch Cleaning Services -->
+                <div class="sk-cc-acc-item" data-cc-acc="couch">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2M6 13h12"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Couch Cleaning Services</span>
+                        <span class="sk-cc-acc-sub">Fabric sofa &amp; modular lounge steam cleaning</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="couch">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="couch">
+                      <div class="sk-cc-item-row" data-item-id="couch-2" data-cat="couch" data-label="Two-Seater Sofa" data-price="95">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Two-Seater Sofa</div><div class="sk-cc-item-rate">$95 per lounge</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Two-Seater Sofa">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Two-Seater Sofa">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="couch-3" data-cat="couch" data-label="Three-Seater Sofa" data-price="125">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Three-Seater Sofa</div><div class="sk-cc-item-rate">$125 per lounge</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Three-Seater Sofa">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Three-Seater Sofa">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="couch-l" data-cat="couch" data-label="Corner or Modular Lounge" data-price="165">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Corner or Modular Lounge</div><div class="sk-cc-item-rate">$165 per suite</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Corner or Modular Lounge">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Corner or Modular Lounge">+</button></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
 
-                <div class="sk-cc-item-row" data-item-id="hallway" data-cat="carpet" data-label="Hallway / Staircase" data-price="20">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4V4"/><path d="M4 20h16"/></svg></span>
-                    <div><div class="sk-cc-item-name">Hallway / Staircase</div><div class="sk-cc-item-rate">from $20</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Hallway / Staircase">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Hallway / Staircase">+</button>
+                <!-- 3. Upholstery Cleaning Services -->
+                <div class="sk-cc-acc-item" data-cc-acc="upholstery">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 11V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5"/><path d="M5 11a2 2 0 0 1 2 2v4h10v-4a2 2 0 0 1 2-2"/><path d="M7 17v3M17 17v3"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Upholstery Cleaning Services</span>
+                        <span class="sk-cc-acc-sub">Stain-lift refresh for armchairs, dining chairs &amp; ottomans</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="upholstery">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="upholstery">
+                      <div class="sk-cc-item-row" data-item-id="armchair" data-cat="upholstery" data-label="Armchair or Recliner" data-price="45">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Armchair or Recliner</div><div class="sk-cc-item-rate">$45 per chair</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Armchair or Recliner">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Armchair or Recliner">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="dining-chair" data-cat="upholstery" data-label="Dining or Study Chair" data-price="18">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
+                          <div><div class="sk-cc-item-name">Dining or Study Chair</div><div class="sk-cc-item-rate">$18 per chair</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Dining or Study Chair">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Dining or Study Chair">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="ottoman" data-cat="upholstery" data-label="Ottoman or Footstool" data-price="30">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Ottoman or Footstool</div><div class="sk-cc-item-rate">$30 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Ottoman or Footstool">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Ottoman or Footstool">+</button></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <!-- Group 3: Couch -->
-              <div class="sk-cc-items-group" data-cc-panel="couch">
-                <div class="sk-cc-item-row" data-item-id="couch-2" data-cat="couch" data-label="2-Seater Couch" data-price="95">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">2-Seater Couch</div><div class="sk-cc-item-rate">$95 per lounge</div></div>
+                <!-- 4. Mattress Cleaning -->
+                <div class="sk-cc-acc-item" data-cc-acc="mattress">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h4v4H6z"/><path d="M13 10h5M13 14h5"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Mattress Cleaning</span>
+                        <span class="sk-cc-acc-sub">Low-moisture sanitising for dust mites, marks &amp; odours</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="mattress">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="mattress">
+                      <div class="sk-cc-item-row" data-item-id="mat-single" data-cat="mattress" data-label="Single or King Single Bed" data-price="75">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Single or King Single Bed</div><div class="sk-cc-item-rate">$75 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Single or King Single Bed">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Single or King Single Bed">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="mat-queen" data-cat="mattress" data-label="Double or Queen Bed" data-price="95">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Double or Queen Bed</div><div class="sk-cc-item-rate">$95 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Double or Queen Bed">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Double or Queen Bed">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="mat-king" data-cat="mattress" data-label="King or Super King Bed" data-price="115">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
+                          <div><div class="sk-cc-item-name">King or Super King Bed</div><div class="sk-cc-item-rate">$115 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease King or Super King Bed">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase King or Super King Bed">+</button></div>
+                      </div>
+                    </div>
                   </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease 2-Seater Couch">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase 2-Seater Couch">+</button></div>
                 </div>
-                <div class="sk-cc-item-row" data-item-id="couch-3" data-cat="couch" data-label="3-Seater Couch" data-price="125">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">3-Seater Couch</div><div class="sk-cc-item-rate">$125 per lounge</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease 3-Seater Couch">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase 3-Seater Couch">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="couch-l" data-cat="couch" data-label="Modular / L-Shape Lounge" data-price="165">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Modular / L-Shape Lounge</div><div class="sk-cc-item-rate">$165 per suite</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Modular / L-Shape Lounge">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Modular / L-Shape Lounge">+</button></div>
-                </div>
-              </div>
 
-              <!-- Group 4: Upholstery -->
-              <div class="sk-cc-items-group" data-cc-panel="upholstery">
-                <div class="sk-cc-item-row" data-item-id="armchair" data-cat="upholstery" data-label="Armchair / Recliner" data-price="45">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Armchair / Recliner</div><div class="sk-cc-item-rate">$45 per chair</div></div>
+                <!-- 5. Rug Cleaning Services -->
+                <div class="sk-cc-acc-item" data-cc-acc="rug">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><rect x="8" y="6" width="8" height="12" rx="0.5"/><path d="M5 6H3M5 12H3M5 18H3M19 6h2M19 12h2M19 18h2"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Rug Cleaning Services</span>
+                        <span class="sk-cc-acc-sub">Fibre-safe steam refresh for synthetic, runner &amp; wool rugs</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="rug">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="rug">
+                      <div class="sk-cc-item-row" data-item-id="rug-sm" data-cat="rug" data-label="Small or Medium Rug" data-price="65">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8v10H8z"/><path d="M3 7h2M3 12h2M3 17h2M19 7h2M19 12h2M19 17h2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Small or Medium Rug</div><div class="sk-cc-item-rate">$65 per rug</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Small or Medium Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Small or Medium Rug">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="rug-lg" data-cat="rug" data-label="Large or Wool Feature Rug" data-price="95">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8v10H8z"/></svg></span>
+                          <div><div class="sk-cc-item-name">Large or Wool Feature Rug</div><div class="sk-cc-item-rate">$95 per rug</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Large or Wool Feature Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Large or Wool Feature Rug">+</button></div>
+                      </div>
+                    </div>
                   </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Armchair / Recliner">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Armchair / Recliner">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="dining-chair" data-cat="upholstery" data-label="Dining / Office Chair" data-price="18">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
-                    <div><div class="sk-cc-item-name">Dining / Office Chair</div><div class="sk-cc-item-rate">$18 per chair</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Dining / Office Chair">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Dining / Office Chair">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="ottoman" data-cat="upholstery" data-label="Ottoman / Footstool" data-price="30">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Ottoman / Footstool</div><div class="sk-cc-item-rate">$30 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Ottoman / Footstool">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Ottoman / Footstool">+</button></div>
-                </div>
-              </div>
-
-              <!-- Group 5: Rug -->
-              <div class="sk-cc-items-group" data-cc-panel="rug">
-                <div class="sk-cc-item-row" data-item-id="rug-sm" data-cat="rug" data-label="Small / Medium Area Rug" data-price="65">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8v10H8z"/><path d="M3 7h2M3 12h2M3 17h2M19 7h2M19 12h2M19 17h2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Small / Medium Area Rug</div><div class="sk-cc-item-rate">$65 per rug</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Small / Medium Area Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Small / Medium Area Rug">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="rug-lg" data-cat="rug" data-label="Large / Wool Lounge Rug" data-price="95">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Large / Wool Lounge Rug</div><div class="sk-cc-item-rate">$95 per rug</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Large / Wool Lounge Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Large / Wool Lounge Rug">+</button></div>
                 </div>
               </div>
 
               <p class="sk-cc-rate-footnote">
-                Single $75 • Queen $95 • King $115. Bedrooms: 1–3 = $99 • 4 = $129. $99 + GST min. booking. $0 call-out.
+                Bedrooms: 1–3 = $99 • 4 = $129 • 5 = $149 • 6 = $190 • then $30 each. $99 + GST min. booking. Room up to 3 × 3 m. $0 call-out.
               </p>
 
               <div class="sk-cc-disclaimer">
-                <p><strong>Quote guide only:</strong> Final price is confirmed before we start if mattress sizes or stain conditions differ on arrival.</p>
-                <p><strong>Not home / vacated?</strong> Upfront deposit locks your dispatch slot before arrival.</p>
+                <p><strong>Estimate only:</strong> Final price is confirmed before we start if room counts or stain conditions differ on arrival.</p>
+                <p><strong>Booking request:</strong> Sending this form requests a slot — our team confirms availability before locking anything in.</p>
               </div>
             </div>
 
@@ -2093,6 +2247,11 @@
               <p class="sk-cc-van-note">
                 We come with full steam extraction gear on our van, so accurate floor &amp; parking details help us arrive ready and on time.
               </p>
+
+              <div class="sk-cc-field sk-cc-date-row">
+                <label for="cc-hero-date">Preferred cleaning date <span style="color:#64748b;font-weight:500;">(Optional)</span></label>
+                <input type="date" id="cc-hero-date" name="form_fields[preferred_date]" class="sk-cc-input">
+              </div>
 
               <div class="sk-cc-field">
                 <label>When do you want your mattress cleaned?</label>
@@ -2526,6 +2685,46 @@
           });
         });
 
+        const accItems = $$(".sk-cc-acc-item");
+        const startEstEl = $("#" + p + "-start-est");
+        const dateInput = $("#" + p + "-date");
+        if (dateInput) {
+          const dParts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+          const dMap = {};
+          dParts.forEach(function (pt) { dMap[pt.type] = pt.value; });
+          dateInput.min = dMap.year + "-" + dMap.month + "-" + dMap.day;
+          dateInput.addEventListener("change", function () {
+            store.preferredDate = dateInput.value || "";
+            store.notify(cfg.rootId);
+          });
+          dateInput.addEventListener("click", function () {
+            if (typeof dateInput.showPicker === "function") { try { dateInput.showPicker(); } catch (_) {} }
+          });
+        }
+        accItems.forEach(function (item) {
+          const head = item.querySelector(".sk-cc-acc-head");
+          if (!head) return;
+          head.addEventListener("click", function () {
+            const willOpen = !item.classList.contains("is-open");
+            if (willOpen) {
+              accItems.forEach(function (other) {
+                if (other === item) return;
+                other.classList.remove("is-open");
+                const otherHead = other.querySelector(".sk-cc-acc-head");
+                if (otherHead) {
+                  otherHead.setAttribute("aria-expanded", "false");
+                  const otherIco = otherHead.querySelector(".sk-cc-acc-toggle-ico");
+                  if (otherIco) otherIco.textContent = "+";
+                }
+              });
+            }
+            item.classList.toggle("is-open", willOpen);
+            head.setAttribute("aria-expanded", String(willOpen));
+            const ico = head.querySelector(".sk-cc-acc-toggle-ico");
+            if (ico) ico.textContent = willOpen ? "−" : "+";
+          });
+        });
+
         catTabs.forEach(function (tab) {
           tab.addEventListener("click", function () {
             store.activeCat = tab.getAttribute("data-cc-cat") || "mattress";
@@ -2619,6 +2818,7 @@
           const inclGst = (displayTotal * 1.1).toFixed(2);
 
           if (totalEl) totalEl.innerHTML = "$" + displayTotal + " <small>+ GST</small>";
+          if (startEstEl) startEstEl.innerHTML = "$" + displayTotal + " <small>+ GST</small>";
           if (inclEl) inclEl.textContent = "= $" + inclGst + " incl. GST";
           if (summaryEl) {
             summaryEl.textContent = totalItems > 0
@@ -2816,6 +3016,7 @@
               floor_access: store.floorLabel,
               floor_fee: calcRes.floorFee,
               van_parking: store.parkingLabel,
+              preferred_date: store.preferredDate || "",
               when_needed: store.startTime,
               address: (store.address || "").trim(),
               additional_info: (store.extraInfo || "").trim(),
@@ -8922,14 +9123,14 @@
       <div id="mat-bottom-form-shell">
         <div class="sk-cc-calc-head">
           <div class="sk-cc-calc-top">
-            <h2 class="sk-cc-calc-title">Instant Price Calculator</h2>
+            <h2 class="sk-cc-calc-title">Instant Quote &amp; Booking</h2>
             <span class="sk-cc-live-pill"><i></i>7 Days • Sydney</span>
           </div>
 
           <div class="sk-cc-stepper-nav" aria-label="Calculator steps">
             <button type="button" class="sk-cc-step-node is-current" data-step-nav="1"><span class="sk-cc-step-n">1</span>Items</button>
-            <button type="button" class="sk-cc-step-node" data-step-nav="2"><span class="sk-cc-step-n">2</span>Access</button>
-            <button type="button" class="sk-cc-step-node" data-step-nav="3"><span class="sk-cc-step-n">3</span>Quote</button>
+            <button type="button" class="sk-cc-step-node" data-step-nav="2"><span class="sk-cc-step-n">2</span>Details</button>
+            <button type="button" class="sk-cc-step-node" data-step-nav="3"><span class="sk-cc-step-n">3</span>Book</button>
           </div>
         </div>
 
@@ -8949,42 +9150,21 @@
           <div class="sk-cc-calc-body">
             <p class="sk-cc-error-msg" id="mat-bottom-error" role="alert"></p>
 
-            <!-- STEP 1: ITEM STEPPERS (MATTRESS ACTIVE BY DEFAULT) -->
+            <!-- STEP 1: COMPACT STARTING ESTIMATE + 5 COLLAPSIBLE SUBCATEGORIES -->
             <div class="sk-cc-pane is-active" data-cc-step="1">
-              <div class="sk-cc-cat-tabs" id="mat-bottom-cat-tabs">
-                <button type="button" class="sk-cc-cat-tab is-active" data-cc-cat="mattress">
-                  <span class="sk-cc-tab-count" data-cat-count="mattress">0</span>
-                  <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h4v4H6z"/><path d="M13 10h5M13 14h5"/></svg>
-                  <span>Mattress</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="carpet">
-                  <span class="sk-cc-tab-count" data-cat-count="carpet">0</span>
-                  <svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 12h10M7 15h10"/><path d="M2 8h1M2 12h1M2 16h1M21 8h1M21 12h1M21 16h1"/></svg>
-                  <span>Carpet</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="couch">
-                  <span class="sk-cc-tab-count" data-cat-count="couch">0</span>
-                  <svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2M6 13h12"/></svg>
-                  <span>Couch</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="upholstery">
-                  <span class="sk-cc-tab-count" data-cat-count="upholstery">0</span>
-                  <svg viewBox="0 0 24 24"><path d="M7 11V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5"/><path d="M5 11a2 2 0 0 1 2 2v4h10v-4a2 2 0 0 1 2-2"/><path d="M7 17v3M17 17v3"/></svg>
-                  <span>Upholstery</span>
-                </button>
-                <button type="button" class="sk-cc-cat-tab" data-cc-cat="rug">
-                  <span class="sk-cc-tab-count" data-cat-count="rug">0</span>
-                  <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><rect x="8" y="6" width="8" height="12" rx="0.5"/><path d="M5 6H3M5 12H3M5 18H3M19 6h2M19 12h2M19 18h2"/></svg>
-                  <span>Rug</span>
-                </button>
+              <div class="sk-cc-est-banner" aria-live="polite">
+                <span class="sk-cc-est-label">Starting Estimate</span>
+                <span class="sk-cc-est-val" id="mat-bottom-start-est">$0 <small>+ GST</small></span>
               </div>
+
+              <p class="sk-cc-hint">Tap any subcategory below to add items, then continue to pick your date and send your booking request.</p>
 
               <div class="sk-cc-bundle-bar" id="mat-bottom-bundle-bar" aria-live="polite">
                 <div class="sk-cc-bundle-left">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0a5f5e" stroke-width="2.2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/></svg>
                   <div>
-                    <strong>Mix 2+ categories &amp; save $15</strong>
-                    <span id="mat-bottom-bundle-sub">e.g. Mattress + Carpet in one visit</span>
+                    <strong>Combine 2+ subcategories &amp; save $15</strong>
+                    <span id="mat-bottom-bundle-sub">e.g. Carpet + Couch in one visit</span>
                   </div>
                 </div>
                 <span class="sk-cc-bundle-pill" id="mat-bottom-bundle-pill">Mix 2+</span>
@@ -8995,169 +9175,232 @@
                 <button type="button" class="sk-cc-clear-btn" id="mat-bottom-clear-items">Clear all</button>
               </div>
 
-              <!-- Group 1: Mattress (Active by Default) -->
-              <div class="sk-cc-items-group is-active" data-cc-panel="mattress">
-                <div class="sk-cc-item-row" data-item-id="mat-single" data-cat="mattress" data-label="Single / King Single Mattress" data-price="75">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Single / King Single Mattress</div><div class="sk-cc-item-rate">$75 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Single / King Single Mattress">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Single / King Single Mattress">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="mat-queen" data-cat="mattress" data-label="Double / Queen Mattress" data-price="95">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Double / Queen Mattress</div><div class="sk-cc-item-rate">$95 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Double / Queen Mattress">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Double / Queen Mattress">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="mat-king" data-cat="mattress" data-label="King / Super King Mattress" data-price="115">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
-                    <div><div class="sk-cc-item-name">King / Super King Mattress</div><div class="sk-cc-item-rate">$115 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease King / Super King Mattress">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase King / Super King Mattress">+</button></div>
-                </div>
-              </div>
-
-              <!-- Group 2: Carpet -->
-              <div class="sk-cc-items-group" data-cc-panel="carpet">
-                <div class="sk-cc-item-row" data-item-id="bedrooms" data-cat="carpet" data-label="Bedrooms" data-price="30">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M2 18v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6"/><path d="M2 14h20"/><path d="M6 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M12 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M4 18v2M20 18v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Bedrooms</div><div class="sk-cc-item-rate" id="mat-bottom-bedroom-rate">1–3 rooms $99 • 4 = $129 • 5 = $149</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Bedrooms">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Bedrooms">+</button>
-                  </div>
-                </div>
-
-                <div class="sk-cc-item-row" data-item-id="extra-room" data-cat="carpet" data-label="Extra room (study, rumpus)" data-price="30">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
-                    <div><div class="sk-cc-item-name">Extra room (study, rumpus)</div><div class="sk-cc-item-rate">from $30</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Extra room">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Extra room">+</button>
-                  </div>
-                </div>
-
-                <div class="sk-cc-item-row" data-item-id="living-only" data-cat="carpet" data-label="Living room only" data-price="50">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
-                    <div><div class="sk-cc-item-name">Living room only</div><div class="sk-cc-item-rate">$50</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Living room only">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Living room only">+</button>
+              <div class="sk-cc-acc-stack" id="mat-bottom-acc-stack">
+                <!-- 1. Carpet Cleaning -->
+                <div class="sk-cc-acc-item" data-cc-acc="carpet">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 12h10M7 15h10"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Carpet Cleaning</span>
+                        <span class="sk-cc-acc-sub">Steam extraction for bedrooms, lounges, hallways &amp; stairs</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="carpet">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group is-active" data-cc-panel="carpet">
+                      <div class="sk-cc-item-row" data-item-id="bedrooms" data-cat="carpet" data-label="Standard Bedrooms" data-price="30">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M2 18v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6"/><path d="M2 14h20"/><path d="M6 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M12 10V7a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3"/><path d="M4 18v2M20 18v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Standard Bedrooms</div><div class="sk-cc-item-rate" id="mat-bottom-bedroom-rate">1–3 rooms $99 • 4 = $129 • 5 = $149</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Standard Bedrooms" disabled>−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Standard Bedrooms">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="extra-room" data-cat="carpet" data-label="Study, Rumpus or Extra Room" data-price="30">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
+                          <div><div class="sk-cc-item-name">Study, Rumpus or Extra Room</div><div class="sk-cc-item-rate">from $30</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Study, Rumpus or Extra Room">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Study, Rumpus or Extra Room">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="living-only" data-cat="carpet" data-label="Lounge / Living Area" data-price="50">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></span>
+                          <div><div class="sk-cc-item-name">Lounge / Living Area</div><div class="sk-cc-item-rate">$50</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Lounge / Living Area">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Lounge / Living Area">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="living-dining" data-cat="carpet" data-label="Open-Plan Lounge &amp; Dining" data-price="70">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
+                          <div><div class="sk-cc-item-name">Open-Plan Lounge &amp; Dining</div><div class="sk-cc-item-rate">$70</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Open-Plan Lounge and Dining">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Open-Plan Lounge and Dining">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="hallway" data-cat="carpet" data-label="Hallway or Stair Run" data-price="20">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4V4"/><path d="M4 20h16"/></svg></span>
+                          <div><div class="sk-cc-item-name">Hallway or Stair Run</div><div class="sk-cc-item-rate">from $20</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Hallway or Stair Run">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Hallway or Stair Run">+</button></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
 
-                <div class="sk-cc-item-row" data-item-id="living-dining" data-cat="carpet" data-label="Living + dining (combined)" data-price="70">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
-                    <div><div class="sk-cc-item-name">Living + dining (combined)</div><div class="sk-cc-item-rate">$70</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Living + dining">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Living + dining">+</button>
+                <!-- 2. Couch Cleaning Services -->
+                <div class="sk-cc-acc-item" data-cc-acc="couch">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2M6 13h12"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Couch Cleaning Services</span>
+                        <span class="sk-cc-acc-sub">Fabric sofa &amp; modular lounge steam cleaning</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="couch">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="couch">
+                      <div class="sk-cc-item-row" data-item-id="couch-2" data-cat="couch" data-label="Two-Seater Sofa" data-price="95">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Two-Seater Sofa</div><div class="sk-cc-item-rate">$95 per lounge</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Two-Seater Sofa">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Two-Seater Sofa">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="couch-3" data-cat="couch" data-label="Three-Seater Sofa" data-price="125">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Three-Seater Sofa</div><div class="sk-cc-item-rate">$125 per lounge</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Three-Seater Sofa">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Three-Seater Sofa">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="couch-l" data-cat="couch" data-label="Corner or Modular Lounge" data-price="165">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Corner or Modular Lounge</div><div class="sk-cc-item-rate">$165 per suite</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Corner or Modular Lounge">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Corner or Modular Lounge">+</button></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
 
-                <div class="sk-cc-item-row" data-item-id="hallway" data-cat="carpet" data-label="Hallway / Staircase" data-price="20">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4V4"/><path d="M4 20h16"/></svg></span>
-                    <div><div class="sk-cc-item-name">Hallway / Staircase</div><div class="sk-cc-item-rate">from $20</div></div>
-                  </div>
-                  <div class="sk-cc-stepper">
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Hallway / Staircase">−</button>
-                    <span class="sk-cc-qty">0</span>
-                    <button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Hallway / Staircase">+</button>
+                <!-- 3. Upholstery Cleaning Services -->
+                <div class="sk-cc-acc-item" data-cc-acc="upholstery">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 11V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5"/><path d="M5 11a2 2 0 0 1 2 2v4h10v-4a2 2 0 0 1 2-2"/><path d="M7 17v3M17 17v3"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Upholstery Cleaning Services</span>
+                        <span class="sk-cc-acc-sub">Stain-lift refresh for armchairs, dining chairs &amp; ottomans</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="upholstery">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="upholstery">
+                      <div class="sk-cc-item-row" data-item-id="armchair" data-cat="upholstery" data-label="Armchair or Recliner" data-price="45">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Armchair or Recliner</div><div class="sk-cc-item-rate">$45 per chair</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Armchair or Recliner">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Armchair or Recliner">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="dining-chair" data-cat="upholstery" data-label="Dining or Study Chair" data-price="18">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
+                          <div><div class="sk-cc-item-name">Dining or Study Chair</div><div class="sk-cc-item-rate">$18 per chair</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Dining or Study Chair">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Dining or Study Chair">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="ottoman" data-cat="upholstery" data-label="Ottoman or Footstool" data-price="30">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Ottoman or Footstool</div><div class="sk-cc-item-rate">$30 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Ottoman or Footstool">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Ottoman or Footstool">+</button></div>
+                      </div>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <!-- Group 3: Couch -->
-              <div class="sk-cc-items-group" data-cc-panel="couch">
-                <div class="sk-cc-item-row" data-item-id="couch-2" data-cat="couch" data-label="2-Seater Couch" data-price="95">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">2-Seater Couch</div><div class="sk-cc-item-rate">$95 per lounge</div></div>
+                <!-- 4. Mattress Cleaning -->
+                <div class="sk-cc-acc-item" data-cc-acc="mattress">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h4v4H6z"/><path d="M13 10h5M13 14h5"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Mattress Cleaning</span>
+                        <span class="sk-cc-acc-sub">Low-moisture sanitising for dust mites, marks &amp; odours</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="mattress">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="mattress">
+                      <div class="sk-cc-item-row" data-item-id="mat-single" data-cat="mattress" data-label="Single or King Single Bed" data-price="75">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Single or King Single Bed</div><div class="sk-cc-item-rate">$75 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Single or King Single Bed">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Single or King Single Bed">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="mat-queen" data-cat="mattress" data-label="Double or Queen Bed" data-price="95">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
+                          <div><div class="sk-cc-item-name">Double or Queen Bed</div><div class="sk-cc-item-rate">$95 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Double or Queen Bed">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Double or Queen Bed">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="mat-king" data-cat="mattress" data-label="King or Super King Bed" data-price="115">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 9.5h4.5v5H6z"/><path d="M13.5 10h4.5M13.5 14h4.5"/></svg></span>
+                          <div><div class="sk-cc-item-name">King or Super King Bed</div><div class="sk-cc-item-rate">$115 each</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease King or Super King Bed">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase King or Super King Bed">+</button></div>
+                      </div>
+                    </div>
                   </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease 2-Seater Couch">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase 2-Seater Couch">+</button></div>
                 </div>
-                <div class="sk-cc-item-row" data-item-id="couch-3" data-cat="couch" data-label="3-Seater Couch" data-price="125">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">3-Seater Couch</div><div class="sk-cc-item-rate">$125 per lounge</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease 3-Seater Couch">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase 3-Seater Couch">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="couch-l" data-cat="couch" data-label="Modular / L-Shape Lounge" data-price="165">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Modular / L-Shape Lounge</div><div class="sk-cc-item-rate">$165 per suite</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Modular / L-Shape Lounge">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Modular / L-Shape Lounge">+</button></div>
-                </div>
-              </div>
 
-              <!-- Group 4: Upholstery -->
-              <div class="sk-cc-items-group" data-cc-panel="upholstery">
-                <div class="sk-cc-item-row" data-item-id="armchair" data-cat="upholstery" data-label="Armchair / Recliner" data-price="45">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Armchair / Recliner</div><div class="sk-cc-item-rate">$45 per chair</div></div>
+                <!-- 5. Rug Cleaning Services -->
+                <div class="sk-cc-acc-item" data-cc-acc="rug">
+                  <button type="button" class="sk-cc-acc-head" aria-expanded="false">
+                    <span class="sk-cc-acc-head-left">
+                      <span class="sk-cc-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><rect x="8" y="6" width="8" height="12" rx="0.5"/><path d="M5 6H3M5 12H3M5 18H3M19 6h2M19 12h2M19 18h2"/></svg></span>
+                      <span>
+                        <span class="sk-cc-acc-title">Rug Cleaning Services</span>
+                        <span class="sk-cc-acc-sub">Fibre-safe steam refresh for synthetic, runner &amp; wool rugs</span>
+                      </span>
+                    </span>
+                    <span class="sk-cc-acc-right">
+                      <span class="sk-cc-tab-count" data-cat-count="rug">0</span>
+                      <span class="sk-cc-acc-toggle-ico" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-cc-acc-body">
+                    <div class="sk-cc-items-group" data-cc-panel="rug">
+                      <div class="sk-cc-item-row" data-item-id="rug-sm" data-cat="rug" data-label="Small or Medium Rug" data-price="65">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8v10H8z"/><path d="M3 7h2M3 12h2M3 17h2M19 7h2M19 12h2M19 17h2"/></svg></span>
+                          <div><div class="sk-cc-item-name">Small or Medium Rug</div><div class="sk-cc-item-rate">$65 per rug</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Small or Medium Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Small or Medium Rug">+</button></div>
+                      </div>
+                      <div class="sk-cc-item-row" data-item-id="rug-lg" data-cat="rug" data-label="Large or Wool Feature Rug" data-price="95">
+                        <div class="sk-cc-item-info">
+                          <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8v10H8z"/></svg></span>
+                          <div><div class="sk-cc-item-name">Large or Wool Feature Rug</div><div class="sk-cc-item-rate">$95 per rug</div></div>
+                        </div>
+                        <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Large or Wool Feature Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Large or Wool Feature Rug">+</button></div>
+                      </div>
+                    </div>
                   </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Armchair / Recliner">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Armchair / Recliner">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="dining-chair" data-cat="upholstery" data-label="Dining / Office Chair" data-price="18">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v8M19 10v8M9 10v5M15 10v5"/><path d="M7 6h10"/></svg></span>
-                    <div><div class="sk-cc-item-name">Dining / Office Chair</div><div class="sk-cc-item-rate">$18 per chair</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Dining / Office Chair">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Dining / Office Chair">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="ottoman" data-cat="upholstery" data-label="Ottoman / Footstool" data-price="30">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M7 4h10v7H7z"/><path d="M5 11h14v4H5z"/><path d="M7 15v5M17 15v5"/></svg></span>
-                    <div><div class="sk-cc-item-name">Ottoman / Footstool</div><div class="sk-cc-item-rate">$30 each</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Ottoman / Footstool">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Ottoman / Footstool">+</button></div>
-                </div>
-              </div>
-
-              <!-- Group 5: Rug -->
-              <div class="sk-cc-items-group" data-cc-panel="rug">
-                <div class="sk-cc-item-row" data-item-id="rug-sm" data-cat="rug" data-label="Small / Medium Area Rug" data-price="65">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M8 7h8v10H8z"/><path d="M3 7h2M3 12h2M3 17h2M19 7h2M19 12h2M19 17h2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Small / Medium Area Rug</div><div class="sk-cc-item-rate">$65 per rug</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Small / Medium Area Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Small / Medium Area Rug">+</button></div>
-                </div>
-                <div class="sk-cc-item-row" data-item-id="rug-lg" data-cat="rug" data-label="Large / Wool Lounge Rug" data-price="95">
-                  <div class="sk-cc-item-info">
-                    <span class="sk-cc-item-ico"><svg viewBox="0 0 24 24"><path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M2 11a2 2 0 0 1 2 2v4h16v-4a2 2 0 0 1 2-2"/><path d="M4 17v2M20 17v2"/></svg></span>
-                    <div><div class="sk-cc-item-name">Large / Wool Lounge Rug</div><div class="sk-cc-item-rate">$95 per rug</div></div>
-                  </div>
-                  <div class="sk-cc-stepper"><button type="button" class="sk-cc-step-btn sk-cc-step-minus" aria-label="Decrease Large / Wool Lounge Rug">−</button><span class="sk-cc-qty">0</span><button type="button" class="sk-cc-step-btn sk-cc-step-plus" aria-label="Increase Large / Wool Lounge Rug">+</button></div>
                 </div>
               </div>
 
               <p class="sk-cc-rate-footnote">
-                Single $75 • Queen $95 • King $115. Bedrooms: 1–3 = $99 • 4 = $129. $99 + GST min. booking. $0 call-out.
+                Bedrooms: 1–3 = $99 • 4 = $129 • 5 = $149 • 6 = $190 • then $30 each. $99 + GST min. booking. Room up to 3 × 3 m. $0 call-out.
               </p>
 
               <div class="sk-cc-disclaimer">
-                <p><strong>Quote guide only:</strong> Final price is confirmed before we start if mattress sizes or stain conditions differ on arrival.</p>
-                <p><strong>Not home / vacated?</strong> Upfront deposit locks your dispatch slot before arrival.</p>
+                <p><strong>Estimate only:</strong> Final price is confirmed before we start if room counts or stain conditions differ on arrival.</p>
+                <p><strong>Booking request:</strong> Sending this form requests a slot — our team confirms availability before locking anything in.</p>
               </div>
             </div>
 
@@ -9219,6 +9462,11 @@
               <p class="sk-cc-van-note">
                 We come with full steam extraction gear on our van, so accurate floor &amp; parking details help us arrive ready and on time.
               </p>
+
+              <div class="sk-cc-field sk-cc-date-row">
+                <label for="mat-bottom-date">Preferred cleaning date <span style="color:#64748b;font-weight:500;">(Optional)</span></label>
+                <input type="date" id="mat-bottom-date" name="form_fields[preferred_date]" class="sk-cc-input">
+              </div>
 
               <div class="sk-cc-field">
                 <label>When do you want your mattress cleaned?</label>
@@ -9393,7 +9641,7 @@
       align-items: start !important;
     }
     body section.sk-cc-hero .sk-cc-inner > #sk-cc-hero-calc,
-    body #sk-cc-bottom .sk-cc-inner > #sk-cc-bottom-calc,
+    body #sk-cc-bottom .sk-cc-inner > #sk-mattress-calc,
     body section.sk-cc-hero .sk-cc-inner > .sk-cc-calc-card {
       grid-column: 1 !important;
       grid-row: 1 !important;
@@ -9421,7 +9669,7 @@
   body .sk-cc-hero .sk-cc-calc-card,
   body #sk-cc-bottom .sk-cc-calc-card,
   body #sk-cc-hero-calc,
-  body #sk-cc-bottom-calc {
+  body #sk-mattress-calc {
     border-radius: 20px !important;
     overflow: hidden !important;
     box-shadow: 0 24px 56px rgba(2, 28, 27, 0.42) !important;
@@ -9441,7 +9689,7 @@
   body .sk-cc-hero .sk-cc-pane[data-cc-step="1"].is-active,
   body #sk-cc-bottom .sk-cc-pane[data-cc-step="1"].is-active,
   body #sk-cc-hero-calc .sk-cc-pane[data-cc-step="1"].is-active,
-  body #sk-cc-bottom-calc .sk-cc-pane[data-cc-step="1"].is-active {
+  body #sk-mattress-calc .sk-cc-pane[data-cc-step="1"].is-active {
     display: flex !important;
     flex-direction: column !important;
     align-items: stretch !important;
@@ -9464,7 +9712,7 @@
   body .sk-cc-hero .sk-cc-pane[data-cc-step="1"] .sk-cc-cat-tabs,
   body #sk-cc-bottom .sk-cc-pane[data-cc-step="1"] .sk-cc-cat-tabs,
   body #sk-cc-hero-calc .sk-cc-cat-tabs,
-  body #sk-cc-bottom-calc .sk-cc-cat-tabs {
+  body #sk-mattress-calc .sk-cc-cat-tabs {
     width: 100% !important;
     max-width: 100% !important;
     display: grid !important;
@@ -9480,7 +9728,7 @@
   body .sk-cc-hero .sk-cc-cat-tab,
   body #sk-cc-bottom .sk-cc-cat-tab,
   body #sk-cc-hero-calc .sk-cc-cat-tab,
-  body #sk-cc-bottom-calc .sk-cc-cat-tab {
+  body #sk-mattress-calc .sk-cc-cat-tab {
     position: relative !important;
     width: 100% !important;
     min-width: 0 !important;
