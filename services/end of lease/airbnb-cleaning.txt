@@ -2237,7 +2237,7 @@
     tab.addEventListener("click", function () {
       var target = tab.getAttribute("data-chk-tab");
       chkTabs.forEach(function (t) { t.classList.toggle("is-active", t === tab); });
-      chkPanels.forEach(function (p) { p.classList.toggle("is-active", p.getAttribute("data-chk-panel") === target); });
+      chkPanels.forEach(function (p) { p.classList.toggle("is-active", target === "all" || p.getAttribute("data-chk-panel") === target); });
     });
   });
 
