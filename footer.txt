@@ -523,7 +523,7 @@
               <span class="sk-ft-tag">Most Booked</span>
             </a>
           </li>
-          <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/">End of Lease &amp; Residential</a></li>
+          <li><a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/">End of Lease &amp; Residential</a></li>
           <li><a href="https://squeakykleaners.com.au/carpet-upholstery/">Carpet &amp; Upholstery</a></li>
           <li><a href="https://squeakykleaners.com.au/hard-floors/">Hard Floors &amp; Exterior</a></li>
           <li><a href="https://squeakykleaners.com.au/oven-bbq-cleaning/">Oven &amp; BBQ Cleaning</a></li>
@@ -560,8 +560,8 @@
       <div class="sk-dispatch-card">
         <h3>Sydney Dispatch</h3>
         <div class="sk-contact-row">
-          <p class="sk-contact-item"><strong>Phone:</strong> <a href="tel:0290703139">02 9070 3139</a></p>
-          <p class="sk-contact-item"><strong>SMS Quotes:</strong> <a href="sms:0420141070" aria-label="Send an SMS to 0420 141 070">0420 141 070</a></p>
+          <p class="sk-contact-item"><strong>Phone:</strong> <a href="tel:0290703139">Call Us</a></p>
+          <p class="sk-contact-item"><strong>SMS Quotes:</strong> <a href="sms:0420141070" aria-label="Send an SMS to 0420 141 070">SMS Us</a></p>
           <p class="sk-contact-item"><strong>Email:</strong> <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></p>
           <p class="sk-contact-item"><strong>Coverage:</strong> Greater Sydney Metro</p>
         </div>
@@ -800,9 +800,9 @@
       "/end-of-lease-residential/end-of-lease-cleaning/": "end-of-lease-cleaning",
       "/end-of-lease-residential/house-cleaning/": "house-cleaning",
       "/end-of-lease-residential/airbnb-cleaning/": "airbnb-cleaning",
-      "/end-of-lease-residential-2/end-of-lease-cleaning/": "end-of-lease-cleaning",
-      "/end-of-lease-residential-2/house-cleaning/": "house-cleaning",
-      "/end-of-lease-residential-2/airbnb-cleaning/": "airbnb-cleaning"
+      "/end-of-lease-residential/end-of-lease-cleaning/": "end-of-lease-cleaning",
+      "/end-of-lease-residential/house-cleaning/": "house-cleaning",
+      "/end-of-lease-residential/airbnb-cleaning/": "airbnb-cleaning"
     };
 
     var TC_PAGE_MAP = {

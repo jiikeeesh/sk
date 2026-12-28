@@ -747,7 +747,7 @@
 
         <div class="sk-el-hero-actions">
           <a href="#sk-eol-hero-wb" class="sk-el-btn-primary">Build Bond Clean Quote ↓</a>
-          <a href="tel:0290703139" class="sk-el-btn-ghost">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-el-btn-ghost">Call Us</a>
           <a href="#sk-eol-checklist" class="sk-el-btn-ghost">View Room Checklist ↓</a>
         </div>
 
@@ -1310,7 +1310,7 @@
             <div class="sk-bk-foot">
               <span>Zero obligation. Agree to <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=end-of-lease-cleaning">Terms</a> & <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.</span>
               <div class="sk-bk-foot-btns">
-                <a href="tel:0290703139" class="sk-bk-call-btn">Call 02 9070 3139</a>
+                <a href="tel:0290703139" class="sk-bk-call-btn">Call Us</a>
                 <a href="sms:0420141070" class="sk-bk-call-btn">SMS</a>
               </div>
             </div>
@@ -1335,9 +1335,9 @@
 
       <div class="sk-ba-stage">
         <div class="sk-split-box">
-          <img id="sk-eba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-after-d.webp" alt="After end of lease door and frame cleaning Sydney">
+          <img id="sk-eba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-after.webp" alt="After end of lease door and frame cleaning Sydney">
           <div class="sk-split-before-wrap" id="sk-eba-bwrap">
-            <img id="sk-eba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp" alt="Before end of lease door cleaning Sydney">
+            <img id="sk-eba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-before.webp" alt="Before end of lease door cleaning Sydney">
           </div>
           <span class="sk-split-pill sk-split-pill--b">Before</span>
           <span class="sk-split-pill sk-split-pill--a">After</span>
@@ -1440,7 +1440,7 @@
             <p class="sk-fq-foot-label">Ready to hand back your keys?</p>
             <div class="sk-fq-foot-btns">
               <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Bond Quote ↓</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
             </div>
           </div>
         </aside>
@@ -1450,7 +1450,7 @@
         <p class="sk-fq-foot-label">Ready to hand back your keys?</p>
         <div class="sk-fq-foot-btns">
           <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Bond Quote ↓</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
         </div>
       </div>
     </div>
@@ -1936,7 +1936,7 @@
 
   /* 2. INTERACTIVE BEFORE / AFTER END OF LEASE SLIDER */
   var BA_DATA = [
-    { title: "Door, Handle & Frame Detailing", meta: "Greater Sydney • Passed Final Inspection", desc: "Removed built-up hand marks, scuffs, and dust along panels and frames without dulling the paintwork.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-after-d.webp" },
+    { title: "Door, Handle & Frame Detailing", meta: "Greater Sydney • Passed Final Inspection", desc: "Removed built-up hand marks, scuffs, and dust along panels and frames without dulling the paintwork.", before:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-before.webp",after:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-after.webp" },
     { title: "Hallway, Skirting & Floor Reset", meta: "Greater Sydney • Agency Walkthrough Ready", desc: "Detailed skirting boards, edges, and hallway flooring so the property shines from the moment the front door opens.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp" }
   ];
 
@@ -2910,3 +2910,4 @@
   }
 </style>
 <!-- SK-Q60-BRAND-POLISH-END -->
+<!-- SK-CHK-ALL-STYLE --><style>.sk-chk-panel.is-active + .sk-chk-panel.is-active { margin-top: 22px; padding-top: 22px; border-top: 1.5px solid #e2e8f0; }</style>

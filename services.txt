@@ -3,7 +3,7 @@
      Remodeled: Live Dispatch Quote Card (Unified Sheets + Email + CRM D1)
      • Interactive 6-Division Service Cards + Live Search (26 Sub-Services)
      • One-Visit Sydney Combo Bundles • 4-Step Process • Spotlight FAQs
-     • JSON-LD SEO Schema • Strict Australian English • Zero /services-2/ URLs
+     • JSON-LD SEO Schema • Strict Australian English • Clean Root URLs
      ========================================================================== -->
 
 <script type="application/ld+json">
@@ -31,7 +31,7 @@
       "name": "Squeaky Kleaners Greater Sydney Services",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Junk & Rubbish Removal", "url": "https://squeakykleaners.com.au/junk-rubbish-removal/" },
-        { "@type": "ListItem", "position": 2, "name": "End of Lease & Residential Cleaning", "url": "https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/" },
+        { "@type": "ListItem", "position": 2, "name": "End of Lease & Residential Cleaning", "url": "https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/" },
         { "@type": "ListItem", "position": 3, "name": "Carpet & Upholstery Steam Cleaning", "url": "https://squeakykleaners.com.au/carpet-upholstery/" },
         { "@type": "ListItem", "position": 4, "name": "Hard Floors & Exterior Cleaning", "url": "https://squeakykleaners.com.au/hard-floors/" },
         { "@type": "ListItem", "position": 5, "name": "Oven & BBQ Cleaning", "url": "https://squeakykleaners.com.au/oven-bbq-cleaning/" },
@@ -485,8 +485,8 @@
 
         <div class="sk-sp-hero-links">
           <a href="#sk-all-services-hub" class="sk-sp-btn-primary">Browse All 6 Divisions ↓</a>
-          <a href="tel:0290703139" class="sk-sp-btn-ghost">Call 02 9070 3139</a>
-          <a href="sms:0420141070" class="sk-sp-btn-ghost">SMS 0420 141 070</a>
+          <a href="tel:0290703139" class="sk-sp-btn-ghost">Call Us</a>
+          <a href="sms:0420141070" class="sk-sp-btn-ghost">SMS Us</a>
         </div>
       </div>
 
@@ -725,12 +725,12 @@
             <h3 class="sk-hub-title">End of Lease &amp; Residential</h3>
             <p class="sk-hub-desc">Real-estate checklist bond cleans, detailed home resets, and hotel-standard Airbnb turnarounds backed by our 72-hour free re-clean guarantee.</p>
             <div class="sk-hub-sublinks">
-              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/" class="sk-hub-chip">End of Lease ›</a>
-              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/house-cleaning/" class="sk-hub-chip">House Cleaning ›</a>
-              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/airbnb-cleaning/" class="sk-hub-chip">Airbnb Cleaning ›</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/" class="sk-hub-chip">End of Lease ›</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential/house-cleaning/" class="sk-hub-chip">House Cleaning ›</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential/airbnb-cleaning/" class="sk-hub-chip">Airbnb Cleaning ›</a>
             </div>
             <div class="sk-hub-foot">
-              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/" class="sk-hub-go">Open End of Lease →</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/" class="sk-hub-go">Open End of Lease →</a>
               <button type="button" class="sk-hub-quote-btn" data-prefill-svc="End of Lease Cleaning">Quote ↑</button>
             </div>
           </div>
@@ -900,9 +900,9 @@
               <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=furniture#sk-jrr-furniture">› Furniture &amp; End-of-Lease Rubbish</a></li>
               <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=garden#sk-jrr-garden">› Green &amp; Garden Waste Removal</a></li>
               <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/?sub=construction#sk-jrr-construction">› Construction &amp; Reno Debris</a></li>
-              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/end-of-lease-cleaning/">› End of Lease Cleaning</a></li>
-              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/house-cleaning/">› House Cleaning</a></li>
-              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential-2/airbnb-cleaning/">› Airbnb Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/">› End of Lease Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential/house-cleaning/">› House Cleaning</a></li>
+              <li><a href="https://squeakykleaners.com.au/end-of-lease-residential/airbnb-cleaning/">› Airbnb Cleaning</a></li>
             </ul>
           </div>
           <div class="sk-idx-col">
@@ -1039,7 +1039,7 @@
             <p class="sk-fq-foot-label">Ready to book your Sydney crew?</p>
             <div class="sk-fq-foot-btns">
               <a href="#sk-quote-calculator" class="sk-fq-cta-quote">Request Instant Quote ↑</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
             </div>
           </div>
         </aside>
@@ -1049,7 +1049,7 @@
         <p class="sk-fq-foot-label">Ready to book your Sydney crew?</p>
         <div class="sk-fq-foot-btns">
           <a href="#sk-quote-calculator" class="sk-fq-cta-quote">Request Instant Quote ↑</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
         </div>
       </div>
     </div>
@@ -1064,7 +1064,7 @@
       </div>
       <div class="sk-sp-hero-links">
         <a href="#sk-quote-calculator" class="sk-sp-btn-primary">Get an Instant Quote ↑</a>
-        <a href="tel:0290703139" class="sk-sp-btn-ghost">Call 02 9070 3139</a>
+        <a href="tel:0290703139" class="sk-sp-btn-ghost">Call Us</a>
       </div>
     </div>
   </section>

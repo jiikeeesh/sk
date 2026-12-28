@@ -757,8 +757,8 @@
 
         <div class="sk-hm-hero-actions">
           <a href="#sk-home-quote" class="sk-hm-btn-primary">Get an Instant Quote →</a>
-          <a href="tel:0290703139" class="sk-hm-btn-ghost">Call 02 9070 3139</a>
-          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS 0420 141 070</a>
+          <a href="tel:0290703139" class="sk-hm-btn-ghost">Call Us</a>
+          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS Us</a>
         </div>
 
         <div class="sk-hm-trust-grid">
@@ -1169,7 +1169,7 @@
         </p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
           <a href="#sk-home-quote" class="sk-hm-btn-primary">Book Your Suburb →</a>
-          <a href="tel:0290703139" style="display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;border:1.5px solid #cbd5e1;color:#032524;font-weight:800;font-size:14.5px;">Call 02 9070 3139</a>
+          <a href="tel:0290703139" style="display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;border:1.5px solid #cbd5e1;color:#032524;font-weight:800;font-size:14.5px;">Call Us</a>
         </div>
       </div>
 
@@ -1239,7 +1239,7 @@
               <p>Punctual 10am–2pm Sydney turnovers for apartments, terraces, and co-host portfolios—including bathroom &amp; kitchen sanitising, crisp linen staging, amenity restock, and photo proof.</p>
             </div>
             <div class="sk-seo-spec-links">
-              <a href="https://squeakykleaners.com.au/end-of-lease-residential-2/airbnb-cleaning/" class="sk-seo-spec-btn">Explore Airbnb Cleaning Sydney →</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential/airbnb-cleaning/" class="sk-seo-spec-btn">Explore Airbnb Cleaning Sydney →</a>
               <a href="#sk-home-quote" class="sk-seo-spec-sub">Book Turnover</a>
             </div>
           </div>
@@ -1356,7 +1356,7 @@
             <p class="sk-fq-foot-label">Ready to lock in your Sydney dispatch slot?</p>
             <div class="sk-fq-foot-btns">
               <a href="#sk-home-quote" class="sk-fq-cta-quote">Get Instant Quote ↑</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
             </div>
           </div>
         </aside>
@@ -1366,7 +1366,7 @@
         <p class="sk-fq-foot-label">Ready to lock in your Sydney dispatch slot?</p>
         <div class="sk-fq-foot-btns">
           <a href="#sk-home-quote" class="sk-fq-cta-quote">Get Instant Quote ↑</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
         </div>
       </div>
     </div>
@@ -1387,8 +1387,8 @@
           <li><i>✓</i><span>Official ABN GST tax invoice emailed immediately upon job completion</span></li>
         </ul>
         <div class="sk-hm-final-btns">
-          <a href="tel:0290703139" class="sk-hm-btn-primary">Call 02 9070 3139</a>
-          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS 0420 141 070</a>
+          <a href="tel:0290703139" class="sk-hm-btn-primary">Call Us</a>
+          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS Us</a>
           <a href="mailto:info@squeakykleaners.com.au" class="sk-hm-btn-ghost">Email Us</a>
         </div>
       </div>
@@ -1629,7 +1629,7 @@
       { num: "FLR • 02", badge: "AS/NZS Slip-Rated", title: "Floor Stripping & Sealing", desc: "Complete old-polish removal and multi-coat commercial sealing for vinyl, linoleum, and terrazzo.", price: "$240", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/floor-strip.webp", url: "/hard-floors/?sub=strip#sk-hfe-strip", quoteValue: "Floor Stripping & Sealing" },
       { num: "FLR • 03", badge: "Deep Grout Restoration", title: "Tile & Grout Cleaning", desc: "High-pressure rotary extraction lifting ingrained grime and mould from bathroom, kitchen, and patio tiles.", price: "$145", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-and-grout.webp", url: "/hard-floors/?sub=grout#sk-hfe-grout", quoteValue: "Tile & Grout Cleaning" },
       { num: "FLR • 04", badge: "4000 PSI Rotary Wash", title: "High Pressure Cleaning", desc: "Blasts moss, oil stains, and grime off concrete driveways, sandstone patios, walkways, and facades.", price: "$149", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure.webp", url: "/hard-floors/?sub=pressure#sk-hfe-pressure", quoteValue: "High Pressure Cleaning" },
-      { num: "FLR • 05", badge: "Streak-Free Glass", title: "Window Cleaning", desc: "Interior and exterior window glass, frames, flyscreens, and balcony glass balustrades.", price: "$110", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/window.webp", url: "/hard-floors/?sub=window#sk-hfe-window", quoteValue: "Window Cleaning" }
+      { num: "FLR • 05", badge: "Streak-Free Glass", title: "Window Cleaning", desc: "Interior and exterior window glass, frames, flyscreens, and balcony glass balustrades.", price: "$110", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/window.jpg", url: "/hard-floors/?sub=window#sk-hfe-window", quoteValue: "Window Cleaning" }
     ],
     oven: [
       { num: "OVN • 01", badge: "Deep Carbon Lift", title: "Oven Cleaning", desc: "Caustic-free detailing of oven door glass, racks, trays, interior cavity, and baked-on grease.", price: "$210", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/ovenc.webp", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },

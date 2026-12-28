@@ -704,7 +704,7 @@
 
         <div class="sk-fl-hero-actions">
           <a href="#sk-hfe-hero-wb" class="sk-fl-btn-primary">Build Instant Estimate ↓</a>
-          <a href="tel:0290703139" class="sk-fl-btn-ghost">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-fl-btn-ghost">Call Us</a>
           <a href="sms:0420141070" class="sk-fl-btn-ghost">SMS Surface Photo</a>
         </div>
 
@@ -881,7 +881,7 @@
             </ul>
             <div class="sk-svc5-foot">
               <a href="#sk-hfe-hero-wb" class="sk-svc5-cta" data-select-cat="floor">Price Floor Scrub ↑</a>
-              <a href="tel:0290703139" class="sk-svc5-call">Call 02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-svc5-call">Call Us</a>
             </div>
           </div>
         </article>
@@ -904,7 +904,7 @@
             </ul>
             <div class="sk-svc5-foot">
               <a href="#sk-hfe-hero-wb" class="sk-svc5-cta" data-select-cat="strip">Price Strip &amp; Seal ↑</a>
-              <a href="tel:0290703139" class="sk-svc5-call">Call 02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-svc5-call">Call Us</a>
             </div>
           </div>
         </article>
@@ -927,7 +927,7 @@
             </ul>
             <div class="sk-svc5-foot">
               <a href="#sk-hfe-hero-wb" class="sk-svc5-cta" data-select-cat="grout">Price Tile &amp; Grout ↑</a>
-              <a href="tel:0290703139" class="sk-svc5-call">Call 02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-svc5-call">Call Us</a>
             </div>
           </div>
         </article>
@@ -950,7 +950,7 @@
             </ul>
             <div class="sk-svc5-foot">
               <a href="#sk-hfe-hero-wb" class="sk-svc5-cta" data-select-cat="pressure">Price Pressure Wash ↑</a>
-              <a href="tel:0290703139" class="sk-svc5-call">Call 02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-svc5-call">Call Us</a>
             </div>
           </div>
         </article>
@@ -958,7 +958,7 @@
         <!-- 05 WINDOW CLEANING (FULL-WIDTH FEATURE CARD) -->
         <article id="sk-hfe-window" class="sk-svc5-card sk-svc5-card--wide" data-svc5-card="window">
           <div class="sk-svc5-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/window.webp" alt="Streak-Free Interior and Exterior Window Cleaning Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/window.jpg" alt="Streak-Free Interior and Exterior Window Cleaning Sydney" loading="lazy">
             <span class="sk-svc5-badge">05 • Pure-Water Streak-Free</span>
             <span class="sk-svc5-rate">From $129 + GST</span>
           </div>
@@ -973,7 +973,7 @@
             </ul>
             <div class="sk-svc5-foot">
               <a href="#sk-hfe-hero-wb" class="sk-svc5-cta" data-select-cat="window">Price Window Clean ↑</a>
-              <a href="tel:0290703139" class="sk-svc5-call">Call 02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-svc5-call">Call Us</a>
             </div>
           </div>
         </article>
@@ -1190,7 +1190,7 @@
             <p class="sk-fq-foot-label">Ready to restore your floors or exterior?</p>
             <div class="sk-fq-foot-btns">
               <a href="#sk-hfe-final-cta" class="sk-fq-cta-quote">Build Instant Estimate ↓</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
             </div>
           </div>
         </aside>
@@ -1200,7 +1200,7 @@
         <p class="sk-fq-foot-label">Ready to restore your floors or exterior?</p>
         <div class="sk-fq-foot-btns">
           <a href="#sk-hfe-final-cta" class="sk-fq-cta-quote">Build Instant Estimate ↓</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
         </div>
       </div>
     </div>

@@ -692,7 +692,7 @@
 
         <div class="sk-el-hero-actions">
           <a href="#sk-hs-hero-wb" class="sk-el-btn-primary">Price My House Clean ↓</a>
-          <a href="tel:0290703139" class="sk-el-btn-ghost">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-el-btn-ghost">Call Us</a>
           <a href="#sk-condition-quote" class="sk-el-btn-ghost">Detailed Booking Form ↓</a>
         </div>
 
@@ -910,7 +910,8 @@
 
       <div class="sk-chk-shell">
         <div class="sk-chk-tabs" id="sk-chk-tabs" role="tablist">
-          <button type="button" class="sk-chk-tab is-active" data-chk-tab="kitchen">Kitchen</button>
+            <button type="button" class="sk-chk-tab is-active" data-chk-tab="all">All Rooms</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="kitchen">Kitchen</button>
           <button type="button" class="sk-chk-tab" data-chk-tab="bath">Bathrooms & Laundry</button>
           <button type="button" class="sk-chk-tab" data-chk-tab="living">Bedrooms & Living</button>
           <button type="button" class="sk-chk-tab" data-chk-tab="outdoor">Entry, Balcony & Garage</button>
@@ -930,7 +931,7 @@
             </ul>
           </div>
 
-          <div class="sk-chk-panel" data-chk-panel="bath">
+          <div class="sk-chk-panel is-active" data-chk-panel="bath">
             <h3 class="sk-chk-panel-title">Bathrooms, Ensuites & Laundry</h3>
             <p class="sk-chk-panel-sub">Soap scum lifted, mirrors spotless, and sanitary fixtures disinfected.</p>
             <ul class="sk-chk-list">
@@ -943,7 +944,7 @@
             </ul>
           </div>
 
-          <div class="sk-chk-panel" data-chk-panel="living">
+          <div class="sk-chk-panel is-active" data-chk-panel="living">
             <h3 class="sk-chk-panel-title">Bedrooms & Living Areas</h3>
             <p class="sk-chk-panel-sub">Calm, dust-free rooms and fresh floors throughout.</p>
             <ul class="sk-chk-list">
@@ -956,7 +957,7 @@
             </ul>
           </div>
 
-          <div class="sk-chk-panel" data-chk-panel="outdoor">
+          <div class="sk-chk-panel is-active" data-chk-panel="outdoor">
             <h3 class="sk-chk-panel-title">Entryway, Balcony & Garage</h3>
             <p class="sk-chk-panel-sub">Tidy entrances and optional outdoor touch-ups.</p>
             <ul class="sk-chk-list">
@@ -1199,7 +1200,7 @@
             <div class="sk-bk-foot">
               <span>Zero obligation. Agree to <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning">Terms</a> &amp; <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.</span>
               <div class="sk-bk-foot-btns">
-                <a href="tel:0290703139" class="sk-bk-call-btn">Call 02 9070 3139</a>
+                <a href="tel:0290703139" class="sk-bk-call-btn">Call Us</a>
                 <a href="sms:0420141070" class="sk-bk-call-btn">SMS</a>
               </div>
             </div>
@@ -1320,7 +1321,7 @@
             <p class="sk-fq-foot-label">Ready to schedule your Sydney crew?</p>
             <div class="sk-fq-foot-btns">
               <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Quote ↓</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
             </div>
           </div>
         </aside>
@@ -1330,7 +1331,7 @@
         <p class="sk-fq-foot-label">Ready to schedule your Sydney crew?</p>
         <div class="sk-fq-foot-btns">
           <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Quote ↓</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
         </div>
       </div>
     </div>
@@ -1991,7 +1992,7 @@
   });
 
   /* 4. BEFORE / AFTER SLIDER */
-  var BA_DATA = [{"pill":"Hallway Reset","title":"Hallway, Skirting & Floor Clean","meta":"Greater Sydney • Detailed Home Reset","desc":"Lifted stubborn scuff marks, edge dust, and dull floor film to restore a bright, fresh home entry.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp"},{"pill":"Door & Frame Detail","title":"Door Panel & Handle Detailing","meta":"Greater Sydney • High-Touch Sanitise","desc":"Removed everyday fingerprints, scuffs, and dust along painted doors and handles safely.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-after-d.webp"}];
+  var BA_DATA = [{"pill":"Hallway Reset","title":"Hallway, Skirting & Floor Clean","meta":"Greater Sydney • Detailed Home Reset","desc":"Lifted stubborn scuff marks, edge dust, and dull floor film to restore a bright, fresh home entry.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-before.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/hallway-after.webp"},{"pill":"Door & Frame Detail","title":"Door Panel & Handle Detailing","meta":"Greater Sydney • High-Touch Sanitise","desc":"Removed everyday fingerprints, scuffs, and dust along painted doors and handles safely.","before":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-before.webp","after":"https://squeakykleaners.com.au/wp-content/uploads/2026/12/door-after.webp"}];
   var baRange = document.getElementById("sk-eba-range");
   var baBwrap = document.getElementById("sk-eba-bwrap");
   var baLine = document.getElementById("sk-eba-line");
@@ -2578,3 +2579,4 @@
   }
 </style>
 <!-- SK-Q60-BRAND-POLISH-END -->
+<!-- SK-CHK-ALL-STYLE --><style>.sk-chk-panel.is-active + .sk-chk-panel.is-active { margin-top: 22px; padding-top: 22px; border-top: 1.5px solid #e2e8f0; }</style>

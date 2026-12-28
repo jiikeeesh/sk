@@ -692,7 +692,7 @@
 
         <div class="sk-el-hero-actions">
           <a href="#sk-air-hero-wb" class="sk-el-btn-primary">Price My Turnover ↓</a>
-          <a href="tel:0290703139" class="sk-el-btn-ghost">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-el-btn-ghost">Call Us</a>
           <a href="#sk-condition-quote" class="sk-el-btn-ghost">Detailed Booking Form ↓</a>
         </div>
 
@@ -910,7 +910,8 @@
 
       <div class="sk-chk-shell">
         <div class="sk-chk-tabs" id="sk-chk-tabs" role="tablist">
-          <button type="button" class="sk-chk-tab is-active" data-chk-tab="kitchen">Kitchen & Dining</button>
+            <button type="button" class="sk-chk-tab is-active" data-chk-tab="all">All Rooms</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="kitchen">Kitchen & Dining</button>
           <button type="button" class="sk-chk-tab" data-chk-tab="bath">Bathrooms & Laundry</button>
           <button type="button" class="sk-chk-tab" data-chk-tab="beds">Bedrooms & Living</button>
           <button type="button" class="sk-chk-tab" data-chk-tab="host">Host Reporting</button>
@@ -930,7 +931,7 @@
             </ul>
           </div>
 
-          <div class="sk-chk-panel" data-chk-panel="bath">
+          <div class="sk-chk-panel is-active" data-chk-panel="bath">
             <h3 class="sk-chk-panel-title">Guest Bathrooms & Laundry</h3>
             <p class="sk-chk-panel-sub">Hair-free tiles, sparkling glass, and hotel-folded towels.</p>
             <ul class="sk-chk-list">
@@ -943,7 +944,7 @@
             </ul>
           </div>
 
-          <div class="sk-chk-panel" data-chk-panel="beds">
+          <div class="sk-chk-panel is-active" data-chk-panel="beds">
             <h3 class="sk-chk-panel-title">Bedrooms, Living & Staging</h3>
             <p class="sk-chk-panel-sub">Crisp hotel beds, dust-free surfaces, and tidy lounge styling.</p>
             <ul class="sk-chk-list">
@@ -956,7 +957,7 @@
             </ul>
           </div>
 
-          <div class="sk-chk-panel" data-chk-panel="host">
+          <div class="sk-chk-panel is-active" data-chk-panel="host">
             <h3 class="sk-chk-panel-title">Host Photo Proof & Damage Alerts</h3>
             <p class="sk-chk-panel-sub">Peace of mind when managing listings remotely.</p>
             <ul class="sk-chk-list">
@@ -1198,7 +1199,7 @@
             <div class="sk-bk-foot">
               <span>Zero obligation. Agree to <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=airbnb-cleaning">Terms</a> &amp; <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.</span>
               <div class="sk-bk-foot-btns">
-                <a href="tel:0290703139" class="sk-bk-call-btn">Call 02 9070 3139</a>
+                <a href="tel:0290703139" class="sk-bk-call-btn">Call Us</a>
                 <a href="sms:0420141070" class="sk-bk-call-btn">SMS</a>
               </div>
             </div>
@@ -1319,7 +1320,7 @@
             <p class="sk-fq-foot-label">Ready to schedule your Sydney crew?</p>
             <div class="sk-fq-foot-btns">
               <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Quote ↓</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">02 9070 3139</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
             </div>
           </div>
         </aside>
@@ -1329,7 +1330,7 @@
         <p class="sk-fq-foot-label">Ready to schedule your Sydney crew?</p>
         <div class="sk-fq-foot-btns">
           <a href="#sk-final-conversion" class="sk-fq-cta-quote">Build Quote ↓</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
         </div>
       </div>
     </div>
@@ -2577,3 +2578,4 @@
   }
 </style>
 <!-- SK-Q60-BRAND-POLISH-END -->
+<!-- SK-CHK-ALL-STYLE --><style>.sk-chk-panel.is-active + .sk-chk-panel.is-active { margin-top: 22px; padding-top: 22px; border-top: 1.5px solid #e2e8f0; }</style>
