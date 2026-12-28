@@ -7221,7 +7221,7 @@
           Proper extraction. <span>Our own local crew.</span>
         </h2>
         <p class="sk-std-lead">
-          <strong>Squeaky Kleaners Pty Ltd</strong> (ABN 69 671 705 552) is an Australian-owned Sydney team based in Bankstown. We don't rush passes or outsource to strangers—every job is handled by our own trained, police-checked crew.
+          <strong>Squeaky Kleaners Pty Ltd</strong> is an Australian-owned Sydney team based in Bankstown. We don't rush passes or outsource to strangers—every job is handled by our own trained, police-checked crew.
         </p>
       </div>
 
