@@ -775,6 +775,13 @@
       <div class="sk-el-wb" id="sk-eol-hero-wb" data-el-wb="hero">
 
           <div class="sk-q60-card" data-q60-card="hero">
+            <div class="sk-q60-ribbon" aria-hidden="true">
+              <span class="sk-q60-ribbon-dot"></span>
+              <svg class="sk-q60-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="sk-q60-ribbon-text">15-Min Fast Reply</span>
+              <span class="sk-q60-ribbon-sep"></span>
+              <span class="sk-q60-ribbon-sub">Sydney Dispatch Live</span>
+            </div>
             <div class="sk-q60-head">
               <span class="sk-q60-eyebrow">INSTANT QUOTE</span>
               <h2 class="sk-q60-title">Your price in 60 seconds</h2>
@@ -797,7 +804,6 @@
                     <div class="sk-q60-dd" data-q60="svc-dd">
                       <select class="sk-q60-native" data-q60="service" tabindex="-1" aria-hidden="true">
                         <option value="End of Lease Cleaning" data-mult="1" selected>End of Lease Cleaning</option>
-                        <option value="End of Lease + Carpet Steam" data-add="99">End of Lease + Carpet Steam</option>
                         <option value="House Cleaning" data-mult="0.72">House Cleaning</option>
                         <option value="Airbnb Cleaning" data-mult="0.62">Airbnb Cleaning</option>
                       </select>
@@ -834,10 +840,13 @@
 
                 <div class="sk-q60-field">
                   <div class="sk-q60-lrow">
-                    <label>Suburb</label>
-                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn">Use my location</button>
+                    <label>Sydney Address *</label>
+                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn" aria-label="Use my current location">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                      <span>Use my location</span>
+                    </button>
                   </div>
-                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. Parramatta" autocomplete="address-level2">
+                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address">
                   <span class="sk-q60-astat" data-q60="addr-stat" role="status" aria-live="polite"></span>
                 </div>
 
@@ -946,6 +955,164 @@
 
   <!-- ======================================================================
        SECTION 1B: BOOK END OF LEASE CLEANING (2-COLUMN INTERACTIVE CALCULATOR)
+       ====================================================================== -->
+  
+
+  <!-- ======================================================================
+       SECTION 2: EXPANDED 6-CARD SIDE-BY-SIDE CHECKLIST GRID
+       ====================================================================== -->
+  <section id="sk-eol-checklist" class="sk-el-sec sk-chk-sec" aria-labelledby="sk-chk-heading">
+    <div class="sk-el-wrap">
+      <div class="sk-chk-head">
+        <div>
+          <span class="sk-el-eyebrow">End of Lease Cleaning Checklist</span>
+          <h2 id="sk-chk-heading" class="sk-el-h2">What's Included <span>& Excluded</span></h2>
+          <p class="sk-el-lead">See what's covered in our standard End of Lease Cleaning service, with clear exclusions and optional extras.</p>
+        </div>
+
+      </div>
+
+      <div class="sk-chk-grid">
+        <!-- 01. Bedrooms & Living Areas -->
+        <article class="sk-chk-card">
+          <div class="sk-chk-card-head">
+            <span class="sk-chk-badge">✅ 01 • Included</span>
+          </div>
+          <h3 class="sk-chk-panel-title">Bedrooms & Living Areas</h3>
+          <ul class="sk-chk-list">
+            <li><span class="sk-chk-tick">✓</span><span>Remove cobwebs and dust surfaces</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean doors, handles, switches and skirting boards</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean wardrobes inside and outside</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean interior windows, mirrors and tracks</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Dust fans and air-conditioning vents</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Vacuum carpets and mop floors</span></li>
+          </ul>
+        </article>
+
+        <!-- 02. Kitchen -->
+        <article class="sk-chk-card">
+          <div class="sk-chk-card-head">
+            <span class="sk-chk-badge">✅ 02 • Included</span>
+          </div>
+          <h3 class="sk-chk-panel-title">Kitchen</h3>
+          <ul class="sk-chk-list">
+            <li><span class="sk-chk-tick">✓</span><span>Clean cupboards, drawers and pantry shelves</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Degrease stovetop and rangehood filters</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean oven interior, door and racks</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe benchtops, splashbacks and tiles</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean and polish sink and taps</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe dishwasher exterior and filter area</span></li>
+          </ul>
+        </article>
+
+        <!-- 03. Bathrooms & Laundry -->
+        <article class="sk-chk-card">
+          <div class="sk-chk-card-head">
+            <span class="sk-chk-badge">✅ 03 • Included</span>
+          </div>
+          <h3 class="sk-chk-panel-title">Bathrooms & Laundry</h3>
+          <ul class="sk-chk-list">
+            <li><span class="sk-chk-tick">✓</span><span>Clean showers, screens and tiles</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean and disinfect toilets</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe vanities, basins and drawers</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and taps</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Dust exhaust fans and towel rails</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean laundry sink and dryer filter</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Scrub and mop floors</span></li>
+          </ul>
+        </article>
+
+        <!-- 04. Hallways & Entry -->
+        <article class="sk-chk-card">
+          <div class="sk-chk-card-head">
+            <span class="sk-chk-badge">✅ 04 • Included</span>
+          </div>
+          <h3 class="sk-chk-panel-title">Hallways & Entry</h3>
+          <ul class="sk-chk-list">
+            <li><span class="sk-chk-tick">✓</span><span>Clean entrance doors and intercom</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe storage cupboards and shelves</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean stairs and handrails</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe skirting boards and switches</span></li>
+          </ul>
+        </article>
+
+        <!-- 05. Balcony & Garage -->
+        <article class="sk-chk-card">
+          <div class="sk-chk-card-head">
+            <span class="sk-chk-badge">✅ 05 • Included</span>
+          </div>
+          <h3 class="sk-chk-panel-title">Balcony & Garage</h3>
+          <ul class="sk-chk-list">
+            <li><span class="sk-chk-tick">✓</span><span>Sweep balcony floors and remove cobwebs</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean balcony glass doors and tracks</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Sweep garage floors</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Remove garage cobwebs</span></li>
+          </ul>
+        </article>
+
+        <!-- 06. What's Not Included -->
+        <article class="sk-chk-card sk-chk-card--excl">
+          <div class="sk-chk-card-head">
+            <span class="sk-chk-badge">❌ 06 • Excluded</span>
+          </div>
+          <h3 class="sk-chk-panel-title">What's Not Included</h3>
+          <ul class="sk-chk-list">
+            <li><span class="sk-chk-x">✕</span><span>Full wall washing or painting</span></li>
+            <li><span class="sk-chk-x">✕</span><span>Carpet steam cleaning and pest treatment</span></li>
+            <li><span class="sk-chk-x">✕</span><span>High exterior windows without safe access</span></li>
+            <li><span class="sk-chk-x">✕</span><span>Heavy rubbish removal</span></li>
+            <li><span class="sk-chk-x">✕</span><span>Garden mowing</span></li>
+            <li><span class="sk-chk-x">✕</span><span>Ceiling mould removal</span></li>
+            <li><span class="sk-chk-x">✕</span><span>Pressure washing</span></li>
+          </ul>
+          <div class="sk-chk-extras-note">
+            <strong>Optional Extras:</strong> Some excluded services can be added to your booking for an additional charge.
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 3: PROPERTY CONDITION GUIDE + 72-HR BOND-BACK GUARANTEE
+       ====================================================================== -->
+  <section id="sk-eol-guarantee" class="sk-el-sec sk-cond-sec" aria-labelledby="sk-cond-heading">
+    <div class="sk-el-wrap">
+      <span class="sk-el-eyebrow">Honest Condition Scoping • Zero Surprise Fees</span>
+      <h2 id="sk-cond-heading" class="sk-el-h2">How property condition <span>shapes your clean.</span></h2>
+      <p class="sk-el-lead">Every Sydney rental is different. Selecting your honest condition upfront lets us allocate the right crew size and lock in your exact handover window.</p>
+
+      <div class="sk-cond-grid">
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Standard • Base Rate</span>
+          <h3>Vacated & Moderately Kept</h3>
+          <p>Empty home with normal everyday dust, standard oven use, and regular bathroom wear. Covered by our standard fixed-rate packages above.</p>
+        </article>
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Heavy Build-Up</span>
+          <h3>Heavy Grease, Scale or Long Lease</h3>
+          <p>Baked-on oven carbon, thick shower calcifying, or years between deep cleans require extra soaking time and specialised degreasers—confirmed before starting.</p>
+        </article>
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Furnished / Pets</span>
+          <h3>Furnished or Pet Tenancy</h3>
+          <p>Extra dusting around remaining furniture plus pet hair extraction, enzyme odour treatment, and agency-required flea & pest certification.</p>
+        </article>
+      </div>
+
+      <div class="sk-keys-banner">
+        <img class="sk-keys-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/keys.png" alt="Sydney Bond-Back Key Handover Guarantee" loading="lazy">
+        <div>
+          <h3>72-Hour <span>Bond-Back Free Re-Clean</span> Guarantee</h3>
+          <p>Already handed back your keys? If your Sydney property manager flags any checklist item within 72 hours, forward us their note and our crew returns to rectify it free of charge.</p>
+        </div>
+        <a href="#sk-eol-hero-wb" class="sk-el-btn-primary">Lock In My Slot ↑</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       SECTION 4: INTERACTIVE BEFORE / AFTER END OF LEASE STUDIO
        ====================================================================== -->
   <section id="sk-condition-quote" class="sk-el-sec sk-bk-sec" aria-labelledby="sk-bk-heading">
     <div class="sk-el-wrap">
@@ -1160,162 +1327,6 @@
     </div>
   </section>
 
-  <!-- ======================================================================
-       SECTION 2: EXPANDED 6-CARD SIDE-BY-SIDE CHECKLIST GRID
-       ====================================================================== -->
-  <section id="sk-eol-checklist" class="sk-el-sec sk-chk-sec" aria-labelledby="sk-chk-heading">
-    <div class="sk-el-wrap">
-      <div class="sk-chk-head">
-        <div>
-          <span class="sk-el-eyebrow">End of Lease Cleaning Checklist</span>
-          <h2 id="sk-chk-heading" class="sk-el-h2">What's Included <span>& Excluded</span></h2>
-          <p class="sk-el-lead">See what's covered in our standard End of Lease Cleaning service, with clear exclusions and optional extras.</p>
-        </div>
-
-      </div>
-
-      <div class="sk-chk-grid">
-        <!-- 01. Bedrooms & Living Areas -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">✅ 01 • Included</span>
-          </div>
-          <h3 class="sk-chk-panel-title">Bedrooms & Living Areas</h3>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Remove cobwebs and dust surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean doors, handles, switches and skirting boards</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean wardrobes inside and outside</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean interior windows, mirrors and tracks</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust fans and air-conditioning vents</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Vacuum carpets and mop floors</span></li>
-          </ul>
-        </article>
-
-        <!-- 02. Kitchen -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">✅ 02 • Included</span>
-          </div>
-          <h3 class="sk-chk-panel-title">Kitchen</h3>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Clean cupboards, drawers and pantry shelves</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Degrease stovetop and rangehood filters</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean oven interior, door and racks</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe benchtops, splashbacks and tiles</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean and polish sink and taps</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe dishwasher exterior and filter area</span></li>
-          </ul>
-        </article>
-
-        <!-- 03. Bathrooms & Laundry -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">✅ 03 • Included</span>
-          </div>
-          <h3 class="sk-chk-panel-title">Bathrooms & Laundry</h3>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Clean showers, screens and tiles</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean and disinfect toilets</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe vanities, basins and drawers</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and taps</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust exhaust fans and towel rails</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean laundry sink and dryer filter</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Scrub and mop floors</span></li>
-          </ul>
-        </article>
-
-        <!-- 04. Hallways & Entry -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">✅ 04 • Included</span>
-          </div>
-          <h3 class="sk-chk-panel-title">Hallways & Entry</h3>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Clean entrance doors and intercom</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe storage cupboards and shelves</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean stairs and handrails</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe skirting boards and switches</span></li>
-          </ul>
-        </article>
-
-        <!-- 05. Balcony & Garage -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">✅ 05 • Included</span>
-          </div>
-          <h3 class="sk-chk-panel-title">Balcony & Garage</h3>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Sweep balcony floors and remove cobwebs</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean balcony glass doors and tracks</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Sweep garage floors</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Remove garage cobwebs</span></li>
-          </ul>
-        </article>
-
-        <!-- 06. What's Not Included -->
-        <article class="sk-chk-card sk-chk-card--excl">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">❌ 06 • Excluded</span>
-          </div>
-          <h3 class="sk-chk-panel-title">What's Not Included</h3>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-x">✕</span><span>Full wall washing or painting</span></li>
-            <li><span class="sk-chk-x">✕</span><span>Carpet steam cleaning and pest treatment</span></li>
-            <li><span class="sk-chk-x">✕</span><span>High exterior windows without safe access</span></li>
-            <li><span class="sk-chk-x">✕</span><span>Heavy rubbish removal</span></li>
-            <li><span class="sk-chk-x">✕</span><span>Garden mowing</span></li>
-            <li><span class="sk-chk-x">✕</span><span>Ceiling mould removal</span></li>
-            <li><span class="sk-chk-x">✕</span><span>Pressure washing</span></li>
-          </ul>
-          <div class="sk-chk-extras-note">
-            <strong>Optional Extras:</strong> Some excluded services can be added to your booking for an additional charge.
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       SECTION 3: PROPERTY CONDITION GUIDE + 72-HR BOND-BACK GUARANTEE
-       ====================================================================== -->
-  <section id="sk-eol-guarantee" class="sk-el-sec sk-cond-sec" aria-labelledby="sk-cond-heading">
-    <div class="sk-el-wrap">
-      <span class="sk-el-eyebrow">Honest Condition Scoping • Zero Surprise Fees</span>
-      <h2 id="sk-cond-heading" class="sk-el-h2">How property condition <span>shapes your clean.</span></h2>
-      <p class="sk-el-lead">Every Sydney rental is different. Selecting your honest condition upfront lets us allocate the right crew size and lock in your exact handover window.</p>
-
-      <div class="sk-cond-grid">
-        <article class="sk-cond-card">
-          <span class="sk-cond-tag">Standard • Base Rate</span>
-          <h3>Vacated & Moderately Kept</h3>
-          <p>Empty home with normal everyday dust, standard oven use, and regular bathroom wear. Covered by our standard fixed-rate packages above.</p>
-        </article>
-        <article class="sk-cond-card">
-          <span class="sk-cond-tag">Heavy Build-Up</span>
-          <h3>Heavy Grease, Scale or Long Lease</h3>
-          <p>Baked-on oven carbon, thick shower calcifying, or years between deep cleans require extra soaking time and specialised degreasers—confirmed before starting.</p>
-        </article>
-        <article class="sk-cond-card">
-          <span class="sk-cond-tag">Furnished / Pets</span>
-          <h3>Furnished or Pet Tenancy</h3>
-          <p>Extra dusting around remaining furniture plus pet hair extraction, enzyme odour treatment, and agency-required flea & pest certification.</p>
-        </article>
-      </div>
-
-      <div class="sk-keys-banner">
-        <img class="sk-keys-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/keys.png" alt="Sydney Bond-Back Key Handover Guarantee" loading="lazy">
-        <div>
-          <h3>72-Hour <span>Bond-Back Free Re-Clean</span> Guarantee</h3>
-          <p>Already handed back your keys? If your Sydney property manager flags any checklist item within 72 hours, forward us their note and our crew returns to rectify it free of charge.</p>
-        </div>
-        <a href="#sk-eol-hero-wb" class="sk-el-btn-primary">Lock In My Slot ↑</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       SECTION 4: INTERACTIVE BEFORE / AFTER END OF LEASE STUDIO
-       ====================================================================== -->
   <section id="sk-eol-before-after" class="sk-el-sec sk-ba-sec" aria-labelledby="sk-el-ba-heading">
     <div class="sk-el-wrap">
       <span class="sk-el-eyebrow">Before / After Proof • Real Sydney Bond Cleans</span>
@@ -1464,6 +1475,13 @@
       <div class="sk-el-wb" id="sk-eol-bottom-wb" data-el-wb="bottom">
 
           <div class="sk-q60-card" data-q60-card="bottom">
+            <div class="sk-q60-ribbon" aria-hidden="true">
+              <span class="sk-q60-ribbon-dot"></span>
+              <svg class="sk-q60-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="sk-q60-ribbon-text">15-Min Fast Reply</span>
+              <span class="sk-q60-ribbon-sep"></span>
+              <span class="sk-q60-ribbon-sub">Sydney Dispatch Live</span>
+            </div>
             <div class="sk-q60-head">
               <span class="sk-q60-eyebrow">INSTANT QUOTE</span>
               <h2 class="sk-q60-title">Your price in 60 seconds</h2>
@@ -1486,7 +1504,6 @@
                     <div class="sk-q60-dd" data-q60="svc-dd">
                       <select class="sk-q60-native" data-q60="service" tabindex="-1" aria-hidden="true">
                         <option value="End of Lease Cleaning" data-mult="1" selected>End of Lease Cleaning</option>
-                        <option value="End of Lease + Carpet Steam" data-add="99">End of Lease + Carpet Steam</option>
                         <option value="House Cleaning" data-mult="0.72">House Cleaning</option>
                         <option value="Airbnb Cleaning" data-mult="0.62">Airbnb Cleaning</option>
                       </select>
@@ -1523,10 +1540,13 @@
 
                 <div class="sk-q60-field">
                   <div class="sk-q60-lrow">
-                    <label>Suburb</label>
-                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn">Use my location</button>
+                    <label>Sydney Address *</label>
+                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn" aria-label="Use my current location">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                      <span>Use my location</span>
+                    </button>
                   </div>
-                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. Parramatta" autocomplete="address-level2">
+                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address">
                   <span class="sk-q60-astat" data-q60="addr-stat" role="status" aria-live="polite"></span>
                 </div>
 
@@ -2711,7 +2731,7 @@
         return;
       }
       if (!suburbInp.value.trim()) {
-        err1.textContent = "Please enter your Sydney suburb.";
+        err1.textContent = "Please enter your Sydney address.";
         err1.classList.add("is-visible");
         suburbInp.focus();
         return;
@@ -2726,19 +2746,20 @@
       locBtn.addEventListener("click", function () {
         if (!navigator.geolocation) return;
         locBtn.disabled = true;
-        if (addrStat) { addrStat.textContent = "Detecting suburb..."; addrStat.className = "sk-q60-astat is-visible"; }
+        if (addrStat) { addrStat.textContent = "Detecting your Sydney address..."; addrStat.className = "sk-q60-astat is-visible"; }
         navigator.geolocation.getCurrentPosition(function (pos) {
           fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + pos.coords.latitude + "&lon=" + pos.coords.longitude + "&addressdetails=1")
             .then(function (r) { return r.json(); })
             .then(function (d) {
               var a = (d && d.address) || {};
+              var st = [a.house_number, a.road].filter(Boolean).join(" ");
               var sub = a.suburb || a.town || a.city_district || a.city || "";
-              var fmt = [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ");
-              if (fmt) { suburbInp.value = fmt; if (addrStat) addrStat.textContent = "Suburb detected."; }
+              var fmt = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+              if (fmt) { suburbInp.value = fmt; if (addrStat) addrStat.textContent = "Location filled — edit unit/street if needed."; }
             })
-            .catch(function () { if (addrStat) { addrStat.textContent = "Enter your suburb manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } })
+            .catch(function () { if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } })
             .finally(function () { locBtn.disabled = false; });
-        }, function () { locBtn.disabled = false; if (addrStat) { addrStat.textContent = "Enter your suburb manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } }, { timeout: 9000 });
+        }, function () { locBtn.disabled = false; if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } }, { timeout: 9000 });
       });
     }
 
@@ -2787,7 +2808,7 @@
       ])
       .then(function () {
         form.style.display = "none";
-        doneTxt.innerHTML = "<p style='margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.55;'>Thank you, <strong>" + nm + "</strong>! We'll confirm your slot on <strong>" + ph + "</strong> within 15–30 minutes.</p><div style='background:#f0f9f7;border:1.5px solid #cde5df;border-radius:14px;padding:12px 14px;text-align:left;font-size:12.5px;color:#0f172a;line-height:1.6;'><strong>Scope:</strong> " + itemsList.join(", ") + "<br><strong>Suburb &amp; Time:</strong> " + suburbInp.value.trim() + " • " + selectedTime + "<div style='margin-top:8px;padding-top:8px;border-top:1px solid #cde5df;font-size:15px;font-weight:900;color:#032524;'>Final Price: $" + r.exGst + " + GST ($" + r.gst.toFixed(2) + " GST) = <span style='color:#0a5f5e;'>$" + r.inclGst.toFixed(2) + " incl. GST</span></div></div>";
+        doneTxt.innerHTML = "<p style='margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.55;'>Thank you, <strong>" + nm + "</strong>! We'll confirm your slot on <strong>" + ph + "</strong> within 15–30 minutes.</p><div style='background:#f0f9f7;border:1.5px solid #cde5df;border-radius:14px;padding:12px 14px;text-align:left;font-size:12.5px;color:#0f172a;line-height:1.6;'><strong>Scope:</strong> " + itemsList.join(", ") + "<br><strong>Address &amp; Time:</strong> " + suburbInp.value.trim() + " • " + selectedTime + "<div style='margin-top:8px;padding-top:8px;border-top:1px solid #cde5df;font-size:15px;font-weight:900;color:#032524;'>Final Price: $" + r.exGst + " + GST ($" + r.gst.toFixed(2) + " GST) = <span style='color:#0a5f5e;'>$" + r.inclGst.toFixed(2) + " incl. GST</span></div></div>";
         doneBox.classList.add("is-visible");
       })
       .catch(function () { err2.textContent = "Unable to send right now. Please call 02 9070 3139."; err2.classList.add("is-visible"); })
@@ -2807,3 +2828,85 @@
 })();
 </script>
 <!-- SK-EOL-60S-QUOTE-END -->
+
+<!-- SK-Q60-BRAND-POLISH-START -->
+<style>
+  @keyframes sk-q60-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+    70% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+  }
+  body .sk-q60-card {
+    background: #ffffff !important;
+    border-radius: 22px !important;
+    padding: 30px 24px 22px !important;
+    border: 1.5px solid rgba(255, 210, 63, 0.5) !important;
+    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 210, 63, 0.2) !important;
+    margin-top: 12px !important;
+    overflow: visible !important;
+  }
+  .sk-q60-ribbon {
+    position: absolute; top: -18px; left: 22px; z-index: 6;
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 14px 7px 11px; border-radius: 999px;
+    background: linear-gradient(135deg, #021c1b 0%, #074443 100%);
+    border: 1.5px solid #ffd23f;
+    box-shadow: 0 10px 24px rgba(2, 28, 27, 0.38);
+    pointer-events: none; white-space: nowrap;
+  }
+  .sk-q60-ribbon-dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; flex-shrink: 0; animation: sk-q60-pulse 2.1s ease-out infinite; }
+  .sk-q60-ribbon-ico { width: 14px; height: 14px; stroke: #ffd23f; fill: #ffd23f; flex-shrink: 0; }
+  .sk-q60-ribbon-text { font-size: 11px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #ffd23f; line-height: 1; }
+  .sk-q60-ribbon-sep { width: 1px; height: 11px; background: rgba(255, 255, 255, 0.24); }
+  .sk-q60-ribbon-sub { font-size: 10.5px; font-weight: 700; color: #d1fae5; letter-spacing: .02em; line-height: 1; }
+  .sk-q60-eyebrow { color: #0a5f5e !important; }
+  .sk-q60-title { color: #032524 !important; }
+  .sk-q60-prog-bar.is-active { background: linear-gradient(90deg, #0a5f5e 0%, #ff9f1c 100%) !important; }
+  .sk-q60-field label { color: #032524 !important; font-weight: 800 !important; font-size: 11.8px !important; }
+  .sk-q60-input,
+  body .sk-q60-card .sk-q60-trigger {
+    background: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+    border-radius: 11px !important;
+    height: 43px !important;
+  }
+  .sk-q60-input:focus,
+  body .sk-q60-card .sk-q60-dd.is-open .sk-q60-trigger,
+  body .sk-q60-card .sk-q60-trigger:hover {
+    background: #ffffff !important;
+    border-color: #0a5f5e !important;
+    box-shadow: 0 0 0 3px rgba(10, 95, 94, 0.12) !important;
+  }
+  body .sk-q60-card .sk-q60-loc-btn {
+    display: inline-flex !important; align-items: center !important; gap: 5px !important;
+    padding: 4px 10px !important; border-radius: 999px !important;
+    border: 1px solid rgba(10, 95, 94, 0.28) !important;
+    background: #e6f4f1 !important; color: #0a5f5e !important;
+    font-size: 11px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  body .sk-q60-card .sk-q60-loc-btn:hover:not(:disabled) { background: #0a5f5e !important; color: #ffffff !important; }
+  body .sk-q60-card .sk-q60-loc-btn svg { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2.3; }
+  body .sk-q60-card .sk-q60-time.is-active {
+    border-color: #032524 !important;
+    background: #e6f4f1 !important;
+    box-shadow: 0 0 0 2px rgba(255, 210, 63, 0.45) !important;
+  }
+  body .sk-q60-card .sk-q60-cta {
+    height: 48px !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important;
+    color: #032524 !important;
+    font-size: 14.5px !important;
+    font-weight: 900 !important;
+    box-shadow: 0 8px 20px rgba(255, 159, 28, 0.34) !important;
+  }
+  body .sk-q60-card .sk-q60-cta:hover:not(:disabled) {
+    transform: translateY(-1px) !important;
+    filter: brightness(1.03) !important;
+  }
+  @media (max-width: 640px) {
+    .sk-q60-ribbon-sub, .sk-q60-ribbon-sep { display: none; }
+    body .sk-q60-card { padding: 28px 18px 18px !important; }
+  }
+</style>
+<!-- SK-Q60-BRAND-POLISH-END -->

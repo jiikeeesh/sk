@@ -720,6 +720,13 @@
       <div class="sk-el-wb" id="sk-air-hero-wb" data-el-wb="hero">
 
           <div class="sk-q60-card" data-q60-card="hero">
+            <div class="sk-q60-ribbon" aria-hidden="true">
+              <span class="sk-q60-ribbon-dot"></span>
+              <svg class="sk-q60-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="sk-q60-ribbon-text">15-Min Fast Reply</span>
+              <span class="sk-q60-ribbon-sep"></span>
+              <span class="sk-q60-ribbon-sub">Sydney Dispatch Live</span>
+            </div>
             <div class="sk-q60-head">
               <span class="sk-q60-eyebrow">INSTANT QUOTE</span>
               <h2 class="sk-q60-title">Your price in 60 seconds</h2>
@@ -740,10 +747,9 @@
                     <label>Service</label>
                     <div class="sk-q60-dd" data-q60="svc-dd">
                       <select class="sk-q60-native" data-q60="service" tabindex="-1" aria-hidden="true">
-                        <option value="Airbnb Cleaning" data-mult="1" selected>Airbnb Cleaning</option>
-                        <option value="Airbnb Turnover + Linen Staging" data-add="39">Airbnb Turnover + Linen Staging</option>
-                        <option value="House Cleaning" data-mult="1.15">House Cleaning</option>
                         <option value="End of Lease Cleaning" data-mult="1.8">End of Lease Cleaning</option>
+                        <option value="House Cleaning" data-mult="1.15">House Cleaning</option>
+                        <option value="Airbnb Cleaning" data-mult="1" selected>Airbnb Cleaning</option>
                       </select>
                       <button type="button" class="sk-q60-trigger" data-q60="svc-trigger" aria-expanded="false">
                         <span class="sk-q60-trigger-txt" data-q60="svc-txt">Airbnb Cleaning</span>
@@ -778,10 +784,13 @@
 
                 <div class="sk-q60-field">
                   <div class="sk-q60-lrow">
-                    <label>Suburb</label>
-                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn">Use my location</button>
+                    <label>Sydney Address *</label>
+                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn" aria-label="Use my current location">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                      <span>Use my location</span>
+                    </button>
                   </div>
-                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. Parramatta" autocomplete="address-level2">
+                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address">
                   <span class="sk-q60-astat" data-q60="addr-stat" role="status" aria-live="polite"></span>
                 </div>
 
@@ -886,6 +895,120 @@
   </section>
 
   <!-- SECTION 1B: 2-COLUMN BOOKING CALCULATOR (#sk-condition-quote) -->
+  
+
+  <!-- SECTION 2: INTERACTIVE ROOM CHECKLIST CONSOLE -->
+  <section id="sk-air-checklist" class="sk-el-sec sk-chk-sec" aria-labelledby="sk-chk-heading">
+    <div class="sk-el-wrap">
+      <div class="sk-chk-head">
+        <div>
+          <span class="sk-el-eyebrow">5-Star Superhost Reset Standard</span>
+          <h2 id="sk-chk-heading" class="sk-el-h2">The <span>turnover checklist</span> we work through.</h2>
+          <p class="sk-el-lead">Consistent hotel-grade presentation on every stay so your reviews stay at 5.0 stars.</p>
+        </div>
+      </div>
+
+      <div class="sk-chk-shell">
+        <div class="sk-chk-tabs" id="sk-chk-tabs" role="tablist">
+          <button type="button" class="sk-chk-tab is-active" data-chk-tab="kitchen">Kitchen & Dining</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="bath">Bathrooms & Laundry</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="beds">Bedrooms & Living</button>
+          <button type="button" class="sk-chk-tab" data-chk-tab="host">Host Reporting</button>
+        </div>
+        <div class="sk-chk-body">
+          
+          <div class="sk-chk-panel is-active" data-chk-panel="kitchen">
+            <h3 class="sk-chk-panel-title">Kitchen, Benchtops & Dining</h3>
+            <p class="sk-chk-panel-sub">Zero crumbs, spotless glassware check, and fresh bins for incoming guests.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>Benchtops, splashback & stovetop degreased and sanitised</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Dishwasher checked/unloaded & sinkware polished</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Fridge checked for guest leftovers and shelves wiped</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Microwave, kettle & coffee station wiped clean</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Rubbish & recycling emptied with fresh bin liners</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Floors vacuumed and mopped spotless</span></li>
+            </ul>
+          </div>
+
+          <div class="sk-chk-panel" data-chk-panel="bath">
+            <h3 class="sk-chk-panel-title">Guest Bathrooms & Laundry</h3>
+            <p class="sk-chk-panel-sub">Hair-free tiles, sparkling glass, and hotel-folded towels.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>Shower glass, tiles & drains checked hair-free and descaled</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Toilets disinfected thoroughly top to bottom</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Vanities, basins & mirrors polished streak-free</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Fresh bath towels, hand towels & bath mats staged</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Toilet paper & soap amenities topped up from host stock</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Laundry area wiped and lint traps cleared</span></li>
+            </ul>
+          </div>
+
+          <div class="sk-chk-panel" data-chk-panel="beds">
+            <h3 class="sk-chk-panel-title">Bedrooms, Living & Staging</h3>
+            <p class="sk-chk-panel-sub">Crisp hotel beds, dust-free surfaces, and tidy lounge styling.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>Used linen stripped and beds remade with crisp corners</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Bedside tables, remotes & light switches sanitised</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Under beds & wardrobes checked for forgotten guest items</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Sofa cushions fluffed and coffee tables wiped</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Balcony glass doors cleared of fingerprints</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>All carpets vacuumed and hard floors mopped</span></li>
+            </ul>
+          </div>
+
+          <div class="sk-chk-panel" data-chk-panel="host">
+            <h3 class="sk-chk-panel-title">Host Photo Proof & Damage Alerts</h3>
+            <p class="sk-chk-panel-sub">Peace of mind when managing listings remotely.</p>
+            <ul class="sk-chk-list">
+              <li><span class="sk-chk-tick">✓</span><span>Timestamped completion photos sent upon finish</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Immediate SMS alert for any guest damage or missing items</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Low-stock heads-up for toiletries, coffee & bin bags</span></li>
+              <li><span class="sk-chk-tick">✓</span><span>Doors locked, AC/lights switched off & keys secured</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CONDITION GUIDE & SUPPORT BANNER -->
+  <section id="sk-cond-guide" class="sk-el-sec sk-cond-sec" aria-labelledby="sk-cond-heading">
+    <div class="sk-el-wrap">
+      <span class="sk-el-eyebrow">Built for Tight Sydney Turnovers</span>
+      <h2 id="sk-cond-heading" class="sk-el-h2">Condition-aware <span>turnover support.</span></h2>
+      <p class="sk-el-lead">Whether it is a neat 2-night corporate stay or a busy weekend family booking, we keep your calendar on schedule.</p>
+
+      <div class="sk-cond-grid">
+        
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Standard Stay</span>
+          <h3>Neat 1–4 Night Turnover</h3>
+          <p>Fast, thorough hotel reset between guests within the standard 10am–2pm Sydney check-in window.</p>
+        </article>
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Extended Stay</span>
+          <h3>7+ Night or Family Stay</h3>
+          <p>Extra time for kitchen cookware, fridge clear-out, multi-bed linen staging, and extra bathroom glass detailing.</p>
+        </article>
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">Urgent Rescue</span>
+          <h3>Party Check-Out / Spill Rescue</h3>
+          <p>Immediate damage photo report, excess rubbish removal, and urgent carpet or couch stain extraction.</p>
+        </article>
+      </div>
+
+      <div class="sk-keys-banner">
+        <img class="sk-keys-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/couch-after-clean.webp" alt="Freshly staged Airbnb lounge and upholstery Sydney" loading="lazy">
+        <div>
+          <h3>Photo-Verified <span>5-Star Guest Handover</span> Every Stay</h3>
+          <p>Managing multiple Sydney listings? We send completion photos, flag guest damage immediately, and provide clean monthly ABN GST invoices.</p>
+        </div>
+        <a href="#sk-condition-quote" class="sk-el-btn-primary">Book My Slot ↑</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: INTERACTIVE BEFORE / AFTER STUDIO -->
   <section id="sk-condition-quote" class="sk-el-sec sk-bk-sec" aria-labelledby="sk-bk-heading">
     <div class="sk-el-wrap">
       <div class="sk-bk-top">
@@ -1092,118 +1215,6 @@
     </div>
   </section>
 
-  <!-- SECTION 2: INTERACTIVE ROOM CHECKLIST CONSOLE -->
-  <section id="sk-air-checklist" class="sk-el-sec sk-chk-sec" aria-labelledby="sk-chk-heading">
-    <div class="sk-el-wrap">
-      <div class="sk-chk-head">
-        <div>
-          <span class="sk-el-eyebrow">5-Star Superhost Reset Standard</span>
-          <h2 id="sk-chk-heading" class="sk-el-h2">The <span>turnover checklist</span> we work through.</h2>
-          <p class="sk-el-lead">Consistent hotel-grade presentation on every stay so your reviews stay at 5.0 stars.</p>
-        </div>
-      </div>
-
-      <div class="sk-chk-shell">
-        <div class="sk-chk-tabs" id="sk-chk-tabs" role="tablist">
-          <button type="button" class="sk-chk-tab is-active" data-chk-tab="kitchen">Kitchen & Dining</button>
-          <button type="button" class="sk-chk-tab" data-chk-tab="bath">Bathrooms & Laundry</button>
-          <button type="button" class="sk-chk-tab" data-chk-tab="beds">Bedrooms & Living</button>
-          <button type="button" class="sk-chk-tab" data-chk-tab="host">Host Reporting</button>
-        </div>
-        <div class="sk-chk-body">
-          
-          <div class="sk-chk-panel is-active" data-chk-panel="kitchen">
-            <h3 class="sk-chk-panel-title">Kitchen, Benchtops & Dining</h3>
-            <p class="sk-chk-panel-sub">Zero crumbs, spotless glassware check, and fresh bins for incoming guests.</p>
-            <ul class="sk-chk-list">
-              <li><span class="sk-chk-tick">✓</span><span>Benchtops, splashback & stovetop degreased and sanitised</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Dishwasher checked/unloaded & sinkware polished</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Fridge checked for guest leftovers and shelves wiped</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Microwave, kettle & coffee station wiped clean</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Rubbish & recycling emptied with fresh bin liners</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Floors vacuumed and mopped spotless</span></li>
-            </ul>
-          </div>
-
-          <div class="sk-chk-panel" data-chk-panel="bath">
-            <h3 class="sk-chk-panel-title">Guest Bathrooms & Laundry</h3>
-            <p class="sk-chk-panel-sub">Hair-free tiles, sparkling glass, and hotel-folded towels.</p>
-            <ul class="sk-chk-list">
-              <li><span class="sk-chk-tick">✓</span><span>Shower glass, tiles & drains checked hair-free and descaled</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Toilets disinfected thoroughly top to bottom</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Vanities, basins & mirrors polished streak-free</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Fresh bath towels, hand towels & bath mats staged</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Toilet paper & soap amenities topped up from host stock</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Laundry area wiped and lint traps cleared</span></li>
-            </ul>
-          </div>
-
-          <div class="sk-chk-panel" data-chk-panel="beds">
-            <h3 class="sk-chk-panel-title">Bedrooms, Living & Staging</h3>
-            <p class="sk-chk-panel-sub">Crisp hotel beds, dust-free surfaces, and tidy lounge styling.</p>
-            <ul class="sk-chk-list">
-              <li><span class="sk-chk-tick">✓</span><span>Used linen stripped and beds remade with crisp corners</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Bedside tables, remotes & light switches sanitised</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Under beds & wardrobes checked for forgotten guest items</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Sofa cushions fluffed and coffee tables wiped</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Balcony glass doors cleared of fingerprints</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>All carpets vacuumed and hard floors mopped</span></li>
-            </ul>
-          </div>
-
-          <div class="sk-chk-panel" data-chk-panel="host">
-            <h3 class="sk-chk-panel-title">Host Photo Proof & Damage Alerts</h3>
-            <p class="sk-chk-panel-sub">Peace of mind when managing listings remotely.</p>
-            <ul class="sk-chk-list">
-              <li><span class="sk-chk-tick">✓</span><span>Timestamped completion photos sent upon finish</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Immediate SMS alert for any guest damage or missing items</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Low-stock heads-up for toiletries, coffee & bin bags</span></li>
-              <li><span class="sk-chk-tick">✓</span><span>Doors locked, AC/lights switched off & keys secured</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 3: CONDITION GUIDE & SUPPORT BANNER -->
-  <section id="sk-cond-guide" class="sk-el-sec sk-cond-sec" aria-labelledby="sk-cond-heading">
-    <div class="sk-el-wrap">
-      <span class="sk-el-eyebrow">Built for Tight Sydney Turnovers</span>
-      <h2 id="sk-cond-heading" class="sk-el-h2">Condition-aware <span>turnover support.</span></h2>
-      <p class="sk-el-lead">Whether it is a neat 2-night corporate stay or a busy weekend family booking, we keep your calendar on schedule.</p>
-
-      <div class="sk-cond-grid">
-        
-        <article class="sk-cond-card">
-          <span class="sk-cond-tag">Standard Stay</span>
-          <h3>Neat 1–4 Night Turnover</h3>
-          <p>Fast, thorough hotel reset between guests within the standard 10am–2pm Sydney check-in window.</p>
-        </article>
-        <article class="sk-cond-card">
-          <span class="sk-cond-tag">Extended Stay</span>
-          <h3>7+ Night or Family Stay</h3>
-          <p>Extra time for kitchen cookware, fridge clear-out, multi-bed linen staging, and extra bathroom glass detailing.</p>
-        </article>
-        <article class="sk-cond-card">
-          <span class="sk-cond-tag">Urgent Rescue</span>
-          <h3>Party Check-Out / Spill Rescue</h3>
-          <p>Immediate damage photo report, excess rubbish removal, and urgent carpet or couch stain extraction.</p>
-        </article>
-      </div>
-
-      <div class="sk-keys-banner">
-        <img class="sk-keys-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/couch-after-clean.webp" alt="Freshly staged Airbnb lounge and upholstery Sydney" loading="lazy">
-        <div>
-          <h3>Photo-Verified <span>5-Star Guest Handover</span> Every Stay</h3>
-          <p>Managing multiple Sydney listings? We send completion photos, flag guest damage immediately, and provide clean monthly ABN GST invoices.</p>
-        </div>
-        <a href="#sk-condition-quote" class="sk-el-btn-primary">Book My Slot ↑</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- SECTION 4: INTERACTIVE BEFORE / AFTER STUDIO -->
   <section id="sk-air-before-after" class="sk-el-sec sk-ba-sec" aria-labelledby="sk-ba-heading">
     <div class="sk-el-wrap">
       <span class="sk-el-eyebrow">Before / After Sydney Turnovers</span>
@@ -1336,6 +1347,13 @@
       <div class="sk-el-wb" id="sk-air-bottom-wb" data-el-wb="bottom">
 
           <div class="sk-q60-card" data-q60-card="bottom">
+            <div class="sk-q60-ribbon" aria-hidden="true">
+              <span class="sk-q60-ribbon-dot"></span>
+              <svg class="sk-q60-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span class="sk-q60-ribbon-text">15-Min Fast Reply</span>
+              <span class="sk-q60-ribbon-sep"></span>
+              <span class="sk-q60-ribbon-sub">Sydney Dispatch Live</span>
+            </div>
             <div class="sk-q60-head">
               <span class="sk-q60-eyebrow">INSTANT QUOTE</span>
               <h2 class="sk-q60-title">Your price in 60 seconds</h2>
@@ -1356,10 +1374,9 @@
                     <label>Service</label>
                     <div class="sk-q60-dd" data-q60="svc-dd">
                       <select class="sk-q60-native" data-q60="service" tabindex="-1" aria-hidden="true">
-                        <option value="Airbnb Cleaning" data-mult="1" selected>Airbnb Cleaning</option>
-                        <option value="Airbnb Turnover + Linen Staging" data-add="39">Airbnb Turnover + Linen Staging</option>
-                        <option value="House Cleaning" data-mult="1.15">House Cleaning</option>
                         <option value="End of Lease Cleaning" data-mult="1.8">End of Lease Cleaning</option>
+                        <option value="House Cleaning" data-mult="1.15">House Cleaning</option>
+                        <option value="Airbnb Cleaning" data-mult="1" selected>Airbnb Cleaning</option>
                       </select>
                       <button type="button" class="sk-q60-trigger" data-q60="svc-trigger" aria-expanded="false">
                         <span class="sk-q60-trigger-txt" data-q60="svc-txt">Airbnb Cleaning</span>
@@ -1394,10 +1411,13 @@
 
                 <div class="sk-q60-field">
                   <div class="sk-q60-lrow">
-                    <label>Suburb</label>
-                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn">Use my location</button>
+                    <label>Sydney Address *</label>
+                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn" aria-label="Use my current location">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                      <span>Use my location</span>
+                    </button>
                   </div>
-                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. Parramatta" autocomplete="address-level2">
+                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address">
                   <span class="sk-q60-astat" data-q60="addr-stat" role="status" aria-live="polite"></span>
                 </div>
 
@@ -2378,7 +2398,7 @@
         return;
       }
       if (!suburbInp.value.trim()) {
-        err1.textContent = "Please enter your Sydney suburb.";
+        err1.textContent = "Please enter your Sydney address.";
         err1.classList.add("is-visible");
         suburbInp.focus();
         return;
@@ -2393,19 +2413,20 @@
       locBtn.addEventListener("click", function () {
         if (!navigator.geolocation) return;
         locBtn.disabled = true;
-        if (addrStat) { addrStat.textContent = "Detecting suburb..."; addrStat.className = "sk-q60-astat is-visible"; }
+        if (addrStat) { addrStat.textContent = "Detecting your Sydney address..."; addrStat.className = "sk-q60-astat is-visible"; }
         navigator.geolocation.getCurrentPosition(function (pos) {
           fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + pos.coords.latitude + "&lon=" + pos.coords.longitude + "&addressdetails=1")
             .then(function (r) { return r.json(); })
             .then(function (d) {
               var a = (d && d.address) || {};
+              var st = [a.house_number, a.road].filter(Boolean).join(" ");
               var sub = a.suburb || a.town || a.city_district || a.city || "";
-              var fmt = [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ");
-              if (fmt) { suburbInp.value = fmt; if (addrStat) addrStat.textContent = "Suburb detected."; }
+              var fmt = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+              if (fmt) { suburbInp.value = fmt; if (addrStat) addrStat.textContent = "Location filled — edit unit/street if needed."; }
             })
-            .catch(function () { if (addrStat) { addrStat.textContent = "Enter your suburb manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } })
+            .catch(function () { if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } })
             .finally(function () { locBtn.disabled = false; });
-        }, function () { locBtn.disabled = false; if (addrStat) { addrStat.textContent = "Enter your suburb manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } }, { timeout: 9000 });
+        }, function () { locBtn.disabled = false; if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } }, { timeout: 9000 });
       });
     }
 
@@ -2454,7 +2475,7 @@
       ])
       .then(function () {
         form.style.display = "none";
-        doneTxt.innerHTML = "<p style='margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.55;'>Thank you, <strong>" + nm + "</strong>! We'll confirm your slot on <strong>" + ph + "</strong> within 15–30 minutes.</p><div style='background:#f0f9f7;border:1.5px solid #cde5df;border-radius:14px;padding:12px 14px;text-align:left;font-size:12.5px;color:#0f172a;line-height:1.6;'><strong>Scope:</strong> " + itemsList.join(", ") + "<br><strong>Suburb &amp; Time:</strong> " + suburbInp.value.trim() + " • " + selectedTime + "<div style='margin-top:8px;padding-top:8px;border-top:1px solid #cde5df;font-size:15px;font-weight:900;color:#032524;'>Final Price: $" + r.exGst + " + GST ($" + r.gst.toFixed(2) + " GST) = <span style='color:#0a5f5e;'>$" + r.inclGst.toFixed(2) + " incl. GST</span></div></div>";
+        doneTxt.innerHTML = "<p style='margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.55;'>Thank you, <strong>" + nm + "</strong>! We'll confirm your slot on <strong>" + ph + "</strong> within 15–30 minutes.</p><div style='background:#f0f9f7;border:1.5px solid #cde5df;border-radius:14px;padding:12px 14px;text-align:left;font-size:12.5px;color:#0f172a;line-height:1.6;'><strong>Scope:</strong> " + itemsList.join(", ") + "<br><strong>Address &amp; Time:</strong> " + suburbInp.value.trim() + " • " + selectedTime + "<div style='margin-top:8px;padding-top:8px;border-top:1px solid #cde5df;font-size:15px;font-weight:900;color:#032524;'>Final Price: $" + r.exGst + " + GST ($" + r.gst.toFixed(2) + " GST) = <span style='color:#0a5f5e;'>$" + r.inclGst.toFixed(2) + " incl. GST</span></div></div>";
         doneBox.classList.add("is-visible");
       })
       .catch(function () { err2.textContent = "Unable to send right now. Please call 02 9070 3139."; err2.classList.add("is-visible"); })
@@ -2474,3 +2495,85 @@
 })();
 </script>
 <!-- SK-EOL-60S-QUOTE-END -->
+
+<!-- SK-Q60-BRAND-POLISH-START -->
+<style>
+  @keyframes sk-q60-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+    70% { box-shadow: 0 0 0 8px rgba(74, 222, 128, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+  }
+  body .sk-q60-card {
+    background: #ffffff !important;
+    border-radius: 22px !important;
+    padding: 30px 24px 22px !important;
+    border: 1.5px solid rgba(255, 210, 63, 0.5) !important;
+    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 210, 63, 0.2) !important;
+    margin-top: 12px !important;
+    overflow: visible !important;
+  }
+  .sk-q60-ribbon {
+    position: absolute; top: -18px; left: 22px; z-index: 6;
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 7px 14px 7px 11px; border-radius: 999px;
+    background: linear-gradient(135deg, #021c1b 0%, #074443 100%);
+    border: 1.5px solid #ffd23f;
+    box-shadow: 0 10px 24px rgba(2, 28, 27, 0.38);
+    pointer-events: none; white-space: nowrap;
+  }
+  .sk-q60-ribbon-dot { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; flex-shrink: 0; animation: sk-q60-pulse 2.1s ease-out infinite; }
+  .sk-q60-ribbon-ico { width: 14px; height: 14px; stroke: #ffd23f; fill: #ffd23f; flex-shrink: 0; }
+  .sk-q60-ribbon-text { font-size: 11px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: #ffd23f; line-height: 1; }
+  .sk-q60-ribbon-sep { width: 1px; height: 11px; background: rgba(255, 255, 255, 0.24); }
+  .sk-q60-ribbon-sub { font-size: 10.5px; font-weight: 700; color: #d1fae5; letter-spacing: .02em; line-height: 1; }
+  .sk-q60-eyebrow { color: #0a5f5e !important; }
+  .sk-q60-title { color: #032524 !important; }
+  .sk-q60-prog-bar.is-active { background: linear-gradient(90deg, #0a5f5e 0%, #ff9f1c 100%) !important; }
+  .sk-q60-field label { color: #032524 !important; font-weight: 800 !important; font-size: 11.8px !important; }
+  .sk-q60-input,
+  body .sk-q60-card .sk-q60-trigger {
+    background: #f8fafc !important;
+    border-color: #cbd5e1 !important;
+    border-radius: 11px !important;
+    height: 43px !important;
+  }
+  .sk-q60-input:focus,
+  body .sk-q60-card .sk-q60-dd.is-open .sk-q60-trigger,
+  body .sk-q60-card .sk-q60-trigger:hover {
+    background: #ffffff !important;
+    border-color: #0a5f5e !important;
+    box-shadow: 0 0 0 3px rgba(10, 95, 94, 0.12) !important;
+  }
+  body .sk-q60-card .sk-q60-loc-btn {
+    display: inline-flex !important; align-items: center !important; gap: 5px !important;
+    padding: 4px 10px !important; border-radius: 999px !important;
+    border: 1px solid rgba(10, 95, 94, 0.28) !important;
+    background: #e6f4f1 !important; color: #0a5f5e !important;
+    font-size: 11px !important; font-weight: 800 !important; cursor: pointer !important;
+  }
+  body .sk-q60-card .sk-q60-loc-btn:hover:not(:disabled) { background: #0a5f5e !important; color: #ffffff !important; }
+  body .sk-q60-card .sk-q60-loc-btn svg { width: 12px; height: 12px; stroke: currentColor; fill: none; stroke-width: 2.3; }
+  body .sk-q60-card .sk-q60-time.is-active {
+    border-color: #032524 !important;
+    background: #e6f4f1 !important;
+    box-shadow: 0 0 0 2px rgba(255, 210, 63, 0.45) !important;
+  }
+  body .sk-q60-card .sk-q60-cta {
+    height: 48px !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important;
+    color: #032524 !important;
+    font-size: 14.5px !important;
+    font-weight: 900 !important;
+    box-shadow: 0 8px 20px rgba(255, 159, 28, 0.34) !important;
+  }
+  body .sk-q60-card .sk-q60-cta:hover:not(:disabled) {
+    transform: translateY(-1px) !important;
+    filter: brightness(1.03) !important;
+  }
+  @media (max-width: 640px) {
+    .sk-q60-ribbon-sub, .sk-q60-ribbon-sep { display: none; }
+    body .sk-q60-card { padding: 28px 18px 18px !important; }
+  }
+</style>
+<!-- SK-Q60-BRAND-POLISH-END -->
