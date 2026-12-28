@@ -1,0 +1,552 @@
+<!-- ==========================================================================
+     SQUEAKY KLEANERS PTY LTD — PRIVACY POLICY PAGE
+     Fresh Editorial & Advantage-Focused Layout • Brand Palette (#032524 / #0a5f5e / #ffd23f / #ff9f1c)
+     ========================================================================== -->
+<section id="sk-privacy-policy" class="sk-pp-sec" aria-labelledby="sk-pp-title">
+  <style>
+    .sk-pp-sec {
+      --sk-teal-dark: #032524;
+      --sk-teal-mid: #0a5f5e;
+      --sk-teal-soft: #e6f4f1;
+      --sk-mint-wash: #f4faf8;
+      --sk-gold: #ffd23f;
+      --sk-orange: #ff9f1c;
+      --sk-orange-hover: #f38b00;
+      --sk-ink: #0f172a;
+      --sk-body: #334155;
+      --sk-muted: #64748b;
+      --sk-border: #e2e8f0;
+
+      background: #ffffff;
+      color: var(--sk-ink);
+      padding: clamp(48px, 6vw, 84px) clamp(16px, 4vw, 48px);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      box-sizing: border-box;
+      overflow-x: clip;
+    }
+
+    .sk-pp-sec *, .sk-pp-sec *::before, .sk-pp-sec *::after {
+      box-sizing: border-box;
+    }
+
+    .sk-pp-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    /* Top Header & Squeaky Advantage Banner */
+    .sk-pp-hero {
+      background: linear-gradient(135deg, var(--sk-teal-dark) 0%, #063d3c 100%);
+      color: #ffffff;
+      border-radius: 24px;
+      padding: clamp(28px, 4vw, 48px);
+      margin-bottom: 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      gap: 28px;
+      align-items: center;
+      box-shadow: 0 18px 40px rgba(3, 37, 36, 0.12);
+    }
+
+    .sk-pp-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 210, 63, 0.45);
+      color: var(--sk-gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .sk-pp-title {
+      font-size: clamp(28px, 3.8vw, 42px);
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin: 0 0 12px;
+      color: #ffffff;
+    }
+
+    .sk-pp-title span {
+      color: var(--sk-gold);
+    }
+
+    .sk-pp-lead {
+      font-size: 15px;
+      line-height: 1.62;
+      color: #e2e8f0;
+      margin: 0 0 18px;
+      max-width: 580px;
+    }
+
+    .sk-pp-meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .sk-pp-meta-pills span {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .sk-pp-adv-box {
+      background: #ffffff;
+      color: var(--sk-ink);
+      border-radius: 18px;
+      padding: 22px;
+      border: 1px solid var(--sk-border);
+    }
+
+    .sk-pp-adv-tag {
+      display: inline-block;
+      background: var(--sk-teal-soft);
+      color: var(--sk-teal-mid);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .sk-pp-adv-box h2 {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--sk-teal-dark);
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+
+    .sk-pp-adv-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+      font-size: 13px;
+      line-height: 1.42;
+      color: var(--sk-body);
+    }
+
+    .sk-pp-adv-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .sk-pp-adv-list strong {
+      color: var(--sk-teal-dark);
+    }
+
+    .sk-pp-adv-tick {
+      color: var(--sk-teal-mid);
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    /* Main Layout: Sidebar + Policy Content */
+    .sk-pp-grid {
+      display: grid;
+      grid-template-columns: 265px minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .sk-pp-toc {
+      position: sticky;
+      top: 24px;
+      background: var(--sk-mint-wash);
+      border: 1px solid #cce7e2;
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .sk-pp-toc-title {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--sk-teal-dark);
+      margin: 0 0 12px;
+    }
+
+    .sk-pp-toc ol {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 5px;
+      font-size: 13px;
+    }
+
+    .sk-pp-toc a {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 9px;
+      color: var(--sk-body);
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .sk-pp-toc a:hover {
+      background: #ffffff;
+      color: var(--sk-teal-mid);
+    }
+
+    .sk-pp-toc-cta {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid #cce7e2;
+      display: grid;
+      gap: 8px;
+    }
+
+    .sk-pp-sec .sk-pp-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--sk-orange);
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .sk-pp-sec .sk-pp-btn-primary:hover {
+      background: var(--sk-orange-hover);
+    }
+
+    .sk-pp-sec .sk-pp-btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--sk-teal-dark);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+
+    .sk-pp-body {
+      display: grid;
+      gap: 20px;
+    }
+
+    .sk-pp-card {
+      background: #ffffff;
+      border: 1px solid var(--sk-border);
+      border-radius: 18px;
+      padding: clamp(20px, 3vw, 28px);
+      scroll-margin-top: 24px;
+    }
+
+    .sk-pp-card-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .sk-pp-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--sk-teal-soft);
+      color: var(--sk-teal-mid);
+      font-size: 12.5px;
+      font-weight: 900;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sk-pp-card h3 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--sk-teal-dark);
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    .sk-pp-card p {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--sk-body);
+      margin: 0 0 12px;
+    }
+
+    .sk-pp-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .sk-pp-card ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      display: grid;
+      gap: 7px;
+      font-size: 14px;
+      line-height: 1.58;
+      color: var(--sk-body);
+    }
+
+    .sk-pp-card strong {
+      color: var(--sk-teal-dark);
+    }
+
+    .sk-pp-callout {
+      background: var(--sk-mint-wash);
+      border-left: 4px solid var(--sk-teal-mid);
+      border-radius: 10px;
+      padding: 13px 16px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--sk-body);
+      margin-top: 12px;
+    }
+
+    .sk-pp-contact-strip {
+      margin-top: 28px;
+      background: var(--sk-teal-soft);
+      border: 1px solid #b8dfd7;
+      border-radius: 18px;
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .sk-pp-contact-strip h3 {
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--sk-teal-dark);
+      margin: 0 0 4px;
+    }
+
+    .sk-pp-contact-strip p {
+      font-size: 13.5px;
+      color: var(--sk-body);
+      margin: 0;
+    }
+
+    .sk-pp-contact-strip a {
+      color: var(--sk-teal-mid);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    @media (max-width: 920px) {
+      .sk-pp-hero,
+      .sk-pp-grid {
+        grid-template-columns: 1fr;
+      }
+      .sk-pp-toc {
+        position: static;
+      }
+    }
+  </style>
+
+  <div class="sk-pp-wrap">
+    <!-- HEADER + SQUEAKY Kleaners ADVANTAGE -->
+    <div class="sk-pp-hero">
+      <div>
+        <span class="sk-pp-eyebrow">Privacy Policy • Australian Privacy Act Compliant</span>
+        <h1 id="sk-pp-title" class="sk-pp-title">
+          Your Privacy Matters at <span>Squeaky Kleaners</span>
+        </h1>
+        <p class="sk-pp-lead">
+          Squeaky Kleaners Pty Ltd respects your privacy and handles personal details with care, clarity, and security across every quote, booking, and service visit in Greater Sydney.
+        </p>
+        <div class="sk-pp-meta-pills">
+          <span>Entity: Squeaky Kleaners Pty Ltd</span>
+          <span>Bankstown NSW 2200</span>
+          <span>Effective: December 2026</span>
+        </div>
+      </div>
+
+      <aside class="sk-pp-adv-box" aria-label="The Squeaky Kleaners Privacy Advantage">
+        <span class="sk-pp-adv-tag">The Squeaky Advantage</span>
+        <h2>Why Clients Trust How We Handle Data</h2>
+        <ul class="sk-pp-adv-list">
+          <li>
+            <span class="sk-pp-adv-tick">✓</span>
+            <span><strong>No Data Brokering:</strong> We never sell or rent your contact, property, or booking details to third-party data brokers.</span>
+          </li>
+          <li>
+            <span class="sk-pp-adv-tick">✓</span>
+            <span><strong>Consent-First Photos:</strong> Before-and-after handover photos are used for quality and accountability—never public marketing without permission.</span>
+          </li>
+          <li>
+            <span class="sk-pp-adv-tick">✓</span>
+            <span><strong>Direct Sydney Dispatch:</strong> Details go straight to our team for fast quotes, clear scheduling, and GST tax invoicing.</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+
+    <!-- MAIN SIDEBAR + SECTIONS -->
+    <div class="sk-pp-grid">
+      <nav class="sk-pp-toc" aria-label="Privacy Policy Contents">
+        <h2 class="sk-pp-toc-title">On This Page</h2>
+        <ol>
+          <li><a href="#pp-1">1. Who We Are & Scope</a></li>
+          <li><a href="#pp-2">2. Information We Collect</a></li>
+          <li><a href="#pp-3">3. How We Use Your Info</a></li>
+          <li><a href="#pp-4">4. Site & Handover Photos</a></li>
+          <li><a href="#pp-5">5. Sharing & Service Delivery</a></li>
+          <li><a href="#pp-6">6. Storage, Security & Retention</a></li>
+          <li><a href="#pp-7">7. Cookies & Website Analytics</a></li>
+          <li><a href="#pp-8">8. Your Rights & Contact</a></li>
+        </ol>
+        <div class="sk-pp-toc-cta">
+          <a href="/get-a-quote/" class="sk-pp-btn-primary">Request a Quote</a>
+          <a href="tel:0290703139" class="sk-pp-btn-ghost">Call 02 9070 3139</a>
+        </div>
+      </nav>
+
+      <div class="sk-pp-body">
+        <article class="sk-pp-card" id="pp-1">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">01</span>
+            <h3>Who We Are & Scope of This Policy</h3>
+          </div>
+          <p>
+            This Privacy Policy applies to <strong>Squeaky Kleaners Pty Ltd</strong>, headquartered at <strong>200A Marion St, Bankstown NSW 2200, Australia</strong>. It explains how we collect, use, store, and protect personal information when you visit our website, request a quote by form, phone, SMS, or email, or book cleaning, steam extraction, floor care, or rubbish removal services across Greater Sydney.
+          </p>
+          <p>
+            We handle personal information in accordance with the <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles (APPs).
+          </p>
+        </article>
+
+        <article class="sk-pp-card" id="pp-2">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">02</span>
+            <h3>Information We Collect</h3>
+          </div>
+          <p>
+            We collect only the details needed to quote accurately, schedule your crew, deliver your service, and issue records:
+          </p>
+          <ul>
+            <li><strong>Contact & Booking Details:</strong> Your name, mobile/phone number, email address, property or strata address, suburb/postcode, preferred date/time, and access or parking instructions.</li>
+            <li><strong>Job & Property Details:</strong> Service type (such as residential, end-of-lease, commercial/strata, carpet/upholstery, hard floors/exterior, or junk/rubbish removal), room or load size, surface notes, and any photos you choose to share for quoting.</li>
+            <li><strong>Billing & Invoice Records:</strong> Quote estimates, deposits, payments, and GST tax invoice details.</li>
+            <li><strong>Communication Records:</strong> Enquiries, SMS/phone messages, feedback, or re-clean/damage reports so our team has full context.</li>
+          </ul>
+        </article>
+
+        <article class="sk-pp-card" id="pp-3">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">03</span>
+            <h3>How We Use Your Information (Our Practical Advantage)</h3>
+          </div>
+          <p>
+            Unlike generic lead-reselling platforms, your information stays focused on delivering reliable service on the ground:
+          </p>
+          <ul>
+            <li>Preparing accurate quotes and confirming job scope before work starts.</li>
+            <li>Dispatching insured, police-checked technicians within your agreed arrival window.</li>
+            <li>Coordinating entry instructions (such as keys, lockboxes, building access, or real estate handovers).</li>
+            <li>Providing GST tax invoices, service follow-ups, and resolving any post-service questions promptly.</li>
+            <li>Meeting legal, accounting, insurance ($10M Public Liability), and workplace safety obligations.</li>
+          </ul>
+        </article>
+
+        <article class="sk-pp-card" id="pp-4">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">04</span>
+            <h3>Before & After Photos, Handover Proof & Privacy</h3>
+          </div>
+          <p>
+            During a visit, our technicians may take before-and-after photos or short clips of cleaned areas, existing surface wear, or rubbish loads to verify checklist completion, support quality checks, assist with real estate or strata handovers, and resolve any service queries fairly.
+          </p>
+          <div class="sk-pp-callout">
+            <strong>Your Privacy Protection:</strong> We do not publish photos containing identifiable personal belongings, faces, vehicle plates, or street numbers for marketing or social media without your prior permission.
+          </div>
+        </article>
+
+        <article class="sk-pp-card" id="pp-5">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">05</span>
+            <h3>When We Share Information</h3>
+          </div>
+          <p>
+            We share information strictly on a need-to-know basis to run operations and comply with the law:
+          </p>
+          <ul>
+            <li><strong>Our Crew & Vetted Specialists:</strong> Employees, supervisors, or vetted, police-checked and insured specialists assisting with your booked job.</li>
+            <li><strong>Business & IT Providers:</strong> Website hosting, booking/form systems, accounting/invoicing tools, and payment processors supporting our operations.</li>
+            <li><strong>Authorised Parties or Legal Authorities:</strong> Where you ask us to share handover records (for example, with an agent or strata manager), or where required by Australian law, insurers, or regulators.</li>
+          </ul>
+        </article>
+
+        <article class="sk-pp-card" id="pp-6">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">06</span>
+            <h3>Storage, Security & Retention</h3>
+          </div>
+          <p>
+            We take reasonable technical and organisational steps to protect personal information against misuse, loss, unauthorised access, or disclosure. Access to customer records is restricted to authorised personnel and service systems.
+          </p>
+          <p>
+            We retain records only for as long as needed to deliver services, handle follow-ups or warranty/insurance matters, and meet Australian tax and legal record-keeping requirements, after which data is securely deleted or de-identified.
+          </p>
+        </article>
+
+        <article class="sk-pp-card" id="pp-7">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">07</span>
+            <h3>Cookies & Website Performance</h3>
+          </div>
+          <p>
+            Our website uses essential technical functionality, caching, and basic analytics/security tools to keep quote calculators responsive, prevent spam/abuse, and understand how visitors use our pages. You can manage or block cookies through your browser settings at any time, though some site features may behave differently if disabled.
+          </p>
+        </article>
+
+        <article class="sk-pp-card" id="pp-8">
+          <div class="sk-pp-card-head">
+            <span class="sk-pp-num">08</span>
+            <h3>Accessing, Updating Your Info & Contacting Us</h3>
+          </div>
+          <p>
+            You may request access to personal information we hold about you, ask us to correct inaccurate details, or raise a privacy question or complaint at any time. We will respond within a reasonable timeframe and work with you openly to resolve any concern.
+          </p>
+          <p>
+            If a privacy complaint is not resolved to your satisfaction, you also have the right to contact the <strong>Office of the Australian Information Commissioner (OAIC)</strong>.
+          </p>
+        </article>
+      </div>2
+    </div>
+
+    <!-- BOTTOM DIRECT CONTACT BAR -->
+    <div class="sk-pp-contact-strip">
+      <div>
+        <h3>Privacy Questions? Speak With Squeaky Kleaners</h3>
+        <p>
+          Email <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a> • Call <a href="tel:0290703139">02 9070 3139</a> • SMS/Dispatch <a href="tel:0451220844">0451 220 844</a> or <a href="sms:0420141070">0420 141 070</a> • 200A Marion St, Bankstown NSW 2200
+        </p>
+      </div>
+      <a href="/terms-and-conditions/" class="sk-pp-btn-ghost">View Terms & Conditions →</a>
+    </div>
+  </div>
+</section>

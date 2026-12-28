@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms & Conditions — Squeaky Kleaners Pty Ltd</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #f8fbfa;
+      color: #0f172a;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    /* Conditional visibility helper for service-specific panels */
+    #sk-terms-system .sk-tc-panel[hidden] {
+      display: none !important;
+    }
+
+    /* ========================================================================
+       MAIN TERMS & CONDITIONS STYLES (UNCHANGED)
+       ======================================================================== */
+    .sk-tc-wrap {
+      --sk-teal-dark: #032524;
+      --sk-teal-mid: #0a5f5e;
+      --sk-teal-soft: #e6f4f1;
+      --sk-gold: #ffd23f;
+      --sk-ink: #0f172a;
+      --sk-muted: #475569;
+      --sk-border: #dce5e3;
+      --sk-surface: #f8fbfa;
+
+      background: var(--sk-surface);
+      padding: clamp(48px, 6.5vw, 84px) clamp(16px, 4vw, 48px);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--sk-ink);
+      box-sizing: border-box;
+    }
+
+    .sk-tc-wrap *, .sk-tc-wrap *::before, .sk-tc-wrap *::after {
+      box-sizing: border-box;
+    }
+
+    .sk-tc-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    /* Header Banner */
+    .sk-tc-header {
+      background: linear-gradient(125deg, #021d1c 0%, var(--sk-teal-dark) 58%, var(--sk-teal-mid) 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: clamp(26px, 3.8vw, 40px);
+      margin-bottom: 28px;
+      box-shadow: 0 14px 34px rgba(3, 37, 36, 0.12);
+    }
+
+    .sk-tc-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 210, 63, 0.14);
+      border: 1px solid rgba(255, 210, 63, 0.42);
+      color: var(--sk-gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .sk-tc-title {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 3.6vw, 40px);
+      font-weight: 900;
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+    }
+
+    .sk-tc-title span {
+      color: var(--sk-gold);
+    }
+
+    .sk-tc-subtitle {
+      margin: 0 0 20px;
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.86);
+      line-height: 1.55;
+    }
+
+    .sk-tc-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px 16px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 12.5px;
+      line-height: 1.48;
+    }
+
+    .sk-tc-meta-item strong {
+      display: block;
+      color: var(--sk-gold);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 2px;
+    }
+
+    .sk-tc-meta-item a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .sk-tc-meta-item a:hover {
+      color: var(--sk-gold);
+      text-decoration: underline;
+    }
+
+    /* 2-Column Layout: Left TOC + Right All-Listed Clauses */
+    .sk-tc-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 290px) minmax(0, 1fr);
+      gap: clamp(24px, 3.5vw, 40px);
+      align-items: start;
+    }
+
+    /* Left Sidebar Table of Contents */
+    .sk-tc-toc {
+      position: sticky;
+      top: 96px;
+      background: #ffffff;
+      border: 1.5px solid var(--sk-border);
+      border-radius: 18px;
+      padding: 20px 18px;
+      box-shadow: 0 8px 24px rgba(3, 37, 36, 0.04);
+      max-height: calc(100vh - 116px);
+      overflow-y: auto;
+    }
+
+    .sk-tc-toc-title {
+      font-size: 12px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--sk-teal-mid);
+      margin: 0 0 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #eef3f2;
+    }
+
+    .sk-tc-toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .sk-tc-toc-list a {
+      display: block;
+      padding: 6px 9px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #334155;
+      text-decoration: none;
+      line-height: 1.35;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .sk-tc-toc-list a:hover {
+      background: var(--sk-teal-soft);
+      color: var(--sk-teal-dark);
+      font-weight: 700;
+    }
+
+    /* Right Main Content Column */
+    .sk-tc-main {
+      background: #ffffff;
+      border: 1.5px solid var(--sk-border);
+      border-radius: 20px;
+      padding: clamp(24px, 3.5vw, 40px);
+      box-shadow: 0 10px 28px rgba(3, 37, 36, 0.04);
+    }
+
+    .sk-tc-clause {
+      padding: 24px 0;
+      border-bottom: 1px solid #e6ecea;
+      scroll-margin-top: 96px;
+    }
+
+    .sk-tc-clause:first-child {
+      padding-top: 0;
+    }
+
+    .sk-tc-clause:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .sk-tc-clause-title {
+      margin: 0 0 12px;
+      font-size: clamp(18px, 2vw, 22px);
+      font-weight: 800;
+      color: var(--sk-teal-dark);
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    .sk-tc-clause p {
+      margin: 0 0 11px;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: #334155;
+    }
+
+    .sk-tc-clause p:last-child {
+      margin-bottom: 0;
+    }
+
+    .sk-tc-clause ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      display: grid;
+      gap: 7px;
+    }
+
+    .sk-tc-clause li {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #334155;
+    }
+
+    @media (max-width: 960px) {
+      .sk-tc-meta-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .sk-tc-layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .sk-tc-toc {
+        position: static;
+        max-height: none;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .sk-tc-wrap {
+        padding: 36px 14px;
+      }
+
+      .sk-tc-header,
+      .sk-tc-main,
+      .sk-tc-toc {
+        padding: 20px 16px;
+        border-radius: 16px;
+      }
+
+      .sk-tc-meta-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ========================================================================
+       SERVICE-SPECIFIC PANEL SCOPING (USES SAME .sk-tc-* DESIGN SYSTEM)
+       ======================================================================== */
+    #sk-terms-eol .sk-tc-toc,
+    #sk-terms-house .sk-tc-toc,
+    #sk-terms-airbnb .sk-tc-toc {
+      top: 96px;
+      max-height: calc(100vh - 116px);
+    }
+
+    #sk-terms-eol .sk-tc-clause,
+    #sk-terms-house .sk-tc-clause,
+    #sk-terms-airbnb .sk-tc-clause {
+      scroll-margin-top: 96px;
+    }
+
+    /* ========================================================================
+       SITE FOOTER STYLES
+       ======================================================================== */
+    #sk-footer, #sk-footer * {
+      box-sizing: border-box;
+    }
+
+    #sk-footer {
+      width: 100%;
+      background: linear-gradient(165deg, #032524 0%, #053533 65%, #021c1b 100%);
+      color: #cfe1df;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      padding: clamp(44px, 6vw, 76px) clamp(18px, 4vw, 56px) 28px;
+      border-top: 1px solid rgba(255, 210, 63, 0.22);
+    }
+
+    #sk-footer a {
+      color: #ffffff;
+      text-decoration: none;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    #sk-footer a:hover {
+      color: #ffd23f;
+    }
+
+    #sk-footer .sk-footer-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+    }
+
+    #sk-footer .sk-columns {
+      display: grid;
+      grid-template-columns: 1.35fr 1.05fr 0.95fr 1.15fr;
+      gap: clamp(26px, 4vw, 52px);
+    }
+
+    #sk-footer .sk-logo-panel {
+      display: inline-flex;
+      background: #ffffff;
+      border-radius: 13px;
+      padding: 5px 8px;
+      width: clamp(118px, 11vw, 142px);
+      max-width: 142px;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+    }
+
+    #sk-footer .sk-logo-panel img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    #sk-footer .sk-blurb {
+      margin: 14px 0 0;
+      max-width: 310px;
+      line-height: 1.62;
+      font-size: 13.8px;
+      color: #cde3e0;
+    }
+
+    #sk-footer .sk-footer-seals {
+      display: grid;
+      grid-template-columns: repeat(3, 48px);
+      gap: 9px;
+      margin-top: 16px;
+    }
+
+    #sk-footer .sk-footer-seal {
+      width: 48px;
+      height: 48px;
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.28));
+      transition: transform 0.22s ease;
+    }
+
+    #sk-footer .sk-footer-seal:hover {
+      transform: translateY(-2px) scale(1.07);
+    }
+
+    #sk-footer .sk-footer-seal svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    #sk-footer h3 {
+      color: #ffffff;
+      font-size: 16px;
+      line-height: 1.3;
+      margin: 2px 0 14px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    #sk-footer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+    }
+
+    #sk-footer li, #sk-footer .sk-contact p {
+      font-size: 13.8px;
+      line-height: 1.55;
+      margin: 0;
+      color: #cde3e0;
+    }
+
+    #sk-footer .sk-contact p + p {
+      margin-top: 9px;
+    }
+
+    #sk-footer .sk-contact strong {
+      color: #ffffff;
+    }
+
+    #sk-footer .sk-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    #sk-footer .sk-book {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%);
+      color: #0f172a;
+      font-size: 13.8px;
+      font-weight: 900;
+      padding: 10px 20px;
+      border-radius: 999px;
+      box-shadow: 0 6px 18px rgba(255, 159, 28, 0.28);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #sk-footer .sk-book:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(255, 159, 28, 0.42);
+      color: #0f172a;
+    }
+
+    #sk-footer .sk-call-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+      font-size: 13.5px;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 999px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    #sk-footer .sk-call-pill:hover {
+      background: #ffffff;
+      color: #032524;
+    }
+
+    #sk-footer .sk-legal {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      margin-top: 40px;
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: #9ebcb9;
+    }
+
+    @media (max-width: 960px) {
+      #sk-footer .sk-columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      #sk-footer {
+        padding: 36px 16px 24px;
+      }
+      #sk-footer .sk-columns {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      #sk-footer .sk-logo-panel {
+        width: 122px;
+        max-width: 122px;
+        border-radius: 11px;
+        padding: 4px 7px;
+      }
+      #sk-footer .sk-blurb {
+        max-width: 100%;
+        font-size: 13.5px;
+      }
+      #sk-footer .sk-footer-seals {
+        grid-template-columns: repeat(6, minmax(0, 44px));
+        gap: 6px;
+        justify-content: flex-start;
+      }
+      #sk-footer .sk-footer-seal {
+        width: 44px;
+        height: 44px;
+      }
+      #sk-footer .sk-footer-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      #sk-footer .sk-book,
+      #sk-footer .sk-call-pill {
+        width: 100%;
+        padding: 11px 14px;
+      }
+      #sk-footer .sk-legal {
+        margin-top: 26px;
+        padding-top: 16px;
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="sk-terms-system" data-tc-active="main">
+    <!-- ========================================================================
+         MAIN TERMS & CONDITIONS (EXACT ORIGINAL CONTENT, UNADJUSTED)
+         ======================================================================== -->
+    <section id="sk-terms-page" class="sk-tc-wrap sk-tc-panel" data-tc-scope="main" aria-labelledby="sk-tc-title">
+      <div class="sk-tc-inner">
+        <!-- TOP SUMMARY HEADER -->
+        <header class="sk-tc-header">
+          <div class="sk-tc-eyebrow">
+            <span>Legal & Service Terms • NSW Australia</span>
+          </div>
+          <h1 id="sk-tc-title" class="sk-tc-title">
+            Squeaky Kleaners Pty Ltd — <span>Terms & Conditions</span>
+          </h1>
+          <p class="sk-tc-subtitle">
+            Terms & Conditions of Service governing quotes, bookings, site access, payments, guarantees, and service boundaries across Greater Sydney.
+          </p>
+
+          <div class="sk-tc-meta-grid">
+            <div class="sk-tc-meta-item">
+              <strong>Legal Entity</strong>
+              Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552)
+            </div>
+            <div class="sk-tc-meta-item">
+              <strong>Dispatch Headquarters</strong>
+              200A Marion St, Bankstown NSW 2200, Australia
+            </div>
+            <div class="sk-tc-meta-item">
+              <strong>Telephone & SMS Dispatch</strong>
+              <a href="tel:0451220844">0451 220 844</a> • <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a>
+            </div>
+            <div class="sk-tc-meta-item">
+              <strong>Public Liability Insurance</strong>
+              $10,000,000 ($10 Million) Policy Coverage
+            </div>
+            <div class="sk-tc-meta-item">
+              <strong>Effective Date</strong>
+              November 2026
+            </div>
+            <div class="sk-tc-meta-item">
+              <strong>Governing Jurisdiction</strong>
+              New South Wales, Australia
+            </div>
+          </div>
+        </header>
+
+        <!-- TWO-COLUMN BODY: LEFT TABLE OF CONTENTS + RIGHT FULL LISTED TERMS -->
+        <div class="sk-tc-layout">
+          <aside class="sk-tc-toc" aria-label="Table of Contents">
+            <h2 class="sk-tc-toc-title">Table of Contents</h2>
+            <nav>
+              <ul class="sk-tc-toc-list">
+                <li><a href="#tc-1">1. Definitions & Interpretation</a></li>
+                <li><a href="#tc-2">2. Acceptance of Terms & Formation of Contract</a></li>
+                <li><a href="#tc-3">3. Quotations, Estimates & Client Disclosure</a></li>
+                <li><a href="#tc-4">4. On-Site Inspection & Price Revision</a></li>
+                <li><a href="#tc-5">5. Upfront Deposit, Payment & Unattended Sites</a></li>
+                <li><a href="#tc-6">6. Access, Parking, Utilities & Stair-Carry</a></li>
+                <li><a href="#tc-7">7. Cancellations, Rescheduling & Failed Access</a></li>
+                <li><a href="#tc-8">8. Room Dimensions & Residential Boundaries</a></li>
+                <li><a href="#tc-9">9. Oven Cleaning Policy (Standard vs. Heavy)</a></li>
+                <li><a href="#tc-10">10. 72-Hour Free Re-Clean Guarantee</a></li>
+                <li><a href="#tc-11">11. Carpet, Upholstery, Mattress & Rug Steam</a></li>
+                <li><a href="#tc-12">12. Hard Floors, Tile & Grout & Pressure Wash</a></li>
+                <li><a href="#tc-13">13. Commercial & Strata Cleaning Contracts</a></li>
+                <li><a href="#tc-14">14. Client Preparation & Furniture Moving</a></li>
+                <li><a href="#tc-15">15. Junk & Rubbish Removal Terms</a></li>
+                <li><a href="#tc-16">16. Final Walkthrough & Inspection Protocol</a></li>
+                <li><a href="#tc-17">17. Pre-Existing Damage & Reporting Window</a></li>
+                <li><a href="#tc-18">18. $10M Public Liability & Liability Limits</a></li>
+                <li><a href="#tc-19">19. SafeWork NSW & Zero-Tolerance Conduct</a></li>
+                <li><a href="#tc-20">20. Before & After Photos, Marketing & Privacy</a></li>
+                <li><a href="#tc-21">21. Client Reviews, Disputes & Chargebacks</a></li>
+                <li><a href="#tc-22">22. Subcontracting & Assignment</a></li>
+                <li><a href="#tc-23">23. Force Majeure</a></li>
+                <li><a href="#tc-24">24. Intellectual Property</a></li>
+                <li><a href="#tc-25">25. Australian Consumer Law (ACL) Notice</a></li>
+                <li><a href="#tc-26">26. Severability, Waiver & Governing Law</a></li>
+              </ul>
+            </nav>
+          </aside>
+
+          <div class="sk-tc-main">
+            <!-- 1 -->
+            <article id="tc-1" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">1. Definitions & Interpretation</h2>
+              <p><strong>1.1.</strong> In these Terms & Conditions, unless the context otherwise requires:</p>
+              <ul>
+                <li><strong>"Company", "We", "Us", or "Our"</strong> means Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552), including its employees, authorised technicians, supervisors, and subcontractors.</li>
+                <li><strong>"Client", "Customer", "You", or "Your"</strong> means the individual, tenant, landlord, property manager, strata committee, business, or entity requesting a quotation, paying a deposit, or engaging Our Services.</li>
+                <li><strong>"Services"</strong> means any residential cleaning, end-of-lease/bond cleaning, commercial or strata cleaning, carpet/upholstery steam extraction, hard-floor restoration, tile and grout cleaning, window or high-pressure exterior cleaning, or junk and rubbish removal performed by Us.</li>
+                <li><strong>"Premises" or "Site"</strong> means the residential, commercial, strata, or industrial property where the Services are scheduled to be performed.</li>
+                <li><strong>"Published Checklist"</strong> means the official service task list published on Our website (squeakykleaners.com.au/full-checklist/) and referenced in Your booking confirmation.</li>
+                <li><strong>"ACL"</strong> means the Australian Consumer Law set out in Schedule 2 of the Competition and Consumer Act 2010 (Cth).</li>
+              </ul>
+            </article>
+
+            <!-- 2 -->
+            <article id="tc-2" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">2. Acceptance of Terms & Formation of Contract</h2>
+              <p><strong>2.1.</strong> By requesting a quote via Our website, telephone, SMS, or email, paying an upfront deposit, confirming a booking date, or permitting Our crew to enter the Premises and commence work, You acknowledge that You have had a reasonable opportunity to review these Terms & Conditions and agree to be legally bound by them.</p>
+              <p><strong>2.2.</strong> These Terms & Conditions, together with Your written booking confirmation and Published Checklist, constitute the entire agreement between You and Squeaky Kleaners Pty Ltd and supersede all prior verbal discussions, advertisements, or informal estimates.</p>
+              <p><strong>2.3.</strong> No variation, waiver, or addition to these Terms & Conditions is binding upon Us unless expressly agreed to in writing by an authorised manager of Squeaky Kleaners Pty Ltd.</p>
+            </article>
+
+            <!-- 3 -->
+            <article id="tc-3" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">3. Quotations, Estimates & Client Disclosure Obligations</h2>
+              <p><strong>3.1. Initial Estimates Only:</strong> All prices displayed on Our website rate cards, interactive calculators, social media, or provided over the telephone, SMS, or email prior to physical inspection are initial estimates only, calculated strictly on the information supplied by You.</p>
+              <p><strong>3.2. Duty of Accurate Disclosure:</strong> You warrant that all details provided at the time of quotation are complete and accurate, including:</p>
+              <ul>
+                <li>Property type (unit, apartment, townhouse, single-storey house, multi-storey house, office, warehouse, or retail premises);</li>
+                <li>Exact count and dimensions of bedrooms, bathrooms, en-suites, toilets, living areas, studies, balconies, laundries, and garages;</li>
+                <li>Actual condition of the Premises (including heavy grease, baked-on oven carbon, mould, pet hair/urine, nicotine staining, builders' dust, or hoarding/squalor conditions);</li>
+                <li>Access constraints (stairs vs. working lift, floor level, visitor/loading parking distance, security fobs, and agency key collection requirements); and</li>
+                <li>Accurate cubic volume, weight, and item list for any Junk & Rubbish Removal booking.</li>
+              </ul>
+              <p><strong>3.3. Photographs Supplied by Client:</strong> Photographs or videos sent by You via SMS or email assist in preparing an initial estimate, but do not prevent Our team from reassessing the Premises on arrival where hidden grime, odours, structural wear, or additional items are discovered.</p>
+              <p><strong>3.4. Quote Validity:</strong> Written quotations remain valid for 14 calendar days from the date of issue unless withdrawn earlier due to peak seasonal demand or revised site details.</p>
+            </article>
+
+            <!-- 4 -->
+            <article id="tc-4" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">4. On-Site Inspection & Right to Revise Scope or Price</h2>
+              <p><strong>4.1. Pre-Start Walkthrough:</strong> Upon arrival at the Premises, Our team leader will conduct a visual walkthrough to verify that the site condition, property size, oven condition, access, and rubbish volume match the booked quotation.</p>
+              <p><strong>4.2. Grounds for Price Adjustment:</strong> We reserve the right to revise the quoted price or estimated hours prior to commencing work where on-site conditions differ materially from the booking details, including where:</p>
+              <ul>
+                <li>Additional bedrooms, bathrooms, living spaces, hallways, staircases, balconies, or rooms exceeding standard dimensions (Section 8) are present;</li>
+                <li>Excessive soiling, heavy grease, soap-scum build-up, pet contamination, or heavy stains require additional labour hours, multiple chemical passes, or specialist machinery;</li>
+                <li>The oven contains heavy, baked-on carbon requiring door/panel dismantling and extended labour hours (Section 9);</li>
+                <li>Undisclosed flights of stairs, restricted parking, or long hose/equipment carry distances exist (Section 6); or</li>
+                <li>The volume or weight of junk and rubbish exceeds the booked load tier (Section 15).</li>
+              </ul>
+              <p><strong>4.3. Client Election:</strong> Where a price or scope variation is required, Our technician will explain the adjusted price before performing the additional work. You may either:</p>
+              <ul>
+                <li>Approve the revised quote (in writing or via SMS/email confirmation) so Our team can complete the full job; or</li>
+                <li>Decline the additional work, in which case Our team will complete only the originally quoted scope/hours (with no re-clean warranty applying to unbooked or declined items).</li>
+              </ul>
+              <p><strong>4.4.</strong> If the Premises are in an extreme squalor, biohazard, or safety condition that renders the booked scope impossible to perform safely, We reserve the right to decline or terminate the job on-site, retaining the upfront deposit to cover dispatch and crew mobilisation costs.</p>
+            </article>
+
+            <!-- 5 -->
+            <article id="tc-5" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">5. Upfront Deposit, Payment Terms & Unattended Properties</h2>
+              <p><strong>5.1. Mandatory Upfront Deposit:</strong> Squeaky Kleaners Pty Ltd requires an upfront deposit beforehand on all residential, end-of-lease, floor-care, and rubbish removal bookings to confirm Your appointment, lock in Your preferred date and arrival window, and allocate a dedicated dispatch team. No booking is guaranteed or scheduled into Our dispatch calendar until the required deposit has cleared.</p>
+              <p><strong>5.2. Balance Payment Upon Completion:</strong> Unless alternative commercial credit terms have been approved in writing, the remaining balance of the invoice is due and payable immediately upon completion of the Services and prior to Our crew departing the Premises. Accepted payment methods are Visa, Mastercard, EFTPOS, or cleared instant bank transfer (PayID / OSKO).</p>
+              <p><strong>5.3. Unattended & Vacant End-of-Lease Properties:</strong> Where You will not be physically present at the Premises upon completion (including vacated rental properties accessed via lockbox, building concierge, or real estate agency keys), 100% of the remaining balance must be paid in full prior to final sign-off and key return. Squeaky Kleaners reserves the right to hold agency keys securely until cleared funds are received.</p>
+              <p><strong>5.4. On-Site Approved Extras:</strong> Any additional services, stain treatments, heavy oven restoration, extra rooms, or additional rubbish volume approved by You during the job must be paid together with the final balance upon completion.</p>
+              <p><strong>5.5. Commercial & Strata Credit Accounts:</strong> Approved commercial, strata, and real estate agency clients with formal account terms must pay all tax invoices within 14 calendar days of the invoice date. If an account becomes overdue, We reserve the right to suspend ongoing scheduled services, charge interest on overdue balances at 10% per annum calculated daily, and recover all reasonable debt-collection agency and legal costs incurred.</p>
+              <p><strong>5.6. GST Disclosure:</strong> All commercial, strata, and published rate-card prices are stated excluding 10% Australian Goods & Services Tax (+ GST) unless expressly marked as GST-inclusive. Your written quote and official Australian Tax Invoice (ABN: 69 671 705 552) will clearly itemise the GST component.</p>
+            </article>
+
+            <!-- 6 -->
+            <article id="tc-6" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">6. Property Access, Parking, Active Utilities & Stair-Carry Labour</h2>
+              <p><strong>6.1. Arrival Window:</strong> Due to Greater Sydney traffic conditions and variations in preceding jobs, all scheduled arrival times are subject to a ±30-minute arrival window. Our dispatch coordinator or technician will contact You by phone or SMS if traffic causes a delay beyond this window.</p>
+              <p><strong>6.2. Access & Waiting Time Fee:</strong> You must ensure Our crew has immediate, unobstructed entry to the Premises at the scheduled start time (including working keys, lockbox codes, security swipe cards, and lift bookings). If Our team is delayed from entering the Premises for more than 20 minutes due to missing keys, incorrect codes, or client absence, a waiting fee of $45 + GST per 30-minute block applies. If access cannot be gained within 45 minutes, the visit will be treated as a failed-access cancellation under Section 7.3.</p>
+              <p><strong>6.3. Real Estate Key Collection & Return:</strong> Where You request Our team to collect and/or return keys from a local real estate agency, the agency must be located within 5 km of the Premises and keys must be ready at the agreed time. Key collection/return outside a 5 km radius or involving waiting delays may attract a starting price of $35 + GST courier/travel surcharge depending on distance.</p>
+              <p><strong>6.4. Mandatory Active Utilities:</strong> You must ensure that active electricity and running hot and cold water are connected and operational at the Premises throughout the entire service window. Our commercial hot-water steam extractors, rotary floor scrubbers, and pressure washers cannot function without power and water. If utilities are disconnected upon Our arrival, Our crew cannot perform the Services and the booking will be cancelled with forfeiture of Your upfront deposit.</p>
+              <p><strong>6.5. Vehicle Parking:</strong> You must provide legal, safe parking for Our service van or vehicle within 30 metres of the main entrance or loading dock. Where free on-site or street parking is unavailable, any council parking meter fees, commercial carpark charges, or loading-dock fees incurred will be added to Your invoice.</p>
+              <p><strong>6.6. Stair-Carry Labour Surcharges:</strong> Ground-floor properties and apartment buildings with a working passenger or goods lift capable of accommodating Our commercial machinery attract no stair-access surcharge. Where technicians must manually carry heavy extraction machines, floor buffers, or rubbish loads via stairs due to the absence of a working lift:</p>
+              <ul>
+                <li>1 to 2 flights of stairs: An additional $50 to $70 + GST manual-carry labour fee applies;</li>
+                <li>3 or more flights of stairs: An additional $80 to $120 + GST manual-carry labour fee applies, or We may decline service on SafeWork NSW manual-handling safety grounds if stair access was not disclosed at booking.</li>
+              </ul>
+            </article>
+
+            <!-- 7 -->
+            <article id="tc-7" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">7. Cancellations, Rescheduling & Failed-Access Policy</h2>
+              <p><strong>7.1. Notice More Than 48 Hours Before Service:</strong> You may reschedule once or cancel Your booking free of administrative penalty by notifying Us in writing (info@squeakykleaners.com.au or SMS to 0420 141 070) at least 48 hours prior to the scheduled start time. If You cancel more than 48 hours ahead, Your upfront deposit will be refunded (less any non-refundable third-party merchant/card processing fee) or held as a credit for up to 6 months.</p>
+              <p><strong>7.2. Notice Between 24 and 48 Hours Before Service:</strong> Because Our dispatch schedule reserves dedicated technicians and vehicles exclusively for Your booking, cancellations or reschedules made between 24 and 48 hours before the scheduled arrival time incur a $80 + GST administrative and scheduling-loss fee, deducted from Your upfront deposit.</p>
+              <p><strong>7.3. Less Than 24 Hours' Notice, Same-Day Cancellations & Failed Access:</strong> Cancellations or reschedules requested with less than 24 hours' notice, same-day cancellations, client no-shows, or failed-access events (including locked doors, missing keys, or disconnected electricity/water) represent a direct loss of allocated crew wages and vehicle dispatch capacity. In such cases, Your upfront deposit is forfeited in full (or a minimum $100 + GST call-out fee applies where no deposit was yet processed).</p>
+              <p><strong>7.4. Limit on Rescheduling:</strong> Each booking permits one (1) customer-initiated reschedule with at least 48 hours' notice, subject to crew availability. Subsequent reschedule requests may be treated as a cancellation under Section 7.2 or 7.3.</p>
+              <p><strong>7.5. Rescheduling by Squeaky Kleaners:</strong> In the rare event that severe weather, vehicle breakdown, technician illness, or safety hazards prevent Us from attending at the scheduled time, We will notify You as soon as possible and offer priority rescheduling or a 100% refund of Your upfront deposit without penalty.</p>
+            </article>
+
+            <!-- 8 -->
+            <article id="tc-8" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">8. Standard Room Dimensions & Residential Cleaning Boundaries</h2>
+              <p><strong>8.1. Standard Room Size Cap:</strong> Published per-room pricing (for carpet steam cleaning, end-of-lease packages, and house cleaning) applies to standard rooms measuring up to 3m × 3m (9 m²). Large master bedrooms, open-plan lounge/dining rooms, rumpus rooms, formal dining rooms, studies, sunrooms, hallways, internal staircases, walk-in wardrobes, balconies, courtyards, and garages are counted as separate areas and priced accordingly unless explicitly included in Your written booking confirmation.</p>
+              <p><strong>8.2. Published Checklist Scope:</strong> All residential and end-of-lease cleans cover the tasks specified in Our Published Checklist. Unless expressly added to Your written quote, standard flat rates do not include:</p>
+              <ul>
+                <li>Full wall washing or removal of heavy crayon, ink, scuff marks, or adhesive hooks/tape (minor light spot-cleaning only is included);</li>
+                <li>Slat-by-slat washing of Venetian, timber, or vertical blinds (light dusting only is included);</li>
+                <li>Exterior upper-storey windows or flyscreens requiring ladder access above 2.4 metres;</li>
+                <li>Balcony, patio, or driveway high-pressure washing;</li>
+                <li>Heavy oven dismantling and restoration (see Section 9); or</li>
+                <li>Furniture, rubbish, or personal item removal (see Section 15).</li>
+              </ul>
+              <p><strong>8.3. Fair Wear & Tear (NSW Fair Trading Standards):</strong> In accordance with NSW Fair Trading residential tenancy guidelines, Our cleaning removes removable dirt, dust, grease, cobwebs, and soap scum. Permanent damage or age-related deterioration—including sun-faded or peeling paint, carpet bleaching, burns, tears, scratched glass or timber flooring, degraded silicone caulking, cracked tiles, calcified mineral etching, or aged discoloured grout—constitutes fair wear and tear and is excluded from Our cleaning scope and guarantees.</p>
+            </article>
+
+            <!-- 9 -->
+            <article id="tc-9" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">9. Oven Cleaning Policy (Standard Included vs. Heavy Duty Quote)</h2>
+              <p><strong>9.1. Included Kitchen & Standard Oven Cleaning:</strong> Our standard End of Lease and House Deep Cleaning packages include general kitchen cleaning (degreasing and wiping benchtops, splashbacks, sink basin, tapware, stovetop, rangehood exterior/mesh filters, and cupboard interiors/exteriors) together with standard domestic oven cleaning (cleaning the standard interior oven cavity, interior/exterior glass door, wire racks, and grill/drip trays).</p>
+              <p><strong>9.2. Heavy Duty Oven Detailing Excluded from Flat Rates:</strong> Heavy, neglected, or baked-on carbonised grease build-up that requires dismantling oven doors, separating double/triple glass panels, removing fan baffles, or dedicating extended restoration labour hours is strictly excluded from standard flat-rate quotes.</p>
+              <p><strong>9.3. On-Site Inspection & Custom Quote Procedure:</strong> If Our technicians inspect the oven upon arrival and determine that heavy oven detailing is required, We will notify You immediately and provide an on-site additional quotation reflecting the extra hours and specialist decarbonising products required. Heavy oven restoration will only be performed if You approve the additional quote; if declined, Our team will perform a standard surface clean within the booked package scope, and heavy carbon build-up will be noted as an exclusion on Your handover report.</p>
+            </article>
+
+            <!-- 10 -->
+            <article id="tc-10" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">10. 72-Hour Free Re-Clean Guarantee (End of Lease & Bond Cleaning)</h2>
+              <p><strong>10.1. Guarantee Commitment:</strong> For eligible End of Lease cleaning bookings, Squeaky Kleaners Pty Ltd provides a 72-Hour Free Re-Clean Guarantee covering all tasks included in Your agreed Published Checklist scope.</p>
+              <p><strong>10.2. Conditions Precedent to Claim:</strong> To activate a free re-clean under this guarantee, all of the following conditions must be met:</p>
+              <ul>
+                <li><strong>Full Payment:</strong> Your invoice (including any approved on-site extras) must have been paid in full prior to the claim;</li>
+                <li><strong>72-Hour Notification Window:</strong> You must notify Us in writing at info@squeakykleaners.com.au within 72 hours (3 calendar days) of the original service completion timestamp; and</li>
+                <li><strong>Official Agent Evidence:</strong> Your email must attach a copy of the real estate property manager's or landlord's official written exit-inspection report clearly identifying the disputed checklist items, accompanied by clear photographs of each flagged area.</li>
+              </ul>
+              <p><strong>10.3. Scope of Rectification:</strong> Upon verifying that the flagged items fall within Your booked checklist scope, Our team will return promptly during standard operating hours to rectify the disputed items free of charge. This guarantee covers one (1) complimentary rectification visit per booking and does not entitle You to a cash refund where We have not been given a reasonable opportunity to rectify covered items.</p>
+              <p><strong>10.4. Events Voiding the Guarantee:</strong> The 72-Hour Free Re-Clean Guarantee is immediately void and unenforceable if:</p>
+              <ul>
+                <li>Notification is received more than 72 hours after service completion;</li>
+                <li>Any third party—including tenants, removalists, tradespeople, painters, handymen, gardeners, or visitors—entered, occupied, stored items in, or performed work at the Premises after Our crew departed;</li>
+                <li>Electricity or water was disconnected prior to Our re-clean attendance;</li>
+                <li>The disputed issue relates to fair wear and tear (Section 8.3), permanent stains, heavy oven dismantling that was declined on-site (Section 9.3), or unbooked optional extras (such as exterior windows, blinds, full wall washing, or carpet steam cleaning where carpet steam cleaning was not booked with Us); or</li>
+                <li>Bond deductions relate to non-cleaning matters such as unpaid rent, property damage, missing keys, or outdoor gardening.</li>
+              </ul>
+            </article>
+
+            <!-- 11 -->
+            <article id="tc-11" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">11. Carpet, Upholstery, Mattress & Rug Steam Cleaning</h2>
+              <p><strong>11.1. No Guarantee of 100% Stain or Odour Removal:</strong> Our technicians utilise commercial truck-mount and portable hot-water extraction units (up to 110°C) and bio-enzyme preconditioners that remove up to 99% of everyday soil and stains. However, complete removal of all stains, marks, pet urine, or odours cannot be guaranteed. Permanent dye transfers, bleach discolouration, rust, ink, wine, food dyes, or pet contamination that has penetrated carpet underlay, subflooring, or upholstery foam may remain visible or emit residual odour after cleaning. Full service fees remain payable for the professional treatment performed regardless of permanent stain outcomes.</p>
+              <p><strong>11.2. Prior DIY & Third-Party Chemical Interference:</strong> Squeaky Kleaners is not liable for colour loss, dye bleed, cellulosic browning, fibre distortion, or set stains resulting from supermarket stain removers, bleach, optical brighteners, or prior cleaning performed by You or a third party before Our attendance.</p>
+              <p><strong>11.3. Estimated Drying Times:</strong> Quoted drying times (typically 4 to 6 hours) are estimates only and are not guaranteed. Actual drying time varies based on carpet pile thickness, fabric weave, level of soiling, ambient temperature, humidity, and airflow. You must maintain adequate ventilation (opening windows or running air conditioning/fans) and prevent foot traffic or furniture replacement on damp surfaces until fully dry.</p>
+              <p><strong>11.4. Delicate & Specialty Fibres:</strong> Natural or sensitive fibres—including viscose, art silk, jute, sisal, coir, Haitian cotton, velvet, and unbacked rugs—carry a high risk of shrinkage, water-marking, or browning under hot-water extraction. You must disclose delicate or manufacturer-restricted fabrics prior to booking. We reserve the right to switch to low-moisture encapsulation or decline service where wet cleaning poses a risk of fibre damage.</p>
+            </article>
+
+            <!-- 12 -->
+            <article id="tc-12" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">12. Hard Floor Restoration, Tile & Grout & Exterior Pressure Cleaning</h2>
+              <p><strong>12.1. Sealer Curing Period:</strong> Polymer floor sealers, acrylic finishes, and penetrating grout sealers require 2 to 4 hours (or up to 12 hours in high humidity) of complete foot-traffic restriction to cure properly. Squeaky Kleaners is not responsible for footprints, scuff marks, water spots, or finish defects caused by anyone walking on freshly sealed floors prior to full curing.</p>
+              <p><strong>12.2. Existing Surface & Grout Defects:</strong> Tile and grout hydro-cleaning, vinyl stripping, and high-pressure concrete/driveway washing remove surface contaminants and embedded grime, but cannot repair cracked tiles, hollow/drummy tiles, missing grout, deteriorated silicone joints, efflorescence rising from sub-slab moisture, or flaking paint.</p>
+              <p><strong>12.3. External Water Supply:</strong> High-pressure exterior cleaning requires access to a functioning external mains water tap providing standard Sydney residential water pressure.</p>
+            </article>
+
+            <!-- 13 -->
+            <article id="tc-13" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">13. Commercial & Strata Cleaning Contracts</h2>
+              <p><strong>13.1. Site Scope & WHS Compliance:</strong> Recurring and one-off commercial, office, medical, retail, and strata cleaning services are governed by the agreed site schedule, Safe Work Method Statements (SWMS), and colour-coded microfibre hygiene protocols. Commercial kitchen canopy, exhaust ducting, and deep fryer decarbonising are excluded unless contracted separately in writing.</p>
+              <p><strong>13.2. Consumables & Keys:</strong> Unless contracted to supply washroom paper and soap consumables, the client must maintain adequate stock on-site. Security keys, alarm codes, and swipe passes provided to Squeaky Kleaners are logged under strict chain-of-custody controls.</p>
+              <p><strong>13.3. Contract Termination Notice:</strong> Unless governed by a fixed-term commercial tender contract specifying a longer term, ongoing weekly, fortnightly, or monthly commercial and strata cleaning services may be terminated by either party upon giving 30 calendar days' written notice.</p>
+            </article>
+
+            <!-- 14 -->
+            <article id="tc-14" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">14. Client Preparation & Furniture Moving Policy</h2>
+              <p><strong>14.1. Empty Property Requirement for End-of-Lease Cleans:</strong> For end-of-lease and vacate cleans, the Premises must be completely cleared of all furniture, boxes, personal belongings, and rubbish prior to Our arrival (unless Junk & Rubbish Removal has been booked for the same appointment). If removalists or personal belongings obstruct rooms, Our crew will clean only accessible areas and any return visit will incur a separate dispatch charge.</p>
+              <p><strong>14.2. Occupied Properties & Valuables:</strong> For occupied residential and commercial bookings, You must clear floors, benchtops, sinks, and desks of loose clutter, dishes, clothing, toys, cash, jewellery, and fragile or sentimental items prior to Our arrival.</p>
+              <p><strong>14.3. Light Movable Items Only:</strong> Our technicians will move light, easily movable items (such as dining chairs, small coffee tables, and lightweight rugs) where safe to do so. Heavy or bulky items—including beds, mattresses, wardrobes, tallboys, sofas, entertainment units, refrigerators, washing machines, dryers, and fragile electronics—will not be moved and We will clean around and beneath accessible edges only.</p>
+            </article>
+
+            <!-- 15 -->
+            <article id="tc-15" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">15. Junk & Rubbish Removal Terms (5th Main Service)</h2>
+              <p><strong>15.1. Volume & Weight-Based Pricing:</strong> Junk and rubbish removal quotes are determined by cubic volume loaded into Our vehicle, item weight, manual-handling/stair difficulty, and NSW EPA licensed waste transfer station tipping fees. Our team will confirm the final volume tier and exact price on-site before loading commences.</p>
+              <p><strong>15.2. Prohibited Hazardous & Restricted Waste:</strong> In strict compliance with SafeWork NSW and NSW Environment Protection Authority (EPA) regulations, Squeaky Kleaners will not collect, handle, or transport prohibited or hazardous materials, including:</p>
+              <ul>
+                <li>Asbestos, fibro sheeting, or suspected asbestos-containing materials;</li>
+                <li>Wet paint, thinners, solvents, oils, fuels, pesticides, pool chemicals, or unidentified liquids;</li>
+                <li>Pressurised gas cylinders, LPG bottles, or fire extinguishers;</li>
+                <li>Car, motorcycle, or truck tyres, and lead-acid vehicle batteries;</li>
+                <li>Medical, clinical, pharmaceutical, or biological waste; or</li>
+                <li>Explosive, flammable, or radioactive materials.</li>
+              </ul>
+              <p>If prohibited hazardous items are concealed inside bags or boxes, You remain legally and financially liable for all EPA fines, decontamination costs, and special disposal fees.</p>
+              <p><strong>15.3. Warranty of Title & Irreversible Disposal:</strong> You warrant and represent that You are the sole legal owner of, or hold documented legal authority from the property owner or deceased estate executor to dispose of, all goods presented for removal. Once items are loaded into Our vehicle, they are transported immediately for sorting, recycling, or landfill disposal and cannot be recovered or returned. You agree to indemnify Squeaky Kleaners Pty Ltd against any claim, demand, or loss brought by any third party claiming ownership of removed items.</p>
+            </article>
+
+            <!-- 16 -->
+            <article id="tc-16" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">16. Final Walkthrough & Inspection Protocol</h2>
+              <p><strong>16.1. On-Site Walkthrough:</strong> Where You or Your authorised representative are present at the Premises upon completion, We strongly require a joint walkthrough with Our team leader prior to crew departure so any visible checklist item can be inspected and addressed immediately while equipment is still on-site.</p>
+              <p><strong>16.2. Unattended Sign-Off:</strong> Where You elect not to attend a final walkthrough, Our team leader will complete an internal supervisor checklist audit and capture timestamped completion photographs prior to locking the Premises.</p>
+            </article>
+
+            <!-- 17 -->
+            <article id="tc-17" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">17. Pre-Existing Damage & Damage Reporting Procedure</h2>
+              <p><strong>17.1. Exclusion of Pre-Existing Defects:</strong> Squeaky Kleaners is not responsible for repairing or compensating for pre-existing damage, structural wear, loose door handles, faulty blinds, chipped benchtops, scratched glass, or unsealed surfaces that existed prior to Our service or become apparent once heavy dirt or grime is removed.</p>
+              <p><strong>17.2. 24-Hour Damage Notification Window:</strong> If You believe Our technicians caused accidental physical damage to Your property during service delivery, You must notify Us in writing at info@squeakykleaners.com.au within 24 hours of job completion, providing clear close-up and wide-angle photographs along with Your booking reference. Prompt reporting allows Us to inspect the site fairly before subsequent trades, removalists, or occupants enter the Premises.</p>
+            </article>
+
+            <!-- 18 -->
+            <article id="tc-18" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">18. Public Liability Insurance ($10,000,000) & Limitation of Liability</h2>
+              <p><strong>18.1. Insurance Coverage:</strong> Squeaky Kleaners Pty Ltd maintains active $10,000,000 ($10 Million) Public Liability Insurance covering accidental personal injury or tangible property damage directly caused by the negligence of Our employees or technicians in the course of performing the Services. Certificates of Currency are available to commercial, strata, and real estate clients upon request.</p>
+              <p><strong>18.2. Exclusion of Consequential Loss:</strong> To the maximum extent permitted by law, Squeaky Kleaners Pty Ltd shall not be liable for any indirect, special, incidental, or consequential loss or damage—including loss of rental income, delayed property settlement, temporary accommodation expenses, loss of business profits, or emotional distress.</p>
+              <p><strong>18.3. Statutory Liability Cap (ACL Section 64A):</strong> Where the Services are not of a kind ordinarily acquired for personal, domestic, or household use or consumption, Our liability for a failure to comply with a consumer guarantee under the ACL is limited, at Our sole option, to:</p>
+              <ul>
+                <li>Supplying the Services again; or</li>
+                <li>Paying the reasonable cost of having the Services supplied again.</li>
+              </ul>
+            </article>
+
+            <!-- 19 -->
+            <article id="tc-19" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">19. Work Health & Safety (SafeWork NSW) & Zero-Tolerance Conduct Policy</h2>
+              <p><strong>19.1. SafeWork NSW Height & Manual-Handling Limits:</strong> Our technicians strictly adhere to SafeWork NSW workplace health and safety legislation. Staff will not climb above 2.4 metres on standard step ladders, will not lean out of upper-storey windows or balconies, will not work on unsafe roofs, and will not lift items exceeding safe manual-handling thresholds.</p>
+              <p><strong>19.2. Site Safety & Bystanders:</strong> You must keep all children, pets, elderly persons, and visitors clear of active cleaning machinery, trailing power cables, hot-water hoses, chemical solutions, and wet floors until Our crew has packed up and confirmed surfaces are safe.</p>
+              <p><strong>19.3. Zero-Tolerance Abuse & Right to Refuse Service:</strong> Squeaky Kleaners maintains a strict zero-tolerance policy toward verbal abuse, threats, intimidation, sexual harassment, discrimination, or aggressive behaviour directed at Our staff or phone operators. Our technicians are authorised to immediately cease work and vacate the Premises if subjected to abusive conduct or unsafe site hazards, and Your full booked fee/deposit remains payable without refund.</p>
+            </article>
+
+            <!-- 20 -->
+            <article id="tc-20" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">20. Before & After Photographs, Marketing & Privacy Compliance</h2>
+              <p><strong>20.1. Operational & Handover Photography:</strong> You authorise Our technicians to capture timestamped before-and-after photographs and short videos of cleaned areas, pre-existing defects, and rubbish loads for quality assurance, supervisor sign-off, real estate agent handover proof, and dispute resolution.</p>
+              <p><strong>20.2. Privacy & Marketing Use:</strong> All personal information (name, address, phone number, email, and payment records) is collected, stored, and protected in compliance with the Privacy Act 1988 (Cth) and Our Privacy Policy (/privacy-policy/). We will never publish photographs containing identifiable personal belongings, faces, or street numbers for marketing or social media purposes without Your prior consent.</p>
+            </article>
+
+            <!-- 21 -->
+            <article id="tc-21" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">21. Client Reviews, Fair Dispute Resolution & Non-Disparagement</h2>
+              <p><strong>21.1. Good-Faith Resolution First:</strong> If You are dissatisfied with any aspect of Our Service, You agree to contact Us directly at info@squeakykleaners.com.au or 0420 141 070 and afford Us a genuine, reasonable opportunity to inspect and rectify the issue under Section 10 or Section 17 before initiating a payment chargeback or escalating a dispute.</p>
+              <p><strong>21.2. Unauthorised Chargebacks:</strong> Initiating an unjustified credit card or bank chargeback for Services that were properly delivered in accordance with these Terms & Conditions constitutes a breach of contract, and You will be liable for all merchant chargeback fees, administrative recovery costs, and legal expenses incurred by Us to recover the owed balance.</p>
+            </article>
+
+            <!-- 22 -->
+            <article id="tc-22" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">22. Subcontracting & Assignment</h2>
+              <p><strong>22.1.</strong> Squeaky Kleaners Pty Ltd may assign or subcontract any part of the Services to vetted, police-checked, and insured specialist technicians where operationally required, while remaining responsible to You for overall service standards in accordance with these Terms & Conditions.</p>
+            </article>
+
+            <!-- 23 -->
+            <article id="tc-23" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">23. Force Majeure</h2>
+              <p><strong>23.1.</strong> Neither party shall be liable for any delay or failure to perform its obligations (other than payment obligations for Services already rendered) caused by events beyond its reasonable control, including severe storms, flooding, bushfires, pandemics, government lockdowns, power grid outages, major road closures, or industrial disputes.</p>
+            </article>
+
+            <!-- 24 -->
+            <article id="tc-24" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">24. Intellectual Property</h2>
+              <p><strong>24.1.</strong> All website content, text, published checklists, rate card structures, graphics, trademarks, logos, and service documentation on squeakykleaners.com.au are the exclusive intellectual property of Squeaky Kleaners Pty Ltd and may not be copied, reproduced, or scraped for commercial use without prior written permission.</p>
+            </article>
+
+            <!-- 25 -->
+            <article id="tc-25" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">25. Australian Consumer Law (ACL) Statutory Notice</h2>
+              <p><strong>25.1.</strong> Our Services come with guarantees that cannot be excluded under the Australian Consumer Law. For major failures with the Service, You are entitled:</p>
+              <ul>
+                <li>To cancel Your service contract with Us; and</li>
+                <li>To a refund for the unused portion, or to compensation for its reduced value.</li>
+              </ul>
+              <p><strong>25.2.</strong> You are also entitled to be compensated for any other reasonably foreseeable loss or damage. If the failure does not amount to a major failure, You are entitled to have problems with the Service rectified in a reasonable time and, if this is not done, to cancel Your contract and obtain a refund for the unused portion of the contract.</p>
+            </article>
+
+            <!-- 26 -->
+            <article id="tc-26" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">26. Severability, Waiver & Governing Law</h2>
+              <p><strong>26.1. Severability:</strong> If any clause or sub-clause of these Terms & Conditions is determined by a court or tribunal of competent jurisdiction to be invalid, illegal, or unenforceable, that clause shall be severed to the minimum extent necessary and the remaining provisions shall continue in full force and effect.</p>
+              <p><strong>26.2. No Waiver:</strong> Any failure or delay by Squeaky Kleaners Pty Ltd in enforcing any right or remedy under these Terms & Conditions does not operate as a waiver of that right or remedy.</p>
+              <p><strong>26.3. Governing Law:</strong> These Terms & Conditions are governed by and construed in accordance with the laws of New South Wales, Australia, and the parties irrevocably submit to the exclusive jurisdiction of the courts and tribunals of New South Wales.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         END OF LEASE CLEANING TERMS & CONDITIONS
+         ======================================================================== -->
+    <section id="sk-terms-eol" class="sk-tc-wrap sk-tc-panel" data-tc-scope="end-of-lease-cleaning" data-service-scope="end-of-lease-cleaning" aria-labelledby="sk-tc-title-eol" hidden>
+      <style>
+        #sk-terms-eol.sk-tc-wrap{--sk-teal-dark:#032524;--sk-teal-mid:#0a5f5e;--sk-teal-soft:#e6f4f1;--sk-gold:#ffd23f;--sk-ink:#0f172a;--sk-muted:#475569;--sk-border:#dce5e3;--sk-surface:#f8fbfa;background:var(--sk-surface);padding:clamp(48px,6.5vw,84px) clamp(16px,4vw,48px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--sk-ink);box-sizing:border-box}
+        #sk-terms-eol.sk-tc-wrap *,#sk-terms-eol.sk-tc-wrap *::before,#sk-terms-eol.sk-tc-wrap *::after{box-sizing:border-box}
+        #sk-terms-eol .sk-tc-inner{max-width:1240px;margin:0 auto}
+        #sk-terms-eol .sk-tc-header{background:linear-gradient(125deg,#021d1c 0%,var(--sk-teal-dark) 58%,var(--sk-teal-mid) 100%);color:#fff;border-radius:20px;padding:clamp(26px,3.8vw,40px);margin-bottom:28px;box-shadow:0 14px 34px rgba(3,37,36,.12)}
+        #sk-terms-eol .sk-tc-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,210,63,.14);border:1px solid rgba(255,210,63,.42);color:var(--sk-gold);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+        #sk-terms-eol .sk-tc-title{margin:0 0 8px;font-size:clamp(26px,3.6vw,40px);font-weight:900;line-height:1.14;letter-spacing:-.025em;color:#fff}
+        #sk-terms-eol .sk-tc-title span{color:var(--sk-gold)}
+        #sk-terms-eol .sk-tc-subtitle{margin:0 0 20px;font-size:14.5px;color:rgba(255,255,255,.86);line-height:1.55}
+        #sk-terms-eol .sk-tc-meta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;line-height:1.48}
+        #sk-terms-eol .sk-tc-meta-item strong{display:block;color:var(--sk-gold);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+        #sk-terms-eol .sk-tc-meta-item a{color:#fff;text-decoration:none}
+        #sk-terms-eol .sk-tc-meta-item a:hover{color:var(--sk-gold);text-decoration:underline}
+        #sk-terms-eol .sk-tc-layout{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,3.5vw,40px);align-items:start}
+        #sk-terms-eol .sk-tc-toc{position:sticky;top:96px;background:#fff;border:1.5px solid var(--sk-border);border-radius:18px;padding:20px 18px;box-shadow:0 8px 24px rgba(3,37,36,.04);max-height:calc(100vh - 116px);overflow-y:auto}
+        #sk-terms-eol .sk-tc-toc-title{font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:var(--sk-teal-mid);margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid #eef3f2}
+        #sk-terms-eol .sk-tc-toc-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+        #sk-terms-eol .sk-tc-toc-list a{display:block;padding:6px 9px;border-radius:8px;font-size:12.5px;font-weight:600;color:#334155;text-decoration:none;line-height:1.35;transition:background .15s ease,color .15s ease}
+        #sk-terms-eol .sk-tc-toc-list a:hover,#sk-terms-eol .sk-tc-toc-list a:focus-visible{background:var(--sk-teal-soft);color:var(--sk-teal-dark);font-weight:700;outline:none}
+        #sk-terms-eol .sk-tc-main{background:#fff;border:1.5px solid var(--sk-border);border-radius:20px;padding:clamp(24px,3.5vw,40px);box-shadow:0 10px 28px rgba(3,37,36,.04)}
+        #sk-terms-eol .sk-tc-clause{padding:24px 0;border-bottom:1px solid #e6ecea;scroll-margin-top:96px}
+        #sk-terms-eol .sk-tc-clause:first-child{padding-top:0}
+        #sk-terms-eol .sk-tc-clause:last-child{border-bottom:none;padding-bottom:0}
+        #sk-terms-eol .sk-tc-clause-title{margin:0 0 12px;font-size:clamp(18px,2vw,22px);font-weight:800;color:var(--sk-teal-dark);line-height:1.25;letter-spacing:-.015em}
+        #sk-terms-eol .sk-tc-clause p{margin:0 0 11px;font-size:14.5px;line-height:1.65;color:#334155}
+        #sk-terms-eol .sk-tc-clause p:last-child{margin-bottom:0}
+        #sk-terms-eol .sk-tc-clause ul{margin:8px 0 12px;padding-left:20px;display:grid;gap:7px}
+        #sk-terms-eol .sk-tc-clause li{font-size:14px;line-height:1.6;color:#334155}
+        @media (max-width:960px){#sk-terms-eol .sk-tc-meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#sk-terms-eol .sk-tc-layout{grid-template-columns:1fr;gap:22px}#sk-terms-eol .sk-tc-toc{position:static;max-height:none}}
+        @media (max-width:580px){#sk-terms-eol.sk-tc-wrap{padding:36px 14px}#sk-terms-eol .sk-tc-header,#sk-terms-eol .sk-tc-main,#sk-terms-eol .sk-tc-toc{padding:20px 16px;border-radius:16px}#sk-terms-eol .sk-tc-meta-grid{grid-template-columns:1fr}}
+      </style>
+
+      <div class="sk-tc-inner">
+        <header class="sk-tc-header">
+          <div class="sk-tc-eyebrow"><span>End of Lease & Bond Cleaning • NSW Australia</span></div>
+          <h1 id="sk-tc-title-eol" class="sk-tc-title">End of Lease Cleaning — <span>Terms & Conditions</span></h1>
+          <p class="sk-tc-subtitle">Service-specific Terms & Conditions for vacating tenants, landlords, and property managers across Greater Sydney, aligned with the main Squeaky Kleaners Pty Ltd agreement.</p>
+          <div class="sk-tc-meta-grid">
+            <div class="sk-tc-meta-item"><strong>Legal Entity</strong>Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552)</div>
+            <div class="sk-tc-meta-item"><strong>Dispatch Headquarters</strong>200A Marion St, Bankstown NSW 2200, Australia</div>
+            <div class="sk-tc-meta-item"><strong>Telephone & SMS Dispatch</strong><a href="tel:0451220844">0451 220 844</a> • <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></div>
+            <div class="sk-tc-meta-item"><strong>Public Liability Insurance</strong>$10,000,000 ($10 Million) Policy Coverage</div>
+            <div class="sk-tc-meta-item"><strong>Effective Date</strong>November 2026</div>
+            <div class="sk-tc-meta-item"><strong>Governing Jurisdiction</strong>New South Wales, Australia</div>
+          </div>
+        </header>
+
+        <div class="sk-tc-layout">
+          <aside class="sk-tc-toc" aria-label="Table of Contents">
+            <h2 class="sk-tc-toc-title">Table of Contents</h2>
+            <nav>
+              <ul class="sk-tc-toc-list">
+                <li><a href="#eol-1">1. Definitions, Acceptance & Quotes</a></li>
+                <li><a href="#eol-2">2. Vacant Property & Preparation Rules</a></li>
+                <li><a href="#eol-3">3. Deposits, Unattended Keys & Balances</a></li>
+                <li><a href="#eol-4">4. Access, Utilities & Stair-Carry</a></li>
+                <li><a href="#eol-5">5. Cancellations & Rescheduling</a></li>
+                <li><a href="#eol-6">6. Room Sizes, Checklists & Fair Wear</a></li>
+                <li><a href="#eol-7">7. Oven Cleaning Policy</a></li>
+                <li><a href="#eol-8">8. 72-Hour Free Re-Clean Guarantee</a></li>
+                <li><a href="#eol-9">9. Optional Add-Ons (Carpet, Floors & Junk)</a></li>
+                <li><a href="#eol-10">10. Inspection, Damage & Liability</a></li>
+                <li><a href="#eol-11">11. Safety, Privacy, Disputes & Law</a></li>
+              </ul>
+            </nav>
+          </aside>
+
+          <div class="sk-tc-main">
+            <article id="eol-1" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">1. Definitions, Acceptance & Quotes</h2>
+              <p><strong>1.1.</strong> These End of Lease Cleaning Terms & Conditions incorporate the definitions, formation of contract, disclosure duties, quote validity (14 calendar days), and on-site price/scope revision rules of the main Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552) Terms & Conditions (published checklist: <a href="https://squeakykleaners.com.au/full-checklist/">squeakykleaners.com.au/full-checklist/</a>).</p>
+              <p><strong>1.2.</strong> Client-supplied photos assist initial estimates only. If on-site conditions, room counts, soiling, or safety/biohazard hazards differ materially from the booking, We may revise the quote before starting or decline/terminate unsafe jobs while retaining the upfront deposit for dispatch and mobilisation.</p>
+            </article>
+
+            <article id="eol-2" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">2. Vacant Property & Preparation Rules</h2>
+              <p><strong>2.1.</strong> End-of-lease and vacate cleans require the Premises to be completely cleared of furniture, boxes, personal belongings, and rubbish prior to arrival (unless Junk & Rubbish Removal is booked for the same appointment). Obstructions limit cleaning to accessible areas, and any return visit incurs a separate dispatch charge.</p>
+            </article>
+
+            <article id="eol-3" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">3. Deposits, Unattended Keys & Balances</h2>
+              <p><strong>3.1.</strong> An upfront deposit is required beforehand to confirm and schedule Your booking. Remaining balances (including approved on-site extras) are due immediately upon completion via Visa, Mastercard, EFTPOS, or PayID/OSKO.</p>
+              <p><strong>3.2.</strong> For unattended or vacant end-of-lease properties accessed via lockbox, concierge, or agency keys, 100% of the remaining balance must be paid before final sign-off and key return; We may hold agency keys securely until cleared funds are received. Approved commercial/real estate accounts follow 14-day terms with 10% p.a. daily interest on overdue balances, plus GST disclosure as applicable.</p>
+            </article>
+
+            <article id="eol-4" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">4. Access, Utilities & Stair-Carry</h2>
+              <p><strong>4.1.</strong> Arrival times carry a ±30-minute window. Waiting beyond 20 minutes attracts $45 + GST per 30 minutes; failed access at 45 minutes is treated as a cancellation under Section 5. Local agency key collection/return within 5 km is subject to readiness; outside 5 km or with delays may start at $35 + GST.</p>
+              <p><strong>4.2.</strong> Active electricity and running hot/cold water must remain connected throughout service, or the booking is cancelled with forfeiture of the upfront deposit. Legal parking must be within 30 m (council/meter/dock fees added to invoice). Where no suitable lift exists, stair-carry surcharges of $50–$70 + GST (1–2 flights) or $80–$120 + GST (3+ flights) apply.</p>
+            </article>
+
+            <article id="eol-5" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">5. Cancellations & Rescheduling</h2>
+              <p><strong>5.1.</strong> Notice >48 hours before start (via info@squeakykleaners.com.au or SMS to 0420 141 070): free cancellation/refund (less non-refundable merchant/card fees) or credit up to 6 months; one (1) reschedule permitted.</p>
+              <p><strong>5.2.</strong> Notice 24–48 hours: $80 + GST fee deducted from deposit. Under 24 hours, same-day, no-show, or failed access: deposit forfeited (or minimum $100 + GST call-out fee if unpaid). Company-initiated rescheduling carries priority rebooking or 100% deposit refund.</p>
+            </article>
+
+            <article id="eol-6" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">6. Room Sizes, Checklists & Fair Wear</h2>
+              <p><strong>6.1.</strong> Per-room pricing applies to standard rooms up to 3m × 3m (9 m²). Exclusions from standard flat rates include full wall washing, slat-by-slat blind washing, exterior upper-storey windows/flyscreens above 2.4 m, exterior pressure washing, heavy oven dismantling, and junk removal.</p>
+              <p><strong>6.2.</strong> Consistent with NSW Fair Trading standards, fair wear and tear and permanent defects are excluded from cleaning scope and guarantees.</p>
+            </article>
+
+            <article id="eol-7" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">7. Oven Cleaning Policy</h2>
+              <p><strong>7.1.</strong> Standard domestic oven cleaning (cavity, glass door, racks, grill/drip trays) is included in standard End of Lease packages. Heavy, baked-on carbon requiring door/panel dismantling or fan-baffle removal requires a separate on-site quote and approval; if declined, standard surface cleaning applies and heavy carbon is noted as an exclusion.</p>
+            </article>
+
+            <article id="eol-8" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">8. 72-Hour Free Re-Clean Guarantee</h2>
+              <p><strong>8.1.</strong> Eligible End of Lease bookings include one (1) complimentary re-clean visit within 72 hours (3 calendar days) of completion for covered checklist items, subject to full payment, written notice to info@squeakykleaners.com.au, and the official written exit-inspection report plus photos.</p>
+              <p><strong>8.2.</strong> The guarantee is void if notified after 72 hours, if any third party enters/occupies/works on-site after departure, if utilities are disconnected, or if claims involve fair wear and tear, unbooked extras, declined heavy oven work, or non-cleaning bond deductions.</p>
+            </article>
+
+            <article id="eol-9" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">9. Optional Add-Ons (Carpet, Floors & Junk)</h2>
+              <p><strong>9.1.</strong> Optional carpet/upholstery/mattress/rug steam cleaning does not guarantee 100% stain or odour removal, drying times (typically 4–6 hours) are estimates, and prior DIY chemicals or delicate fibres carry exclusion/risk terms.</p>
+              <p><strong>9.2.</strong> Hard-floor sealers require curing restrictions; tile/grout and pressure washing cannot fix structural defects. Junk removal is volume/weight-priced, excludes EPA/SafeWork hazardous waste, and is irreversible once loaded.</p>
+            </article>
+
+            <article id="eol-10" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">10. Inspection, Damage & Liability</h2>
+              <p><strong>10.1.</strong> Joint final walkthroughs are strongly required when present; unattended jobs use supervisor checklist audits and timestamped photos. Pre-existing defects are excluded; accidental damage must be reported in writing with photos within 24 hours.</p>
+              <p><strong>10.2.</strong> Coverage is supported by $10,000,000 Public Liability Insurance. Consequential loss is excluded to the extent permitted by law, and non-household ACL liability is subject to statutory caps (Section 64A).</p>
+            </article>
+
+            <article id="eol-11" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">11. Safety, Privacy, Disputes & Law</h2>
+              <p><strong>11.1.</strong> SafeWork NSW limits (including 2.4 m ladder caps), bystander safety, zero-tolerance conduct (with full fee/deposit retained upon termination for abuse/hazards), Privacy Act 1988 (Cth) photography/privacy rules (<a href="/privacy-policy/">/privacy-policy/</a>), good-faith dispute resolution and chargeback liability, subcontracting, force majeure, IP, ACL statutory notices, and New South Wales governing law apply as set out in the main Terms & Conditions.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         HOUSE CLEANING TERMS & CONDITIONS
+         ======================================================================== -->
+    <section id="sk-terms-house" class="sk-tc-wrap sk-tc-panel" data-tc-scope="house-cleaning" data-service-scope="house-cleaning" aria-labelledby="sk-tc-title-house" hidden>
+      <style>
+        #sk-terms-house.sk-tc-wrap{--sk-teal-dark:#032524;--sk-teal-mid:#0a5f5e;--sk-teal-soft:#e6f4f1;--sk-gold:#ffd23f;--sk-ink:#0f172a;--sk-muted:#475569;--sk-border:#dce5e3;--sk-surface:#f8fbfa;background:var(--sk-surface);padding:clamp(48px,6.5vw,84px) clamp(16px,4vw,48px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--sk-ink);box-sizing:border-box}
+        #sk-terms-house.sk-tc-wrap *,#sk-terms-house.sk-tc-wrap *::before,#sk-terms-house.sk-tc-wrap *::after{box-sizing:border-box}
+        #sk-terms-house .sk-tc-inner{max-width:1240px;margin:0 auto}
+        #sk-terms-house .sk-tc-header{background:linear-gradient(125deg,#021d1c 0%,var(--sk-teal-dark) 58%,var(--sk-teal-mid) 100%);color:#fff;border-radius:20px;padding:clamp(26px,3.8vw,40px);margin-bottom:28px;box-shadow:0 14px 34px rgba(3,37,36,.12)}
+        #sk-terms-house .sk-tc-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,210,63,.14);border:1px solid rgba(255,210,63,.42);color:var(--sk-gold);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+        #sk-terms-house .sk-tc-title{margin:0 0 8px;font-size:clamp(26px,3.6vw,40px);font-weight:900;line-height:1.14;letter-spacing:-.025em;color:#fff}
+        #sk-terms-house .sk-tc-title span{color:var(--sk-gold)}
+        #sk-terms-house .sk-tc-subtitle{margin:0 0 20px;font-size:14.5px;color:rgba(255,255,255,.86);line-height:1.55}
+        #sk-terms-house .sk-tc-meta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;line-height:1.48}
+        #sk-terms-house .sk-tc-meta-item strong{display:block;color:var(--sk-gold);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+        #sk-terms-house .sk-tc-meta-item a{color:#fff;text-decoration:none}
+        #sk-terms-house .sk-tc-meta-item a:hover{color:var(--sk-gold);text-decoration:underline}
+        #sk-terms-house .sk-tc-layout{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,3.5vw,40px);align-items:start}
+        #sk-terms-house .sk-tc-toc{position:sticky;top:96px;background:#fff;border:1.5px solid var(--sk-border);border-radius:18px;padding:20px 18px;box-shadow:0 8px 24px rgba(3,37,36,.04);max-height:calc(100vh - 116px);overflow-y:auto}
+        #sk-terms-house .sk-tc-toc-title{font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:var(--sk-teal-mid);margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid #eef3f2}
+        #sk-terms-house .sk-tc-toc-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+        #sk-terms-house .sk-tc-toc-list a{display:block;padding:6px 9px;border-radius:8px;font-size:12.5px;font-weight:600;color:#334155;text-decoration:none;line-height:1.35;transition:background .15s ease,color .15s ease}
+        #sk-terms-house .sk-tc-toc-list a:hover,#sk-terms-house .sk-tc-toc-list a:focus-visible{background:var(--sk-teal-soft);color:var(--sk-teal-dark);font-weight:700;outline:none}
+        #sk-terms-house .sk-tc-main{background:#fff;border:1.5px solid var(--sk-border);border-radius:20px;padding:clamp(24px,3.5vw,40px);box-shadow:0 10px 28px rgba(3,37,36,.04)}
+        #sk-terms-house .sk-tc-clause{padding:24px 0;border-bottom:1px solid #e6ecea;scroll-margin-top:96px}
+        #sk-terms-house .sk-tc-clause:first-child{padding-top:0}
+        #sk-terms-house .sk-tc-clause:last-child{border-bottom:none;padding-bottom:0}
+        #sk-terms-house .sk-tc-clause-title{margin:0 0 12px;font-size:clamp(18px,2vw,22px);font-weight:800;color:var(--sk-teal-dark);line-height:1.25;letter-spacing:-.015em}
+        #sk-terms-house .sk-tc-clause p{margin:0 0 11px;font-size:14.5px;line-height:1.65;color:#334155}
+        #sk-terms-house .sk-tc-clause p:last-child{margin-bottom:0}
+        #sk-terms-house .sk-tc-clause ul{margin:8px 0 12px;padding-left:20px;display:grid;gap:7px}
+        #sk-terms-house .sk-tc-clause li{font-size:14px;line-height:1.6;color:#334155}
+        @media (max-width:960px){#sk-terms-house .sk-tc-meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#sk-terms-house .sk-tc-layout{grid-template-columns:1fr;gap:22px}#sk-terms-house .sk-tc-toc{position:static;max-height:none}}
+        @media (max-width:580px){#sk-terms-house.sk-tc-wrap{padding:36px 14px}#sk-terms-house .sk-tc-header,#sk-terms-house .sk-tc-main,#sk-terms-house .sk-tc-toc{padding:20px 16px;border-radius:16px}#sk-terms-house .sk-tc-meta-grid{grid-template-columns:1fr}}
+      </style>
+
+      <div class="sk-tc-inner">
+        <header class="sk-tc-header">
+          <div class="sk-tc-eyebrow"><span>Residential House Cleaning • NSW Australia</span></div>
+          <h1 id="sk-tc-title-house" class="sk-tc-title">House Cleaning — <span>Terms & Conditions</span></h1>
+          <p class="sk-tc-subtitle">Service-specific Terms & Conditions for occupied home deep cleans and recurring residential visits across Greater Sydney, aligned with the main Squeaky Kleaners Pty Ltd agreement.</p>
+          <div class="sk-tc-meta-grid">
+            <div class="sk-tc-meta-item"><strong>Legal Entity</strong>Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552)</div>
+            <div class="sk-tc-meta-item"><strong>Dispatch Headquarters</strong>200A Marion St, Bankstown NSW 2200, Australia</div>
+            <div class="sk-tc-meta-item"><strong>Telephone & SMS Dispatch</strong><a href="tel:0451220844">0451 220 844</a> • <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></div>
+            <div class="sk-tc-meta-item"><strong>Public Liability Insurance</strong>$10,000,000 ($10 Million) Policy Coverage</div>
+            <div class="sk-tc-meta-item"><strong>Effective Date</strong>November 2026</div>
+            <div class="sk-tc-meta-item"><strong>Governing Jurisdiction</strong>New South Wales, Australia</div>
+          </div>
+        </header>
+
+        <div class="sk-tc-layout">
+          <aside class="sk-tc-toc" aria-label="Table of Contents">
+            <h2 class="sk-tc-toc-title">Table of Contents</h2>
+            <nav>
+              <ul class="sk-tc-toc-list">
+                <li><a href="#hc-1">1. Definitions, Acceptance & Quotes</a></li>
+                <li><a href="#hc-2">2. Occupied Home Prep & Furniture</a></li>
+                <li><a href="#hc-3">3. Deposits, Payments & Balances</a></li>
+                <li><a href="#hc-4">4. Access, Utilities & Stair-Carry</a></li>
+                <li><a href="#hc-5">5. Cancellations & Rescheduling</a></li>
+                <li><a href="#hc-6">6. Room Sizes, Checklists & Fair Wear</a></li>
+                <li><a href="#hc-7">7. Oven Cleaning Policy</a></li>
+                <li><a href="#hc-8">8. Optional Add-Ons & Re-Clean Scope</a></li>
+                <li><a href="#hc-9">9. Inspection, Damage & Liability</a></li>
+                <li><a href="#hc-10">10. Safety, Privacy, Disputes & Law</a></li>
+              </ul>
+            </nav>
+          </aside>
+
+          <div class="sk-tc-main">
+            <article id="hc-1" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">1. Definitions, Acceptance & Quotes</h2>
+              <p><strong>1.1.</strong> These House Cleaning Terms & Conditions incorporate the definitions, acceptance rules, disclosure obligations, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552) Terms & Conditions (<a href="https://squeakykleaners.com.au/full-checklist/">squeakykleaners.com.au/full-checklist/</a>).</p>
+              <p><strong>1.2.</strong> On-site variations (extra rooms, heavy soiling, stairs, parking, or safety/biohazard conditions) follow the approval/decline and deposit-retention provisions of the main agreement.</p>
+            </article>
+
+            <article id="hc-2" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">2. Occupied Home Prep & Furniture</h2>
+              <p><strong>2.1.</strong> Before arrival, please clear floors, benchtops, sinks, and desks of loose clutter, dishes, clothing, toys, cash, jewellery, and fragile or sentimental items.</p>
+              <p><strong>2.2.</strong> Technicians move only light, easily movable items (such as dining chairs, small coffee tables, and lightweight rugs) where safe. Heavy or bulky items—including beds, mattresses, wardrobes, tallboys, sofas, entertainment units, fridges, washers, dryers, and fragile electronics—are not moved; We clean around and beneath accessible edges only.</p>
+            </article>
+
+            <article id="hc-3" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">3. Deposits, Payments & Balances</h2>
+              <p><strong>3.1.</strong> An upfront deposit is required beforehand to confirm and schedule Your booking. The balance (plus approved on-site extras) is due upon completion via Visa, Mastercard, EFTPOS, or PayID/OSKO. GST disclosure applies as set out in the main agreement.</p>
+            </article>
+
+            <article id="hc-4" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">4. Access, Utilities & Stair-Carry</h2>
+              <p><strong>4.1.</strong> Arrival times carry a ±30-minute window. Waiting over 20 minutes incurs $45 + GST per 30 minutes; failed access at 45 minutes triggers Section 5. Active electricity and running hot/cold water must remain connected throughout service (or the booking is cancelled with deposit forfeiture). Parking within 30 m (or applicable fees) and stair-carry charges ($50–$70 + GST for 1–2 flights; $80–$120 + GST for 3+ flights without a suitable lift) apply as stated in the main terms.</p>
+            </article>
+
+            <article id="hc-5" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">5. Cancellations & Rescheduling</h2>
+              <p><strong>5.1.</strong> Notice >48 hours before service (info@squeakykleaners.com.au or SMS to 0420 141 070): free cancellation/refund (less non-refundable merchant/card fees) or credit up to 6 months; one (1) reschedule permitted.</p>
+              <p><strong>5.2.</strong> Notice 24–48 hours: $80 + GST deducted from deposit. Under 24 hours, same-day, no-show, or failed access: deposit forfeited (or minimum $100 + GST call-out fee if unpaid). Company-initiated rescheduling carries priority rebooking or 100% deposit refund.</p>
+            </article>
+
+            <article id="hc-6" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">6. Room Sizes, Checklists & Fair Wear</h2>
+              <p><strong>6.1.</strong> Per-room pricing covers standard rooms up to 3m × 3m (9 m²). Standard exclusions (full wall washing, slat-by-slat blind cleaning, exterior upper-storey windows/flyscreens above 2.4 m, exterior pressure washing, heavy oven dismantling, junk removal, and fair wear and tear) apply.</p>
+            </article>
+
+            <article id="hc-7" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">7. Oven Cleaning Policy</h2>
+              <p><strong>7.1.</strong> Standard domestic oven cleaning is included in House Deep Cleaning packages where specified. Heavy, baked-on carbon requiring dismantling or extra restoration hours requires a separate on-site quote and approval.</p>
+            </article>
+
+            <article id="hc-8" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">8. Optional Add-Ons & Re-Clean Scope</h2>
+              <p><strong>8.1.</strong> The 72-Hour Free Re-Clean Guarantee applies specifically to eligible End of Lease bookings under the main agreement; for House Cleaning, any visible checklist concern should be raised during the final walkthrough or in good faith directly with Us.</p>
+              <p><strong>8.2.</strong> Optional steam cleaning, hard-floor sealing/pressure washing, and junk removal remain subject to the stain/drying/curing/EPA exclusions in the main Terms & Conditions.</p>
+            </article>
+
+            <article id="hc-9" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">9. Inspection, Damage & Liability</h2>
+              <p><strong>9.1.</strong> Joint final walkthroughs are strongly required when present; unattended sign-off uses supervisor audits and timestamped photos. Pre-existing defects are excluded; accidental damage must be reported in writing with photos within 24 hours.</p>
+              <p><strong>9.2.</strong> Supported by $10,000,000 Public Liability Insurance; consequential loss exclusions and ACL statutory caps apply as set out in the main agreement.</p>
+            </article>
+
+            <article id="hc-10" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">10. Safety, Privacy, Disputes & Law</h2>
+              <p><strong>10.1.</strong> SafeWork NSW limits (2.4 m ladder cap), keeping children, pets, elderly persons, and visitors clear of active equipment/wet floors, zero-tolerance conduct, Privacy Act 1988 (Cth) rules (<a href="/privacy-policy/">/privacy-policy/</a>), dispute/chargeback terms, subcontracting, force majeure, IP, ACL notices, and New South Wales governing law apply as stated in the main Terms & Conditions.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         AIRBNB CLEANING TERMS & CONDITIONS (REPLACED)
+         ======================================================================== -->
+    <section id="sk-terms-airbnb" class="sk-tc-wrap sk-tc-panel" data-tc-scope="airbnb-cleaning" data-service-scope="airbnb-cleaning" aria-labelledby="sk-tc-title-airbnb" hidden>
+      <style>
+        #sk-terms-airbnb.sk-tc-wrap{--sk-teal-dark:#032524;--sk-teal-mid:#0a5f5e;--sk-teal-soft:#e6f4f1;--sk-gold:#ffd23f;--sk-ink:#0f172a;--sk-muted:#475569;--sk-border:#dce5e3;--sk-surface:#f8fbfa;background:var(--sk-surface);padding:clamp(48px,6.5vw,84px) clamp(16px,4vw,48px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--sk-ink);box-sizing:border-box}
+        #sk-terms-airbnb.sk-tc-wrap *,#sk-terms-airbnb.sk-tc-wrap *::before,#sk-terms-airbnb.sk-tc-wrap *::after{box-sizing:border-box}
+        #sk-terms-airbnb .sk-tc-inner{max-width:1240px;margin:0 auto}
+        #sk-terms-airbnb .sk-tc-header{background:linear-gradient(125deg,#021d1c 0%,var(--sk-teal-dark) 58%,var(--sk-teal-mid) 100%);color:#fff;border-radius:20px;padding:clamp(26px,3.8vw,40px);margin-bottom:28px;box-shadow:0 14px 34px rgba(3,37,36,.12)}
+        #sk-terms-airbnb .sk-tc-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,210,63,.14);border:1px solid rgba(255,210,63,.42);color:var(--sk-gold);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+        #sk-terms-airbnb .sk-tc-title{margin:0 0 8px;font-size:clamp(26px,3.6vw,40px);font-weight:900;line-height:1.14;letter-spacing:-.025em;color:#fff}
+        #sk-terms-airbnb .sk-tc-title span{color:var(--sk-gold)}
+        #sk-terms-airbnb .sk-tc-subtitle{margin:0 0 20px;font-size:14.5px;color:rgba(255,255,255,.86);line-height:1.55}
+        #sk-terms-airbnb .sk-tc-meta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 16px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;line-height:1.48}
+        #sk-terms-airbnb .sk-tc-meta-item strong{display:block;color:var(--sk-gold);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+        #sk-terms-airbnb .sk-tc-meta-item a{color:#fff;text-decoration:none}
+        #sk-terms-airbnb .sk-tc-meta-item a:hover{color:var(--sk-gold);text-decoration:underline}
+        #sk-terms-airbnb .sk-tc-layout{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,3.5vw,40px);align-items:start}
+        #sk-terms-airbnb .sk-tc-toc{position:sticky;top:96px;background:#fff;border:1.5px solid var(--sk-border);border-radius:18px;padding:20px 18px;box-shadow:0 8px 24px rgba(3,37,36,.04);max-height:calc(100vh - 116px);overflow-y:auto}
+        #sk-terms-airbnb .sk-tc-toc-title{font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:var(--sk-teal-mid);margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid #eef3f2}
+        #sk-terms-airbnb .sk-tc-toc-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+        #sk-terms-airbnb .sk-tc-toc-list a{display:block;padding:6px 9px;border-radius:8px;font-size:12.5px;font-weight:600;color:#334155;text-decoration:none;line-height:1.35;transition:background .15s ease,color .15s ease}
+        #sk-terms-airbnb .sk-tc-toc-list a:hover,#sk-terms-airbnb .sk-tc-toc-list a:focus-visible{background:var(--sk-teal-soft);color:var(--sk-teal-dark);font-weight:700;outline:none}
+        #sk-terms-airbnb .sk-tc-main{background:#fff;border:1.5px solid var(--sk-border);border-radius:20px;padding:clamp(24px,3.5vw,40px);box-shadow:0 10px 28px rgba(3,37,36,.04)}
+        #sk-terms-airbnb .sk-tc-clause{padding:24px 0;border-bottom:1px solid #e6ecea;scroll-margin-top:96px}
+        #sk-terms-airbnb .sk-tc-clause:first-child{padding-top:0}
+        #sk-terms-airbnb .sk-tc-clause:last-child{border-bottom:none;padding-bottom:0}
+        #sk-terms-airbnb .sk-tc-clause-title{margin:0 0 12px;font-size:clamp(18px,2vw,22px);font-weight:800;color:var(--sk-teal-dark);line-height:1.25;letter-spacing:-.015em}
+        #sk-terms-airbnb .sk-tc-clause p{margin:0 0 11px;font-size:14.5px;line-height:1.65;color:#334155}
+        #sk-terms-airbnb .sk-tc-clause p:last-child{margin-bottom:0}
+        #sk-terms-airbnb .sk-tc-clause ul{margin:8px 0 12px;padding-left:20px;display:grid;gap:7px}
+        #sk-terms-airbnb .sk-tc-clause li{font-size:14px;line-height:1.6;color:#334155}
+        @media (max-width:960px){#sk-terms-airbnb .sk-tc-meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#sk-terms-airbnb .sk-tc-layout{grid-template-columns:1fr;gap:22px}#sk-terms-airbnb .sk-tc-toc{position:static;max-height:none}}
+        @media (max-width:580px){#sk-terms-airbnb.sk-tc-wrap{padding:36px 14px}#sk-terms-airbnb .sk-tc-header,#sk-terms-airbnb .sk-tc-main,#sk-terms-airbnb .sk-tc-toc{padding:20px 16px;border-radius:16px}#sk-terms-airbnb .sk-tc-meta-grid{grid-template-columns:1fr}}
+      </style>
+
+      <div class="sk-tc-inner">
+        <header class="sk-tc-header">
+          <div class="sk-tc-eyebrow"><span>Short-Stay & Airbnb Cleaning • NSW Australia</span></div>
+          <h1 id="sk-tc-title-airbnb" class="sk-tc-title">Airbnb Cleaning — <span>Terms & Conditions</span></h1>
+          <p class="sk-tc-subtitle">Service-specific Terms & Conditions for short-stay hosts, co-hosts, and property managers across Greater Sydney, aligned with the main Squeaky Kleaners Pty Ltd agreement.</p>
+          <div class="sk-tc-meta-grid">
+            <div class="sk-tc-meta-item"><strong>Legal Entity</strong>Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552)</div>
+            <div class="sk-tc-meta-item"><strong>Dispatch Headquarters</strong>200A Marion St, Bankstown NSW 2200, Australia</div>
+            <div class="sk-tc-meta-item"><strong>Telephone & SMS Dispatch</strong><a href="tel:0451220844">0451 220 844</a> • <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></div>
+            <div class="sk-tc-meta-item"><strong>Public Liability Insurance</strong>$10,000,000 ($10 Million) Policy Coverage</div>
+            <div class="sk-tc-meta-item"><strong>Effective Date</strong>November 2026</div>
+            <div class="sk-tc-meta-item"><strong>Governing Jurisdiction</strong>New South Wales, Australia</div>
+          </div>
+        </header>
+
+        <div class="sk-tc-layout">
+          <aside class="sk-tc-toc" aria-label="Table of Contents">
+            <h2 class="sk-tc-toc-title">Table of Contents</h2>
+            <nav>
+              <ul class="sk-tc-toc-list">
+                <li><a href="#ab-1">1. Definitions, Acceptance & Quotes</a></li>
+                <li><a href="#ab-2">2. Turnover Access, Keys & Utilities</a></li>
+                <li><a href="#ab-3">3. Deposits, Unattended Sign-Off & Billing</a></li>
+                <li><a href="#ab-4">4. Cancellations & Rescheduling</a></li>
+                <li><a href="#ab-5">5. Guest Clutter, Valuables & Scope</a></li>
+                <li><a href="#ab-6">6. Oven, Steam, Floors & Junk Rules</a></li>
+                <li><a href="#ab-7">7. Guarantee Boundaries & Damage</a></li>
+                <li><a href="#ab-8">8. Safety, Privacy, Disputes & Law</a></li>
+              </ul>
+            </nav>
+          </aside>
+
+          <div class="sk-tc-main">
+            <article id="ab-1" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">1. Definitions, Acceptance & Quotes</h2>
+              <p><strong>1.1.</strong> These Airbnb Cleaning Terms & Conditions incorporate the definitions, acceptance rules, accurate disclosure duties, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd (ABN: 69 671 705 552) Terms & Conditions (published checklist: <a href="https://squeakykleaners.com.au/full-checklist/">squeakykleaners.com.au/full-checklist/</a>).</p>
+              <p><strong>1.2.</strong> Heavy soiling, biohazards, or undisclosed room counts/dimensions may trigger revised pricing prior to work or termination on-site with deposit retention as stated in the main agreement.</p>
+            </article>
+
+            <article id="ab-2" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">2. Turnover Access, Keys & Utilities</h2>
+              <p><strong>2.1.</strong> Hosts must provide working keys, lockbox/smart-lock codes, swipe cards, and lift bookings at the scheduled start (±30-minute arrival window). Waiting over 20 minutes incurs $45 + GST per 30 minutes; failed access at 45 minutes is treated as a cancellation under Section 4. Agency/key collection rules, parking fees, and stair-carry surcharges ($50–$70 + GST for 1–2 flights; $80–$120 + GST for 3+ flights without a suitable lift) apply.</p>
+              <p><strong>2.2.</strong> Active electricity and running hot/cold water must remain connected throughout service, or the booking is cancelled with forfeiture of the upfront deposit.</p>
+            </article>
+
+            <article id="ab-3" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">3. Deposits, Unattended Sign-Off & Billing</h2>
+              <p><strong>3.1.</strong> An upfront deposit is required beforehand to confirm and schedule bookings. Remaining balances (and approved extras) are due upon completion via Visa, Mastercard, EFTPOS, or PayID/OSKO; unattended turn-overs use supervisor checklist audits and timestamped completion photos.</p>
+              <p><strong>3.2.</strong> Approved commercial/agency credit accounts follow 14-day payment terms with 10% p.a. daily interest on overdue balances, plus GST disclosure as set out in the main agreement.</p>
+            </article>
+
+            <article id="ab-4" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">4. Cancellations & Rescheduling</h2>
+              <p><strong>4.1.</strong> Notice >48 hours before service (info@squeakykleaners.com.au or SMS to 0420 141 070): free cancellation/refund (less non-refundable merchant/card fees) or credit up to 6 months; one (1) reschedule permitted.</p>
+              <p><strong>4.2.</strong> Notice 24–48 hours: $80 + GST deducted from deposit. Under 24 hours, same-day, no-show, or failed access: deposit forfeited (or minimum $100 + GST call-out fee if unpaid). Company-initiated rescheduling carries priority rebooking or 100% deposit refund.</p>
+            </article>
+
+            <article id="ab-5" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">5. Guest Clutter, Valuables & Scope</h2>
+              <p><strong>5.1.</strong> Occupied/post-guest properties should be cleared of loose clutter, dishes, clothing, cash, jewellery, and fragile/sentimental items prior to arrival. Only light movable items are shifted; heavy/bulky furniture and electronics are not moved.</p>
+              <p><strong>5.2.</strong> Standard room caps (3m × 3m), Published Checklist boundaries, excluded tasks, and fair wear and tear apply.</p>
+            </article>
+
+            <article id="ab-6" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">6. Oven, Steam, Floors & Junk Rules</h2>
+              <p><strong>6.1.</strong> Heavy baked-on oven carbon requiring dismantling requires a separate on-site quote and approval. Optional steam cleaning (no 100% stain/odour guarantee; drying times are estimates), hard-floor curing periods, and EPA-compliant junk removal rules apply as stated in the main Terms & Conditions.</p>
+            </article>
+
+            <article id="ab-7" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">7. Guarantee Boundaries & Damage</h2>
+              <p><strong>7.1.</strong> The 72-Hour Free Re-Clean Guarantee applies only to eligible End of Lease bookings under the main agreement, not routine short-stay turnovers.</p>
+              <p><strong>7.2.</strong> Pre-existing defects are excluded; accidental damage must be reported in writing with photos within 24 hours. Coverage is backed by $10,000,000 Public Liability Insurance, with consequential loss exclusions and ACL statutory caps (Section 64A).</p>
+            </article>
+
+            <article id="ab-8" class="sk-tc-clause">
+              <h2 class="sk-tc-clause-title">8. Safety, Privacy, Disputes & Law</h2>
+              <p><strong>8.1.</strong> SafeWork NSW limits (2.4 m ladder cap), bystander safety, zero-tolerance conduct, Privacy Act 1988 (Cth) rules (<a href="/privacy-policy/">/privacy-policy/</a>), good-faith dispute resolution and chargeback liability, subcontracting, force majeure, IP, ACL notices, and New South Wales governing law apply as set out in the main Terms & Conditions.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========================================================================
+       SITE FOOTER (SINGLE DYNAMIC TERMS & CONDITIONS LINK)
+       ======================================================================== -->
+  <footer id="sk-footer">
+    <div class="sk-footer-inner">
+      <div class="sk-columns">
+        <div>
+          <a class="sk-logo-panel" href="https://squeakykleaners.com.au/" aria-label="Squeaky Kleaners home">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/10/squeaky_kleaners_mascot_logo.jpg" alt="Squeaky Kleaners logo" loading="lazy">
+          </a>
+          <p class="sk-blurb">
+            Eco-conscious, checklist-audited residential, commercial, floor care, and EPA-sorted rubbish removal across Greater Sydney.
+          </p>
+          <div class="sk-footer-seals" role="region" aria-label="Verified Trust & Compliance Credentials">
+            <div class="sk-footer-seal" title="SSL Encrypted Secure Website">
+              <svg viewBox="0 0 100 100" role="img" aria-label="SSL Secure Certified">
+                <circle cx="50" cy="50" r="46" fill="#047857" stroke="#ffffff" stroke-width="2"/>
+                <circle cx="50" cy="50" r="26" fill="#022c22" stroke="#86efac" stroke-width="1.5"/>
+                <text x="50" y="52" fill="#ffffff" font-family="Arial,sans-serif" font-size="16" font-weight="900" text-anchor="middle">SSL</text>
+                <text x="50" y="64" fill="#4ade80" font-family="Arial,sans-serif" font-size="6.8" font-weight="900" text-anchor="middle">SECURE</text>
+              </svg>
+            </div>
+            <div class="sk-footer-seal" title="4.9 Star Google Rating">
+              <svg viewBox="0 0 100 100" role="img" aria-label="4.9 Rated on Google">
+                <circle cx="50" cy="50" r="46" fill="#ca8a04" stroke="#ffffff" stroke-width="2"/>
+                <circle cx="50" cy="50" r="26" fill="#111827" stroke="#fef08a" stroke-width="1.5"/>
+                <text x="50" y="52" fill="#facc15" font-family="Arial,sans-serif" font-size="18" font-weight="900" text-anchor="middle">4.9</text>
+                <text x="50" y="64" fill="#ffffff" font-family="Arial,sans-serif" font-size="6.8" font-weight="900" text-anchor="middle">GOOGLE</text>
+              </svg>
+            </div>
+            <div class="sk-footer-seal" title="$0 Call-Out Fee with Upfront Fixed Quotes">
+              <svg viewBox="0 0 100 100" role="img" aria-label="$0 Call-Out Fee">
+                <circle cx="50" cy="50" r="46" fill="#ea580c" stroke="#ffffff" stroke-width="2"/>
+                <circle cx="50" cy="50" r="26" fill="#111827" stroke="#fed7aa" stroke-width="1.5"/>
+                <text x="50" y="52" fill="#fb923c" font-family="Arial,sans-serif" font-size="18.5" font-weight="900" text-anchor="middle">$0</text>
+                <text x="50" y="64" fill="#ffffff" font-family="Arial,sans-serif" font-size="6.3" font-weight="900" text-anchor="middle">CALL-OUT</text>
+              </svg>
+            </div>
+            <div class="sk-footer-seal" title="Licensed & $10M Public Liability Insured">
+              <svg viewBox="0 0 100 100" role="img" aria-label="Licensed and $10M Insured">
+                <circle cx="50" cy="50" r="46" fill="#a16207" stroke="#ffffff" stroke-width="2"/>
+                <circle cx="50" cy="50" r="26" fill="#111827" stroke="#fef08a" stroke-width="1.5"/>
+                <text x="50" y="52" fill="#facc15" font-family="Arial,sans-serif" font-size="13" font-weight="900" text-anchor="middle">$10M</text>
+                <text x="50" y="64" fill="#ffffff" font-family="Arial,sans-serif" font-size="6.2" font-weight="900" text-anchor="middle">INSURED</text>
+              </svg>
+            </div>
+            <div class="sk-footer-seal" title="Trained & National Police Checked Crew">
+              <svg viewBox="0 0 100 100" role="img" aria-label="Police Checked Crew">
+                <circle cx="50" cy="50" r="46" fill="#1e3a8a" stroke="#ffffff" stroke-width="2"/>
+                <circle cx="50" cy="50" r="26" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5"/>
+                <text x="50" y="52" fill="#1e3a8a" font-family="Arial,sans-serif" font-size="10.5" font-weight="900" text-anchor="middle">POLICE</text>
+                <text x="50" y="64" fill="#2563eb" font-family="Arial,sans-serif" font-size="6.6" font-weight="900" text-anchor="middle">CHECKED</text>
+              </svg>
+            </div>
+            <div class="sk-footer-seal" title="ABN 69 671 705 552 — GST Registered">
+              <svg viewBox="0 0 100 100" role="img" aria-label="GST Registered">
+                <circle cx="50" cy="50" r="46" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+                <circle cx="50" cy="50" r="26" fill="#111827" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="50" y="52" fill="#f97316" font-family="Arial,sans-serif" font-size="15" font-weight="900" text-anchor="middle">GST</text>
+                <text x="50" y="64" fill="#ffffff" font-family="Arial,sans-serif" font-size="5.6" font-weight="900" text-anchor="middle">REGISTERED</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3>Our Services</h3>
+          <ul>
+            <li><a href="https://squeakykleaners.com.au/services-2/junk-rubbish-removal/">Junk & Rubbish Removal</a></li>
+            <li><a href="https://squeakykleaners.com.au/services-2/end-of-lease-residential/">End of Lease & Residential</a></li>
+            <li><a href="https://squeakykleaners.com.au/services-2/carpet-upholstery/">Carpet & Upholstery</a></li>
+            <li><a href="https://squeakykleaners.com.au/services-2/hard-floors-exterior/">Hard Floors & Exterior</a></li>
+            <li><a href="https://squeakykleaners.com.au/services-2/commercial-strata/">Commercial & Strata</a></li>
+            <li><a href="https://squeakykleaners.com.au/oven-bbq-cleaning/">Oven & BBQ Cleaning</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="https://squeakykleaners.com.au/services-2/">All Services & Calculator</a></li>
+            <li><a href="https://squeakykleaners.com.au/full-checklist/">Full Inspection Checklist</a></li>
+            <li><a href="https://squeakykleaners.com.au/results/">Before & After Results</a></li>
+            <li><a href="https://squeakykleaners.com.au/reviews/">Client Reviews</a></li>
+            <li><a href="https://squeakykleaners.com.au/about/">About Us</a></li>
+            <li><a href="https://squeakykleaners.com.au/get-a-quote/">Get a Quote</a></li>
+            <li><a href="https://squeakykleaners.com.au/terms-and-conditions/" data-sk-tc-link="true">Terms & Conditions</a></li>
+            <li><a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="sk-contact">
+          <h3>Sydney Dispatch</h3>
+          <p><strong>All around Sydney</strong></p>
+          <p>
+            <strong>Call:</strong> <a href="tel:0290703139">02 9070 3139</a><br>
+            <strong>SMS:</strong> <a href="sms:0420141070" aria-label="Send an SMS">0420141070</a>
+          </p>
+          <p><strong>Email:</strong> <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></p>
+          <div class="sk-footer-actions">
+            <a class="sk-book" href="https://squeakykleaners.com.au/get-a-quote/" id="sk-footer-quote-link">Instant Quote →</a>
+            <a class="sk-call-pill" href="tel:0290703139">Call Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="sk-legal">
+        <span>© 2026 Squeaky Kleaners Pty Ltd • ABN: 69 671 705 552</span>
+        <span><a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a> • Greater Sydney, NSW • 7 Days a Week</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       CONDITIONAL VISIBILITY & SINGLE DYNAMIC FOOTER LINK SCRIPT
+       ======================================================================== -->
+  <script>
+    (function () {
+      var STORAGE_KEY = "sk_tc_context_scope";
+      var MAIN_TC_URL = "https://squeakykleaners.com.au/terms-and-conditions/";
+
+      var SERVICE_MAP = {
+        "/services-2/end-of-lease-residential/end-of-lease-cleaning/": "end-of-lease-cleaning",
+        "/services-2/end-of-lease-residential/house-cleaning/": "house-cleaning",
+        "/services-2/end-of-lease-residential/airbnb-cleaning/": "airbnb-cleaning"
+      };
+
+      var QUERY_ALIASES = {
+        "main": "main",
+        "eol": "end-of-lease-cleaning",
+        "end-of-lease": "end-of-lease-cleaning",
+        "end-of-lease-cleaning": "end-of-lease-cleaning",
+        "house": "house-cleaning",
+        "house-cleaning": "house-cleaning",
+        "airbnb": "airbnb-cleaning",
+        "airbnb-cleaning": "airbnb-cleaning"
+      };
+
+      function normalizePath(pathname) {
+        if (!pathname) return "/";
+        var clean = pathname.split("?")[0].split("#")[0].toLowerCase();
+        return clean.endsWith("/") ? clean : clean + "/";
+      }
+
+      function getPageServiceScope() {
+        return SERVICE_MAP[normalizePath(window.location.pathname)] || null;
+      }
+
+      function getStoredScope() {
+        try {
+          var saved = window.sessionStorage.getItem(STORAGE_KEY);
+          return QUERY_ALIASES[saved] || null;
+        } catch (err) {
+          return null;
+        }
+      }
+
+      function setStoredScope(scope) {
+        try {
+          if (scope && scope !== "main") {
+            window.sessionStorage.setItem(STORAGE_KEY, scope);
+          } else {
+            window.sessionStorage.removeItem(STORAGE_KEY);
+          }
+        } catch (err) {}
+      }
+
+      function resolveTermsHref() {
+        var pageScope = getPageServiceScope();
+        return pageScope ? MAIN_TC_URL + "?tc=" + encodeURIComponent(pageScope) : MAIN_TC_URL;
+      }
+
+      function syncFooterTermsLink() {
+        var footer = document.getElementById("sk-footer");
+        if (!footer) return;
+
+        var links = footer.querySelectorAll('a[href*="/terms-and-conditions"], a[data-sk-tc-link]');
+        if (!links.length) return;
+
+        var primary = links[0];
+        for (var i = 1; i < links.length; i++) {
+          links[i].remove();
+        }
+
+        primary.setAttribute("href", resolveTermsHref());
+        primary.setAttribute("data-sk-tc-link", "true");
+
+        if (!primary.dataset.skTcBound) {
+          primary.dataset.skTcBound = "true";
+          primary.addEventListener("click", function () {
+            setStoredScope(getPageServiceScope() || "main");
+          });
+        }
+      }
+
+      function applyTermsVisibility() {
+        var system = document.getElementById("sk-terms-system");
+        if (!system) return;
+
+        var panels = system.querySelectorAll(".sk-tc-panel[data-tc-scope]");
+        if (!panels.length) return;
+
+        var pageScope = getPageServiceScope();
+        var activeScope = "main";
+
+        if (pageScope) {
+          activeScope = pageScope;
+        } else {
+          var params = new URLSearchParams(window.location.search || "");
+          var q = (params.get("tc") || "").toLowerCase().trim();
+          if (QUERY_ALIASES[q]) {
+            activeScope = QUERY_ALIASES[q];
+            setStoredScope(activeScope);
+          } else {
+            activeScope = getStoredScope() || "main";
+          }
+        }
+
+        system.setAttribute("data-tc-active", activeScope);
+
+        for (var i = 0; i < panels.length; i++) {
+          var panel = panels[i];
+          var isMatch = panel.getAttribute("data-tc-scope") === activeScope;
+          panel.hidden = !isMatch;
+          panel.setAttribute("aria-hidden", String(!isMatch));
+        }
+      }
+
+      function init() {
+        syncFooterTermsLink();
+        applyTermsVisibility();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+
+      window.addEventListener("popstate", init);
+    })();
+  </script>
+</body>
+</html>
