@@ -372,6 +372,12 @@
     letter-spacing: -0.02em; line-height: 1.1; white-space: nowrap;
   }
   .sk-bk-est-pill.is-mobile-placed { width: 100%; justify-content: center; text-align: center; margin-bottom: 18px; padding: 14px 18px; }
+  @media (min-width: 1025px) {
+    #sk-air-page .sk-bk-top { flex-wrap: nowrap; align-items: flex-end; justify-content: space-between; gap: 20px; }
+    #sk-air-page .sk-bk-top > div:first-child { min-width: 0; flex: 1 1 auto; }
+    #sk-air-page #sk-bk-heading { font-size: clamp(24px, 2.6vw, 36px); line-height: 1.1; }
+    #sk-air-page .sk-bk-est-pill { flex-shrink: 0; white-space: nowrap; width: auto; }
+  }
 
   .sk-bk-grid { display: grid; grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr); gap: 22px; align-items: start; }
   .sk-bk-card {
