@@ -617,7 +617,7 @@
                 <li><strong>"Client", "Customer", "You", or "Your"</strong> means the individual, tenant, landlord, property manager, strata committee, business, or entity requesting a quotation, paying a deposit, or engaging Our Services.</li>
                 <li><strong>"Services"</strong> means any residential cleaning, end-of-lease/bond cleaning, commercial or strata cleaning, carpet/upholstery steam extraction, hard-floor restoration, tile and grout cleaning, window or high-pressure exterior cleaning, or junk and rubbish removal performed by Us.</li>
                 <li><strong>"Premises" or "Site"</strong> means the residential, commercial, strata, or industrial property where the Services are scheduled to be performed.</li>
-                <li><strong>"Published Checklist"</strong> means the official service task list published on Our website (squeakykleaners.com.au/full-checklist/) and referenced in Your booking confirmation.</li>
+                <li><strong>"Published Checklist"</strong> means the official service task list published on Our website (squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/#sk-eol-checklist) and referenced in Your booking confirmation.</li>
                 <li><strong>"ACL"</strong> means the Australian Consumer Law set out in Schedule 2 of the Competition and Consumer Act 2010 (Cth).</li>
               </ul>
             </article>
@@ -960,7 +960,7 @@
           <div class="sk-tc-main">
             <article id="eol-1" class="sk-tc-clause">
               <h2 class="sk-tc-clause-title">1. Definitions, Acceptance & Quotes</h2>
-              <p><strong>1.1.</strong> These End of Lease Cleaning Terms & Conditions incorporate the definitions, formation of contract, disclosure duties, quote validity (14 calendar days), and on-site price/scope revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (published checklist: <a href="https://squeakykleaners.com.au/full-checklist/">squeakykleaners.com.au/full-checklist/</a>).</p>
+              <p><strong>1.1.</strong> These End of Lease Cleaning Terms & Conditions incorporate the definitions, formation of contract, disclosure duties, quote validity (14 calendar days), and on-site price/scope revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (published checklist: <a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/#sk-eol-checklist">squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/#sk-eol-checklist</a>).</p>
               <p><strong>1.2.</strong> Client-supplied photos assist initial estimates only. If on-site conditions, room counts, soiling, or safety/biohazard hazards differ materially from the booking, We may revise the quote before starting or decline/terminate unsafe jobs while retaining the upfront deposit for dispatch and mobilisation.</p>
             </article>
 
@@ -1098,7 +1098,7 @@
           <div class="sk-tc-main">
             <article id="hc-1" class="sk-tc-clause">
               <h2 class="sk-tc-clause-title">1. Definitions, Acceptance & Quotes</h2>
-              <p><strong>1.1.</strong> These House Cleaning Terms & Conditions incorporate the definitions, acceptance rules, disclosure obligations, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (<a href="https://squeakykleaners.com.au/full-checklist/">squeakykleaners.com.au/full-checklist/</a>).</p>
+              <p><strong>1.1.</strong> These House Cleaning Terms & Conditions incorporate the definitions, acceptance rules, disclosure obligations, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (<a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/#sk-eol-checklist">squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/#sk-eol-checklist</a>).</p>
               <p><strong>1.2.</strong> On-site variations (extra rooms, heavy soiling, stairs, parking, or safety/biohazard conditions) follow the approval/decline and deposit-retention provisions of the main agreement.</p>
             </article>
 
@@ -1226,7 +1226,7 @@
           <div class="sk-tc-main">
             <article id="ab-1" class="sk-tc-clause">
               <h2 class="sk-tc-clause-title">1. Definitions, Acceptance & Quotes</h2>
-              <p><strong>1.1.</strong> These Airbnb Cleaning Terms & Conditions incorporate the definitions, acceptance rules, accurate disclosure duties, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (published checklist: <a href="https://squeakykleaners.com.au/full-checklist/">squeakykleaners.com.au/full-checklist/</a>).</p>
+              <p><strong>1.1.</strong> These Airbnb Cleaning Terms & Conditions incorporate the definitions, acceptance rules, accurate disclosure duties, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (published checklist: <a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/#sk-eol-checklist">squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/#sk-eol-checklist</a>).</p>
               <p><strong>1.2.</strong> Heavy soiling, biohazards, or undisclosed room counts/dimensions may trigger revised pricing prior to work or termination on-site with deposit retention as stated in the main agreement.</p>
             </article>
 
@@ -1343,20 +1343,19 @@
         <div>
           <h3>Our Services</h3>
           <ul>
-            <li><a href="https://squeakykleaners.com.au/services-2/junk-rubbish-removal/">Junk & Rubbish Removal</a></li>
-            <li><a href="https://squeakykleaners.com.au/services-2/end-of-lease-residential/">End of Lease & Residential</a></li>
-            <li><a href="https://squeakykleaners.com.au/services-2/carpet-upholstery/">Carpet & Upholstery</a></li>
-            <li><a href="https://squeakykleaners.com.au/services-2/hard-floors-exterior/">Hard Floors & Exterior</a></li>
-            <li><a href="https://squeakykleaners.com.au/services-2/commercial-strata/">Commercial & Strata</a></li>
+            <li><a href="https://squeakykleaners.com.au/junk-rubbish-removal/">Junk & Rubbish Removal</a></li>
+            <li><a href="https://squeakykleaners.com.au/end-of-lease-residential/">End of Lease & Residential</a></li>
+            <li><a href="https://squeakykleaners.com.au/carpet-upholstery/">Carpet & Upholstery</a></li>
+            <li><a href="https://squeakykleaners.com.au/hard-floors/">Hard Floors & Exterior</a></li>
             <li><a href="https://squeakykleaners.com.au/oven-bbq-cleaning/">Oven & BBQ Cleaning</a></li>
+            <li><a href="https://squeakykleaners.com.au/commercial-strata/">Commercial & Strata</a></li>
           </ul>
         </div>
 
         <div>
           <h3>Quick Links</h3>
           <ul>
-            <li><a href="https://squeakykleaners.com.au/services-2/">All Services & Calculator</a></li>
-            <li><a href="https://squeakykleaners.com.au/full-checklist/">Full Inspection Checklist</a></li>
+            <li><a href="https://squeakykleaners.com.au/services/">All Services & Calculator</a></li>
             <li><a href="https://squeakykleaners.com.au/results/">Before & After Results</a></li>
             <li><a href="https://squeakykleaners.com.au/reviews/">Client Reviews</a></li>
             <li><a href="https://squeakykleaners.com.au/about/">About Us</a></li>
@@ -1397,9 +1396,9 @@
       var MAIN_TC_URL = "https://squeakykleaners.com.au/terms-and-conditions/";
 
       var SERVICE_MAP = {
-        "/services-2/end-of-lease-residential/end-of-lease-cleaning/": "end-of-lease-cleaning",
-        "/services-2/end-of-lease-residential/house-cleaning/": "house-cleaning",
-        "/services-2/end-of-lease-residential/airbnb-cleaning/": "airbnb-cleaning"
+        "/end-of-lease-residential/end-of-lease-cleaning/": "end-of-lease-cleaning",
+        "/end-of-lease-residential/house-cleaning/": "house-cleaning",
+        "/end-of-lease-residential/airbnb-cleaning/": "airbnb-cleaning"
       };
 
       var QUERY_ALIASES = {
