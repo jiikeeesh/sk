@@ -932,7 +932,7 @@
                   <button type="button" class="sk-q60-back" data-q60="back-btn">← Back</button>
                   <button type="submit" class="sk-q60-cta" data-q60="submit-btn">Lock In My Quote →</button>
                 </div>
-                <p class="sk-q60-foot">Official ABN GST invoice • 72-Hr Satisfaction Guarantee • Police-Checked Crew</p>
+                <p class="sk-q60-foot">Official GST invoice • 72-Hr Satisfaction Guarantee • Police-Checked Crew • <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning" style="color:#0a5f5e;font-weight:800;text-decoration:underline;">Terms &amp; Conditions</a></p>
               </div>
             </form>
 
@@ -1691,7 +1691,7 @@
                   <button type="button" class="sk-q60-back" data-q60="back-btn">← Back</button>
                   <button type="submit" class="sk-q60-cta" data-q60="submit-btn">Lock In My Quote →</button>
                 </div>
-                <p class="sk-q60-foot">Official ABN GST invoice • 72-Hr Satisfaction Guarantee • Police-Checked Crew</p>
+                <p class="sk-q60-foot">Official GST invoice • 72-Hr Satisfaction Guarantee • Police-Checked Crew • <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning" style="color:#0a5f5e;font-weight:800;text-decoration:underline;">Terms &amp; Conditions</a></p>
               </div>
             </form>
 
@@ -1710,12 +1710,12 @@
 </main>
 
 <script>
-(function {
+(function () {
   "use strict";
 
   var bgVid = document.getElementById("sk-el-bg-vid");
   if (bgVid && window.innerWidth > 768) {
-    bgVid.muted = true; bgVid.playsInline = true; bgVid.play.catch(function {});
+    bgVid.muted = true; bgVid.playsInline = true; bgVid.play().catch(function () {});
   }
 
   var UNIFIED_SHEETS_CRM_URL =
@@ -1745,7 +1745,7 @@
   var STEP2_LABEL = "Frequency";
   var BUNDLE_HINT = "e.g. Home Clean + Inside Oven or Carpet Steam";
 
-  function calcTotals {
+  function calcTotals() {
     var base = 0, totalItems = 0, cats = {}, lines = [];
     Object.keys(state.qtys).forEach(function (id) {
       var q = state.qtys[id] || 0;
@@ -1765,8 +1765,8 @@
     return { base: base, discount: discount, exGst: exGst, gst: gst, inclGst: inclGst, totalItems: totalItems, cats: cats, catCount: catCount, lines: lines };
   }
 
-  function renderAllWorkbenches {
-    var t = calcTotals;
+  function renderAllWorkbenches() {
+    var t = calcTotals();
     workbenches.forEach(function (wb) {
       wb.querySelectorAll(".sk-el-step-node").forEach(function (n) {
         var s = Number(n.getAttribute("data-step-nav"));
@@ -1862,62 +1862,62 @@
     }
 
     wb.querySelectorAll(".sk-el-cat-tab").forEach(function (tab) {
-      tab.addEventListener("click", function { state.activeCat = tab.getAttribute("data-el-cat"); setErr(""); renderAllWorkbenches; });
+      tab.addEventListener("click", function () { state.activeCat = tab.getAttribute("data-el-cat"); setErr(""); renderAllWorkbenches(); });
     });
 
     wb.querySelectorAll(".sk-el-tile").forEach(function (tile) {
       var id = tile.getAttribute("data-item-id");
       var minus = tile.querySelector(".sk-el-sminus");
       var plus = tile.querySelector(".sk-el-splus");
-      if (plus) plus.addEventListener("click", function { state.qtys[id] = Math.min(10, (state.qtys[id] || 0) + 1); setErr(""); renderAllWorkbenches; });
-      if (minus) minus.addEventListener("click", function { state.qtys[id] = Math.max(0, (state.qtys[id] || 0) - 1); renderAllWorkbenches; });
+      if (plus) plus.addEventListener("click", function () { state.qtys[id] = Math.min(10, (state.qtys[id] || 0) + 1); setErr(""); renderAllWorkbenches(); });
+      if (minus) minus.addEventListener("click", function () { state.qtys[id] = Math.max(0, (state.qtys[id] || 0) - 1); renderAllWorkbenches(); });
     });
 
     var clearBtn = wb.querySelector(".sk-el-clear-btn");
-    if (clearBtn) clearBtn.addEventListener("click", function { state.qtys = {}; renderAllWorkbenches; });
+    if (clearBtn) clearBtn.addEventListener("click", function () { state.qtys = {}; renderAllWorkbenches(); });
 
     wb.querySelectorAll(".sk-el-choice-btn").forEach(function (btn) {
-      btn.addEventListener("click", function {
+      btn.addEventListener("click", function () {
         var grp = btn.parentNode.getAttribute("data-choice-group");
         if (grp === "condition") state.condition = btn.getAttribute("data-val");
         if (grp === "keys") state.keys = btn.getAttribute("data-val");
-        renderAllWorkbenches;
+        renderAllWorkbenches();
       });
     });
 
     wb.querySelectorAll("[data-field]").forEach(function (inp) {
-      inp.addEventListener("input", function { state[inp.getAttribute("data-field")] = inp.value; setErr(""); renderAllWorkbenches; });
+      inp.addEventListener("input", function () { state[inp.getAttribute("data-field")] = inp.value; setErr(""); renderAllWorkbenches(); });
     });
 
     wb.querySelectorAll(".sk-el-step-node").forEach(function (node) {
-      node.addEventListener("click", function {
+      node.addEventListener("click", function () {
         var target = Number(node.getAttribute("data-step-nav"));
-        if (target < state.step) { state.step = target; setErr(""); renderAllWorkbenches; }
+        if (target < state.step) { state.step = target; setErr(""); renderAllWorkbenches(); }
       });
     });
 
     var backBtn = wb.querySelector(".sk-el-back-btn");
     var nextBtn = wb.querySelector(".sk-el-next-btn");
-    if (backBtn) backBtn.addEventListener("click", function { if (state.step > 1) { state.step--; setErr(""); renderAllWorkbenches; } });
+    if (backBtn) backBtn.addEventListener("click", function () { if (state.step > 1) { state.step--; setErr(""); renderAllWorkbenches(); } });
 
-    if (nextBtn) nextBtn.addEventListener("click", function {
-      var t = calcTotals;
+    if (nextBtn) nextBtn.addEventListener("click", function () {
+      var t = calcTotals();
       if (state.step === 1) {
         if (t.totalItems === 0) return setErr("Please select at least 1 package or add-on.");
-        state.step = 2; setErr(""); renderAllWorkbenches; return;
+        state.step = 2; setErr(""); renderAllWorkbenches(); return;
       }
       if (state.step === 2) {
-        if (!state.address.trim) return setErr("Please enter your Sydney property address.");
-        state.step = 3; setErr(""); renderAllWorkbenches; return;
+        if (!state.address.trim()) return setErr("Please enter your Sydney property address.");
+        state.step = 3; setErr(""); renderAllWorkbenches(); return;
       }
-      if (!state.name.trim) return setErr("Please enter your full name.");
-      if (!state.phone.trim) return setErr("Please enter your phone number.");
-      if (!state.email.trim || state.email.indexOf("@") === -1) return setErr("Please enter a valid email address.");
+      if (!state.name.trim()) return setErr("Please enter your full name.");
+      if (!state.phone.trim()) return setErr("Please enter your phone number.");
+      if (!state.email.trim() || state.email.indexOf("@") === -1) return setErr("Please enter a valid email address.");
 
       setErr("");
       nextBtn.disabled = true; nextBtn.textContent = "Sending...";
 
-      var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
         service_section: "End of Lease & Residential",
@@ -1931,14 +1931,14 @@
         floor_fee: 0,
         van_parking: state.keys,
         when_needed: state.date || "Flexible",
-        address: state.address.trim,
-        additional_info: state.notes.trim || "None provided",
+        address: state.address.trim(),
+        additional_info: state.notes.trim() || "None provided",
         subtotal_ex_gst: t.exGst,
         gst_amount: t.gst,
         total_incl_gst: t.inclGst,
-        full_name: state.name.trim,
-        phone: state.phone.trim,
-        email: state.email.trim,
+        full_name: state.name.trim(),
+        phone: state.phone.trim(),
+        email: state.email.trim(),
         page_url: window.location.href
       };
 
@@ -1948,22 +1948,22 @@
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(payload)
       })
-      .then(function {
+      .then(function () {
         workbenches.forEach(function (w) {
           var sh = w.querySelector(".sk-el-wb-shell");
           var sc = w.querySelector(".sk-el-success");
           var st = w.querySelector(".sk-el-success-text");
           if (sh) sh.style.display = "none";
-          if (st) st.innerHTML = "Thank you, <strong>" + state.name.trim + "</strong>! Your request has been received. Our Sydney team will contact you on <strong>" + state.phone.trim + "</strong> within 15–30 minutes.<div class='sk-ty-box'><strong>Selected Services &amp; Add-Ons:</strong> " + t.lines.join(", ") + (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Bundle Discount Applied: -$" + t.discount + "</span>" : "") + "<div class='sk-ty-total'>Final Price: $" + t.exGst + " + GST ($" + t.gst + " GST) = <span style='color:#0a5f5e;'>$" + t.inclGst + " incl. GST</span></div></div>";
+          if (st) st.innerHTML = "Thank you, <strong>" + state.name.trim() + "</strong>! Your request has been received. Our Sydney team will contact you on <strong>" + state.phone.trim() + "</strong> within 15–30 minutes.<div class='sk-ty-box'><strong>Selected Services &amp; Add-Ons:</strong> " + t.lines.join(", ") + (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Bundle Discount Applied: -$" + t.discount + "</span>" : "") + "<div class='sk-ty-total'>Final Price: $" + t.exGst + " + GST ($" + t.gst + " GST) = <span style='color:#0a5f5e;'>$" + t.inclGst + " incl. GST</span></div></div>";
           if (sc) sc.classList.add("is-active");
         });
       })
-      .catch(function { setErr("Unable to send right now. Please call 02 9070 3139."); })
-      .finally(function { nextBtn.disabled = false; renderAllWorkbenches; });
+      .catch(function () { setErr("Unable to send right now. Please call 02 9070 3139."); })
+      .finally(function () { nextBtn.disabled = false; renderAllWorkbenches(); });
     });
 
     var resetBtn = wb.querySelector(".sk-el-reset-btn");
-    if (resetBtn) resetBtn.addEventListener("click", function {
+    if (resetBtn) resetBtn.addEventListener("click", function () {
       state.step = 1; state.qtys = {};
       workbenches.forEach(function (w) {
         var sh = w.querySelector(".sk-el-wb-shell");
@@ -1971,7 +1971,7 @@
         if (sh) sh.style.display = "block";
         if (sc) sc.classList.remove("is-active");
       });
-      renderAllWorkbenches;
+      renderAllWorkbenches();
     });
   });
 
@@ -1979,7 +1979,7 @@
   document.querySelectorAll(".sk-cond-toggle").forEach(function (btn) {
     if (btn.getAttribute("data-bound")) return;
     btn.setAttribute("data-bound", "1");
-    btn.addEventListener("click", function {
+    btn.addEventListener("click", function () {
       var wrap = btn.closest(".sk-cond-desc-wrap");
       if (!wrap) return;
       var open = wrap.classList.toggle("is-open");
@@ -1992,17 +1992,17 @@
   });
 
   /* 2. BOOKING CALCULATOR (#sk-condition-quote) -> UNIFIED SHEETS/EMAIL/CRM */
-  (function initBookingCalculator {
+  (function initBookingCalculator() {
     var bkForm = document.getElementById("sk-bk-form");
     if (!bkForm) return;
 
-    (function syncEstPillPosition {
+    (function syncEstPillPosition() {
       var pill = document.querySelector("#sk-condition-quote .sk-bk-est-pill");
       var topWrap = document.querySelector("#sk-condition-quote .sk-bk-top");
       var formCard = bkForm.parentNode;
       if (!pill || !topWrap || !formCard) return;
       var mq = window.matchMedia("(max-width: 1024px)");
-      function place {
+      function place() {
         if (mq.matches) {
           if (pill.parentNode !== formCard) {
             formCard.insertBefore(pill, bkForm);
@@ -2013,10 +2013,10 @@
           pill.classList.remove("is-mobile-placed");
         }
       }
-      place;
+      place();
       if (typeof mq.addEventListener === "function") mq.addEventListener("change", place);
       else if (typeof mq.addListener === "function") mq.addListener(place);
-    });
+    })();
     var sizeSel = document.getElementById("sk-bk-size");
     var condSel = document.getElementById("sk-bk-cond");
     var liveEst = document.getElementById("sk-bk-live-est");
@@ -2043,27 +2043,27 @@
     var accWrap = document.getElementById("sk-bk-acc");
     var accBtn = document.getElementById("sk-bk-acc-btn");
 
-    if (accBtn && accWrap) accBtn.addEventListener("click", function {
+    if (accBtn && accWrap) accBtn.addEventListener("click", function () {
       var open = accWrap.classList.toggle("is-open");
       accBtn.setAttribute("aria-expanded", String(open));
     });
-    if (viewAllBtn && addonsGrid) viewAllBtn.addEventListener("click", function {
+    if (viewAllBtn && addonsGrid) viewAllBtn.addEventListener("click", function () {
       var open = addonsGrid.classList.toggle("show-all");
       var vc = addonEls.filter(function (el) { return !el.classList.contains("is-cond-hidden"); }).length; viewAllBtn.textContent = open ? "Show fewer" : "View all (" + vc + ")";
     });
     if (dateInp) {
-      var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date);
+      var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
       var mp = {}; parts.forEach(function (p) { mp[p.type] = p.value; });
       dateInp.min = mp.year + "-" + mp.month + "-" + mp.day;
-      dateInp.addEventListener("click", function {
-        if (typeof dateInp.showPicker === "function") { try { dateInp.showPicker; } catch (_) {} }
+      dateInp.addEventListener("click", function () {
+        if (typeof dateInp.showPicker === "function") { try { dateInp.showPicker(); } catch (_) {} }
       });
     }
 
     var bkQtys = {};
     var addonEls = Array.prototype.slice.call(bkForm.querySelectorAll("[data-bk-addon]"));
 
-    function calcBk {
+    function calcBk() {
       var sizeOpt = sizeSel && sizeSel.options[sizeSel.selectedIndex];
       var basePrice = sizeOpt ? Number(sizeOpt.getAttribute("data-price") || 0) : 0;
       var condOpt = condSel && condSel.options[condSel.selectedIndex];
@@ -2125,13 +2125,13 @@
       var chk = el.querySelector(".sk-bk-chk");
       var minus = el.querySelector(".sk-bk-minus");
       var plus = el.querySelector(".sk-bk-plus");
-      if (chk) chk.addEventListener("change", function { bkQtys[key] = chk.checked ? Math.max(1, bkQtys[key] || 0) : 0; calcBk; });
-      if (plus) plus.addEventListener("click", function { bkQtys[key] = Math.min(15, (bkQtys[key] || 0) + 1); calcBk; });
-      if (minus) minus.addEventListener("click", function { bkQtys[key] = Math.max(0, (bkQtys[key] || 0) - 1); calcBk; });
+      if (chk) chk.addEventListener("change", function () { bkQtys[key] = chk.checked ? Math.max(1, bkQtys[key] || 0) : 0; calcBk(); });
+      if (plus) plus.addEventListener("click", function () { bkQtys[key] = Math.min(15, (bkQtys[key] || 0) + 1); calcBk(); });
+      if (minus) minus.addEventListener("click", function () { bkQtys[key] = Math.max(0, (bkQtys[key] || 0) - 1); calcBk(); });
     });
 
     if (locBtn && addrInp) {
-      locBtn.addEventListener("click", function {
+      locBtn.addEventListener("click", function () {
         if (!navigator.geolocation) {
           if (addrStatus) { addrStatus.textContent = "Location unavailable—please type your Sydney address."; addrStatus.className = "sk-bk-addr-status is-visible is-error"; }
           return;
@@ -2139,7 +2139,7 @@
         locBtn.disabled = true; locBtn.textContent = "Locating...";
         navigator.geolocation.getCurrentPosition(function (pos) {
           fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
-            .then(function (r) { return r.json; })
+            .then(function (r) { return r.json(); })
             .then(function (d) {
               var a = (d && d.address) || {};
               var st = [a.house_number, a.road].filter(Boolean).join(" ");
@@ -2148,11 +2148,11 @@
               addrInp.value = [st, [sub, "NSW", pc].filter(Boolean).join(" ")].filter(Boolean).join(", ") || (d && d.display_name) || "";
               if (addrStatus) { addrStatus.textContent = "Location filled — edit unit or street number if needed."; addrStatus.className = "sk-bk-addr-status is-visible"; }
             })
-            .catch(function {
+            .catch(function () {
               if (addrStatus) { addrStatus.textContent = "Unable to detect street address—please enter manually."; addrStatus.className = "sk-bk-addr-status is-visible is-error"; }
             })
-            .finally(function { locBtn.disabled = false; locBtn.textContent = "Use my location"; });
-        }, function {
+            .finally(function () { locBtn.disabled = false; locBtn.textContent = "Use my location"; });
+        }, function () {
           if (addrStatus) { addrStatus.textContent = "Location permission denied—please enter your address."; addrStatus.className = "sk-bk-addr-status is-visible is-error"; }
           locBtn.disabled = false; locBtn.textContent = "Use my location";
         }, { timeout: 9000 });
@@ -2160,22 +2160,22 @@
     }
 
     bkForm.addEventListener("submit", function (e) {
-      e.preventDefault;
-      var res = calcBk;
+      e.preventDefault();
+      var res = calcBk();
       function fail(msg, el) {
         if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
-        if (el && el.focus) el.focus;
+        if (el && el.focus) el.focus();
       }
       if (!sizeSel || !sizeSel.value) return fail("Please select your property size.", sizeSel);
-      if (!addrInp || !addrInp.value.trim) return fail("Please enter your property address.", addrInp);
-      if (!nameInp || !nameInp.value.trim) return fail("Please enter your name.", nameInp);
-      if (!phoneInp || !phoneInp.value.trim) return fail("Please enter your phone number.", phoneInp);
-      if (!emailInp || !emailInp.value.trim || emailInp.value.indexOf("@") === -1) return fail("Please enter a valid email address.", emailInp);
+      if (!addrInp || !addrInp.value.trim()) return fail("Please enter your property address.", addrInp);
+      if (!nameInp || !nameInp.value.trim()) return fail("Please enter your name.", nameInp);
+      if (!phoneInp || !phoneInp.value.trim()) return fail("Please enter your phone number.", phoneInp);
+      if (!emailInp || !emailInp.value.trim() || emailInp.value.indexOf("@") === -1) return fail("Please enter a valid email address.", emailInp);
 
       if (errEl) errEl.classList.remove("is-visible");
       submitBtn.disabled = true; submitBtn.textContent = "Submitting...";
 
-      var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
         service_section: "End of Lease & Residential",
@@ -2189,14 +2189,14 @@
         floor_fee: 0,
         van_parking: timeSel ? timeSel.value : "",
         when_needed: (dateInp && dateInp.value ? dateInp.value + " • " : "") + (timeSel ? timeSel.value : ""),
-        address: addrInp.value.trim,
-        additional_info: (notesInp && notesInp.value.trim) || "None provided",
+        address: addrInp.value.trim(),
+        additional_info: (notesInp && notesInp.value.trim()) || "None provided",
         subtotal_ex_gst: res.exGst,
         gst_amount: res.gst,
         total_incl_gst: res.inclGst,
-        full_name: nameInp.value.trim,
-        phone: phoneInp.value.trim,
-        email: emailInp.value.trim,
+        full_name: nameInp.value.trim(),
+        phone: phoneInp.value.trim(),
+        email: emailInp.value.trim(),
         page_url: window.location.href
       };
 
@@ -2206,28 +2206,28 @@
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(payload)
       })
-      .then(function {
+      .then(function () {
         bkForm.style.display = "none";
-        if (doneText) doneText.innerHTML = "Thank you, <strong>" + nameInp.value.trim + "</strong>! Your booking request has been received. We will confirm your slot on <strong>" + phoneInp.value.trim + "</strong> within 15–30 minutes.<div class='sk-ty-box'><strong>Selected Scope &amp; Add-Ons:</strong> " + res.lines.join(", ") + "<br><strong>Condition:</strong> " + res.condName + "<div class='sk-ty-total'>Final Price: $" + res.exGst + " + GST ($" + res.gst + " GST) = <span style='color:#0a5f5e;'>$" + res.inclGst + " incl. GST</span></div></div>";
+        if (doneText) doneText.innerHTML = "Thank you, <strong>" + nameInp.value.trim() + "</strong>! Your booking request has been received. We will confirm your slot on <strong>" + phoneInp.value.trim() + "</strong> within 15–30 minutes.<div class='sk-ty-box'><strong>Selected Scope &amp; Add-Ons:</strong> " + res.lines.join(", ") + "<br><strong>Condition:</strong> " + res.condName + "<div class='sk-ty-total'>Final Price: $" + res.exGst + " + GST ($" + res.gst + " GST) = <span style='color:#0a5f5e;'>$" + res.inclGst + " incl. GST</span></div></div>";
         if (doneBox) doneBox.classList.add("is-visible");
       })
-      .catch(function { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
-      .finally(function { submitBtn.disabled = false; submitBtn.textContent = "Submit Booking Request →"; });
+      .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
+      .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Submit Booking Request →"; });
     });
 
-    if (resetBtn) resetBtn.addEventListener("click", function {
-      bkForm.reset; bkQtys = {}; calcBk;
+    if (resetBtn) resetBtn.addEventListener("click", function () {
+      bkForm.reset(); bkQtys = {}; calcBk();
       if (doneBox) doneBox.classList.remove("is-visible");
       bkForm.style.display = "block";
     });
-    calcBk;
-  });
+    calcBk();
+  })();
 
   /* 3. ROOM CHECKLIST TABS */
   var chkTabs = Array.prototype.slice.call(document.querySelectorAll("[data-chk-tab]"));
   var chkPanels = Array.prototype.slice.call(document.querySelectorAll("[data-chk-panel]"));
   chkTabs.forEach(function (tab) {
-    tab.addEventListener("click", function {
+    tab.addEventListener("click", function () {
       var target = tab.getAttribute("data-chk-tab");
       chkTabs.forEach(function (t) { t.classList.toggle("is-active", t === tab); });
       chkPanels.forEach(function (p) { p.classList.toggle("is-active", target === "all" || p.getAttribute("data-chk-panel") === target); });
@@ -2253,11 +2253,11 @@
     if (baLine) baLine.style.left = pct + "%";
   }
   if (baRange) {
-    baRange.addEventListener("input", function { setBaSplit(baRange.value); });
-    baRange.addEventListener("change", function { setBaSplit(baRange.value); });
+    baRange.addEventListener("input", function () { setBaSplit(baRange.value); });
+    baRange.addEventListener("change", function () { setBaSplit(baRange.value); });
   }
   baPills.forEach(function (pill) {
-    pill.addEventListener("click", function {
+    pill.addEventListener("click", function () {
       var idx = Number(pill.getAttribute("data-ba-idx") || 0);
       var item = BA_DATA[idx] || BA_DATA[0];
       baPills.forEach(function (p) { p.classList.toggle("is-active", p === pill); });
@@ -2283,7 +2283,7 @@
     fqItems.forEach(function (item, idx) {
       var btn = item.querySelector(".sk-fq-btn");
       if (!btn) return;
-      btn.addEventListener("click", function {
+      btn.addEventListener("click", function () {
         var isMob = window.innerWidth <= 900;
         if (isMob && item.classList.contains("is-active")) {
           item.classList.remove("is-active");
@@ -2306,8 +2306,8 @@
     });
   }
 
-  renderAllWorkbenches;
-});
+  renderAllWorkbenches();
+})();
 </script>
 
 <!-- SK-EOL-HERO-SCALE-START -->
@@ -2466,7 +2466,7 @@
   }
 </style>
 <script>
-(function {
+(function () {
   "use strict";
   var UNIFIED_URL = "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
   var LEGACY_URL = "https://script.google.com/macros/s/AKfycbygDrXIi56UaiA8vpsWlFfyMJY83-yPQtARMHtruOS3OaCjbfzSkbCc9uBWVD4X7Mw/exec";
@@ -2474,8 +2474,8 @@
   var DEFAULT_SVC = "House Cleaning";
   var BADGE_NOTE = "72-Hr Satisfaction Guarantee • Police-Checked Crew";
 
-  function todayISO {
-    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date);
+  function todayISO() {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
     var v = {}; parts.forEach(function (p) { v[p.type] = p.value; });
     return v.year + "-" + v.month + "-" + v.day;
   }
@@ -2528,7 +2528,7 @@
     var resetBtn = card.querySelector('[data-q60="reset-btn"]');
 
     var selectedTime = "Morning (8–9am)";
-    if (dateInp) dateInp.min = todayISO;
+    if (dateInp) dateInp.min = todayISO();
 
     function buildMenu(sel, dd, trig, txtEl, menuEl, showPrice) {
       var btns = [];
@@ -2548,31 +2548,31 @@
           p.textContent = "$" + opt.getAttribute("data-price");
           b.appendChild(p);
         }
-        b.addEventListener("click", function {
+        b.addEventListener("click", function () {
           sel.value = opt.value;
-          syncMenu;
+          syncMenu();
           dd.classList.remove("is-open");
           trig.setAttribute("aria-expanded", "false");
           if (err1) err1.classList.remove("is-visible");
-          updatePrice;
+          updatePrice();
         });
         btns.push(b);
         menuEl.appendChild(b);
       });
-      function syncMenu {
+      function syncMenu() {
         var v = sel.value;
         txtEl.textContent = v || sel.options[0].textContent;
         txtEl.classList.toggle("is-ph", !v);
         btns.forEach(function (b) { b.classList.toggle("is-selected", b.getAttribute("data-val") === v); });
       }
       trig.addEventListener("click", function (e) {
-        e.stopPropagation;
+        e.stopPropagation();
         var wasOpen = dd.classList.contains("is-open");
         card.querySelectorAll(".sk-q60-dd.is-open").forEach(function (d) { d.classList.remove("is-open"); });
         dd.classList.toggle("is-open", !wasOpen);
         trig.setAttribute("aria-expanded", !wasOpen ? "true" : "false");
       });
-      syncMenu;
+      syncMenu();
       return syncMenu;
     }
 
@@ -2587,7 +2587,7 @@
 
     if (timesWrap) {
       timesWrap.querySelectorAll(".sk-q60-time").forEach(function (btn) {
-        btn.addEventListener("click", function {
+        btn.addEventListener("click", function () {
           timesWrap.querySelectorAll(".sk-q60-time").forEach(function (b) { b.classList.remove("is-active"); });
           btn.classList.add("is-active");
           selectedTime = btn.getAttribute("data-time") || "Morning (8–9am)";
@@ -2595,7 +2595,7 @@
       });
     }
 
-    function calc {
+    function calc() {
       var sizeOpt = sizeSel.options[sizeSel.selectedIndex];
       var svcOpt = svcSel.options[svcSel.selectedIndex];
       var condOpt = condSel.options[condSel.selectedIndex];
@@ -2618,8 +2618,8 @@
       return { exGst: exGst, gst: gst, inclGst: inclGst, addons: addons, condName: condOpt ? condOpt.value : "Everyday Lived-In (Base rate)" };
     }
 
-    function updatePrice {
-      var r = calc;
+    function updatePrice() {
+      var r = calc();
       if (condDesc && condSel && condSel.options[condSel.selectedIndex]) {
         condDesc.textContent = condSel.options[condSel.selectedIndex].getAttribute("data-desc") || "";
       }
@@ -2637,36 +2637,36 @@
       if (bar2) bar2.classList.toggle("is-active", n === 2);
       if (stepName) stepName.textContent = n === 1 ? "Your clean" : "Your quote & details";
       if (stepNum) stepNum.textContent = "Step " + n + " of 2";
-      if (n === 2) updatePrice;
+      if (n === 2) updatePrice();
     }
 
-    if (nextBtn) nextBtn.addEventListener("click", function {
+    if (nextBtn) nextBtn.addEventListener("click", function () {
       if (!sizeSel.value) {
         err1.textContent = "Please choose your home size first.";
         err1.classList.add("is-visible");
         sizeDd.classList.add("is-open");
         return;
       }
-      if (!suburbInp.value.trim) {
+      if (!suburbInp.value.trim()) {
         err1.textContent = "Please enter your Sydney address.";
         err1.classList.add("is-visible");
-        suburbInp.focus;
+        suburbInp.focus();
         return;
       }
       err1.classList.remove("is-visible");
       goStep(2);
     });
 
-    if (backBtn) backBtn.addEventListener("click", function { goStep(1); });
+    if (backBtn) backBtn.addEventListener("click", function () { goStep(1); });
 
     if (locBtn && suburbInp) {
-      locBtn.addEventListener("click", function {
+      locBtn.addEventListener("click", function () {
         if (!navigator.geolocation) return;
         locBtn.disabled = true;
         if (addrStat) { addrStat.textContent = "Detecting your Sydney address..."; addrStat.className = "sk-q60-astat is-visible"; }
         navigator.geolocation.getCurrentPosition(function (pos) {
           fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + pos.coords.latitude + "&lon=" + pos.coords.longitude + "&addressdetails=1")
-            .then(function (r) { return r.json; })
+            .then(function (r) { return r.json(); })
             .then(function (d) {
               var a = (d && d.address) || {};
               var st = [a.house_number, a.road].filter(Boolean).join(" ");
@@ -2674,27 +2674,27 @@
               var fmt = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
               if (fmt) { suburbInp.value = fmt; if (addrStat) addrStat.textContent = "Location filled — edit unit/street if needed."; }
             })
-            .catch(function { if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } })
-            .finally(function { locBtn.disabled = false; });
-        }, function { locBtn.disabled = false; if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } }, { timeout: 9000 });
+            .catch(function () { if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } })
+            .finally(function () { locBtn.disabled = false; });
+        }, function () { locBtn.disabled = false; if (addrStat) { addrStat.textContent = "Unable to detect address. Please enter manually."; addrStat.className = "sk-q60-astat is-visible is-error"; } }, { timeout: 9000 });
       });
     }
 
     form.addEventListener("submit", function (e) {
-      e.preventDefault;
-      var nm = nameInp.value.trim;
-      var ph = phoneInp.value.trim;
-      var em = emailInp.value.trim;
-      if (!nm) { err2.textContent = "Please enter your name."; err2.classList.add("is-visible"); nameInp.focus; return; }
-      if (!ph) { err2.textContent = "Please enter your phone number."; err2.classList.add("is-visible"); phoneInp.focus; return; }
-      if (!em || em.indexOf("@") === -1) { err2.textContent = "Please enter a valid email address."; err2.classList.add("is-visible"); emailInp.focus; return; }
+      e.preventDefault();
+      var nm = nameInp.value.trim();
+      var ph = phoneInp.value.trim();
+      var em = emailInp.value.trim();
+      if (!nm) { err2.textContent = "Please enter your name."; err2.classList.add("is-visible"); nameInp.focus(); return; }
+      if (!ph) { err2.textContent = "Please enter your phone number."; err2.classList.add("is-visible"); phoneInp.focus(); return; }
+      if (!em || em.indexOf("@") === -1) { err2.textContent = "Please enter a valid email address."; err2.classList.add("is-visible"); emailInp.focus(); return; }
 
       err2.classList.remove("is-visible");
       submitBtn.disabled = true; submitBtn.textContent = "Sending...";
 
-      var r = calc;
+      var r = calc();
       var itemsList = [svcSel.value + " (" + sizeSel.value + ")"].concat(r.addons);
-      var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
         service_section: "End of Lease & Residential",
@@ -2708,8 +2708,8 @@
         floor_fee: 0,
         van_parking: selectedTime,
         when_needed: (dateInp && dateInp.value ? dateInp.value + " • " : "") + selectedTime,
-        address: suburbInp.value.trim + (notesInp && notesInp.value.trim ? " — " + notesInp.value.trim : ""),
-        additional_info: (notesInp && notesInp.value.trim) || "None provided",
+        address: suburbInp.value.trim() + (notesInp && notesInp.value.trim() ? " — " + notesInp.value.trim() : ""),
+        additional_info: (notesInp && notesInp.value.trim()) || "None provided",
         subtotal_ex_gst: r.exGst,
         gst_amount: r.gst,
         total_incl_gst: r.inclGst,
@@ -2721,28 +2721,28 @@
 
       Promise.all([
         fetch(UNIFIED_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) }),
-        fetch(LEGACY_URL, { method: "POST", mode: "no-cors", body: new URLSearchParams({ service: svcSel.value, name: nm, phone: ph, email: em, preferred_date: dateInp.value || "", address: payload.address, details: itemsList.join(", "), page_url: window.location.href }) }).catch(function {})
+        fetch(LEGACY_URL, { method: "POST", mode: "no-cors", body: new URLSearchParams({ service: svcSel.value, name: nm, phone: ph, email: em, preferred_date: dateInp.value || "", address: payload.address, details: itemsList.join(", "), page_url: window.location.href }) }).catch(function () {})
       ])
-      .then(function {
+      .then(function () {
         form.style.display = "none";
-        doneTxt.innerHTML = "<p style='margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.55;'>Thank you, <strong>" + nm + "</strong>! We'll confirm your slot on <strong>" + ph + "</strong> within 15–30 minutes.</p><div style='background:#f0f9f7;border:1.5px solid #cde5df;border-radius:14px;padding:12px 14px;text-align:left;font-size:12.5px;color:#0f172a;line-height:1.6;'><strong>Scope:</strong> " + itemsList.join(", ") + "<br><strong>Address &amp; Time:</strong> " + suburbInp.value.trim + " • " + selectedTime + "<div style='margin-top:8px;padding-top:8px;border-top:1px solid #cde5df;font-size:15px;font-weight:900;color:#032524;'>Final Price: $" + r.exGst + " + GST ($" + r.gst.toFixed(2) + " GST) = <span style='color:#0a5f5e;'>$" + r.inclGst.toFixed(2) + " incl. GST</span></div></div>";
+        doneTxt.innerHTML = "<p style='margin:0 0 12px;font-size:13.5px;color:#475569;line-height:1.55;'>Thank you, <strong>" + nm + "</strong>! We'll confirm your slot on <strong>" + ph + "</strong> within 15–30 minutes.</p><div style='background:#f0f9f7;border:1.5px solid #cde5df;border-radius:14px;padding:12px 14px;text-align:left;font-size:12.5px;color:#0f172a;line-height:1.6;'><strong>Scope:</strong> " + itemsList.join(", ") + "<br><strong>Address &amp; Time:</strong> " + suburbInp.value.trim() + " • " + selectedTime + "<div style='margin-top:8px;padding-top:8px;border-top:1px solid #cde5df;font-size:15px;font-weight:900;color:#032524;'>Final Price: $" + r.exGst + " + GST ($" + r.gst.toFixed(2) + " GST) = <span style='color:#0a5f5e;'>$" + r.inclGst.toFixed(2) + " incl. GST</span></div></div>";
         doneBox.classList.add("is-visible");
       })
-      .catch(function { err2.textContent = "Unable to send right now. Please call 02 9070 3139."; err2.classList.add("is-visible"); })
-      .finally(function { submitBtn.disabled = false; submitBtn.textContent = "Lock In My Quote →"; });
+      .catch(function () { err2.textContent = "Unable to send right now. Please call 02 9070 3139."; err2.classList.add("is-visible"); })
+      .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Lock In My Quote →"; });
     });
 
-    if (resetBtn) resetBtn.addEventListener("click", function {
-      form.reset;
+    if (resetBtn) resetBtn.addEventListener("click", function () {
+      form.reset();
       svcSel.value = DEFAULT_SVC;
       sizeSel.value = "";
-      syncSvc; syncSize;
+      syncSvc(); syncSize();
       goStep(1);
       doneBox.classList.remove("is-visible");
       form.style.display = "block";
     });
   });
-});
+})();
 </script>
 <!-- SK-EOL-60S-QUOTE-END -->
 
@@ -2831,13 +2831,13 @@
 
 <!-- SK-BA-IMG-FALLBACK-START -->
 <script>
-(function{
+(function(){
   ["sk-eba-before","sk-eba-after"].forEach(function(id){
     var img = document.getElementById(id);
     if (!img) return;
     var isAfter = id === "sk-eba-after";
     var exts = [".jpeg", ".png", "-scaled.jpg", ".webp"];
-    img.addEventListener("error", function{
+    img.addEventListener("error", function(){
       var step = Number(img.getAttribute("data-fb-step") || 0);
       var base = img.getAttribute("data-fb-base") || img.src.replace(/\.(jpg|jpeg|png|webp)$/i, "");
       if (!img.getAttribute("data-fb-base")) img.setAttribute("data-fb-base", base);
@@ -2852,6 +2852,155 @@
       }
     });
   });
-});
+})();
 </script>
 <!-- SK-BA-IMG-FALLBACK-END -->
+
+<!-- SK-EOL-TC-MODAL-START -->
+<style>
+  #sk-hs-tc-backdrop {
+    position: fixed; inset: 0; z-index: 2147483646;
+    background: rgba(2, 28, 27, 0.72);
+    backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+    display: none; align-items: center; justify-content: center;
+    padding: 18px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  #sk-hs-tc-backdrop.is-open { display: flex; }
+  #sk-hs-tc-backdrop *, #sk-hs-tc-backdrop *::before, #sk-hs-tc-backdrop *::after { box-sizing: border-box; }
+  .sk-etc-modal {
+    width: 100%; max-width: 720px; max-height: 86vh; background: #ffffff;
+    border-radius: 22px; overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 30px 70px rgba(2, 28, 27, 0.48);
+    border: 1.5px solid rgba(255, 210, 63, 0.48);
+    animation: sk-etc-pop 0.16s ease-out;
+  }
+  @keyframes sk-etc-pop { from { opacity: 0; transform: scale(0.96) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+  .sk-etc-head {
+    background: linear-gradient(135deg, #021c1b 0%, #074443 100%);
+    padding: 18px 22px; display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; border-bottom: 2px solid #ffd23f;
+  }
+  .sk-etc-eyebrow { display: block; font-size: 10.5px; font-weight: 900; letter-spacing: 0.09em; text-transform: uppercase; color: #ffd23f; margin-bottom: 3px; }
+  .sk-etc-title { margin: 0; font-size: clamp(17px, 2.2vw, 21px); font-weight: 900; color: #ffffff; letter-spacing: -0.02em; }
+  .sk-etc-close {
+    width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.1); color: #ffffff; font-size: 20px; line-height: 1;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-etc-close:hover { background: rgba(255,210,63,0.22); border-color: #ffd23f; color: #ffd23f; }
+  .sk-etc-body { padding: 20px 22px; overflow-y: auto; color: #1e293b; font-size: 13.6px; line-height: 1.62; }
+  .sk-etc-sec { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+  .sk-etc-sec:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .sk-etc-sec h4 { margin: 0 0 7px; font-size: 15px; font-weight: 900; color: #032524; }
+  .sk-etc-sec p { margin: 0 0 8px; }
+  .sk-etc-sec p:last-child { margin-bottom: 0; }
+  .sk-etc-sec ul { margin: 6px 0 8px; padding-left: 18px; }
+  .sk-etc-sec li { margin-bottom: 4px; }
+  .sk-etc-foot {
+    padding: 14px 22px; background: #f8fafc; border-top: 1px solid #e2e8f0;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .sk-etc-foot a { font-size: 12.5px; font-weight: 700; color: #0a5f5e; text-decoration: underline; }
+  .sk-etc-ok {
+    padding: 10px 22px; border: none; border-radius: 999px;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%);
+    color: #032524; font-size: 13.5px; font-weight: 900; cursor: pointer;
+    box-shadow: 0 6px 16px rgba(255,159,28,0.3);
+  }
+  .sk-etc-ok:hover { filter: brightness(1.04); }
+</style>
+
+<div id="sk-hs-tc-backdrop" role="dialog" aria-modal="true" aria-labelledby="sk-hs-tc-heading" aria-hidden="true">
+  <div class="sk-etc-modal">
+    <div class="sk-etc-head">
+      <div>
+        <span class="sk-etc-eyebrow">Squeaky Kleaners • Greater Sydney</span>
+        <h3 id="sk-hs-tc-heading" class="sk-etc-title">House Cleaning Terms &amp; Conditions</h3>
+      </div>
+      <button type="button" class="sk-etc-close" id="sk-hs-tc-close" aria-label="Close Terms">&times;</button>
+    </div>
+    <div class="sk-etc-body">
+      <div class="sk-etc-sec">
+              <h4>1. Definitions, Acceptance & Quotes</h4>
+              <p><strong>1.1.</strong> These House Cleaning Terms & Conditions incorporate the definitions, acceptance rules, disclosure obligations, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (<a href="https://squeakykleaners.com.au/full-checklist/">squeakykleaners.com.au/full-checklist/</a>).</p>
+              <p><strong>1.2.</strong> On-site variations (extra rooms, heavy soiling, stairs, parking, or safety/biohazard conditions) follow the approval/decline and deposit-retention provisions of the main agreement.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>2. Occupied Home Prep & Furniture</h4>
+              <p><strong>2.1.</strong> Before arrival, please clear floors, benchtops, sinks, and desks of loose clutter, dishes, clothing, toys, cash, jewellery, and fragile or sentimental items.</p>
+              <p><strong>2.2.</strong> Technicians move only light, easily movable items (such as dining chairs, small coffee tables, and lightweight rugs) where safe. Heavy or bulky items—including beds, mattresses, wardrobes, tallboys, sofas, entertainment units, fridges, washers, dryers, and fragile electronics—are not moved; We clean around and beneath accessible edges only.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>3. Deposits, Payments & Balances</h4>
+              <p><strong>3.1.</strong> An upfront deposit is required beforehand to confirm and schedule Your booking. The balance (plus approved on-site extras) is due upon completion via Visa, Mastercard, EFTPOS, or PayID/OSKO. GST disclosure applies as set out in the main agreement.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>4. Access, Utilities & Stair-Carry</h4>
+              <p><strong>4.1.</strong> Arrival times carry a ±30-minute window. Waiting over 20 minutes incurs $45 + GST per 30 minutes; failed access at 45 minutes triggers Section 5. Active electricity and running hot/cold water must remain connected throughout service (or the booking is cancelled with deposit forfeiture). Parking within 30 m (or applicable fees) and stair-carry charges ($50–$70 + GST for 1–2 flights; $80–$120 + GST for 3+ flights without a suitable lift) apply as stated in the main terms.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>5. Cancellations & Rescheduling</h4>
+              <p><strong>5.1.</strong> Notice >48 hours before service (info@squeakykleaners.com.au or SMS to 0420 141 070): free cancellation/refund (less non-refundable merchant/card fees) or credit up to 6 months; one (1) reschedule permitted.</p>
+              <p><strong>5.2.</strong> Notice 24–48 hours: $80 + GST deducted from deposit. Under 24 hours, same-day, no-show, or failed access: deposit forfeited (or minimum $100 + GST call-out fee if unpaid). Company-initiated rescheduling carries priority rebooking or 100% deposit refund.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>6. Room Sizes, Checklists & Fair Wear</h4>
+              <p><strong>6.1.</strong> Per-room pricing covers standard rooms up to 3m × 3m (9 m²). Standard exclusions (full wall washing, slat-by-slat blind cleaning, exterior upper-storey windows/flyscreens above 2.4 m, exterior pressure washing, heavy oven dismantling, junk removal, and fair wear and tear) apply.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>7. Oven Cleaning Policy</h4>
+              <p><strong>7.1.</strong> Standard domestic oven cleaning is included in House Deep Cleaning packages where specified. Heavy, baked-on carbon requiring dismantling or extra restoration hours requires a separate on-site quote and approval.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>8. Optional Add-Ons & Re-Clean Scope</h4>
+              <p><strong>8.1.</strong> The 72-Hour Free Re-Clean Guarantee applies specifically to eligible End of Lease bookings under the main agreement; for House Cleaning, any visible checklist concern should be raised during the final walkthrough or in good faith directly with Us.</p>
+              <p><strong>8.2.</strong> Optional steam cleaning, hard-floor sealing/pressure washing, and junk removal remain subject to the stain/drying/curing/EPA exclusions in the main Terms & Conditions.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>9. Inspection, Damage & Liability</h4>
+              <p><strong>9.1.</strong> Joint final walkthroughs are strongly required when present; unattended sign-off uses supervisor audits and timestamped photos. Pre-existing defects are excluded; accidental damage must be reported in writing with photos within 24 hours.</p>
+              <p><strong>9.2.</strong> Supported by $10,000,000 Public Liability Insurance; consequential loss exclusions and ACL statutory caps apply as set out in the main agreement.</p>
+            </div>
+<div class="sk-etc-sec">
+              <h4>10. Safety, Privacy, Disputes & Law</h4>
+              <p><strong>10.1.</strong> SafeWork NSW limits (2.4 m ladder cap), keeping children, pets, elderly persons, and visitors clear of active equipment/wet floors, zero-tolerance conduct, Privacy Act 1988 (Cth) rules (<a href="/privacy-policy/">/privacy-policy/</a>), dispute/chargeback terms, subcontracting, force majeure, IP, ACL notices, and New South Wales governing law apply as stated in the main Terms & Conditions.</p>
+            </div>
+    </div>
+    <div class="sk-etc-foot">
+      <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning" data-etc-external="1" target="_blank" rel="noopener">Open full Terms &amp; Conditions ↗</a>
+      <button type="button" class="sk-etc-ok" id="sk-hs-tc-ok">I Understand — Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var backdrop = document.getElementById("sk-hs-tc-backdrop");
+  var closeBtn = document.getElementById("sk-hs-tc-close");
+  var okBtn = document.getElementById("sk-hs-tc-ok");
+  if (!backdrop) return;
+
+  function openModal(e) {
+    if (e) e.preventDefault();
+    backdrop.classList.add("is-open");
+    backdrop.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+  function closeModal() {
+    backdrop.classList.remove("is-open");
+    backdrop.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll('main a[href*="terms-and-conditions"]:not([data-etc-external])').forEach(function (link) {
+    link.addEventListener("click", openModal);
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  if (okBtn) okBtn.addEventListener("click", closeModal);
+  backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeModal(); });
+})();
+</script>
+<!-- SK-EOL-TC-MODAL-END -->

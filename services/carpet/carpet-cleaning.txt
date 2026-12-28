@@ -2212,7 +2212,7 @@
   </div>
 
   <script>
-    (function {
+    (function () {
       // =========================================================================
       // GOOGLE SHEETS WEBHOOK URL (Google Apps Script Web App Deployment Link)
       // Paste your deployed Web App URL (ending in /exec) between the quotes below:
@@ -2304,7 +2304,7 @@
           });
 
           const loyaltyNote = "Returning Customer (Loyalty discount requested)";
-          let currentNotes = (store.extraInfo || "").replace(loyaltyNote, "").trim;
+          let currentNotes = (store.extraInfo || "").replace(loyaltyNote, "").trim();
           if (state.isReturning) {
             currentNotes = currentNotes ? currentNotes + "\n" + loyaltyNote : loyaltyNote;
           }
@@ -2346,7 +2346,7 @@
       }
 
       function sendQuoteToGoogleSheets(payload) {
-        const url = (window.SK_SHEETS_WEBHOOK_URL || "").trim;
+        const url = (window.SK_SHEETS_WEBHOOK_URL || "").trim();
         if (!url || !/^https:\/\/script\.google\.com\//i.test(url)) {
           return Promise.resolve({ skipped: true, ok: false });
         }
@@ -2356,8 +2356,8 @@
           headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(payload)
         })
-          .then(function { return { skipped: false, ok: true }; })
-          .catch(function { return { skipped: false, ok: false }; });
+          .then(function () { return { skipped: false, ok: true }; })
+          .catch(function () { return { skipped: false, ok: false }; });
       }
 
       window.__skCcMountCalculator = function (cfg) {
@@ -2374,7 +2374,7 @@
         if (bgVid && window.innerWidth > 768) {
           bgVid.muted = true;
           bgVid.playsInline = true;
-          bgVid.play.catch(function {});
+          bgVid.play().catch(function () {});
         }
 
         const calcCard = $("#" + cfg.calcId);
@@ -2450,12 +2450,12 @@
             errorEl.classList.add("is-visible");
             if (invalidEl) {
               invalidEl.classList.add("is-invalid");
-              invalidEl.focus;
+              invalidEl.focus();
             }
           }
         }
 
-        function syncInputsFromStore {
+        function syncInputsFromStore() {
           const pairs = [
             [addressInput, store.address],
             [extraInput, store.extraInfo],
@@ -2490,7 +2490,7 @@
 
         function bindTextField(input, key) {
           if (!input) return;
-          input.addEventListener("input", function {
+          input.addEventListener("input", function () {
             input.classList.remove("is-invalid");
             if (errorEl && errorEl.classList.contains("is-visible")) showError("");
             store[key] = input.value;
@@ -2505,7 +2505,7 @@
         bindTextField(emailInput, "email");
 
         floorBtns.forEach(function (btn) {
-          btn.addEventListener("click", function {
+          btn.addEventListener("click", function () {
             store.floorLabel = btn.getAttribute("data-floor-label") || "House or ground floor (No stairs)";
             store.floorFee = parseInt(btn.getAttribute("data-floor-fee") || "0", 10) || 0;
             store.notify(cfg.rootId);
@@ -2513,32 +2513,32 @@
         });
 
         parkingBtns.forEach(function (btn) {
-          btn.addEventListener("click", function {
+          btn.addEventListener("click", function () {
             store.parkingLabel = btn.getAttribute("data-parking-label") || "Driveway or onsite (free parking)";
             store.notify(cfg.rootId);
           });
         });
 
         timePills.forEach(function (pill) {
-          pill.addEventListener("click", function {
+          pill.addEventListener("click", function () {
             store.startTime = pill.getAttribute("data-start-time") || "Not sure";
             store.notify(cfg.rootId);
           });
         });
 
         catTabs.forEach(function (tab) {
-          tab.addEventListener("click", function {
+          tab.addEventListener("click", function () {
             store.activeCat = tab.getAttribute("data-cc-cat") || "carpet";
             store.notify(cfg.rootId);
           });
         });
 
-        function recalcTotal {
-          syncInputsFromStore;
+        function recalcTotal() {
+          syncInputsFromStore();
 
           let itemsSubtotal = 0;
           let totalItems = 0;
-          const activeCats = new Set;
+          const activeCats = new Set();
           const catTotals = { carpet: 0, couch: 0, upholstery: 0, mattress: 0, rug: 0 };
           const summaryParts = [];
 
@@ -2626,8 +2626,8 @@
               : "No items yet";
           }
 
-          const addrVal = (store.address || "").trim;
-          const extraVal = (store.extraInfo || "").trim;
+          const addrVal = (store.address || "").trim();
+          const extraVal = (store.extraInfo || "").trim();
           const serviceNames = Array.from(activeCats).map(function (c) { return CAT_LABELS[c] || c; });
           const serviceDisplay = serviceNames.length ? serviceNames.join(", ") : "Carpet Cleaning";
 
@@ -2690,7 +2690,7 @@
           if (step1Btn) step1Btn.style.setProperty("display", step === 1 ? "inline-flex" : "none", "important");
           if (step2Btn) step2Btn.style.setProperty("display", step === 2 ? "inline-flex" : "none", "important");
           if (submitBtn) submitBtn.style.setProperty("display", step === 3 ? "inline-flex" : "none", "important");
-          recalcTotal;
+          recalcTotal();
 
           if (shouldScroll && calcCard && window.innerWidth <= 1024) {
             calcCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -2717,7 +2717,7 @@
         }
 
         if (clearItemsBtn) {
-          clearItemsBtn.addEventListener("click", function {
+          clearItemsBtn.addEventListener("click", function () {
             Object.keys(store.quantities).forEach(function (k) { delete store.quantities[k]; });
             showError("");
             store.notify(cfg.rootId);
@@ -2725,25 +2725,25 @@
         }
 
         stepNodes.forEach(function (node) {
-          node.addEventListener("click", function {
+          node.addEventListener("click", function () {
             const target = Number(node.getAttribute("data-step-nav"));
             if (target < currentStep) setStep(target, true);
           });
         });
 
         if (editItemsBtn) {
-          editItemsBtn.addEventListener("click", function { setStep(1, true); });
+          editItemsBtn.addEventListener("click", function () { setStep(1, true); });
         }
 
         if (backBtn) {
-          backBtn.addEventListener("click", function {
+          backBtn.addEventListener("click", function () {
             if (currentStep > 1) setStep(currentStep - 1, true);
           });
         }
 
         if (step1Btn) {
-          step1Btn.addEventListener("click", function {
-            const res = recalcTotal;
+          step1Btn.addEventListener("click", function () {
+            const res = recalcTotal();
             if (res.totalItems === 0) {
               showError("Please tap + to add at least 1 item before continuing.");
               return;
@@ -2753,8 +2753,8 @@
         }
 
         if (step2Btn) {
-          step2Btn.addEventListener("click", function {
-            if (addressInput && !addressInput.value.trim) {
+          step2Btn.addEventListener("click", function () {
+            if (addressInput && !addressInput.value.trim()) {
               showError("Please enter your property address to continue.", addressInput);
               return;
             }
@@ -2764,10 +2764,10 @@
 
         if (form) {
           form.addEventListener("submit", function (e) {
-            e.preventDefault;
-            const nameVal = nameInput ? nameInput.value.trim : "";
-            const phoneVal = phoneInput ? phoneInput.value.trim : "";
-            const emailVal = emailInput ? emailInput.value.trim : "";
+            e.preventDefault();
+            const nameVal = nameInput ? nameInput.value.trim() : "";
+            const phoneVal = phoneInput ? phoneInput.value.trim() : "";
+            const emailVal = emailInput ? emailInput.value.trim() : "";
             const phoneDigits = phoneVal.replace(/\D/g, "");
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -2776,7 +2776,7 @@
             if (!emailRegex.test(emailVal)) { showError("Please enter a valid email address.", emailInput); return; }
 
             showError("");
-            const calcRes = recalcTotal;
+            const calcRes = recalcTotal();
 
             if (submitBtn) {
               submitBtn.textContent = "Sending...";
@@ -2794,7 +2794,7 @@
                 "<div class='sk-cc-ty-total'>Final Price: $" + calcRes.total + " + GST ($" + calcRes.gstAmount + " GST) = <span style='color:#0a5f5e;'>$" + calcRes.inclGst + " incl. GST</span></div>";
             }
 
-            const sydneyTime = new Date.toLocaleString("en-AU", {
+            const sydneyTime = new Date().toLocaleString("en-AU", {
               timeZone: "Australia/Sydney",
               year: "numeric",
               month: "2-digit",
@@ -2817,8 +2817,8 @@
               floor_fee: calcRes.floorFee,
               van_parking: store.parkingLabel,
               when_needed: store.startTime,
-              address: (store.address || "").trim,
-              additional_info: (store.extraInfo || "").trim,
+              address: (store.address || "").trim(),
+              additional_info: (store.extraInfo || "").trim(),
               subtotal_ex_gst: calcRes.total,
               gst_amount: calcRes.gstAmount,
               total_incl_gst: calcRes.inclGst,
@@ -2832,9 +2832,9 @@
             const wpPromise = fetch(form.getAttribute("action"), { method: "POST", body: new FormData(form) })
               .then(function (res) {
                 if (!res.ok) return { ok: false };
-                return res.json.then(function (d) { return { ok: !!(d && d.success === true) }; }).catch(function { return { ok: true }; });
+                return res.json().then(function (d) { return { ok: !!(d && d.success === true) }; }).catch(function () { return { ok: true }; });
               })
-              .catch(function { return { ok: false }; });
+              .catch(function () { return { ok: false }; });
 
             Promise.all([sheetsPromise, wpPromise])
               .then(function (results) {
@@ -2847,7 +2847,7 @@
                   showError("Sorry, your request didn't send. Please call us on 02 9070 3139.");
                 }
               })
-              .finally(function {
+              .finally(function () {
                 if (submitBtn) {
                   submitBtn.textContent = "Request Booking";
                   submitBtn.disabled = false;
@@ -2857,14 +2857,14 @@
         }
 
         if (resetBtn && form) {
-          resetBtn.addEventListener("click", function {
+          resetBtn.addEventListener("click", function () {
             store.resetAll(cfg.rootId);
           });
         }
 
         store.subscribe(function (_sourceId, opts) {
           if (opts && opts.reset) {
-            if (form) form.reset;
+            if (form) form.reset();
             if (successBox) successBox.classList.remove("is-active");
             if (formShell) formShell.style.display = "block";
             setStep(1, false);
@@ -2877,7 +2877,7 @@
           if (opts && opts.forceStep) {
             setStep(opts.forceStep, false);
           } else {
-            recalcTotal;
+            recalcTotal();
           }
         });
 
@@ -2891,7 +2891,7 @@
         prefix: "cc-hero",
         sourceLabel: "Top Hero Calculator"
       });
-    });
+    })();
   </script>
 </section>
 <section id="sk-cu-before-after" class="sk-ba-sec" aria-labelledby="sk-ba-heading">
@@ -3445,8 +3445,8 @@
   </div>
 
   <script>
-    (function {
-      function initSkBeforeAfter {
+    (function () {
+      function initSkBeforeAfter() {
         var root = document.getElementById("sk-cu-before-after");
         if (!root || root.getAttribute("data-sk-ba-ready") === "1") return;
         root.setAttribute("data-sk-ba-ready", "1");
@@ -3516,7 +3516,7 @@
           imgEl.src = url;
         }
 
-        // Apply clip-path & handle position directly (immune to CSS calc minification bugs)
+        // Apply clip-path & handle position directly (immune to CSS calc() minification bugs)
         function setSplit(pct) {
           var clamped = Math.max(0, Math.min(100, Number(pct)));
           var rightInset = (100 - clamped).toFixed(2) + "%";
@@ -3530,28 +3530,28 @@
           range.value = String(clamped);
         }
 
-        range.addEventListener("input", function {
+        range.addEventListener("input", function () {
           setSplit(range.value);
         });
 
-        range.addEventListener("change", function {
+        range.addEventListener("change", function () {
           setSplit(range.value);
         });
 
-        range.addEventListener("pointerdown", function {
+        range.addEventListener("pointerdown", function () {
           stage.classList.add("is-dragging");
         });
 
-        window.addEventListener("pointerup", function {
+        window.addEventListener("pointerup", function () {
           stage.classList.remove("is-dragging");
         });
 
-        window.addEventListener("pointercancel", function {
+        window.addEventListener("pointercancel", function () {
           stage.classList.remove("is-dragging");
         });
 
         pills.forEach(function (pill) {
-          pill.addEventListener("click", function {
+          pill.addEventListener("click", function () {
             var idx = parseInt(pill.getAttribute("data-ba-preset") || "0", 10);
             var item = presets[idx] || presets[0];
 
@@ -3568,7 +3568,7 @@
             if (badge) badge.textContent = item.badge;
             setSplit(50);
 
-            setTimeout(function {
+            setTimeout(function () {
               stage.classList.remove("is-switching");
             }, 180);
           });
@@ -3580,9 +3580,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initSkBeforeAfter);
       } else {
-        initSkBeforeAfter;
+        initSkBeforeAfter();
       }
-    });
+    })();
   </script>
 </section>
 <section id="sk-cu-loop-gallery" class="sk-clg-sec" aria-labelledby="sk-clg-heading">
@@ -4256,7 +4256,7 @@
   </div>
 
   <script>
-    (function {
+    (function () {
       const SK_GALLERY_ITEMS = [
         {
           label: "Carpet Revival",
@@ -4323,10 +4323,10 @@
 
       if (!grid) return;
 
-      function syncHeaderClearance {
+      function syncHeaderClearance() {
         if (!modal) return;
         const headerEl = document.getElementById("sk-header");
-        const measured = headerEl ? Math.round(headerEl.getBoundingClientRect.height) : 0;
+        const measured = headerEl ? Math.round(headerEl.getBoundingClientRect().height) : 0;
         const fallback = window.innerWidth <= 960 ? 98 : 112;
         const offset = measured > 0 ? measured : fallback;
         modal.style.setProperty("--sk-header-offset", offset + "px");
@@ -4343,14 +4343,14 @@
           if (!mat || !img) return;
 
           card.addEventListener("mousemove", function (e) {
-            const rect = mat.getBoundingClientRect;
+            const rect = mat.getBoundingClientRect();
             if (!rect.width || !rect.height) return;
             const x = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
             const y = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
             img.style.transformOrigin = x.toFixed(1) + "% " + y.toFixed(1) + "%";
           });
 
-          card.addEventListener("mouseleave", function {
+          card.addEventListener("mouseleave", function () {
             img.style.transformOrigin = "center center";
           });
         });
@@ -4365,18 +4365,18 @@
       let panStartX = 0;
       let panStartY = 0;
 
-      function applyTransform {
+      function applyTransform() {
         if (!modalImg || !zoomWrap) return;
         modalImg.style.transform = `translate3d(${panX}px, ${panY}px, 0) scale(${zoomScale})`;
         zoomWrap.classList.toggle("is-zoomed", zoomScale > 1);
         if (zoomResetBtn) zoomResetBtn.textContent = Math.round(zoomScale * 100) + "%";
       }
 
-      function resetZoom {
+      function resetZoom() {
         zoomScale = 1;
         panX = 0;
         panY = 0;
-        applyTransform;
+        applyTransform();
       }
 
       function setZoom(nextScale) {
@@ -4385,13 +4385,13 @@
           panX = 0;
           panY = 0;
         }
-        applyTransform;
+        applyTransform();
       }
 
       function renderSlide(idx) {
         activeIndex = (idx + SK_GALLERY_ITEMS.length) % SK_GALLERY_ITEMS.length;
         const item = SK_GALLERY_ITEMS[activeIndex];
-        resetZoom;
+        resetZoom();
         if (modalImg) {
           modalImg.src = item.src;
           modalImg.alt = item.alt;
@@ -4408,17 +4408,17 @@
 
       function openModal(idx) {
         if (!modal) return;
-        syncHeaderClearance;
+        syncHeaderClearance();
         renderSlide(idx);
         modal.classList.add("is-open");
         document.body.style.overflow = "hidden";
       }
 
-      function closeModal {
+      function closeModal() {
         if (!modal) return;
         modal.classList.remove("is-open");
         document.body.style.overflow = "";
-        resetZoom;
+        resetZoom();
       }
 
       grid.addEventListener("click", function (e) {
@@ -4430,14 +4430,14 @@
 
       if (prevBtn) {
         prevBtn.addEventListener("click", function (e) {
-          e.stopPropagation;
+          e.stopPropagation();
           renderSlide(activeIndex - 1);
         });
       }
 
       if (nextBtn) {
         nextBtn.addEventListener("click", function (e) {
-          e.stopPropagation;
+          e.stopPropagation();
           renderSlide(activeIndex + 1);
         });
       }
@@ -4447,13 +4447,13 @@
       if (modal) {
         modal.addEventListener("click", function (e) {
           if (e.target === modal || e.target.classList.contains("sk-clg-modal-stage")) {
-            closeModal;
+            closeModal();
           }
         });
       }
 
-      if (zoomInBtn) zoomInBtn.addEventListener("click", function { setZoom(zoomScale + 0.5); });
-      if (zoomOutBtn) zoomOutBtn.addEventListener("click", function { setZoom(zoomScale - 0.5); });
+      if (zoomInBtn) zoomInBtn.addEventListener("click", function () { setZoom(zoomScale + 0.5); });
+      if (zoomOutBtn) zoomOutBtn.addEventListener("click", function () { setZoom(zoomScale - 0.5); });
       if (zoomResetBtn) zoomResetBtn.addEventListener("click", resetZoom);
 
       if (zoomWrap) {
@@ -4462,7 +4462,7 @@
           if (zoomScale === 1) {
             setZoom(2);
           } else {
-            resetZoom;
+            resetZoom();
           }
         });
 
@@ -4478,10 +4478,10 @@
           if (!isPanning) return;
           panX = e.clientX - panStartX;
           panY = e.clientY - panStartY;
-          applyTransform;
+          applyTransform();
         });
 
-        window.addEventListener("mouseup", function {
+        window.addEventListener("mouseup", function () {
           if (!isPanning) return;
           isPanning = false;
           zoomWrap.classList.remove("is-panning");
@@ -4490,7 +4490,7 @@
 
       document.addEventListener("keydown", function (e) {
         if (!modal || !modal.classList.contains("is-open")) return;
-        if (e.key === "Escape") closeModal;
+        if (e.key === "Escape") closeModal();
         if (e.key === "ArrowLeft") renderSlide(activeIndex - 1);
         if (e.key === "ArrowRight") renderSlide(activeIndex + 1);
         if (e.key === "+" || e.key === "=") setZoom(zoomScale + 0.5);
@@ -4498,8 +4498,8 @@
       });
 
       window.addEventListener("resize", syncHeaderClearance, { passive: true });
-      syncHeaderClearance;
-    });
+      syncHeaderClearance();
+    })();
   </script>
 </section>
 <!-- ==========================================================================
@@ -5325,7 +5325,7 @@
   </div>
 
   <script>
-    (function {
+    (function () {
       var root = document.getElementById("sk-cu-pricing-table");
       if (!root) return;
 
@@ -5334,7 +5334,7 @@
       var taxLabels = Array.prototype.slice.call(root.querySelectorAll("[data-tax-label]"));
 
       btns.forEach(function (btn) {
-        btn.addEventListener("click", function {
+        btn.addEventListener("click", function () {
           var mode = btn.getAttribute("data-gst-mode") || "ex";
           btns.forEach(function (b) {
             var active = b === btn;
@@ -5349,7 +5349,7 @@
           });
         });
       });
-    });
+    })();
   </script>
 </section>
 <section id="sk-bundle-offer" class="sk-bnd-sec" aria-labelledby="sk-bnd-heading">
@@ -6359,7 +6359,7 @@
   </div>
 
     <script>
-    (function {
+    (function () {
       const svcTiles = Array.from(document.querySelectorAll("#sk-bnd-tiles [data-bnd-svc]"));
       const loyaltyBtn = document.getElementById("sk-bnd-loyalty-btn");
       const resetBtn = document.getElementById("sk-bnd-reset");
@@ -6407,7 +6407,7 @@
         qtyMap[name] = defaultQtyFor(name);
       });
 
-      function getState {
+      function getState() {
         const selected = svcTiles
           .filter(function (el) { return el.classList.contains("is-selected"); })
           .map(function (el) {
@@ -6464,8 +6464,8 @@
         }).join("");
       }
 
-      function render {
-        const state = getState;
+      function render() {
+        const state = getState();
         const unlocked = state.count >= 2;
         const pct = state.count === 0 ? 0 : state.count === 1 ? 42 : state.count === 2 ? 72 : 100;
 
@@ -6513,7 +6513,7 @@
         toast.textContent = msg;
         toast.classList.add("is-visible");
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(function {
+        toastTimer = setTimeout(function () {
           toast.classList.remove("is-visible");
         }, 4200);
       }
@@ -6531,30 +6531,30 @@
           } else {
             qtyMap[svc] = Math.max(1, cur - 1);
           }
-          render;
+          render();
         });
       }
 
       svcTiles.forEach(function (tile) {
-        tile.addEventListener("click", function {
+        tile.addEventListener("click", function () {
           const active = tile.classList.toggle("is-selected");
           tile.setAttribute("aria-pressed", active ? "true" : "false");
           const svc = tile.getAttribute("data-bnd-svc") || "";
           if (active && !qtyMap[svc]) qtyMap[svc] = defaultQtyFor(svc);
-          render;
+          render();
         });
       });
 
       if (loyaltyBtn) {
-        loyaltyBtn.addEventListener("click", function {
+        loyaltyBtn.addEventListener("click", function () {
           const active = loyaltyBtn.classList.toggle("is-selected");
           loyaltyBtn.setAttribute("aria-pressed", active ? "true" : "false");
-          render;
+          render();
         });
       }
 
       if (resetBtn) {
-        resetBtn.addEventListener("click", function {
+        resetBtn.addEventListener("click", function () {
           svcTiles.forEach(function (t) {
             t.classList.remove("is-selected");
             t.setAttribute("aria-pressed", "false");
@@ -6565,13 +6565,13 @@
             loyaltyBtn.classList.remove("is-selected");
             loyaltyBtn.setAttribute("aria-pressed", "false");
           }
-          render;
+          render();
         });
       }
 
       if (quoteBtn) {
-        quoteBtn.addEventListener("click", function {
-          const state = getState;
+        quoteBtn.addEventListener("click", function () {
+          const state = getState();
           const summaryParts = state.selected.map(function (item) {
             return item.qty + "× " + (item.name === "Carpet Cleaning" ? "Carpet Rooms" : item.name);
           });
@@ -6581,9 +6581,9 @@
           window.dispatchEvent(new CustomEvent("sk:bundleSelected", { detail: state }));
 
           if (summaryText && navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(summaryText).then(function {
+            navigator.clipboard.writeText(summaryText).then(function () {
               showToast("Bundle loaded into the quote calculator above!");
-            }).catch(function {
+            }).catch(function () {
               showToast("Bundle loaded into the quote calculator above!");
             });
           } else if (summaryText) {
@@ -6595,8 +6595,8 @@
         });
       }
 
-      render;
-    });
+      render();
+    })();
   </script>
 </section>
 <!-- ==========================================================================
@@ -7352,8 +7352,8 @@
   </div>
 
   <script>
-    (function {
-      function initTrustCoverage {
+    (function () {
+      function initTrustCoverage() {
         var root = document.getElementById("sk-trust-coverage");
         if (!root || root.getAttribute("data-sk-tc-ready") === "1") return;
         root.setAttribute("data-sk-tc-ready", "1");
@@ -7364,8 +7364,8 @@
         var emptyEl = root.querySelector("#sk-tc-empty");
         var activeRegion = "all";
 
-        function applyFilters {
-          var q = input ? input.value.trim.toLowerCase : "";
+        function applyFilters() {
+          var q = input ? input.value.trim().toLowerCase() : "";
           var anyVisible = false;
 
           cards.forEach(function (card) {
@@ -7375,7 +7375,7 @@
             var cardHasMatch = false;
 
             chips.forEach(function (chip) {
-              var textMatch = !q || chip.textContent.toLowerCase.indexOf(q) !== -1;
+              var textMatch = !q || chip.textContent.toLowerCase().indexOf(q) !== -1;
               var showChip = regionMatch && textMatch;
               chip.classList.toggle("is-hidden", !showChip);
               if (showChip) cardHasMatch = true;
@@ -7391,21 +7391,21 @@
         }
 
         tabs.forEach(function (tab) {
-          tab.addEventListener("click", function {
+          tab.addEventListener("click", function () {
             activeRegion = tab.getAttribute("data-tc-region") || "all";
             tabs.forEach(function (t) {
               var active = t === tab;
               t.classList.toggle("is-active", active);
               t.setAttribute("aria-selected", active ? "true" : "false");
             });
-            applyFilters;
+            applyFilters();
           });
         });
 
         if (input) {
-          input.addEventListener("input", function {
+          input.addEventListener("input", function () {
             // If user starts typing while on a single region tab, search across all Sydney automatically
-            if (input.value.trim && activeRegion !== "all") {
+            if (input.value.trim() && activeRegion !== "all") {
               activeRegion = "all";
               tabs.forEach(function (t) {
                 var isAll = t.getAttribute("data-tc-region") === "all";
@@ -7413,7 +7413,7 @@
                 t.setAttribute("aria-selected", isAll ? "true" : "false");
               });
             }
-            applyFilters;
+            applyFilters();
           });
         }
       }
@@ -7421,9 +7421,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initTrustCoverage);
       } else {
-        initTrustCoverage;
+        initTrustCoverage();
       }
-    });
+    })();
   </script>
 </section>
 
@@ -8051,8 +8051,8 @@
   </div>
 
   <script>
-    (function {
-      function initSkFaqs {
+    (function () {
+      function initSkFaqs() {
         var root = document.getElementById("sk-cu-quick-faqs");
         if (!root || root.getAttribute("data-sk-fq-ready") === "1") return;
         root.setAttribute("data-sk-fq-ready", "1");
@@ -8134,7 +8134,7 @@
         items.forEach(function (item, idx) {
           var btn = item.querySelector(".sk-fq-btn");
           if (!btn) return;
-          btn.addEventListener("click", function {
+          btn.addEventListener("click", function () {
             selectFaq(idx, true);
           });
         });
@@ -8143,9 +8143,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initSkFaqs);
       } else {
-        initSkFaqs;
+        initSkFaqs();
       }
-    });
+    })();
   </script>
 </section>
 <!-- SQUEAKY KLEANERS — CARPET CLEANING: BOTTOM QUOTE SECTION (same 3-step calculator as hero)
@@ -9720,8 +9720,8 @@
   </div>
 
   <script>
-    (function {
-      function mountBottom {
+    (function () {
+      function mountBottom() {
         if (typeof window.__skCcMountCalculator === "function") {
           window.__skCcMountCalculator({
             rootId: "sk-cc-bottom",
@@ -9735,9 +9735,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", mountBottom);
       } else {
-        mountBottom;
+        mountBottom();
       }
-    });
+    })();
   </script>
 </section>
 

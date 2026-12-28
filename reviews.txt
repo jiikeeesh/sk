@@ -513,14 +513,14 @@
 </div>
 
 <script>
-(function {
+(function () {
   "use strict";
 
   var bgVid = document.getElementById("sk-rv-bg-vid");
   if (bgVid && window.innerWidth > 768) {
     bgVid.muted = true;
     bgVid.playsInline = true;
-    bgVid.play.catch(function {});
+    bgVid.play().catch(function () {});
   }
 
   var GOOGLE_G_SVG =
@@ -580,7 +580,7 @@
   var timerId = null;
 
   function pad2(n) { return n < 10 ? "0" + n : String(n); }
-  function totalPages { return Math.max(1, Math.ceil(currentList.length / PAGE_SIZE)); }
+  function totalPages() { return Math.max(1, Math.ceil(currentList.length / PAGE_SIZE)); }
 
   function updateSpotlight(globalIdx) {
     if (!currentList.length) return;
@@ -597,23 +597,23 @@
     });
   }
 
-  function renderDots {
+  function renderDots() {
     if (!dotsEl) return;
     dotsEl.innerHTML = "";
-    var tp = totalPages;
+    var tp = totalPages();
     for (var i = 0; i < tp; i++) {
       (function (p) {
         var b = document.createElement("button");
         b.type = "button";
         b.className = "sk-rv-dot-btn" + (p === pageIdx ? " is-active" : "");
         b.setAttribute("aria-label", "Show review set " + (p + 1));
-        b.addEventListener("click", function { showPage(p, true); });
+        b.addEventListener("click", function () { showPage(p, true); });
         dotsEl.appendChild(b);
       })(i);
     }
   }
 
-  function renderVisibleSlice {
+  function renderVisibleSlice() {
     grid.innerHTML = "";
     var start = pageIdx * PAGE_SIZE;
     var slice = currentList.slice(start, start + PAGE_SIZE);
@@ -672,36 +672,36 @@
       card.appendChild(bq);
       card.appendChild(foot);
 
-      card.addEventListener("click", function { updateSpotlight(gIdx); });
+      card.addEventListener("click", function () { updateSpotlight(gIdx); });
       grid.appendChild(card);
     });
 
-    renderDots;
+    renderDots();
   }
 
   function showPage(nextPage, animate) {
-    var tp = totalPages;
+    var tp = totalPages();
     pageIdx = ((nextPage % tp) + tp) % tp;
     spotIdx = pageIdx * PAGE_SIZE;
 
     if (animate) {
       grid.classList.add("is-swapping");
-      setTimeout(function {
-        renderVisibleSlice;
+      setTimeout(function () {
+        renderVisibleSlice();
         updateSpotlight(spotIdx);
         grid.classList.remove("is-swapping");
       }, 220);
     } else {
-      renderVisibleSlice;
+      renderVisibleSlice();
       updateSpotlight(spotIdx);
     }
   }
 
-  function startAutoRotate {
+  function startAutoRotate() {
     if (timerId) clearInterval(timerId);
-    timerId = setInterval(function {
+    timerId = setInterval(function () {
       if (isPaused || isHovered) return;
-      if (totalPages > 1) {
+      if (totalPages() > 1) {
         showPage(pageIdx + 1, true);
       } else if (currentList.length > 1) {
         updateSpotlight(spotIdx + 1);
@@ -710,41 +710,41 @@
   }
 
   if (wallSec) {
-    wallSec.addEventListener("mouseenter", function { isHovered = true; });
-    wallSec.addEventListener("mouseleave", function { isHovered = false; });
+    wallSec.addEventListener("mouseenter", function () { isHovered = true; });
+    wallSec.addEventListener("mouseleave", function () { isHovered = false; });
   }
   if (pauseBtn) {
-    pauseBtn.addEventListener("click", function {
+    pauseBtn.addEventListener("click", function () {
       isPaused = !isPaused;
       pauseBtn.textContent = isPaused ? "Resume" : "Pause";
       if (statusEl) statusEl.textContent = isPaused ? "Paused" : "Auto-interchanging • Hover to pause";
     });
   }
   if (nextSetBtn) {
-    nextSetBtn.addEventListener("click", function {
-      if (totalPages > 1) showPage(pageIdx + 1, true);
+    nextSetBtn.addEventListener("click", function () {
+      if (totalPages() > 1) showPage(pageIdx + 1, true);
       else updateSpotlight(spotIdx + 1);
     });
   }
   if (spotPrev) {
-    spotPrev.addEventListener("click", function {
+    spotPrev.addEventListener("click", function () {
       var prevIdx = (spotIdx - 1 + currentList.length) % currentList.length;
       var targetPage = Math.floor(prevIdx / PAGE_SIZE);
-      if (targetPage !== pageIdx) { pageIdx = targetPage; renderVisibleSlice; }
+      if (targetPage !== pageIdx) { pageIdx = targetPage; renderVisibleSlice(); }
       updateSpotlight(prevIdx);
     });
   }
   if (spotNext) {
-    spotNext.addEventListener("click", function {
+    spotNext.addEventListener("click", function () {
       var nextIdx = (spotIdx + 1) % currentList.length;
       var targetPage = Math.floor(nextIdx / PAGE_SIZE);
-      if (targetPage !== pageIdx) { pageIdx = targetPage; renderVisibleSlice; }
+      if (targetPage !== pageIdx) { pageIdx = targetPage; renderVisibleSlice(); }
       updateSpotlight(nextIdx);
     });
   }
 
   tabs.forEach(function (tab) {
-    tab.addEventListener("click", function {
+    tab.addEventListener("click", function () {
       var key = tab.getAttribute("data-filter") || "all";
       tabs.forEach(function (t) {
         var a = t === tab;
@@ -757,6 +757,6 @@
   });
 
   showPage(0, false);
-  startAutoRotate;
-});
+  startAutoRotate();
+})();
 </script>

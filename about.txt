@@ -1046,12 +1046,12 @@
 </div>
 
 <script>
-  (function {
+  (function () {
     var vid = document.getElementById("sk-ab-bg-vid");
     if (vid && window.innerWidth > 768) {
       vid.muted = true;
       vid.playsInline = true;
-      vid.play.catch(function {});
+      vid.play().catch(function () {});
     }
 
     /* 6 Core Services Shuffling Card Deck */
@@ -1068,7 +1068,7 @@
       var absAnim = false;
       var absTotal = absCards.length;
 
-      function syncAbsDeck {
+      function syncAbsDeck() {
         absCards.forEach(function (card, i) {
           var pos = (i - absIdx + absTotal) % absTotal;
           card.setAttribute("data-pos", String(pos));
@@ -1086,18 +1086,18 @@
         absAnim = true;
         var frontCard = absCards[absIdx];
         if (frontCard) frontCard.classList.add("is-shuffling-out");
-        setTimeout(function {
+        setTimeout(function () {
           if (frontCard) frontCard.classList.remove("is-shuffling-out");
           absIdx = (nextIdx + absTotal) % absTotal;
-          syncAbsDeck;
-          setTimeout(function { absAnim = false; }, 140);
+          syncAbsDeck();
+          setTimeout(function () { absAnim = false; }, 140);
         }, 240);
       }
 
-      if (absNext) absNext.addEventListener("click", function { shuffleAbsTo((absIdx + 1) % absTotal); });
-      if (absPrev) absPrev.addEventListener("click", function { shuffleAbsTo((absIdx - 1 + absTotal) % absTotal); });
+      if (absNext) absNext.addEventListener("click", function () { shuffleAbsTo((absIdx + 1) % absTotal); });
+      if (absPrev) absPrev.addEventListener("click", function () { shuffleAbsTo((absIdx - 1 + absTotal) % absTotal); });
       absPills.forEach(function (pill) {
-        pill.addEventListener("click", function {
+        pill.addEventListener("click", function () {
           var target = parseInt(pill.getAttribute("data-abs-pick") || "0", 10);
           shuffleAbsTo(target);
         });
@@ -1119,7 +1119,7 @@
         }
       }, { passive: true });
 
-      syncAbsDeck;
+      syncAbsDeck();
     }
 
     var root = document.getElementById("sk-about-faqs");
@@ -1195,7 +1195,7 @@
 
     items.forEach(function (item, idx) {
       var btn = item.querySelector(".sk-fq-btn");
-      if (btn) btn.addEventListener("click", function { selectFaq(idx, true); });
+      if (btn) btn.addEventListener("click", function () { selectFaq(idx, true); });
     });
-  });
+  })();
 </script>

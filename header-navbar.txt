@@ -12,7 +12,7 @@ body.sk-drawer-open { overflow: hidden !important; touch-action: none; }
 
 /* Flush spacing beneath the pinned header (live frontend only — never inside Elementor Editor) */
 body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 112px !important; }
-body > #sk-header + * { margin-top: 0 !important; }
+body > #sk-header + * { margin-top: 0 !important; } 
 @media (max-width: 1024px) { body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 98px !important; } html { scroll-padding-top: 98px !important; } }
 @media (max-width: 640px) { body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 92px !important; } html { scroll-padding-top: 92px !important; } }
 
@@ -213,7 +213,8 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
 #sk-header .sk-dropdown-link { display: inline-flex !important; align-items: center !important; gap: 5px !important; cursor: pointer; }
 #sk-header .sk-dropdown-arrow { display: inline-flex; align-items: center; transition: transform .22s ease; color: var(--sk-teal-mid); }
 #sk-header .sk-dropdown-arrow svg { width: 13px; height: 13px; stroke: currentColor; fill: none; stroke-width: 2.5; }
-#sk-header .sk-has-dropdown.is-mega-open .sk-dropdown-arrow { transform: rotate(180deg); }
+#sk-header .sk-has-dropdown.is-mega-open .sk-dropdown-arrow,
+#sk-header .sk-has-dropdown:hover .sk-dropdown-arrow { transform: rotate(180deg); }
 #sk-header .sk-mega-dropdown::before { content: ""; position: absolute; top: -20px; left: 0; right: 0; height: 20px; background: transparent; }
 #sk-header .sk-mega-dropdown {
   position: absolute; top: 100%; left: 0; right: 0; margin: 10px auto 0; width: calc(100% - 32px); max-width: 1180px;
@@ -223,7 +224,8 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
   transition: opacity .2s ease, transform .2s ease, visibility .2s;
   z-index: 2147483641; overflow: hidden;
 }
-#sk-header .sk-has-dropdown.is-mega-open .sk-mega-dropdown {
+#sk-header .sk-has-dropdown.is-mega-open .sk-mega-dropdown,
+#sk-header .sk-has-dropdown:hover .sk-mega-dropdown {
   opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0);
 }
 
@@ -918,7 +920,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
 
 <!-- data-* attributes stop WP Rocket / LiteSpeed / Autoptimize / SG Optimizer / Cloudflare from delaying this script -->
 <script data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1" data-rocket-exclude>
-(function {
+(function () {
   var header = document.getElementById('sk-header');
   if (!header) return;
 
@@ -926,18 +928,18 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
   var backdrop = document.getElementById('sk-drawer-backdrop');
 
   // Remove duplicate instances if cached across templates/pages
-  document.querySelectorAll('#sk-header').forEach(function (h) { if (h !== header) h.remove; });
-  document.querySelectorAll('#sk-mobile-drawer').forEach(function (d) { if (d !== drawer) d.remove; });
+  document.querySelectorAll('#sk-header').forEach(function (h) { if (h !== header) h.remove(); });
+  document.querySelectorAll('#sk-mobile-drawer').forEach(function (d) { if (d !== drawer) d.remove(); });
 
-  function isEditorMode {
+  function isEditorMode() {
     return Boolean(
       (document.body && (document.body.classList.contains('elementor-editor-active') || document.body.classList.contains('elementor-editor-preview'))) ||
       window.location.search.indexOf('elementor-preview') !== -1
     );
   }
 
-  function mountToBody {
-    if (isEditorMode) return;
+  function mountToBody() {
+    if (isEditorMode()) return;
     if (document.body && header.parentNode !== document.body) {
       var oldHost = header.closest('.elementor-location-header, header:not(#sk-header), .site-header:not(#sk-header)');
       document.body.insertBefore(header, document.body.firstChild);
@@ -955,9 +957,9 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     }
   }
 
-  function syncBodySpacing {
-    if (isEditorMode) return;
-    var rect = header.getBoundingClientRect;
+  function syncBodySpacing() {
+    if (isEditorMode()) return;
+    var rect = header.getBoundingClientRect();
     var measured = rect && rect.height > 0 ? Math.max(0, Math.round(rect.height) - 1) : 0;
     var fallback = window.innerWidth <= 640 ? 92 : (window.innerWidth <= 1024 ? 98 : 112);
     var pad = (measured > 0 ? measured : fallback) + 'px';
@@ -975,9 +977,9 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     }
   }
 
-  function pin {
-    if (isEditorMode) return;
-    mountToBody;
+  function pin() {
+    if (isEditorMode()) return;
+    mountToBody();
     header.style.setProperty('position', 'fixed', 'important');
     header.style.setProperty('top', '0', 'important');
     header.style.setProperty('left', '0', 'important');
@@ -987,16 +989,16 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     header.style.setProperty('visibility', 'visible', 'important');
     header.style.setProperty('opacity', '1', 'important');
     header.style.setProperty('transform', 'none', 'important');
-    syncBodySpacing;
+    syncBodySpacing();
   }
 
-  pin;
+  pin();
   requestAnimationFrame(pin);
   document.addEventListener('DOMContentLoaded', pin);
-  window.addEventListener('load', function { pin; setTimeout(pin, 250); setTimeout(pin, 1000); });
+  window.addEventListener('load', function () { pin(); setTimeout(pin, 250); setTimeout(pin, 1000); });
   window.addEventListener('pageshow', pin);
 
-  function updateScrollState {
+  function updateScrollState() {
     var y = window.scrollY || window.pageYOffset || 0;
     header.classList.toggle('is-scrolled', y > 24);
     header.style.setProperty('position', 'fixed', 'important');
@@ -1005,7 +1007,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     header.style.setProperty('opacity', '1', 'important');
   }
   window.addEventListener('scroll', updateScrollState, { passive: true });
-  updateScrollState;
+  updateScrollState();
 
   // Desktop services mega menu: hover on desktop, tap/keyboard support
   var menuItem = document.getElementById('sk-services-menu-item');
@@ -1017,28 +1019,28 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     menuItem.classList.toggle('is-mega-open', open);
     if (dropLink) dropLink.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
-  function openMega { clearTimeout(closeTimer); setMega(true); }
-  function scheduleCloseMega { clearTimeout(openTimer); closeTimer = setTimeout(function { setMega(false); }, 180); }
+  function openMega() { clearTimeout(closeTimer); setMega(true); }
+  function scheduleCloseMega() { clearTimeout(openTimer); closeTimer = setTimeout(function () { setMega(false); }, 180); }
 
   if (menuItem) {
-    menuItem.addEventListener('mouseenter', function {
+    menuItem.addEventListener('mouseenter', function () {
       if (window.innerWidth > 1024) { clearTimeout(closeTimer); openTimer = setTimeout(openMega, 60); }
     });
-    menuItem.addEventListener('mouseleave', function {
-      if (window.innerWidth > 1024) scheduleCloseMega;
+    menuItem.addEventListener('mouseleave', function () {
+      if (window.innerWidth > 1024) scheduleCloseMega();
     });
     if (dropLink) {
       dropLink.addEventListener('click', function (e) {
         var isTouch = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
         if (isTouch && window.innerWidth > 1024 && !menuItem.classList.contains('is-mega-open')) {
-          e.preventDefault;
-          openMega;
+          e.preventDefault();
+          openMega();
         }
       });
       dropLink.addEventListener('keydown', function (e) {
         if ((e.key === 'ArrowDown' || e.key === ' ') && window.innerWidth > 1024) {
-          e.preventDefault;
-          openMega;
+          e.preventDefault();
+          openMega();
         }
       });
     }
@@ -1057,19 +1059,19 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
     if (openBtn) openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
-  if (openBtn) openBtn.addEventListener('click', function { setDrawer(true); });
-  if (closeBtn) closeBtn.addEventListener('click', function { setDrawer(false); });
-  if (backdrop) backdrop.addEventListener('click', function { setDrawer(false); });
+  if (openBtn) openBtn.addEventListener('click', function () { setDrawer(true); });
+  if (closeBtn) closeBtn.addEventListener('click', function () { setDrawer(false); });
+  if (backdrop) backdrop.addEventListener('click', function () { setDrawer(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setDrawer(false); setMega(false); } });
-  window.addEventListener('resize', function {
+  window.addEventListener('resize', function () {
     if (window.innerWidth > 1024) setDrawer(false);
-    syncBodySpacing;
+    syncBodySpacing();
   }, { passive: true });
 
   if (drawer) {
     // Services top-level dropdown toggle
     drawer.querySelectorAll('.sk-drawer-acc-btn').forEach(function (btn) {
-      btn.addEventListener('click', function {
+      btn.addEventListener('click', function () {
         var parentAcc = btn.closest('.sk-drawer-acc');
         var isOpen = parentAcc.classList.toggle('is-open');
         btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
@@ -1078,7 +1080,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
 
     // Nested service category dropdowns inside Services (closes sibling categories)
     drawer.querySelectorAll('.sk-drawer-sub-acc-btn').forEach(function (btn) {
-      btn.addEventListener('click', function {
+      btn.addEventListener('click', function () {
         var subAcc = btn.closest('.sk-drawer-sub-acc');
         var willOpen = !subAcc.classList.contains('is-open');
         var container = subAcc.parentNode;
@@ -1095,13 +1097,13 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     });
 
     drawer.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function { setDrawer(false); setMega(false); });
+      a.addEventListener('click', function () { setDrawer(false); setMega(false); });
     });
   }
 
   // Close mega-menu cleanly when jumping to an anchor on the same page
   header.querySelectorAll('.sk-mega-dropdown a[href*="#"]').forEach(function (a) {
-    a.addEventListener('click', function { setMega(false); });
+    a.addEventListener('click', function () { setMega(false); });
   });
 
   // Highlight active nav link (Desktop + Mobile Drawer + auto-expand active service category)
@@ -1128,5 +1130,5 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
       });
     }
   } catch (e) {}
-});
+})();
 </script>

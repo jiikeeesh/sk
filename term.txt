@@ -1392,7 +1392,7 @@
        CONDITIONAL VISIBILITY & SINGLE DYNAMIC FOOTER LINK SCRIPT
        ======================================================================== -->
   <script>
-    (function {
+    (function () {
       var STORAGE_KEY = "sk_tc_context_scope";
       var MAIN_TC_URL = "https://squeakykleaners.com.au/terms-and-conditions/";
 
@@ -1415,15 +1415,15 @@
 
       function normalizePath(pathname) {
         if (!pathname) return "/";
-        var clean = pathname.split("?")[0].split("#")[0].toLowerCase;
+        var clean = pathname.split("?")[0].split("#")[0].toLowerCase();
         return clean.endsWith("/") ? clean : clean + "/";
       }
 
-      function getPageServiceScope {
+      function getPageServiceScope() {
         return SERVICE_MAP[normalizePath(window.location.pathname)] || null;
       }
 
-      function getStoredScope {
+      function getStoredScope() {
         try {
           var saved = window.sessionStorage.getItem(STORAGE_KEY);
           return QUERY_ALIASES[saved] || null;
@@ -1442,12 +1442,12 @@
         } catch (err) {}
       }
 
-      function resolveTermsHref {
-        var pageScope = getPageServiceScope;
+      function resolveTermsHref() {
+        var pageScope = getPageServiceScope();
         return pageScope ? MAIN_TC_URL + "?tc=" + encodeURIComponent(pageScope) : MAIN_TC_URL;
       }
 
-      function syncFooterTermsLink {
+      function syncFooterTermsLink() {
         var footer = document.getElementById("sk-footer");
         if (!footer) return;
 
@@ -1456,40 +1456,40 @@
 
         var primary = links[0];
         for (var i = 1; i < links.length; i++) {
-          links[i].remove;
+          links[i].remove();
         }
 
-        primary.setAttribute("href", resolveTermsHref);
+        primary.setAttribute("href", resolveTermsHref());
         primary.setAttribute("data-sk-tc-link", "true");
 
         if (!primary.dataset.skTcBound) {
           primary.dataset.skTcBound = "true";
-          primary.addEventListener("click", function {
-            setStoredScope(getPageServiceScope || "main");
+          primary.addEventListener("click", function () {
+            setStoredScope(getPageServiceScope() || "main");
           });
         }
       }
 
-      function applyTermsVisibility {
+      function applyTermsVisibility() {
         var system = document.getElementById("sk-terms-system");
         if (!system) return;
 
         var panels = system.querySelectorAll(".sk-tc-panel[data-tc-scope]");
         if (!panels.length) return;
 
-        var pageScope = getPageServiceScope;
+        var pageScope = getPageServiceScope();
         var activeScope = "main";
 
         if (pageScope) {
           activeScope = pageScope;
         } else {
           var params = new URLSearchParams(window.location.search || "");
-          var q = (params.get("tc") || "").toLowerCase.trim;
+          var q = (params.get("tc") || "").toLowerCase().trim();
           if (QUERY_ALIASES[q]) {
             activeScope = QUERY_ALIASES[q];
             setStoredScope(activeScope);
           } else {
-            activeScope = getStoredScope || "main";
+            activeScope = getStoredScope() || "main";
           }
         }
 
@@ -1503,19 +1503,19 @@
         }
       }
 
-      function init {
-        syncFooterTermsLink;
-        applyTermsVisibility;
+      function init() {
+        syncFooterTermsLink();
+        applyTermsVisibility();
       }
 
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", init);
       } else {
-        init;
+        init();
       }
 
       window.addEventListener("popstate", init);
-    });
+    })();
   </script>
 </body>
 </html>

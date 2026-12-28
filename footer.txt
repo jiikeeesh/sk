@@ -791,10 +791,10 @@
 </div>
 
 <script>
-  (function {
+  (function () {
     "use strict";
 
-    function isEditorMode {
+    function isEditorMode() {
       return Boolean(
         document.body && (
           document.body.classList.contains("elementor-editor-active") ||
@@ -834,16 +834,16 @@
 
     function normalizePath(pathname) {
       if (!pathname) return "/";
-      var clean = pathname.split("?")[0].split("#")[0].toLowerCase;
+      var clean = pathname.split("?")[0].split("#")[0].toLowerCase();
       return clean.endsWith("/") ? clean : clean + "/";
     }
 
-    function getPageServiceScope {
+    function getPageServiceScope() {
       var path = normalizePath(window.location.pathname);
       return SERVICE_MAP[path] || TC_PAGE_MAP[path] || null;
     }
 
-    function isTermsPage {
+    function isTermsPage() {
       var path = normalizePath(window.location.pathname);
       return path.indexOf("/terms-and-conditions/") === 0 || !!document.getElementById("sk-terms-system");
     }
@@ -858,7 +858,7 @@
       } catch (err) {}
     }
 
-    function getStoredScope {
+    function getStoredScope() {
       try {
         var saved = window.sessionStorage.getItem(STORAGE_KEY);
         return QUERY_ALIASES[saved] || null;
@@ -867,28 +867,28 @@
       }
     }
 
-    function resolveActiveScope {
-      var pageScope = getPageServiceScope;
+    function resolveActiveScope() {
+      var pageScope = getPageServiceScope();
       if (pageScope) return pageScope;
 
-      if (isTermsPage) {
+      if (isTermsPage()) {
         var params = new URLSearchParams(window.location.search || "");
-        var q = (params.get("tc") || "").toLowerCase.trim;
+        var q = (params.get("tc") || "").toLowerCase().trim();
         if (QUERY_ALIASES[q]) {
           setStoredScope(QUERY_ALIASES[q]);
           return QUERY_ALIASES[q];
         }
-        return getStoredScope || "main";
+        return getStoredScope() || "main";
       }
 
       return "main";
     }
 
-    function syncFooterTermsLink {
+    function syncFooterTermsLink() {
       var footer = document.getElementById("sk-footer");
       if (!footer) return;
 
-      var activeScope = resolveActiveScope;
+      var activeScope = resolveActiveScope();
       var slots = footer.querySelectorAll("[data-tc-slot]");
 
       for (var i = 0; i < slots.length; i++) {
@@ -906,7 +906,7 @@
         var linkScope = link.getAttribute("data-sk-tc-link") || "main";
         if (!link.dataset.skTcBound) {
           link.dataset.skTcBound = "true";
-          link.addEventListener("click", function {
+          link.addEventListener("click", function () {
             var clickedScope = this.getAttribute("data-sk-tc-link") || "main";
             setStoredScope(clickedScope);
           });
@@ -918,14 +918,14 @@
       }
     }
 
-    function applyTermsVisibility {
+    function applyTermsVisibility() {
       var system = document.getElementById("sk-terms-system");
       if (!system) return;
 
       var panels = system.querySelectorAll(".sk-tc-panel[data-tc-scope]");
       if (!panels.length) return;
 
-      var activeScope = resolveActiveScope;
+      var activeScope = resolveActiveScope();
       system.setAttribute("data-tc-active", activeScope);
 
       for (var i = 0; i < panels.length; i++) {
@@ -936,8 +936,8 @@
       }
     }
 
-    function dedupeFooters {
-      if (isEditorMode) return;
+    function dedupeFooters() {
+      if (isEditorMode()) return;
       var skFooters = Array.prototype.slice.call(document.querySelectorAll("footer#sk-footer"));
       if (!skFooters.length) return;
 
@@ -947,7 +947,7 @@
         skFooters[i].setAttribute("aria-hidden", "true");
       }
 
-      if (isTermsPage) {
+      if (isTermsPage()) {
         var selectors = [
           "footer",
           ".site-footer",
@@ -967,7 +967,7 @@
     }
 
     var root = document.getElementById("sk-global-floating-cta");
-    if (!isEditorMode && root && root.parentElement !== document.body && document.body) {
+    if (!isEditorMode() && root && root.parentElement !== document.body && document.body) {
       document.body.appendChild(root);
     }
 
@@ -1021,7 +1021,7 @@
     var primaryForms = collectElements(primaryFormSelectors);
     var finalForms = collectElements(finalFormSelectors);
 
-    function findOnPageQuoteTarget {
+    function findOnPageQuoteTarget() {
       return (
         document.getElementById("sk-jrr-hero-wb") ||
         document.getElementById("sk-eol-hero-wb") ||
@@ -1042,9 +1042,9 @@
     var footerQuoteBtn = document.getElementById("sk-footer-quote-link");
     if (footerQuoteBtn) {
       footerQuoteBtn.addEventListener("click", function (e) {
-        var onPageQuote = findOnPageQuoteTarget;
+        var onPageQuote = findOnPageQuoteTarget();
         if (onPageQuote) {
-          e.preventDefault;
+          e.preventDefault();
           onPageQuote.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       });
@@ -1052,24 +1052,24 @@
 
     var bar = document.getElementById("sk-gfc-mobile-bar");
     var quoteLink = document.getElementById("sk-gfc-m-quote-link");
-    var targetAnchor = findOnPageQuoteTarget;
+    var targetAnchor = findOnPageQuoteTarget();
 
     if (quoteLink && targetAnchor && targetAnchor.id) {
       quoteLink.setAttribute("href", "#" + targetAnchor.id);
       quoteLink.addEventListener("click", function (e) {
-        e.preventDefault;
+        e.preventDefault();
         targetAnchor.scrollIntoView({ behavior: "smooth", block: "start" });
       });
     }
 
     function isElementInViewport(el, vh) {
-      var r = el.getBoundingClientRect;
+      var r = el.getBoundingClientRect();
       return r.height > 0 && r.top < vh - 24 && r.bottom > 24;
     }
 
     function hasScrolledPastAny(elements) {
       for (var i = 0; i < elements.length; i++) {
-        var r = elements[i].getBoundingClientRect;
+        var r = elements[i].getBoundingClientRect();
         if (r.height > 0 && r.bottom < 0) return true;
       }
       return false;
@@ -1084,9 +1084,9 @@
       bar.classList.toggle("is-visible", show);
     }
 
-    function evaluateBar {
+    function evaluateBar() {
       ticking = false;
-      if (!bar || isEditorMode) return;
+      if (!bar || isEditorMode()) return;
       if (window.innerWidth > 900) {
         setVisible(false);
         return;
@@ -1108,33 +1108,33 @@
       setVisible(pastPrimary || pastFinal);
     }
 
-    function requestEval {
+    function requestEval() {
       if (!ticking) {
         ticking = true;
         window.requestAnimationFrame(evaluateBar);
       }
     }
 
-    function initAll {
-      syncFooterTermsLink;
-      applyTermsVisibility;
-      dedupeFooters;
+    function initAll() {
+      syncFooterTermsLink();
+      applyTermsVisibility();
+      dedupeFooters();
       primaryForms = collectElements(primaryFormSelectors);
       finalForms = collectElements(finalFormSelectors);
-      evaluateBar;
+      evaluateBar();
     }
 
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", initAll);
     } else {
-      initAll;
+      initAll();
     }
 
     window.addEventListener("popstate", initAll);
     window.addEventListener("scroll", requestEval, { passive: true });
     window.addEventListener("resize", initAll, { passive: true });
     window.addEventListener("load", initAll);
-  });
+  })();
 </script>
 
 <!-- SK-FOOTER-HERO-VID-START -->
@@ -1149,7 +1149,7 @@
   }
 </style>
 <script>
-  (function{
+  (function(){
     var hero = document.getElementById('sk-hero');
     if (hero && !hero.querySelector('.sk-hero-vid-bg-layer')) {
       var layer = document.createElement('div');
@@ -1158,9 +1158,9 @@
       layer.innerHTML = '<video class="sk-hero-bg-vid" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/squeaky-kleaners-hero-mascot.mov" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><div class="sk-hero-vid-scrim-dark"></div>';
       hero.insertBefore(layer, hero.firstChild);
       var v = layer.querySelector('video');
-      if (v) { v.muted = true; v.playsInline = true; var p = v.play; if (p && p.catch) p.catch(function{}); }
+      if (v) { v.muted = true; v.playsInline = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
     }
-  });
+  })();
 </script>
 <!-- SK-FOOTER-HERO-VID-END -->
 
@@ -1441,18 +1441,18 @@
 </div>
 
 <script>
-(function {
+(function () {
   "use strict";
   if (window.__skGlobalCalInit) return;
   window.__skGlobalCalInit = true;
 
-  function isEditor {
+  function isEditor() {
     return Boolean(document.body && (document.body.classList.contains("elementor-editor-active") || document.body.classList.contains("elementor-editor-preview")));
   }
 
   var backdrop = document.getElementById("sk-cal-backdrop");
   if (!backdrop) return;
-  if (!isEditor && backdrop.parentElement !== document.body && document.body) {
+  if (!isEditor() && backdrop.parentElement !== document.body && document.body) {
     document.body.appendChild(backdrop);
   }
 
@@ -1470,10 +1470,10 @@
   var clearBtn = document.getElementById("sk-cal-clear");
   var confirmBtn = document.getElementById("sk-cal-confirm");
 
-  function getSydneyTodayISO {
+  function getSydneyTodayISO() {
     var parts = new Intl.DateTimeFormat("en-CA", {
       timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit"
-    }).formatToParts(new Date);
+    }).formatToParts(new Date());
     var m = {}; parts.forEach(function (p) { m[p.type] = p.value; });
     return m.year + "-" + m.month + "-" + m.day;
   }
@@ -1492,13 +1492,13 @@
     var p = parseISO(iso);
     if (!p) return "Select a date";
     var dt = new Date(p.y, p.m, p.d);
-    return SHORT_DAYS[dt.getDay] + ", " + p.d + " " + SHORT_MONTHS[p.m] + " " + p.y;
+    return SHORT_DAYS[dt.getDay()] + ", " + p.d + " " + SHORT_MONTHS[p.m] + " " + p.y;
   }
 
   function addDaysISO(baseISO, offset) {
     var p = parseISO(baseISO);
     var dt = new Date(p.y, p.m, p.d + offset);
-    return toISO(dt.getFullYear, dt.getMonth, dt.getDate);
+    return toISO(dt.getFullYear(), dt.getMonth(), dt.getDate());
   }
 
   MONTHS.forEach(function (name, i) {
@@ -1508,7 +1508,7 @@
     monthSel.appendChild(opt);
   });
 
-  var curYear = Number(getSydneyTodayISO.slice(0, 4));
+  var curYear = Number(getSydneyTodayISO().slice(0, 4));
   for (var y = curYear; y <= curYear + 3; y++) {
     var yopt = document.createElement("option");
     yopt.value = String(y);
@@ -1517,21 +1517,21 @@
   }
 
   var activeInput = null;
-  var minISO = getSydneyTodayISO;
+  var minISO = getSydneyTodayISO();
   var selectedISO = minISO;
   var viewYear = curYear;
   var viewMonth = Number(minISO.slice(5, 7)) - 1;
 
-  function render {
-    var todayISO = getSydneyTodayISO;
+  function render() {
+    var todayISO = getSydneyTodayISO();
     monthSel.value = String(viewMonth);
     yearSel.value = String(viewYear);
     displayEl.textContent = formatPretty(selectedISO);
     daysEl.innerHTML = "";
 
-    var firstDow = new Date(viewYear, viewMonth, 1).getDay;
-    var daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate;
-    var prevMonthDays = new Date(viewYear, viewMonth, 0).getDate;
+    var firstDow = new Date(viewYear, viewMonth, 1).getDay();
+    var daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+    var prevMonthDays = new Date(viewYear, viewMonth, 0).getDate();
 
     for (var i = 0; i < 42; i++) {
       var btn = document.createElement("button");
@@ -1561,11 +1561,11 @@
       if (minISO && iso < minISO) btn.disabled = true;
 
       (function (targetIso, targetY, targetM) {
-        btn.addEventListener("click", function {
+        btn.addEventListener("click", function () {
           selectedISO = targetIso;
           viewYear = targetY;
           viewMonth = targetM;
-          render;
+          render();
         });
       })(iso, cellY, cellM);
 
@@ -1574,21 +1574,21 @@
   }
 
   function openFor(input) {
-    if (isEditor || !input) return;
+    if (isEditor() || !input) return;
     activeInput = input;
-    var todayISO = getSydneyTodayISO;
+    var todayISO = getSydneyTodayISO();
     minISO = input.min || todayISO;
     selectedISO = parseISO(input.value) ? input.value : todayISO;
     if (minISO && selectedISO < minISO) selectedISO = minISO;
     var p = parseISO(selectedISO);
     viewYear = p.y;
     viewMonth = p.m;
-    render;
+    render();
     backdrop.classList.add("is-open");
     backdrop.setAttribute("aria-hidden", "false");
   }
 
-  function closeModal {
+  function closeModal() {
     backdrop.classList.remove("is-open");
     backdrop.setAttribute("aria-hidden", "true");
     activeInput = null;
@@ -1599,42 +1599,42 @@
     activeInput.value = iso || "";
     activeInput.dispatchEvent(new Event("input", { bubbles: true }));
     activeInput.dispatchEvent(new Event("change", { bubbles: true }));
-    closeModal;
+    closeModal();
   }
 
-  prevBtn.addEventListener("click", function {
+  prevBtn.addEventListener("click", function () {
     viewMonth--;
     if (viewMonth < 0) { viewMonth = 11; viewYear--; }
-    render;
+    render();
   });
-  nextBtn.addEventListener("click", function {
+  nextBtn.addEventListener("click", function () {
     viewMonth++;
     if (viewMonth > 11) { viewMonth = 0; viewYear++; }
-    render;
+    render();
   });
-  monthSel.addEventListener("change", function { viewMonth = Number(monthSel.value); render; });
-  yearSel.addEventListener("change", function { viewYear = Number(yearSel.value); render; });
+  monthSel.addEventListener("change", function () { viewMonth = Number(monthSel.value); render(); });
+  yearSel.addEventListener("change", function () { viewYear = Number(yearSel.value); render(); });
 
   backdrop.querySelectorAll("[data-cal-quick]").forEach(function (qBtn) {
-    qBtn.addEventListener("click", function {
+    qBtn.addEventListener("click", function () {
       var off = Number(qBtn.getAttribute("data-cal-quick") || 0);
-      selectedISO = addDaysISO(getSydneyTodayISO, off);
+      selectedISO = addDaysISO(getSydneyTodayISO(), off);
       var p = parseISO(selectedISO);
       viewYear = p.y;
       viewMonth = p.m;
-      render;
+      render();
     });
   });
 
-  clearBtn.addEventListener("click", function { applyValue(""); });
-  confirmBtn.addEventListener("click", function { applyValue(selectedISO); });
+  clearBtn.addEventListener("click", function () { applyValue(""); });
+  confirmBtn.addEventListener("click", function () { applyValue(selectedISO); });
   closeBtn.addEventListener("click", closeModal);
-  backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal; });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeModal; });
+  backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeModal(); });
 
   // Intercept every <input type="date"> click/touch across the entire site (capture phase beats showPicker)
   function interceptDateTrigger(e) {
-    if (isEditor) return;
+    if (isEditor()) return;
     var target = e.target;
     if (!target || !target.closest) return;
     var dateInput = target.matches('input[type="date"]') ? target : null;
@@ -1643,18 +1643,18 @@
       if (iconWrap) dateInput = iconWrap.querySelector('input[type="date"]');
     }
     if (!dateInput) return;
-    e.preventDefault;
-    e.stopImmediatePropagation;
+    e.preventDefault();
+    e.stopImmediatePropagation();
     openFor(dateInput);
   }
 
   document.addEventListener("click", interceptDateTrigger, true);
   document.addEventListener("mousedown", function (e) {
-    if (isEditor) return;
+    if (isEditor()) return;
     if (e.target && e.target.matches && e.target.matches('input[type="date"]')) {
-      e.preventDefault;
+      e.preventDefault();
     }
   }, true);
-});
+})();
 </script>
 <!-- SK-GLOBAL-CALENDAR-END -->

@@ -712,14 +712,14 @@
      JAVASCRIPT — PRESERVED FORM VALIDATION, LOCATION & UNIFIED SHEETS + CRM SYNC
      ========================================================================== -->
 <script>
-(function {
+(function () {
   "use strict";
 
   const bgVid = document.getElementById("sk-hero-bg-video");
   if (bgVid && window.innerWidth > 768) {
     bgVid.muted = true;
     bgVid.playsInline = true;
-    bgVid.play.catch( => {});
+    bgVid.play().catch(() => {});
   }
 
   // Primary Unified v2 Apps Script (Google Sheet + Email to info@squeakykleaners.com.au + CRM D1)
@@ -770,7 +770,7 @@
     }
   }
 
-  function syncServiceDropdownUI {
+  function syncServiceDropdownUI() {
     const val = serviceSelect ? serviceSelect.value : "";
     if (svcTriggerText) {
       svcTriggerText.textContent = val || "Choose a service...";
@@ -802,14 +802,14 @@
         optBtn.setAttribute("role", "option");
         optBtn.setAttribute("aria-selected", "false");
         optBtn.setAttribute("data-value", opt.value);
-        optBtn.textContent = opt.textContent.trim;
+        optBtn.textContent = opt.textContent.trim();
 
-        optBtn.addEventListener("click", function {
+        optBtn.addEventListener("click", function () {
           serviceSelect.value = opt.value;
-          syncServiceDropdownUI;
+          syncServiceDropdownUI();
           errorEl.classList.remove("is-visible");
           setDropdownOpen(false);
-          svcTrigger.focus;
+          svcTrigger.focus();
         });
 
         customOptionBtns.push(optBtn);
@@ -819,16 +819,16 @@
       svcPanel.appendChild(groupWrap);
     });
 
-    svcTrigger.addEventListener("click", function {
+    svcTrigger.addEventListener("click", function () {
       setDropdownOpen(!svcDropdown.classList.contains("is-open"));
     });
 
     svcTrigger.addEventListener("keydown", function (e) {
       if (e.key === "ArrowDown" || e.key === "Enter" || e.key === " ") {
-        e.preventDefault;
+        e.preventDefault();
         setDropdownOpen(true);
         const target = svcPanel.querySelector(".sk-svc-opt.is-selected") || customOptionBtns[0];
-        if (target) target.focus;
+        if (target) target.focus();
       } else if (e.key === "Escape") {
         setDropdownOpen(false);
       }
@@ -837,17 +837,17 @@
     svcPanel.addEventListener("keydown", function (e) {
       const idx = customOptionBtns.indexOf(document.activeElement);
       if (e.key === "ArrowDown") {
-        e.preventDefault;
+        e.preventDefault();
         const next = customOptionBtns[idx + 1] || customOptionBtns[0];
-        if (next) next.focus;
+        if (next) next.focus();
       } else if (e.key === "ArrowUp") {
-        e.preventDefault;
+        e.preventDefault();
         const prev = customOptionBtns[idx - 1] || customOptionBtns[customOptionBtns.length - 1];
-        if (prev) prev.focus;
+        if (prev) prev.focus();
       } else if (e.key === "Escape") {
-        e.preventDefault;
+        e.preventDefault();
         setDropdownOpen(false);
-        svcTrigger.focus;
+        svcTrigger.focus();
       } else if (e.key === "Tab") {
         setDropdownOpen(false);
       }
@@ -887,7 +887,7 @@
     const street = [addr.house_number, addr.road].filter(Boolean).join(" ");
     const suburb = addr.suburb || addr.town || addr.city_district || addr.village || addr.city || "";
     const rawState = addr.state || "";
-    const state = AU_STATE_ABBR[rawState.toLowerCase] || rawState;
+    const state = AU_STATE_ABBR[rawState.toLowerCase()] || rawState;
     const postcode = addr.postcode || "";
     const locality = [suburb, state, postcode].filter(Boolean).join(" ");
     return [street, locality].filter(Boolean).join(", ") || (data && data.display_name) || "";
@@ -895,10 +895,10 @@
 
   if (useLocationBtn && addressInput) {
     const defaultBtnHTML = useLocationBtn.innerHTML;
-    useLocationBtn.addEventListener("click", function {
+    useLocationBtn.addEventListener("click", function () {
       if (!navigator.geolocation) {
         setAddressStatus("Location services are not supported on this browser. Please enter your address manually.", true);
-        addressInput.focus;
+        addressInput.focus();
         return;
       }
       useLocationBtn.disabled = true;
@@ -915,7 +915,7 @@
             encodeURIComponent(position.coords.longitude) +
             "&addressdetails=1";
           fetch(url, { headers: { Accept: "application/json" } })
-            .then(function (res) { if (!res.ok) throw new Error("Geocode failed"); return res.json; })
+            .then(function (res) { if (!res.ok) throw new Error("Geocode failed"); return res.json(); })
             .then(function (data) {
               const formatted = formatAustralianAddress(data);
               if (formatted) {
@@ -924,14 +924,14 @@
                 errorEl.classList.remove("is-visible");
               } else {
                 setAddressStatus("Couldn't match an exact street address. Please enter it manually.", true);
-                addressInput.focus;
+                addressInput.focus();
               }
             })
-            .catch(function {
+            .catch(function () {
               setAddressStatus("Unable to look up your street address. Please enter it manually.", true);
-              addressInput.focus;
+              addressInput.focus();
             })
-            .finally(function {
+            .finally(function () {
               useLocationBtn.disabled = false;
               useLocationBtn.innerHTML = defaultBtnHTML;
             });
@@ -943,22 +943,22 @@
           setAddressStatus(msg, true);
           useLocationBtn.disabled = false;
           useLocationBtn.innerHTML = defaultBtnHTML;
-          addressInput.focus;
+          addressInput.focus();
         },
         { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
       );
     });
 
-    addressInput.addEventListener("input", function {
+    addressInput.addEventListener("input", function () {
       if (addressStatus && addressStatus.classList.contains("is-error")) setAddressStatus("", false);
     });
   }
 
   /* DATE FUNCTIONS */
-  function getTodayISO {
+  function getTodayISO() {
     const parts = new Intl.DateTimeFormat("en-CA", {
       timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit"
-    }).formatToParts(new Date);
+    }).formatToParts(new Date());
     const v = {};
     parts.forEach(function (part) { v[part.type] = part.value; });
     return v.year + "-" + v.month + "-" + v.day;
@@ -971,7 +971,7 @@
   }
 
   function parseManualDate(text) {
-    const raw = text.trim;
+    const raw = text.trim();
     const dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
     const ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
     let day, month, year;
@@ -979,40 +979,40 @@
     else if (ymd) { year = Number(ymd[1]); month = Number(ymd[2]); day = Number(ymd[3]); }
     else return null;
     if (year < 1000 || year > 9999 || month < 1 || month > 12) return null;
-    const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate;
+    const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
     if (day < 1 || day > daysInMonth) return null;
     return String(year).padStart(4, "0") + "-" + String(month).padStart(2, "0") + "-" + String(day).padStart(2, "0");
   }
 
-  function updateMinimumDate {
-    if (datePickerInp) datePickerInp.min = getTodayISO;
+  function updateMinimumDate() {
+    if (datePickerInp) datePickerInp.min = getTodayISO();
   }
-  updateMinimumDate;
+  updateMinimumDate();
 
   if (datePickerInp && dateManualInp) {
     const dateIconWrap = document.getElementById("sk-date-icon-wrap");
 
-    function openNativeDatePicker {
-      updateMinimumDate;
+    function openNativeDatePicker() {
+      updateMinimumDate();
       if (typeof datePickerInp.showPicker === "function") {
         try {
-          datePickerInp.showPicker;
+          datePickerInp.showPicker();
           return;
         } catch (_) {}
       }
-      datePickerInp.focus;
+      datePickerInp.focus();
     }
 
     if (dateIconWrap) {
       dateIconWrap.addEventListener("click", function (e) {
-        if (e.target !== datePickerInp) openNativeDatePicker;
+        if (e.target !== datePickerInp) openNativeDatePicker();
       });
     }
-    datePickerInp.addEventListener("click", function {
-      openNativeDatePicker;
+    datePickerInp.addEventListener("click", function () {
+      openNativeDatePicker();
     });
 
-    function syncFromDatePicker {
+    function syncFromDatePicker() {
       const val = datePickerInp.value;
       if (val && /^\d{4}-\d{2}-\d{2}$/.test(val)) {
         const parts = val.split("-");
@@ -1024,17 +1024,17 @@
     datePickerInp.addEventListener("change", syncFromDatePicker);
     datePickerInp.addEventListener("input", syncFromDatePicker);
 
-    dateManualInp.addEventListener("input", function {
-      const raw = dateManualInp.value.trim;
+    dateManualInp.addEventListener("input", function () {
+      const raw = dateManualInp.value.trim();
       const parsed = parseManualDate(raw);
-      if (parsed && parsed >= getTodayISO) datePickerInp.value = parsed;
+      if (parsed && parsed >= getTodayISO()) datePickerInp.value = parsed;
       else if (!raw) datePickerInp.value = "";
       errorEl.classList.remove("is-visible");
     });
 
-    dateManualInp.addEventListener("blur", function {
+    dateManualInp.addEventListener("blur", function () {
       const parsed = parseManualDate(dateManualInp.value);
-      if (parsed && parsed >= getTodayISO) {
+      if (parsed && parsed >= getTodayISO()) {
         dateManualInp.value = formatDisplayDate(parsed);
         datePickerInp.value = parsed;
       }
@@ -1048,41 +1048,41 @@
     if (svcParam) {
       for (let i = 0; i < serviceSelect.options.length; i++) {
         const option = serviceSelect.options[i];
-        if (option.value && option.value.toLowerCase === svcParam.toLowerCase) {
+        if (option.value && option.value.toLowerCase() === svcParam.toLowerCase()) {
           serviceSelect.selectedIndex = i;
           break;
         }
       }
     }
   } catch (_) {}
-  syncServiceDropdownUI;
+  syncServiceDropdownUI();
 
   function showError(message, element) {
     errorEl.textContent = message;
     errorEl.classList.add("is-visible");
-    if (element && typeof element.focus === "function") element.focus;
+    if (element && typeof element.focus === "function") element.focus();
   }
 
   /* SUBMIT TO UNIFIED SHEETS + EMAIL + CRM SCRIPT (AND LEGACY SCRIPT IN PARALLEL) */
   form.addEventListener("submit", function (e) {
-    e.preventDefault;
+    e.preventDefault();
 
-    const service = serviceSelect.value.trim;
-    const name = nameInput.value.trim;
-    const phone = phoneInput.value.trim;
-    const email = emailInput.value.trim;
-    const manualDate = dateManualInp.value.trim;
+    const service = serviceSelect.value.trim();
+    const name = nameInput.value.trim();
+    const phone = phoneInput.value.trim();
+    const email = emailInput.value.trim();
+    const manualDate = dateManualInp.value.trim();
     const date = parseManualDate(manualDate);
-    const address = addressInput.value.trim;
-    const details = detailsInput.value.trim;
+    const address = addressInput.value.trim();
+    const details = detailsInput.value.trim();
 
     if (!service) { showError("Please choose a service.", svcTrigger || serviceSelect); return; }
     if (!name) { showError("Please enter your name.", nameInput); return; }
     if (!phone) { showError("Please enter your phone number.", phoneInput); return; }
-    if (!email || !emailInput.checkValidity) { showError("Please enter a valid email address.", emailInput); return; }
+    if (!email || !emailInput.checkValidity()) { showError("Please enter a valid email address.", emailInput); return; }
     if (!manualDate) { showError("Please enter or select your preferred date.", dateManualInp); return; }
     if (!date) { showError("Please enter a valid date in DD/MM/YYYY format.", dateManualInp); return; }
-    if (date < getTodayISO) { showError("Please select today or a future date.", dateManualInp); return; }
+    if (date < getTodayISO()) { showError("Please select today or a future date.", dateManualInp); return; }
     if (!address) { showError("Please enter your address.", addressInput); return; }
 
     errorEl.classList.remove("is-visible");
@@ -1090,7 +1090,7 @@
     submitBtn.disabled = true;
 
     const displayDate = formatDisplayDate(date);
-    const sydneyTime = new Date.toLocaleString("en-AU", {
+    const sydneyTime = new Date().toLocaleString("en-AU", {
       timeZone: "Australia/Sydney",
       year: "numeric", month: "2-digit", day: "2-digit",
       hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
@@ -1144,39 +1144,39 @@
       method: "POST",
       mode: "no-cors",
       body: legacyPayload
-    }).catch(function {});
+    }).catch(function () {});
 
     Promise.all([unifiedReq, legacyReq])
-      .then(function {
+      .then(function () {
         form.style.display = "none";
         successText.textContent =
           "Thanks " + name + "! Your quote request for " + service +
           " (" + displayDate + ") has been submitted. We will contact you on " + phone + ".";
         successBox.classList.add("is-visible");
       })
-      .catch(function {
+      .catch(function () {
         showError("Unable to send your request. Please try again.", submitBtn);
       })
-      .finally(function {
+      .finally(function () {
         submitBtn.textContent = "Get an Instant Quote";
         submitBtn.disabled = false;
       });
   });
 
   /* RESET FORM */
-  resetBtn.addEventListener("click", function {
-    form.reset;
+  resetBtn.addEventListener("click", function () {
+    form.reset();
     serviceSelect.value = "";
-    syncServiceDropdownUI;
+    syncServiceDropdownUI();
     datePickerInp.value = "";
     dateManualInp.value = "";
     setAddressStatus("", false);
-    updateMinimumDate;
+    updateMinimumDate();
     errorEl.classList.remove("is-visible");
     successBox.classList.remove("is-visible");
     form.style.display = "block";
   });
-});
+})();
 </script>
 
 <!-- SK-HOME-QUOTE-SYNC-START -->
@@ -1321,7 +1321,7 @@
   }
 </style>
 <script>
-(function {
+(function () {
   "use strict";
   var form = document.getElementById("sk-hq-form");
   if (!form) return;
@@ -1356,8 +1356,8 @@
   var doneTxt = document.getElementById("sk-hq-success-text");
   var resetBtn = document.getElementById("sk-hq-reset");
 
-  function getTodayISO {
-    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date);
+  function getTodayISO() {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
     var v = {}; parts.forEach(function (p) { v[p.type] = p.value; });
     return v.year + "-" + v.month + "-" + v.day;
   }
@@ -1366,7 +1366,7 @@
     return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : "";
   }
   function parseManualDate(txt) {
-    var raw = (txt || "").trim;
+    var raw = (txt || "").trim();
     var dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
     var ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
     var d, m, y;
@@ -1374,7 +1374,7 @@
     else if (ymd) { y = Number(ymd[1]); m = Number(ymd[2]); d = Number(ymd[3]); }
     else return null;
     if (y < 1000 || y > 9999 || m < 1 || m > 12) return null;
-    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate;
+    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate();
     if (d < 1 || d > maxD) return null;
     return String(y).padStart(4, "0") + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   }
@@ -1385,7 +1385,7 @@
     svcDd.classList.toggle("is-open", open);
     svcTrigger.setAttribute("aria-expanded", open ? "true" : "false");
   }
-  function updateEst {
+  function updateEst() {
     if (!svcSelect) return;
     var val = svcSelect.value;
     var opt = svcSelect.options[svcSelect.selectedIndex];
@@ -1405,7 +1405,7 @@
       estVal.textContent = "From $" + total + " + GST";
     }
   }
-  function syncUI {
+  function syncUI() {
     var val = svcSelect ? svcSelect.value : "";
     if (svcTriggerText) {
       svcTriggerText.textContent = val || "Choose a Service...";
@@ -1416,7 +1416,7 @@
       b.classList.toggle("is-selected", m);
       b.setAttribute("aria-selected", m ? "true" : "false");
     });
-    updateEst;
+    updateEst();
   }
 
   if (svcSelect && svcPanel && svcTrigger) {
@@ -1435,14 +1435,14 @@
         b.setAttribute("role", "option");
         b.setAttribute("data-value", opt.value);
         var l = document.createElement("span");
-        l.textContent = opt.textContent.trim;
+        l.textContent = opt.textContent.trim();
         var r = document.createElement("span");
         r.className = "sk-hq-opt-rate";
         r.textContent = "from $" + (opt.getAttribute("data-start") || "0");
         b.appendChild(l); b.appendChild(r);
-        b.addEventListener("click", function {
+        b.addEventListener("click", function () {
           svcSelect.value = opt.value;
-          syncUI;
+          syncUI();
           if (errEl) errEl.classList.remove("is-visible");
           setOpen(false);
         });
@@ -1451,7 +1451,7 @@
       });
       svcPanel.appendChild(gWrap);
     });
-    svcTrigger.addEventListener("click", function { setOpen(!svcDd.classList.contains("is-open")); });
+    svcTrigger.addEventListener("click", function () { setOpen(!svcDd.classList.contains("is-open")); });
     document.addEventListener("click", function (e) { if (svcDd && !svcDd.contains(e.target)) setOpen(false); });
     svcSelect.addEventListener("change", syncUI);
   }
@@ -1463,33 +1463,33 @@
     var sp = new URLSearchParams(window.location.search).get("service");
     if (sp && svcSelect) {
       for (var i = 0; i < svcSelect.options.length; i++) {
-        if (svcSelect.options[i].value.toLowerCase === sp.toLowerCase) {
+        if (svcSelect.options[i].value.toLowerCase() === sp.toLowerCase()) {
           svcSelect.selectedIndex = i; break;
         }
       }
-      syncUI;
+      syncUI();
     }
   } catch (e) {}
 
   if (datePickerInp && dateManualInp) {
-    datePickerInp.min = getTodayISO;
-    datePickerInp.addEventListener("change", function {
+    datePickerInp.min = getTodayISO();
+    datePickerInp.addEventListener("change", function () {
       if (datePickerInp.value) dateManualInp.value = formatDisplayDate(datePickerInp.value);
       if (errEl) errEl.classList.remove("is-visible");
     });
-    dateManualInp.addEventListener("input", function {
+    dateManualInp.addEventListener("input", function () {
       var p = parseManualDate(dateManualInp.value);
-      if (p && p >= getTodayISO) datePickerInp.value = p;
+      if (p && p >= getTodayISO()) datePickerInp.value = p;
       if (errEl) errEl.classList.remove("is-visible");
     });
-    if (dateIcon) dateIcon.addEventListener("click", function {
-      datePickerInp.min = getTodayISO;
-      if (typeof datePickerInp.showPicker === "function") { try { datePickerInp.showPicker; } catch (e) {} }
+    if (dateIcon) dateIcon.addEventListener("click", function () {
+      datePickerInp.min = getTodayISO();
+      if (typeof datePickerInp.showPicker === "function") { try { datePickerInp.showPicker(); } catch (e) {} }
     });
   }
 
   if (useLocBtn && addrInp) {
-    useLocBtn.addEventListener("click", function {
+    useLocBtn.addEventListener("click", function () {
       if (!navigator.geolocation) {
         if (addrStat) { addrStat.textContent = "Geolocation not supported. Enter your address manually."; addrStat.className = "sk-hq-astat is-visible is-error"; }
         return;
@@ -1498,7 +1498,7 @@
       if (addrStat) { addrStat.textContent = "Detecting your Sydney address..."; addrStat.className = "sk-hq-astat is-visible"; }
       navigator.geolocation.getCurrentPosition(function (pos) {
         fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + pos.coords.latitude + "&lon=" + pos.coords.longitude + "&addressdetails=1")
-          .then(function (r) { return r.json; })
+          .then(function (r) { return r.json(); })
           .then(function (d) {
             var a = (d && d.address) || {};
             var st = [a.house_number, a.road].filter(Boolean).join(" ");
@@ -1506,9 +1506,9 @@
             var fmt = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
             if (fmt) { addrInp.value = fmt; if (addrStat) { addrStat.textContent = "Location filled — edit unit/street if needed."; addrStat.className = "sk-hq-astat is-visible"; } }
           })
-          .catch(function { if (addrStat) { addrStat.textContent = "Couldn't detect address. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; } })
-          .finally(function { useLocBtn.disabled = false; });
-      }, function {
+          .catch(function () { if (addrStat) { addrStat.textContent = "Couldn't detect address. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; } })
+          .finally(function () { useLocBtn.disabled = false; });
+      }, function () {
         useLocBtn.disabled = false;
         if (addrStat) { addrStat.textContent = "Location access denied. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; }
       }, { timeout: 9000 });
@@ -1517,26 +1517,26 @@
 
   function fail(msg, el) {
     if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
-    if (el && el.focus) el.focus;
+    if (el && el.focus) el.focus();
   }
 
   form.addEventListener("submit", function (e) {
-    e.preventDefault;
+    e.preventDefault();
     if (hpInp && hpInp.value) return;
-    var sv = svcSelect ? svcSelect.value.trim : "";
-    var nm = nameInp ? nameInp.value.trim : "";
-    var ph = phoneInp ? phoneInp.value.trim : "";
-    var em = emailInp ? emailInp.value.trim : "";
-    var dtRaw = dateManualInp ? dateManualInp.value.trim : "";
+    var sv = svcSelect ? svcSelect.value.trim() : "";
+    var nm = nameInp ? nameInp.value.trim() : "";
+    var ph = phoneInp ? phoneInp.value.trim() : "";
+    var em = emailInp ? emailInp.value.trim() : "";
+    var dtRaw = dateManualInp ? dateManualInp.value.trim() : "";
     var dtIso = parseManualDate(dtRaw) || (datePickerInp ? datePickerInp.value : "");
-    var ad = addrInp ? addrInp.value.trim : "";
-    var nt = detailsInp ? detailsInp.value.trim : "";
+    var ad = addrInp ? addrInp.value.trim() : "";
+    var nt = detailsInp ? detailsInp.value.trim() : "";
 
     if (!sv) return fail("Please choose a service.", svcTrigger);
     if (!nm) return fail("Please enter your name.", nameInp);
     if (!ph) return fail("Please enter your phone number.", phoneInp);
     if (!em || em.indexOf("@") === -1) return fail("Please enter a valid email address.", emailInp);
-    if (!dtIso || dtIso < getTodayISO) return fail("Please select today or a future date (DD/MM/YYYY).", dateManualInp);
+    if (!dtIso || dtIso < getTodayISO()) return fail("Please select today or a future date (DD/MM/YYYY).", dateManualInp);
     if (!ad) return fail("Please enter your Sydney address.", addrInp);
 
     var opt = svcSelect.options[svcSelect.selectedIndex];
@@ -1553,7 +1553,7 @@
     var exGst = base + addonSum;
     var gst = Number((exGst * 0.1).toFixed(2));
     var inclGst = Number((exGst + gst).toFixed(2));
-    var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+    var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
 
     if (errEl) errEl.classList.remove("is-visible");
     submitBtn.disabled = true; submitBtn.textContent = "Sending...";
@@ -1594,24 +1594,188 @@
 
     Promise.all([
       fetch(UNIFIED_CRM_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(unifiedPayload) }),
-      fetch(LEGACY_URL, { method: "POST", mode: "no-cors", body: legacyPayload }).catch(function {})
+      fetch(LEGACY_URL, { method: "POST", mode: "no-cors", body: legacyPayload }).catch(function () {})
     ])
-    .then(function {
+    .then(function () {
       form.style.display = "none";
       if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + exGst + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
       if (doneBox) doneBox.classList.add("is-visible");
     })
-    .catch(function { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
-    .finally(function { submitBtn.disabled = false; submitBtn.textContent = "Get My Instant Quote →"; });
+    .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
+    .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Get My Instant Quote →"; });
   });
 
-  if (resetBtn) resetBtn.addEventListener("click", function {
-    form.reset;
+  if (resetBtn) resetBtn.addEventListener("click", function () {
+    form.reset();
     if (svcSelect) svcSelect.value = "";
-    syncUI;
+    syncUI();
     if (doneBox) doneBox.classList.remove("is-visible");
     form.style.display = "block";
   });
-});
+})();
 </script>
 <!-- SK-HOME-QUOTE-SYNC-END -->
+
+<!-- SK-DYNAMIC-TC-MODAL-START -->
+<style>
+  #sk-dyn-tc-backdrop {
+    position: fixed; inset: 0; z-index: 2147483646;
+    background: rgba(2, 28, 27, 0.72);
+    backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+    display: none; align-items: center; justify-content: center;
+    padding: 18px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  #sk-dyn-tc-backdrop.is-open { display: flex; }
+  #sk-dyn-tc-backdrop *, #sk-dyn-tc-backdrop *::before, #sk-dyn-tc-backdrop *::after { box-sizing: border-box; }
+  .sk-dtc-modal {
+    width: 100%; max-width: 720px; max-height: 86vh; background: #ffffff;
+    border-radius: 22px; overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 30px 70px rgba(2, 28, 27, 0.48);
+    border: 1.5px solid rgba(255, 210, 63, 0.48);
+    animation: sk-dtc-pop 0.16s ease-out;
+  }
+  @keyframes sk-dtc-pop { from { opacity: 0; transform: scale(0.96) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+  .sk-dtc-head {
+    background: linear-gradient(135deg, #021c1b 0%, #074443 100%);
+    padding: 16px 22px; display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; border-bottom: 2px solid #ffd23f;
+  }
+  .sk-dtc-eyebrow { display: block; font-size: 10.5px; font-weight: 900; letter-spacing: 0.09em; text-transform: uppercase; color: #ffd23f; margin-bottom: 3px; }
+  .sk-dtc-title { margin: 0; font-size: clamp(16.5px, 2.2vw, 20.5px); font-weight: 900; color: #ffffff; letter-spacing: -0.02em; }
+  .sk-dtc-close {
+    width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.1); color: #ffffff; font-size: 20px; line-height: 1;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-dtc-close:hover { background: rgba(255,210,63,0.22); border-color: #ffd23f; color: #ffd23f; }
+  .sk-dtc-tabs {
+    display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 18px;
+    background: #f0f9f7; border-bottom: 1px solid #d5ebe5;
+  }
+  .sk-dtc-tab {
+    padding: 5px 10px; border-radius: 999px; border: 1px solid #cbd5e1;
+    background: #ffffff; color: #032524; font-size: 11.2px; font-weight: 800; cursor: pointer;
+  }
+  .sk-dtc-tab.is-active { background: #032524; color: #ffd23f; border-color: #032524; }
+  .sk-dtc-body { padding: 18px 22px; overflow-y: auto; color: #1e293b; font-size: 13.5px; line-height: 1.62; }
+  .sk-dtc-sec { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+  .sk-dtc-sec:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .sk-dtc-sec h4 { margin: 0 0 7px; font-size: 14.8px; font-weight: 900; color: #032524; }
+  .sk-dtc-sec p { margin: 0 0 8px; }
+  .sk-dtc-sec p:last-child { margin-bottom: 0; }
+  .sk-dtc-sec ul { margin: 6px 0 8px; padding-left: 18px; }
+  .sk-dtc-sec li { margin-bottom: 4px; }
+  .sk-dtc-foot {
+    padding: 13px 22px; background: #f8fafc; border-top: 1px solid #e2e8f0;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .sk-dtc-foot a { font-size: 12.5px; font-weight: 700; color: #0a5f5e; text-decoration: underline; }
+  .sk-dtc-ok {
+    padding: 10px 22px; border: none; border-radius: 999px;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%);
+    color: #032524; font-size: 13.5px; font-weight: 900; cursor: pointer;
+    box-shadow: 0 6px 16px rgba(255,159,28,0.3);
+  }
+  .sk-dtc-ok:hover { filter: brightness(1.04); }
+</style>
+
+<div id="sk-dyn-tc-backdrop" role="dialog" aria-modal="true" aria-labelledby="sk-dtc-heading" aria-hidden="true">
+  <div class="sk-dtc-modal">
+    <div class="sk-dtc-head">
+      <div>
+        <span class="sk-dtc-eyebrow" id="sk-dtc-eyebrow">Squeaky Kleaners • Service-Specific Terms</span>
+        <h3 id="sk-dtc-heading" class="sk-dtc-title">Terms &amp; Conditions</h3>
+      </div>
+      <button type="button" class="sk-dtc-close" id="sk-dtc-close" aria-label="Close Terms">&times;</button>
+    </div>
+    <div class="sk-dtc-tabs" id="sk-dtc-tabs">
+      <button type="button" class="sk-dtc-tab" data-dtc-key="junk">Junk &amp; Rubbish</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="eol">End of Lease</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="house">House</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="airbnb">Airbnb</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="carpet">Carpet &amp; Upholstery</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="floor">Hard Floors</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="oven">Oven &amp; BBQ</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="commercial">Commercial</button>
+      <button type="button" class="sk-dtc-tab" data-dtc-key="general">General</button>
+    </div>
+    <div class="sk-dtc-body" id="sk-dtc-body"></div>
+    <div class="sk-dtc-foot">
+      <a id="sk-dtc-full-link" href="https://squeakykleaners.com.au/terms-and-conditions/" data-dtc-external="1" target="_blank" rel="noopener">Open full Terms &amp; Conditions ↗</a>
+      <button type="button" class="sk-dtc-ok" id="sk-dtc-ok">I Understand — Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var DB = {"general":{"title":"General Booking Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/","html":"<div class=\"sk-dtc-sec\">\n              <h4>3. Quotations, Estimates & Client Disclosure Obligations</h4>\n              <p><strong>3.1. Initial Estimates Only:</strong> All prices displayed on Our website rate cards, interactive calculators, social media, or provided over the telephone, SMS, or email prior to physical inspection are initial estimates only, calculated strictly on the information supplied by You.</p>\n              <p><strong>3.2. Duty of Accurate Disclosure:</strong> You warrant that all details provided at the time of quotation are complete and accurate, including:</p>\n              <ul>\n                <li>Property type (unit, apartment, townhouse, single-storey house, multi-storey house, office, warehouse, or retail premises);</li>\n                <li>Exact count and dimensions of bedrooms, bathrooms, en-suites, toilets, living areas, studies, balconies, laundries, and garages;</li>\n                <li>Actual condition of the Premises (including heavy grease, baked-on oven carbon, mould, pet hair/urine, nicotine staining, builders' dust, or hoarding/squalor conditions);</li>\n                <li>Access constraints (stairs vs. working lift, floor level, visitor/loading parking distance, security fobs, and agency key collection requirements); and</li>\n                <li>Accurate cubic volume, weight, and item list for any Junk & Rubbish Removal booking.</li>\n              </ul>\n              <p><strong>3.3. Photographs Supplied by Client:</strong> Photographs or videos sent by You via SMS or email assist in preparing an initial estimate, but do not prevent Our team from reassessing the Premises on arrival where hidden grime, odours, structural wear, or additional items are discovered.</p>\n              <p><strong>3.4. Quote Validity:</strong> Written quotations remain valid for 14 calendar days from the date of issue unless withdrawn earlier due to peak seasonal demand or revised site details.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>4. On-Site Inspection & Right to Revise Scope or Price</h4>\n              <p><strong>4.1. Pre-Start Walkthrough:</strong> Upon arrival at the Premises, Our team leader will conduct a visual walkthrough to verify that the site condition, property size, oven condition, access, and rubbish volume match the booked quotation.</p>\n              <p><strong>4.2. Grounds for Price Adjustment:</strong> We reserve the right to revise the quoted price or estimated hours prior to commencing work where on-site conditions differ materially from the booking details, including where:</p>\n              <ul>\n                <li>Additional bedrooms, bathrooms, living spaces, hallways, staircases, balconies, or rooms exceeding standard dimensions (Section 8) are present;</li>\n                <li>Excessive soiling, heavy grease, soap-scum build-up, pet contamination, or heavy stains require additional labour hours, multiple chemical passes, or specialist machinery;</li>\n                <li>The oven contains heavy, baked-on carbon requiring door/panel dismantling and extended labour hours (Section 9);</li>\n                <li>Undisclosed flights of stairs, restricted parking, or long hose/equipment carry distances exist (Section 6); or</li>\n                <li>The volume or weight of junk and rubbish exceeds the booked load tier (Section 15).</li>\n              </ul>\n              <p><strong>4.3. Client Election:</strong> Where a price or scope variation is required, Our technician will explain the adjusted price before performing the additional work. You may either:</p>\n              <ul>\n                <li>Approve the revised quote (in writing or via SMS/email confirmation) so Our team can complete the full job; or</li>\n                <li>Decline the additional work, in which case Our team will complete only the originally quoted scope/hours (with no re-clean warranty applying to unbooked or declined items).</li>\n              </ul>\n              <p><strong>4.4.</strong> If the Premises are in an extreme squalor, biohazard, or safety condition that renders the booked scope impossible to perform safely, We reserve the right to decline or terminate the job on-site, retaining the upfront deposit to cover dispatch and crew mobilisation costs.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>5. Upfront Deposit, Payment Terms & Unattended Properties</h4>\n              <p><strong>5.1. Mandatory Upfront Deposit:</strong> Squeaky Kleaners Pty Ltd requires an upfront deposit beforehand on all residential, end-of-lease, floor-care, and rubbish removal bookings to confirm Your appointment, lock in Your preferred date and arrival window, and allocate a dedicated dispatch team. No booking is guaranteed or scheduled into Our dispatch calendar until the required deposit has cleared.</p>\n              <p><strong>5.2. Balance Payment Upon Completion:</strong> Unless alternative commercial credit terms have been approved in writing, the remaining balance of the invoice is due and payable immediately upon completion of the Services and prior to Our crew departing the Premises. Accepted payment methods are Visa, Mastercard, EFTPOS, or cleared instant bank transfer (PayID / OSKO).</p>\n              <p><strong>5.3. Unattended & Vacant End-of-Lease Properties:</strong> Where You will not be physically present at the Premises upon completion (including vacated rental properties accessed via lockbox, building concierge, or real estate agency keys), 100% of the remaining balance must be paid in full prior to final sign-off and key return. Squeaky Kleaners reserves the right to hold agency keys securely until cleared funds are received.</p>\n              <p><strong>5.4. On-Site Approved Extras:</strong> Any additional services, stain treatments, heavy oven restoration, extra rooms, or additional rubbish volume approved by You during the job must be paid together with the final balance upon completion.</p>\n              <p><strong>5.5. Commercial & Strata Credit Accounts:</strong> Approved commercial, strata, and real estate agency clients with formal account terms must pay all tax invoices within 14 calendar days of the invoice date. If an account becomes overdue, We reserve the right to suspend ongoing scheduled services, charge interest on overdue balances at 10% per annum calculated daily, and recover all reasonable debt-collection agency and legal costs incurred.</p>\n              <p><strong>5.6. GST Disclosure:</strong> All commercial, strata, and published rate-card prices are stated excluding 10% Australian Goods & Services Tax (+ GST) unless expressly marked as GST-inclusive. Your written quote and official Australian Tax Invoice will clearly itemise the GST component.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>6. Property Access, Parking, Active Utilities & Stair-Carry Labour</h4>\n              <p><strong>6.1. Arrival Window:</strong> Due to Greater Sydney traffic conditions and variations in preceding jobs, all scheduled arrival times are subject to a ±30-minute arrival window. Our dispatch coordinator or technician will contact You by phone or SMS if traffic causes a delay beyond this window.</p>\n              <p><strong>6.2. Access & Waiting Time Fee:</strong> You must ensure Our crew has immediate, unobstructed entry to the Premises at the scheduled start time (including working keys, lockbox codes, security swipe cards, and lift bookings). If Our team is delayed from entering the Premises for more than 20 minutes due to missing keys, incorrect codes, or client absence, a waiting fee of $45 + GST per 30-minute block applies. If access cannot be gained within 45 minutes, the visit will be treated as a failed-access cancellation under Section 7.3.</p>\n              <p><strong>6.3. Real Estate Key Collection & Return:</strong> Where You request Our team to collect and/or return keys from a local real estate agency, the agency must be located within 5 km of the Premises and keys must be ready at the agreed time. Key collection/return outside a 5 km radius or involving waiting delays may attract a starting price of $35 + GST courier/travel surcharge depending on distance.</p>\n              <p><strong>6.4. Mandatory Active Utilities:</strong> You must ensure that active electricity and running hot and cold water are connected and operational at the Premises throughout the entire service window. Our commercial hot-water steam extractors, rotary floor scrubbers, and pressure washers cannot function without power and water. If utilities are disconnected upon Our arrival, Our crew cannot perform the Services and the booking will be cancelled with forfeiture of Your upfront deposit.</p>\n              <p><strong>6.5. Vehicle Parking:</strong> You must provide legal, safe parking for Our service van or vehicle within 30 metres of the main entrance or loading dock. Where free on-site or street parking is unavailable, any council parking meter fees, commercial carpark charges, or loading-dock fees incurred will be added to Your invoice.</p>\n              <p><strong>6.6. Stair-Carry Labour Surcharges:</strong> Ground-floor properties and apartment buildings with a working passenger or goods lift capable of accommodating Our commercial machinery attract no stair-access surcharge. Where technicians must manually carry heavy extraction machines, floor buffers, or rubbish loads via stairs due to the absence of a working lift:</p>\n              <ul>\n                <li>1 to 2 flights of stairs: An additional $50 to $70 + GST manual-carry labour fee applies;</li>\n                <li>3 or more flights of stairs: An additional $80 to $120 + GST manual-carry labour fee applies, or We may decline service on SafeWork NSW manual-handling safety grounds if stair access was not disclosed at booking.</li>\n              </ul>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>7. Cancellations, Rescheduling & Failed-Access Policy</h4>\n              <p><strong>7.1. Notice More Than 48 Hours Before Service:</strong> You may reschedule once or cancel Your booking free of administrative penalty by notifying Us in writing (info@squeakykleaners.com.au or SMS to 0420 141 070) at least 48 hours prior to the scheduled start time. If You cancel more than 48 hours ahead, Your upfront deposit will be refunded (less any non-refundable third-party merchant/card processing fee) or held as a credit for up to 6 months.</p>\n              <p><strong>7.2. Notice Between 24 and 48 Hours Before Service:</strong> Because Our dispatch schedule reserves dedicated technicians and vehicles exclusively for Your booking, cancellations or reschedules made between 24 and 48 hours before the scheduled arrival time incur a $80 + GST administrative and scheduling-loss fee, deducted from Your upfront deposit.</p>\n              <p><strong>7.3. Less Than 24 Hours' Notice, Same-Day Cancellations & Failed Access:</strong> Cancellations or reschedules requested with less than 24 hours' notice, same-day cancellations, client no-shows, or failed-access events (including locked doors, missing keys, or disconnected electricity/water) represent a direct loss of allocated crew wages and vehicle dispatch capacity. In such cases, Your upfront deposit is forfeited in full (or a minimum $100 + GST call-out fee applies where no deposit was yet processed).</p>\n              <p><strong>7.4. Limit on Rescheduling:</strong> Each booking permits one (1) customer-initiated reschedule with at least 48 hours' notice, subject to crew availability. Subsequent reschedule requests may be treated as a cancellation under Section 7.2 or 7.3.</p>\n              <p><strong>7.5. Rescheduling by Squeaky Kleaners:</strong> In the rare event that severe weather, vehicle breakdown, technician illness, or safety hazards prevent Us from attending at the scheduled time, We will notify You as soon as possible and offer priority rescheduling or a 100% refund of Your upfront deposit without penalty.</p>\n            </div>"},"junk":{"title":"Junk & Rubbish Removal Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/#tc-15","html":"<div class=\"sk-dtc-sec\">\n              <h4>15. Junk & Rubbish Removal Terms (5th Main Service)</h4>\n              <p><strong>15.1. Volume & Weight-Based Pricing:</strong> Junk and rubbish removal quotes are determined by cubic volume loaded into Our vehicle, item weight, manual-handling/stair difficulty, and NSW EPA licensed waste transfer station tipping fees. Our team will confirm the final volume tier and exact price on-site before loading commences.</p>\n              <p><strong>15.2. Prohibited Hazardous & Restricted Waste:</strong> In strict compliance with SafeWork NSW and NSW Environment Protection Authority (EPA) regulations, Squeaky Kleaners will not collect, handle, or transport prohibited or hazardous materials, including:</p>\n              <ul>\n                <li>Asbestos, fibro sheeting, or suspected asbestos-containing materials;</li>\n                <li>Wet paint, thinners, solvents, oils, fuels, pesticides, pool chemicals, or unidentified liquids;</li>\n                <li>Pressurised gas cylinders, LPG bottles, or fire extinguishers;</li>\n                <li>Car, motorcycle, or truck tyres, and lead-acid vehicle batteries;</li>\n                <li>Medical, clinical, pharmaceutical, or biological waste; or</li>\n                <li>Explosive, flammable, or radioactive materials.</li>\n              </ul>\n              <p>If prohibited hazardous items are concealed inside bags or boxes, You remain legally and financially liable for all EPA fines, decontamination costs, and special disposal fees.</p>\n              <p><strong>15.3. Warranty of Title & Irreversible Disposal:</strong> You warrant and represent that You are the sole legal owner of, or hold documented legal authority from the property owner or deceased estate executor to dispose of, all goods presented for removal. Once items are loaded into Our vehicle, they are transported immediately for sorting, recycling, or landfill disposal and cannot be recovered or returned. You agree to indemnify Squeaky Kleaners Pty Ltd against any claim, demand, or loss brought by any third party claiming ownership of removed items.</p>\n            </div><div class=\"sk-dtc-sec\"><h4>Booking, Access &amp; GST</h4><p>Our team confirms final cubic volume and exact price on-site before loading begins. All rates are plus 10% GST with an official tax invoice supplied.</p></div>"},"eol":{"title":"End of Lease Cleaning Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/?tc=end-of-lease-cleaning","html":"<div class=\"sk-dtc-sec\">\n              <h4>1. Definitions, Acceptance & Quotes</h4>\n              <p><strong>1.1.</strong> These End of Lease Cleaning Terms & Conditions incorporate the definitions, formation of contract, disclosure duties, quote validity (14 calendar days), and on-site price/scope revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (published checklist: <a href=\"https://squeakykleaners.com.au/full-checklist/\">squeakykleaners.com.au/full-checklist/</a>).</p>\n              <p><strong>1.2.</strong> Client-supplied photos assist initial estimates only. If on-site conditions, room counts, soiling, or safety/biohazard hazards differ materially from the booking, We may revise the quote before starting or decline/terminate unsafe jobs while retaining the upfront deposit for dispatch and mobilisation.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>2. Vacant Property & Preparation Rules</h4>\n              <p><strong>2.1.</strong> End-of-lease and vacate cleans require the Premises to be completely cleared of furniture, boxes, personal belongings, and rubbish prior to arrival (unless Junk & Rubbish Removal is booked for the same appointment). Obstructions limit cleaning to accessible areas, and any return visit incurs a separate dispatch charge.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>3. Deposits, Unattended Keys & Balances</h4>\n              <p><strong>3.1.</strong> An upfront deposit is required beforehand to confirm and schedule Your booking. Remaining balances (including approved on-site extras) are due immediately upon completion via Visa, Mastercard, EFTPOS, or PayID/OSKO.</p>\n              <p><strong>3.2.</strong> For unattended or vacant end-of-lease properties accessed via lockbox, concierge, or agency keys, 100% of the remaining balance must be paid before final sign-off and key return; We may hold agency keys securely until cleared funds are received. Approved commercial/real estate accounts follow 14-day terms with 10% p.a. daily interest on overdue balances, plus GST disclosure as applicable.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>4. Access, Utilities & Stair-Carry</h4>\n              <p><strong>4.1.</strong> Arrival times carry a ±30-minute window. Waiting beyond 20 minutes attracts $45 + GST per 30 minutes; failed access at 45 minutes is treated as a cancellation under Section 5. Local agency key collection/return within 5 km is subject to readiness; outside 5 km or with delays may start at $35 + GST.</p>\n              <p><strong>4.2.</strong> Active electricity and running hot/cold water must remain connected throughout service, or the booking is cancelled with forfeiture of the upfront deposit. Legal parking must be within 30 m (council/meter/dock fees added to invoice). Where no suitable lift exists, stair-carry surcharges of $50–$70 + GST (1–2 flights) or $80–$120 + GST (3+ flights) apply.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>5. Cancellations & Rescheduling</h4>\n              <p><strong>5.1.</strong> Notice >48 hours before start (via info@squeakykleaners.com.au or SMS to 0420 141 070): free cancellation/refund (less non-refundable merchant/card fees) or credit up to 6 months; one (1) reschedule permitted.</p>\n              <p><strong>5.2.</strong> Notice 24–48 hours: $80 + GST fee deducted from deposit. Under 24 hours, same-day, no-show, or failed access: deposit forfeited (or minimum $100 + GST call-out fee if unpaid). Company-initiated rescheduling carries priority rebooking or 100% deposit refund.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>6. Room Sizes, Checklists & Fair Wear</h4>\n              <p><strong>6.1.</strong> Per-room pricing applies to standard rooms up to 3m × 3m (9 m²). Exclusions from standard flat rates include full wall washing, slat-by-slat blind washing, exterior upper-storey windows/flyscreens above 2.4 m, exterior pressure washing, heavy oven dismantling, and junk removal.</p>\n              <p><strong>6.2.</strong> Consistent with NSW Fair Trading standards, fair wear and tear and permanent defects are excluded from cleaning scope and guarantees.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>7. Oven Cleaning Policy</h4>\n              <p><strong>7.1.</strong> Standard domestic oven cleaning (cavity, glass door, racks, grill/drip trays) is included in standard End of Lease packages. Heavy, baked-on carbon requiring door/panel dismantling or fan-baffle removal requires a separate on-site quote and approval; if declined, standard surface cleaning applies and heavy carbon is noted as an exclusion.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>8. 72-Hour Free Re-Clean Guarantee</h4>\n              <p><strong>8.1.</strong> Eligible End of Lease bookings include one (1) complimentary re-clean visit within 72 hours (3 calendar days) of completion for covered checklist items, subject to full payment, written notice to info@squeakykleaners.com.au, and the official written exit-inspection report plus photos.</p>\n              <p><strong>8.2.</strong> The guarantee is void if notified after 72 hours, if any third party enters/occupies/works on-site after departure, if utilities are disconnected, or if claims involve fair wear and tear, unbooked extras, declined heavy oven work, or non-cleaning bond deductions.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>9. Optional Add-Ons (Carpet, Floors & Junk)</h4>\n              <p><strong>9.1.</strong> Optional carpet/upholstery/mattress/rug steam cleaning does not guarantee 100% stain or odour removal, drying times (typically 4–6 hours) are estimates, and prior DIY chemicals or delicate fibres carry exclusion/risk terms.</p>\n              <p><strong>9.2.</strong> Hard-floor sealers require curing restrictions; tile/grout and pressure washing cannot fix structural defects. Junk removal is volume/weight-priced, excludes EPA/SafeWork hazardous waste, and is irreversible once loaded.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>10. Inspection, Damage & Liability</h4>\n              <p><strong>10.1.</strong> Joint final walkthroughs are strongly required when present; unattended jobs use supervisor checklist audits and timestamped photos. Pre-existing defects are excluded; accidental damage must be reported in writing with photos within 24 hours.</p>\n              <p><strong>10.2.</strong> Coverage is supported by $10,000,000 Public Liability Insurance. Consequential loss is excluded to the extent permitted by law, and non-household ACL liability is subject to statutory caps (Section 64A).</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>11. Safety, Privacy, Disputes & Law</h4>\n              <p><strong>11.1.</strong> SafeWork NSW limits (including 2.4 m ladder caps), bystander safety, zero-tolerance conduct (with full fee/deposit retained upon termination for abuse/hazards), Privacy Act 1988 (Cth) photography/privacy rules (<a href=\"/privacy-policy/\">/privacy-policy/</a>), good-faith dispute resolution and chargeback liability, subcontracting, force majeure, IP, ACL statutory notices, and New South Wales governing law apply as set out in the main Terms & Conditions.</p>\n            </div>"},"house":{"title":"House Cleaning Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/?tc=house-cleaning","html":"<div class=\"sk-dtc-sec\">\n              <h4>1. Definitions, Acceptance & Quotes</h4>\n              <p><strong>1.1.</strong> These House Cleaning Terms & Conditions incorporate the definitions, acceptance rules, disclosure obligations, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (<a href=\"https://squeakykleaners.com.au/full-checklist/\">squeakykleaners.com.au/full-checklist/</a>).</p>\n              <p><strong>1.2.</strong> On-site variations (extra rooms, heavy soiling, stairs, parking, or safety/biohazard conditions) follow the approval/decline and deposit-retention provisions of the main agreement.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>2. Occupied Home Prep & Furniture</h4>\n              <p><strong>2.1.</strong> Before arrival, please clear floors, benchtops, sinks, and desks of loose clutter, dishes, clothing, toys, cash, jewellery, and fragile or sentimental items.</p>\n              <p><strong>2.2.</strong> Technicians move only light, easily movable items (such as dining chairs, small coffee tables, and lightweight rugs) where safe. Heavy or bulky items—including beds, mattresses, wardrobes, tallboys, sofas, entertainment units, fridges, washers, dryers, and fragile electronics—are not moved; We clean around and beneath accessible edges only.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>3. Deposits, Payments & Balances</h4>\n              <p><strong>3.1.</strong> An upfront deposit is required beforehand to confirm and schedule Your booking. The balance (plus approved on-site extras) is due upon completion via Visa, Mastercard, EFTPOS, or PayID/OSKO. GST disclosure applies as set out in the main agreement.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>4. Access, Utilities & Stair-Carry</h4>\n              <p><strong>4.1.</strong> Arrival times carry a ±30-minute window. Waiting over 20 minutes incurs $45 + GST per 30 minutes; failed access at 45 minutes triggers Section 5. Active electricity and running hot/cold water must remain connected throughout service (or the booking is cancelled with deposit forfeiture). Parking within 30 m (or applicable fees) and stair-carry charges ($50–$70 + GST for 1–2 flights; $80–$120 + GST for 3+ flights without a suitable lift) apply as stated in the main terms.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>5. Cancellations & Rescheduling</h4>\n              <p><strong>5.1.</strong> Notice >48 hours before service (info@squeakykleaners.com.au or SMS to 0420 141 070): free cancellation/refund (less non-refundable merchant/card fees) or credit up to 6 months; one (1) reschedule permitted.</p>\n              <p><strong>5.2.</strong> Notice 24–48 hours: $80 + GST deducted from deposit. Under 24 hours, same-day, no-show, or failed access: deposit forfeited (or minimum $100 + GST call-out fee if unpaid). Company-initiated rescheduling carries priority rebooking or 100% deposit refund.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>6. Room Sizes, Checklists & Fair Wear</h4>\n              <p><strong>6.1.</strong> Per-room pricing covers standard rooms up to 3m × 3m (9 m²). Standard exclusions (full wall washing, slat-by-slat blind cleaning, exterior upper-storey windows/flyscreens above 2.4 m, exterior pressure washing, heavy oven dismantling, junk removal, and fair wear and tear) apply.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>7. Oven Cleaning Policy</h4>\n              <p><strong>7.1.</strong> Standard domestic oven cleaning is included in House Deep Cleaning packages where specified. Heavy, baked-on carbon requiring dismantling or extra restoration hours requires a separate on-site quote and approval.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>8. Optional Add-Ons & Re-Clean Scope</h4>\n              <p><strong>8.1.</strong> The 72-Hour Free Re-Clean Guarantee applies specifically to eligible End of Lease bookings under the main agreement; for House Cleaning, any visible checklist concern should be raised during the final walkthrough or in good faith directly with Us.</p>\n              <p><strong>8.2.</strong> Optional steam cleaning, hard-floor sealing/pressure washing, and junk removal remain subject to the stain/drying/curing/EPA exclusions in the main Terms & Conditions.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>9. Inspection, Damage & Liability</h4>\n              <p><strong>9.1.</strong> Joint final walkthroughs are strongly required when present; unattended sign-off uses supervisor audits and timestamped photos. Pre-existing defects are excluded; accidental damage must be reported in writing with photos within 24 hours.</p>\n              <p><strong>9.2.</strong> Supported by $10,000,000 Public Liability Insurance; consequential loss exclusions and ACL statutory caps apply as set out in the main agreement.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>10. Safety, Privacy, Disputes & Law</h4>\n              <p><strong>10.1.</strong> SafeWork NSW limits (2.4 m ladder cap), keeping children, pets, elderly persons, and visitors clear of active equipment/wet floors, zero-tolerance conduct, Privacy Act 1988 (Cth) rules (<a href=\"/privacy-policy/\">/privacy-policy/</a>), dispute/chargeback terms, subcontracting, force majeure, IP, ACL notices, and New South Wales governing law apply as stated in the main Terms & Conditions.</p>\n            </div>"},"airbnb":{"title":"Airbnb Cleaning Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/?tc=airbnb-cleaning","html":"<div class=\"sk-dtc-sec\">\n              <h4>1. Definitions, Acceptance & Quotes</h4>\n              <p><strong>1.1.</strong> These Airbnb Cleaning Terms & Conditions incorporate the definitions, acceptance rules, accurate disclosure duties, 14-day quote validity, and on-site scope/price revision rules of the main Squeaky Kleaners Pty Ltd Terms & Conditions (published checklist: <a href=\"https://squeakykleaners.com.au/full-checklist/\">squeakykleaners.com.au/full-checklist/</a>).</p>\n              <p><strong>1.2.</strong> Heavy soiling, biohazards, or undisclosed room counts/dimensions may trigger revised pricing prior to work or termination on-site with deposit retention as stated in the main agreement.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>2. Turnover Access, Keys & Utilities</h4>\n              <p><strong>2.1.</strong> Hosts must provide working keys, lockbox/smart-lock codes, swipe cards, and lift bookings at the scheduled start (±30-minute arrival window). Waiting over 20 minutes incurs $45 + GST per 30 minutes; failed access at 45 minutes is treated as a cancellation under Section 4. Agency/key collection rules, parking fees, and stair-carry surcharges ($50–$70 + GST for 1–2 flights; $80–$120 + GST for 3+ flights without a suitable lift) apply.</p>\n              <p><strong>2.2.</strong> Active electricity and running hot/cold water must remain connected throughout service, or the booking is cancelled with forfeiture of the upfront deposit.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>3. Deposits, Unattended Sign-Off & Billing</h4>\n              <p><strong>3.1.</strong> An upfront deposit is required beforehand to confirm and schedule bookings. Remaining balances (and approved extras) are due upon completion via Visa, Mastercard, EFTPOS, or PayID/OSKO; unattended turn-overs use supervisor checklist audits and timestamped completion photos.</p>\n              <p><strong>3.2.</strong> Approved commercial/agency credit accounts follow 14-day payment terms with 10% p.a. daily interest on overdue balances, plus GST disclosure as set out in the main agreement.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>4. Cancellations & Rescheduling</h4>\n              <p><strong>4.1.</strong> Notice >48 hours before service (info@squeakykleaners.com.au or SMS to 0420 141 070): free cancellation/refund (less non-refundable merchant/card fees) or credit up to 6 months; one (1) reschedule permitted.</p>\n              <p><strong>4.2.</strong> Notice 24–48 hours: $80 + GST deducted from deposit. Under 24 hours, same-day, no-show, or failed access: deposit forfeited (or minimum $100 + GST call-out fee if unpaid). Company-initiated rescheduling carries priority rebooking or 100% deposit refund.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>5. Guest Clutter, Valuables & Scope</h4>\n              <p><strong>5.1.</strong> Occupied/post-guest properties should be cleared of loose clutter, dishes, clothing, cash, jewellery, and fragile/sentimental items prior to arrival. Only light movable items are shifted; heavy/bulky furniture and electronics are not moved.</p>\n              <p><strong>5.2.</strong> Standard room caps (3m × 3m), Published Checklist boundaries, excluded tasks, and fair wear and tear apply.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>6. Oven, Steam, Floors & Junk Rules</h4>\n              <p><strong>6.1.</strong> Heavy baked-on oven carbon requiring dismantling requires a separate on-site quote and approval. Optional steam cleaning (no 100% stain/odour guarantee; drying times are estimates), hard-floor curing periods, and EPA-compliant junk removal rules apply as stated in the main Terms & Conditions.</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>7. Guarantee Boundaries & Damage</h4>\n              <p><strong>7.1.</strong> The 72-Hour Free Re-Clean Guarantee applies only to eligible End of Lease bookings under the main agreement, not routine short-stay turnovers.</p>\n              <p><strong>7.2.</strong> Pre-existing defects are excluded; accidental damage must be reported in writing with photos within 24 hours. Coverage is backed by $10,000,000 Public Liability Insurance, with consequential loss exclusions and ACL statutory caps (Section 64A).</p>\n            </div><div class=\"sk-dtc-sec\">\n              <h4>8. Safety, Privacy, Disputes & Law</h4>\n              <p><strong>8.1.</strong> SafeWork NSW limits (2.4 m ladder cap), bystander safety, zero-tolerance conduct, Privacy Act 1988 (Cth) rules (<a href=\"/privacy-policy/\">/privacy-policy/</a>), good-faith dispute resolution and chargeback liability, subcontracting, force majeure, IP, ACL notices, and New South Wales governing law apply as set out in the main Terms & Conditions.</p>\n            </div>"},"carpet":{"title":"Carpet & Upholstery Steam Cleaning Terms","link":"https://squeakykleaners.com.au/terms-and-conditions/#tc-11","html":"<div class=\"sk-dtc-sec\">\n              <h4>11. Carpet, Upholstery, Mattress & Rug Steam Cleaning</h4>\n              <p><strong>11.1. No Guarantee of 100% Stain or Odour Removal:</strong> Our technicians utilise commercial truck-mount and portable hot-water extraction units (up to 110°C) and bio-enzyme preconditioners that remove up to 99% of everyday soil and stains. However, complete removal of all stains, marks, pet urine, or odours cannot be guaranteed. Permanent dye transfers, bleach discolouration, rust, ink, wine, food dyes, or pet contamination that has penetrated carpet underlay, subflooring, or upholstery foam may remain visible or emit residual odour after cleaning. Full service fees remain payable for the professional treatment performed regardless of permanent stain outcomes.</p>\n              <p><strong>11.2. Prior DIY & Third-Party Chemical Interference:</strong> Squeaky Kleaners is not liable for colour loss, dye bleed, cellulosic browning, fibre distortion, or set stains resulting from supermarket stain removers, bleach, optical brighteners, or prior cleaning performed by You or a third party before Our attendance.</p>\n              <p><strong>11.3. Estimated Drying Times:</strong> Quoted drying times (typically 4 to 6 hours) are estimates only and are not guaranteed. Actual drying time varies based on carpet pile thickness, fabric weave, level of soiling, ambient temperature, humidity, and airflow. You must maintain adequate ventilation (opening windows or running air conditioning/fans) and prevent foot traffic or furniture replacement on damp surfaces until fully dry.</p>\n              <p><strong>11.4. Delicate & Specialty Fibres:</strong> Natural or sensitive fibres—including viscose, art silk, jute, sisal, coir, Haitian cotton, velvet, and unbacked rugs—carry a high risk of shrinkage, water-marking, or browning under hot-water extraction. You must disclose delicate or manufacturer-restricted fabrics prior to booking. We reserve the right to switch to low-moisture encapsulation or decline service where wet cleaning poses a risk of fibre damage.</p>\n            </div><div class=\"sk-dtc-sec\"><h4>On-Site Confirmation &amp; GST</h4><p>Final room counts, heavy stain treatments, and floor/parking access are confirmed before steam extraction begins. All rates are plus 10% GST.</p></div>"},"floor":{"title":"Hard Floors, Tile & Exterior Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/#tc-12","html":"<div class=\"sk-dtc-sec\">\n              <h4>12. Hard Floor Restoration, Tile & Grout & Exterior Pressure Cleaning</h4>\n              <p><strong>12.1. Sealer Curing Period:</strong> Polymer floor sealers, acrylic finishes, and penetrating grout sealers require 2 to 4 hours (or up to 12 hours in high humidity) of complete foot-traffic restriction to cure properly. Squeaky Kleaners is not responsible for footprints, scuff marks, water spots, or finish defects caused by anyone walking on freshly sealed floors prior to full curing.</p>\n              <p><strong>12.2. Existing Surface & Grout Defects:</strong> Tile and grout hydro-cleaning, vinyl stripping, and high-pressure concrete/driveway washing remove surface contaminants and embedded grime, but cannot repair cracked tiles, hollow/drummy tiles, missing grout, deteriorated silicone joints, efflorescence rising from sub-slab moisture, or flaking paint.</p>\n              <p><strong>12.3. External Water Supply:</strong> High-pressure exterior cleaning requires access to a functioning external mains water tap providing standard Sydney residential water pressure.</p>\n            </div><div class=\"sk-dtc-sec\"><h4>On-Site Confirmation &amp; GST</h4><p>Total square metre area and sealer condition are confirmed on-site prior to work. All rates are plus 10% GST.</p></div>"},"oven":{"title":"Oven & BBQ Cleaning Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/#tc-9","html":"<div class=\"sk-dtc-sec\">\n              <h4>9. Oven Cleaning Policy (Standard Included vs. Heavy Duty Quote)</h4>\n              <p><strong>9.1. Included Kitchen & Standard Oven Cleaning:</strong> Our standard End of Lease and House Deep Cleaning packages include general kitchen cleaning (degreasing and wiping benchtops, splashbacks, sink basin, tapware, stovetop, rangehood exterior/mesh filters, and cupboard interiors/exteriors) together with standard domestic oven cleaning (cleaning the standard interior oven cavity, interior/exterior glass door, wire racks, and grill/drip trays).</p>\n              <p><strong>9.2. Heavy Duty Oven Detailing Excluded from Flat Rates:</strong> Heavy, neglected, or baked-on carbonised grease build-up that requires dismantling oven doors, separating double/triple glass panels, removing fan baffles, or dedicating extended restoration labour hours is strictly excluded from standard flat-rate quotes.</p>\n              <p><strong>9.3. On-Site Inspection & Custom Quote Procedure:</strong> If Our technicians inspect the oven upon arrival and determine that heavy oven detailing is required, We will notify You immediately and provide an on-site additional quotation reflecting the extra hours and specialist decarbonising products required. Heavy oven restoration will only be performed if You approve the additional quote; if declined, Our team will perform a standard surface clean within the booked package scope, and heavy carbon build-up will be noted as an exclusion on Your handover report.</p>\n            </div><div class=\"sk-dtc-sec\"><h4>Safe Preparation &amp; GST</h4><p>Please ensure appliances are completely cool prior to arrival and disclose any pre-existing faults or loose seals. All rates are plus 10% GST.</p></div>"},"commercial":{"title":"Commercial & Strata Cleaning Terms & Conditions","link":"https://squeakykleaners.com.au/terms-and-conditions/#tc-13","html":"<div class=\"sk-dtc-sec\">\n              <h4>13. Commercial & Strata Cleaning Contracts</h4>\n              <p><strong>13.1. Site Scope & WHS Compliance:</strong> Recurring and one-off commercial, office, medical, retail, and strata cleaning services are governed by the agreed site schedule, Safe Work Method Statements (SWMS), and colour-coded microfibre hygiene protocols. Commercial kitchen canopy, exhaust ducting, and deep fryer decarbonising are excluded unless contracted separately in writing.</p>\n              <p><strong>13.2. Consumables & Keys:</strong> Unless contracted to supply washroom paper and soap consumables, the client must maintain adequate stock on-site. Security keys, alarm codes, and swipe passes provided to Squeaky Kleaners are logged under strict chain-of-custody controls.</p>\n              <p><strong>13.3. Contract Termination Notice:</strong> Unless governed by a fixed-term commercial tender contract specifying a longer term, ongoing weekly, fortnightly, or monthly commercial and strata cleaning services may be terminated by either party upon giving 30 calendar days' written notice.</p>\n            </div><div class=\"sk-dtc-sec\"><h4>Insurance &amp; GST Invoicing</h4><p>Backed by $10 Million Public Liability Insurance and National Police-Checked crews. All commercial rates are plus 10% GST.</p></div>"}};
+  var backdrop = document.getElementById("sk-dyn-tc-backdrop");
+  var heading = document.getElementById("sk-dtc-heading");
+  var eyebrow = document.getElementById("sk-dtc-eyebrow");
+  var bodyEl = document.getElementById("sk-dtc-body");
+  var fullLink = document.getElementById("sk-dtc-full-link");
+  var closeBtn = document.getElementById("sk-dtc-close");
+  var okBtn = document.getElementById("sk-dtc-ok");
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll("#sk-dtc-tabs .sk-dtc-tab"));
+  if (!backdrop || !bodyEl) return;
+
+  function detectKey(svcName) {
+    var v = (svcName || "").toLowerCase();
+    if (!v) return "general";
+    if (/rubbish|junk|cardboard|estate|waste|furniture|garage|green/.test(v)) return "junk";
+    if (/end of lease|bond|vacate/.test(v)) return "eol";
+    if (/airbnb|air bnb|short-stay/.test(v)) return "airbnb";
+    if (/house/.test(v)) return "house";
+    if (/carpet|couch|upholstery|mattress|rug/.test(v)) return "carpet";
+    if (/floor|tile|grout|pressure|window/.test(v)) return "floor";
+    if (/oven|bbq|barbecue/.test(v)) return "oven";
+    if (/commercial|office|strata|builders/.test(v)) return "commercial";
+    return "general";
+  }
+
+  function renderKey(key, chosenLabel) {
+    var entry = DB[key] || DB.general;
+    if (heading) heading.textContent = entry.title;
+    if (eyebrow) eyebrow.textContent = chosenLabel ? ("Selected Service: " + chosenLabel) : "Squeaky Kleaners • Service Terms";
+    bodyEl.innerHTML = entry.html;
+    bodyEl.scrollTop = 0;
+    if (fullLink) fullLink.href = entry.link;
+    tabBtns.forEach(function (b) { b.classList.toggle("is-active", b.getAttribute("data-dtc-key") === key); });
+  }
+
+  function openForLink(link, e) {
+    if (e) e.preventDefault();
+    var form = link.closest("form");
+    var sel = form ? form.querySelector("select") : document.querySelector("#sk-q-service, #sk-service-select");
+    var val = sel ? sel.value : "";
+    renderKey(detectKey(val), val);
+    backdrop.classList.add("is-open");
+    backdrop.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal() {
+    backdrop.classList.remove("is-open");
+    backdrop.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  tabBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      renderKey(btn.getAttribute("data-dtc-key"), "");
+    });
+  });
+
+  document.querySelectorAll('.sk-q-terms a[href*="terms-and-conditions"], .sk-hq-terms a[href*="terms-and-conditions"]').forEach(function (link) {
+    link.addEventListener("click", function (e) { openForLink(link, e); });
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  if (okBtn) okBtn.addEventListener("click", closeModal);
+  backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeModal(); });
+})();
+</script>
+<!-- SK-DYNAMIC-TC-MODAL-END -->

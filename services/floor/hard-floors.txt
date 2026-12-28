@@ -1336,12 +1336,12 @@
 </main>
 
 <script>
-(function {
+(function () {
   "use strict";
 
   var bgVid = document.getElementById("sk-fl-bg-vid");
   if (bgVid && window.innerWidth > 768) {
-    bgVid.muted = true; bgVid.playsInline = true; bgVid.play.catch(function {});
+    bgVid.muted = true; bgVid.playsInline = true; bgVid.play().catch(function () {});
   }
 
   /* 1. SHARED STATE FOR TOP & BOTTOM WORKBENCHES + UNIFIED SHEETS/EMAIL/CRM SYNC */
@@ -1384,7 +1384,7 @@
     "wn-tracks": { cat: "window", label: "Tracks & Flyscreens Detailing", price: 59 }
   };
 
-  function calcTotals {
+  function calcTotals() {
     var base = 0, totalItems = 0, cats = {}, lines = [];
     Object.keys(state.qtys).forEach(function (id) {
       var q = state.qtys[id] || 0;
@@ -1404,8 +1404,8 @@
     return { base: base, discount: discount, exGst: exGst, gst: gst, inclGst: inclGst, totalItems: totalItems, cats: cats, catCount: catCount, lines: lines };
   }
 
-  function renderAllWorkbenches {
-    var t = calcTotals;
+  function renderAllWorkbenches() {
+    var t = calcTotals();
     workbenches.forEach(function (wb) {
       wb.querySelectorAll(".sk-fl-step-node").forEach(function (n) {
         var s = Number(n.getAttribute("data-step-nav"));
@@ -1501,62 +1501,62 @@
     }
 
     wb.querySelectorAll(".sk-fl-cat-tab").forEach(function (tab) {
-      tab.addEventListener("click", function { state.activeCat = tab.getAttribute("data-fl-cat") || "floor"; setErr(""); renderAllWorkbenches; });
+      tab.addEventListener("click", function () { state.activeCat = tab.getAttribute("data-fl-cat") || "floor"; setErr(""); renderAllWorkbenches(); });
     });
 
     wb.querySelectorAll(".sk-fl-tile").forEach(function (tile) {
       var id = tile.getAttribute("data-item-id");
       var minus = tile.querySelector(".sk-fl-sminus");
       var plus = tile.querySelector(".sk-fl-splus");
-      if (plus) plus.addEventListener("click", function { state.qtys[id] = Math.min(10, (state.qtys[id] || 0) + 1); setErr(""); renderAllWorkbenches; });
-      if (minus) minus.addEventListener("click", function { state.qtys[id] = Math.max(0, (state.qtys[id] || 0) - 1); renderAllWorkbenches; });
+      if (plus) plus.addEventListener("click", function () { state.qtys[id] = Math.min(10, (state.qtys[id] || 0) + 1); setErr(""); renderAllWorkbenches(); });
+      if (minus) minus.addEventListener("click", function () { state.qtys[id] = Math.max(0, (state.qtys[id] || 0) - 1); renderAllWorkbenches(); });
     });
 
     var clearBtn = wb.querySelector(".sk-fl-clear-btn");
-    if (clearBtn) clearBtn.addEventListener("click", function { state.qtys = {}; renderAllWorkbenches; });
+    if (clearBtn) clearBtn.addEventListener("click", function () { state.qtys = {}; renderAllWorkbenches(); });
 
     wb.querySelectorAll(".sk-fl-choice-btn").forEach(function (btn) {
-      btn.addEventListener("click", function {
+      btn.addEventListener("click", function () {
         var grp = btn.parentNode.getAttribute("data-choice-group");
         if (grp === "propType") state.propType = btn.getAttribute("data-val");
         if (grp === "timing") state.timing = btn.getAttribute("data-val");
-        renderAllWorkbenches;
+        renderAllWorkbenches();
       });
     });
 
     wb.querySelectorAll("[data-field]").forEach(function (inp) {
-      inp.addEventListener("input", function { state[inp.getAttribute("data-field")] = inp.value; setErr(""); renderAllWorkbenches; });
+      inp.addEventListener("input", function () { state[inp.getAttribute("data-field")] = inp.value; setErr(""); renderAllWorkbenches(); });
     });
 
     wb.querySelectorAll(".sk-fl-step-node").forEach(function (node) {
-      node.addEventListener("click", function {
+      node.addEventListener("click", function () {
         var target = Number(node.getAttribute("data-step-nav"));
-        if (target < state.step) { state.step = target; setErr(""); renderAllWorkbenches; }
+        if (target < state.step) { state.step = target; setErr(""); renderAllWorkbenches(); }
       });
     });
 
     var backBtn = wb.querySelector(".sk-fl-back-btn");
     var nextBtn = wb.querySelector(".sk-fl-next-btn");
-    if (backBtn) backBtn.addEventListener("click", function { if (state.step > 1) { state.step--; setErr(""); renderAllWorkbenches; } });
+    if (backBtn) backBtn.addEventListener("click", function () { if (state.step > 1) { state.step--; setErr(""); renderAllWorkbenches(); } });
 
-    if (nextBtn) nextBtn.addEventListener("click", function {
-      var t = calcTotals;
+    if (nextBtn) nextBtn.addEventListener("click", function () {
+      var t = calcTotals();
       if (state.step === 1) {
         if (t.totalItems === 0) return setErr("Please add at least 1 floor or exterior service.");
-        state.step = 2; setErr(""); renderAllWorkbenches; return;
+        state.step = 2; setErr(""); renderAllWorkbenches(); return;
       }
       if (state.step === 2) {
-        if (!state.address.trim) return setErr("Please enter your Sydney property address.");
-        state.step = 3; setErr(""); renderAllWorkbenches; return;
+        if (!state.address.trim()) return setErr("Please enter your Sydney property address.");
+        state.step = 3; setErr(""); renderAllWorkbenches(); return;
       }
-      if (!state.name.trim) return setErr("Please enter your full name.");
-      if (!state.phone.trim) return setErr("Please enter your phone number.");
-      if (!state.email.trim || state.email.indexOf("@") === -1) return setErr("Please enter a valid email address.");
+      if (!state.name.trim()) return setErr("Please enter your full name.");
+      if (!state.phone.trim()) return setErr("Please enter your phone number.");
+      if (!state.email.trim() || state.email.indexOf("@") === -1) return setErr("Please enter a valid email address.");
 
       setErr("");
       nextBtn.disabled = true; nextBtn.textContent = "Sending...";
 
-      var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
       var payload = {
         timestamp: sydneyTime,
         source: "Hard Floors & Exterior Workbench (" + (wb.getAttribute("data-fl-wb") || "page") + ")",
@@ -1569,14 +1569,14 @@
         floor_fee: 0,
         van_parking: state.timing,
         when_needed: state.date || state.timing,
-        address: state.address.trim,
-        additional_info: state.notes.trim || "None provided",
+        address: state.address.trim(),
+        additional_info: state.notes.trim() || "None provided",
         subtotal_ex_gst: t.exGst,
         gst_amount: t.gst,
         total_incl_gst: t.inclGst,
-        full_name: state.name.trim,
-        phone: state.phone.trim,
-        email: state.email.trim,
+        full_name: state.name.trim(),
+        phone: state.phone.trim(),
+        email: state.email.trim(),
         page_url: window.location.href
       };
 
@@ -1586,22 +1586,22 @@
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(payload)
       })
-      .then(function {
+      .then(function () {
         workbenches.forEach(function (w) {
           var sh = w.querySelector(".sk-fl-wb-shell");
           var sc = w.querySelector(".sk-fl-success");
           var st = w.querySelector(".sk-fl-success-text");
           if (sh) sh.style.display = "none";
-          if (st) st.textContent = "Thanks " + state.name.trim + "! Your Hard Floors & Exterior estimate ($" + t.exGst + " + GST) has been sent. Our Sydney team will call or SMS you on " + state.phone.trim + " within 15 minutes.";
+          if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Hard Floors & Exterior estimate ($" + t.exGst + " + GST) has been sent. Our Sydney team will call or SMS you on " + state.phone.trim() + " within 15 minutes.";
           if (sc) sc.classList.add("is-active");
         });
       })
-      .catch(function { setErr("Unable to send right now. Please call 02 9070 3139."); })
-      .finally(function { nextBtn.disabled = false; renderAllWorkbenches; });
+      .catch(function () { setErr("Unable to send right now. Please call 02 9070 3139."); })
+      .finally(function () { nextBtn.disabled = false; renderAllWorkbenches(); });
     });
 
     var resetBtn = wb.querySelector(".sk-fl-reset-btn");
-    if (resetBtn) resetBtn.addEventListener("click", function {
+    if (resetBtn) resetBtn.addEventListener("click", function () {
       state.step = 1; state.qtys = {};
       workbenches.forEach(function (w) {
         var sh = w.querySelector(".sk-fl-wb-shell");
@@ -1609,7 +1609,7 @@
         if (sh) sh.style.display = "block";
         if (sc) sc.classList.remove("is-active");
       });
-      renderAllWorkbenches;
+      renderAllWorkbenches();
     });
   });
 
@@ -1636,11 +1636,11 @@
   }
 
   svc5Pills.forEach(function (pill) {
-    pill.addEventListener("click", function {
+    pill.addEventListener("click", function () {
       var target = pill.getAttribute("data-svc5-filter") || "all";
       highlightSvc5(target);
       if (target !== "all" && VALID_CATS.indexOf(target) >= 0) {
-        state.activeCat = target; state.step = 1; renderAllWorkbenches;
+        state.activeCat = target; state.step = 1; renderAllWorkbenches();
       }
     });
   });
@@ -1650,7 +1650,7 @@
     if (!btn) return;
     var cat = btn.getAttribute("data-select-cat");
     if (cat && VALID_CATS.indexOf(cat) >= 0) {
-      state.activeCat = cat; state.step = 1; renderAllWorkbenches;
+      state.activeCat = cat; state.step = 1; renderAllWorkbenches();
     }
   });
 
@@ -1668,7 +1668,7 @@
   var mtxDry = document.getElementById("sk-mtx-dry");
   var mtxSafe = document.getElementById("sk-mtx-safe");
   mtxTabs.forEach(function (tab) {
-    tab.addEventListener("click", function {
+    tab.addEventListener("click", function () {
       var idx = Number(tab.getAttribute("data-mtx-idx") || 0);
       var d = MTX_DATA[idx] || MTX_DATA[0];
       mtxTabs.forEach(function (t) { t.classList.toggle("is-active", t === tab); });
@@ -1704,11 +1704,11 @@
     if (baLine) baLine.style.left = pct + "%";
   }
   if (baRange) {
-    baRange.addEventListener("input", function { setBaSplit(baRange.value); });
-    baRange.addEventListener("change", function { setBaSplit(baRange.value); });
+    baRange.addEventListener("input", function () { setBaSplit(baRange.value); });
+    baRange.addEventListener("change", function () { setBaSplit(baRange.value); });
   }
   baPills.forEach(function (pill) {
-    pill.addEventListener("click", function {
+    pill.addEventListener("click", function () {
       var idx = Number(pill.getAttribute("data-ba-idx") || 0);
       var item = BA_DATA[idx] || BA_DATA[0];
       baPills.forEach(function (p) { p.classList.toggle("is-active", p === pill); });
@@ -1742,7 +1742,7 @@
     fqItems.forEach(function (item, idx) {
       var btn = item.querySelector(".sk-fq-btn");
       if (!btn) return;
-      btn.addEventListener("click", function {
+      btn.addEventListener("click", function () {
         var isMob = window.innerWidth <= 900;
         if (isMob && item.classList.contains("is-active")) {
           item.classList.remove("is-active");
@@ -1768,29 +1768,29 @@
   /* 6. NAVBAR ?sub= & HASH DEEP-LINKING */
   function applyNavbarRoute(shouldScroll) {
     try {
-      var subParam = (new URLSearchParams(window.location.search).get("sub") || "").toLowerCase;
+      var subParam = (new URLSearchParams(window.location.search).get("sub") || "").toLowerCase();
       var hashId = (window.location.hash || "").replace(/^#/, "");
       var matched = "";
       if (VALID_CATS.indexOf(subParam) >= 0) matched = subParam;
       else Object.keys(CAT_SECTION_MAP).forEach(function (k) { if (CAT_SECTION_MAP[k] === hashId) matched = k; });
 
       if (matched) {
-        state.activeCat = matched; state.step = 1; renderAllWorkbenches;
+        state.activeCat = matched; state.step = 1; renderAllWorkbenches();
         if (CAT_SECTION_MAP[matched]) {
           highlightSvc5(matched);
           if (shouldScroll) {
             var el = document.getElementById(CAT_SECTION_MAP[matched]);
-            if (el) setTimeout(function { el.scrollIntoView({ behavior: "smooth", block: "center" }); }, 140);
+            if (el) setTimeout(function () { el.scrollIntoView({ behavior: "smooth", block: "center" }); }, 140);
           }
         }
       }
     } catch (_) {}
   }
 
-  renderAllWorkbenches;
+  renderAllWorkbenches();
   applyNavbarRoute(true);
-  window.addEventListener("hashchange", function { applyNavbarRoute(false); });
-});
+  window.addEventListener("hashchange", function () { applyNavbarRoute(false); });
+})();
 </script>
 
 <!-- SK-QUOTE-ONLY-JS-START -->
@@ -1927,15 +1927,15 @@
   }
 </style>
 <script>
-(function {
+(function () {
   "use strict";
   var UNIFIED_URL = "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
   var LEGACY_URL = "https://script.google.com/macros/s/AKfycbygDrXIi56UaiA8vpsWlFfyMJY83-yPQtARMHtruOS3OaCjbfzSkbCc9uBWVD4X7Mw/exec";
   var DIVISION_NAME = "Hard Floors & Exterior";
   var SERVICE_SECTION = "Hard Floors & Exterior";
 
-  function getTodayISO {
-    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date);
+  function getTodayISO() {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
     var v = {}; parts.forEach(function (p) { v[p.type] = p.value; });
     return v.year + "-" + v.month + "-" + v.day;
   }
@@ -1944,7 +1944,7 @@
     return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : "";
   }
   function parseManualDate(txt) {
-    var raw = (txt || "").trim;
+    var raw = (txt || "").trim();
     var dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
     var ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
     var d, m, y;
@@ -1952,7 +1952,7 @@
     else if (ymd) { y = Number(ymd[1]); m = Number(ymd[2]); d = Number(ymd[3]); }
     else return null;
     if (y < 1000 || y > 9999 || m < 1 || m > 12) return null;
-    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate;
+    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate();
     if (d < 1 || d > maxD) return null;
     return String(y).padStart(4, "0") + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   }
@@ -1995,7 +1995,7 @@
       svcDd.classList.toggle("is-open", open);
       svcTrigger.setAttribute("aria-expanded", open ? "true" : "false");
     }
-    function syncUI {
+    function syncUI() {
       var val = svcSelect ? svcSelect.value : "";
       var opt = svcSelect ? svcSelect.options[svcSelect.selectedIndex] : null;
       var start = opt ? Number(opt.getAttribute("data-start") || 0) : 0;
@@ -2029,14 +2029,14 @@
           b.setAttribute("role", "option");
           b.setAttribute("data-value", opt.value);
           var l = document.createElement("span");
-          l.textContent = opt.textContent.trim;
+          l.textContent = opt.textContent.trim();
           var r = document.createElement("span");
           r.className = "sk-hq-opt-rate";
           r.textContent = "from $" + (opt.getAttribute("data-start") || "0");
           b.appendChild(l); b.appendChild(r);
-          b.addEventListener("click", function {
+          b.addEventListener("click", function () {
             svcSelect.value = opt.value;
-            syncUI;
+            syncUI();
             if (errEl) errEl.classList.remove("is-visible");
             setOpen(false);
           });
@@ -2044,29 +2044,29 @@
           svcPanel.appendChild(b);
         });
       });
-      svcTrigger.addEventListener("click", function { setOpen(!svcDd.classList.contains("is-open")); });
+      svcTrigger.addEventListener("click", function () { setOpen(!svcDd.classList.contains("is-open")); });
       document.addEventListener("click", function (e) { if (svcDd && !svcDd.contains(e.target)) setOpen(false); });
     }
 
     if (datePickerInp && dateManualInp) {
-      datePickerInp.min = getTodayISO;
-      datePickerInp.addEventListener("change", function {
+      datePickerInp.min = getTodayISO();
+      datePickerInp.addEventListener("change", function () {
         if (datePickerInp.value) dateManualInp.value = formatDisplayDate(datePickerInp.value);
         if (errEl) errEl.classList.remove("is-visible");
       });
-      dateManualInp.addEventListener("input", function {
+      dateManualInp.addEventListener("input", function () {
         var p = parseManualDate(dateManualInp.value);
-        if (p && p >= getTodayISO) datePickerInp.value = p;
+        if (p && p >= getTodayISO()) datePickerInp.value = p;
         if (errEl) errEl.classList.remove("is-visible");
       });
-      if (dateIcon) dateIcon.addEventListener("click", function {
-        datePickerInp.min = getTodayISO;
-        if (typeof datePickerInp.showPicker === "function") { try { datePickerInp.showPicker; } catch (e) {} }
+      if (dateIcon) dateIcon.addEventListener("click", function () {
+        datePickerInp.min = getTodayISO();
+        if (typeof datePickerInp.showPicker === "function") { try { datePickerInp.showPicker(); } catch (e) {} }
       });
     }
 
     if (locBtn && addrInp) {
-      locBtn.addEventListener("click", function {
+      locBtn.addEventListener("click", function () {
         if (!navigator.geolocation) {
           if (addrStat) { addrStat.textContent = "Geolocation not supported. Enter your address manually."; addrStat.className = "sk-hq-astat is-visible is-error"; }
           return;
@@ -2075,7 +2075,7 @@
         if (addrStat) { addrStat.textContent = "Detecting your Sydney address..."; addrStat.className = "sk-hq-astat is-visible"; }
         navigator.geolocation.getCurrentPosition(function (pos) {
           fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + pos.coords.latitude + "&lon=" + pos.coords.longitude + "&addressdetails=1")
-            .then(function (r) { return r.json; })
+            .then(function (r) { return r.json(); })
             .then(function (d) {
               var a = (d && d.address) || {};
               var st = [a.house_number, a.road].filter(Boolean).join(" ");
@@ -2083,9 +2083,9 @@
               var fmt = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
               if (fmt) { addrInp.value = fmt; if (addrStat) { addrStat.textContent = "Location filled — edit unit/street if needed."; addrStat.className = "sk-hq-astat is-visible"; } }
             })
-            .catch(function { if (addrStat) { addrStat.textContent = "Couldn't detect address. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; } })
-            .finally(function { locBtn.disabled = false; });
-        }, function {
+            .catch(function () { if (addrStat) { addrStat.textContent = "Couldn't detect address. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; } })
+            .finally(function () { locBtn.disabled = false; });
+        }, function () {
           locBtn.disabled = false;
           if (addrStat) { addrStat.textContent = "Location access denied. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; }
         }, { timeout: 9000 });
@@ -2094,33 +2094,33 @@
 
     function fail(msg, el) {
       if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
-      if (el && el.focus) el.focus;
+      if (el && el.focus) el.focus();
     }
 
     form.addEventListener("submit", function (e) {
-      e.preventDefault;
+      e.preventDefault();
       if (hpInp && hpInp.value) return;
-      var sv = svcSelect ? svcSelect.value.trim : "";
-      var nm = nameInp ? nameInp.value.trim : "";
-      var ph = phoneInp ? phoneInp.value.trim : "";
-      var em = emailInp ? emailInp.value.trim : "";
-      var dtRaw = dateManualInp ? dateManualInp.value.trim : "";
+      var sv = svcSelect ? svcSelect.value.trim() : "";
+      var nm = nameInp ? nameInp.value.trim() : "";
+      var ph = phoneInp ? phoneInp.value.trim() : "";
+      var em = emailInp ? emailInp.value.trim() : "";
+      var dtRaw = dateManualInp ? dateManualInp.value.trim() : "";
       var dtIso = parseManualDate(dtRaw) || (datePickerInp ? datePickerInp.value : "");
-      var ad = addrInp ? addrInp.value.trim : "";
-      var nt = detailsInp ? detailsInp.value.trim : "";
+      var ad = addrInp ? addrInp.value.trim() : "";
+      var nt = detailsInp ? detailsInp.value.trim() : "";
 
       if (!sv) return fail("Please choose a service.", svcTrigger);
       if (!nm) return fail("Please enter your name.", nameInp);
       if (!ph) return fail("Please enter your phone number.", phoneInp);
       if (!em || em.indexOf("@") === -1) return fail("Please enter a valid email address.", emailInp);
-      if (!dtIso || dtIso < getTodayISO) return fail("Please select today or a future date (DD/MM/YYYY).", dateManualInp);
+      if (!dtIso || dtIso < getTodayISO()) return fail("Please select today or a future date (DD/MM/YYYY).", dateManualInp);
       if (!ad) return fail("Please enter your Sydney address.", addrInp);
 
       var opt = svcSelect.options[svcSelect.selectedIndex];
       var base = opt ? Number(opt.getAttribute("data-start") || 0) : 0;
       var gst = Number((base * 0.1).toFixed(2));
       var inclGst = Number((base + gst).toFixed(2));
-      var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
 
       if (errEl) errEl.classList.remove("is-visible");
       subBtn.disabled = true; subBtn.textContent = "Sending...";
@@ -2156,23 +2156,23 @@
         reqs.push(fetch(LEGACY_URL, {
           method: "POST", mode: "no-cors",
           body: new URLSearchParams({ service: sv, name: nm, phone: ph, email: em, preferred_date: dtIso, address: ad, details: nt || "None provided", page_url: window.location.href })
-        }).catch(function {}));
+        }).catch(function () {}));
       }
 
       Promise.all(reqs)
-        .then(function {
+        .then(function () {
           form.style.display = "none";
           if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
           if (doneBox) doneBox.classList.add("is-visible");
         })
-        .catch(function { fail("Unable to send right now. Please call 02 9070 3139.", subBtn); })
-        .finally(function { subBtn.disabled = false; subBtn.textContent = "Get My Instant Quote →"; });
+        .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", subBtn); })
+        .finally(function () { subBtn.disabled = false; subBtn.textContent = "Get My Instant Quote →"; });
     });
 
-    if (resetBtn) resetBtn.addEventListener("click", function {
-      form.reset;
+    if (resetBtn) resetBtn.addEventListener("click", function () {
+      form.reset();
       if (svcSelect) svcSelect.value = "";
-      syncUI;
+      syncUI();
       if (doneBox) doneBox.classList.remove("is-visible");
       form.style.display = "block";
     });
@@ -2189,13 +2189,13 @@
       for (var i = 0; i < item.select.options.length; i++) {
         if (item.select.options[i].getAttribute("data-cat-key") === cat) {
           item.select.selectedIndex = i;
-          item.sync;
+          item.sync();
           break;
         }
       }
     });
   });
-});
+})();
 </script>
 <!-- SK-QUOTE-ONLY-JS-END -->
 
@@ -2261,3 +2261,121 @@
   }
 </style>
 <!-- SK-CAT4-LEFT-FINAL-END -->
+
+<!-- SK-SVC-TC-MODAL-START -->
+<style>
+  #sk-fl-tc-backdrop {
+    position: fixed; inset: 0; z-index: 2147483646;
+    background: rgba(2, 28, 27, 0.72);
+    backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+    display: none; align-items: center; justify-content: center;
+    padding: 18px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  #sk-fl-tc-backdrop.is-open { display: flex; }
+  #sk-fl-tc-backdrop *, #sk-fl-tc-backdrop *::before, #sk-fl-tc-backdrop *::after { box-sizing: border-box; }
+  .sk-stc-modal {
+    width: 100%; max-width: 680px; max-height: 86vh; background: #ffffff;
+    border-radius: 22px; overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 30px 70px rgba(2, 28, 27, 0.48);
+    border: 1.5px solid rgba(255, 210, 63, 0.48);
+    animation: sk-stc-pop 0.16s ease-out;
+  }
+  @keyframes sk-stc-pop { from { opacity: 0; transform: scale(0.96) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+  .sk-stc-head {
+    background: linear-gradient(135deg, #021c1b 0%, #074443 100%);
+    padding: 18px 22px; display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; border-bottom: 2px solid #ffd23f;
+  }
+  .sk-stc-eyebrow { display: block; font-size: 10.5px; font-weight: 900; letter-spacing: 0.09em; text-transform: uppercase; color: #ffd23f; margin-bottom: 3px; }
+  .sk-stc-title { margin: 0; font-size: clamp(17px, 2.2vw, 21px); font-weight: 900; color: #ffffff; letter-spacing: -0.02em; }
+  .sk-stc-close {
+    width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.1); color: #ffffff; font-size: 20px; line-height: 1;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-stc-close:hover { background: rgba(255,210,63,0.22); border-color: #ffd23f; color: #ffd23f; }
+  .sk-stc-body { padding: 20px 22px; overflow-y: auto; color: #1e293b; font-size: 13.8px; line-height: 1.62; }
+  .sk-stc-sec { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+  .sk-stc-sec:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .sk-stc-sec h4 { margin: 0 0 7px; font-size: 15px; font-weight: 900; color: #032524; }
+  .sk-stc-sec p { margin: 0 0 8px; }
+  .sk-stc-sec p:last-child { margin-bottom: 0; }
+  .sk-stc-foot {
+    padding: 14px 22px; background: #f8fafc; border-top: 1px solid #e2e8f0;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .sk-stc-foot a { font-size: 12.5px; font-weight: 700; color: #0a5f5e; text-decoration: underline; }
+  .sk-stc-ok {
+    padding: 10px 22px; border: none; border-radius: 999px;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%);
+    color: #032524; font-size: 13.5px; font-weight: 900; cursor: pointer;
+    box-shadow: 0 6px 16px rgba(255,159,28,0.3);
+  }
+  .sk-stc-ok:hover { filter: brightness(1.04); }
+</style>
+
+<div id="sk-fl-tc-backdrop" role="dialog" aria-modal="true" aria-labelledby="sk-fl-tc-heading" aria-hidden="true">
+  <div class="sk-stc-modal">
+    <div class="sk-stc-head">
+      <div>
+        <span class="sk-stc-eyebrow">Squeaky Kleaners • Greater Sydney</span>
+        <h3 id="sk-fl-tc-heading" class="sk-stc-title">Hard Floors, Tile &amp; Exterior Terms &amp; Conditions</h3>
+      </div>
+      <button type="button" class="sk-stc-close" id="sk-fl-tc-close" aria-label="Close Terms">&times;</button>
+    </div>
+    <div class="sk-stc-body">
+      <div class="sk-stc-sec">
+        <h4>1. Sealer Curing Period</h4>
+        <p>Polymer floor sealers, acrylic finishes, and penetrating grout sealers require 2 to 4 hours (or up to 12 hours in high humidity) of complete foot-traffic restriction to cure properly. Squeaky Kleaners is not responsible for footprints, scuff marks, water spots, or finish defects caused by anyone walking on freshly sealed floors prior to full curing.</p>
+      </div>
+      <div class="sk-stc-sec">
+        <h4>2. Existing Surface &amp; Grout Defects</h4>
+        <p>Tile and grout hydro-cleaning, vinyl stripping, and high-pressure concrete/driveway washing remove surface contaminants and embedded grime, but cannot repair cracked tiles, hollow/drummy tiles, missing grout, deteriorated silicone joints, efflorescence rising from sub-slab moisture, or flaking paint.</p>
+      </div>
+      <div class="sk-stc-sec">
+        <h4>3. External Water Supply &amp; Power Access</h4>
+        <p>High-pressure exterior cleaning requires access to a functioning external mains water tap providing standard Sydney residential water pressure, along with safe access to standard power outlets for indoor rotary floor scrubbing and sealing.</p>
+      </div>
+      <div class="sk-stc-sec">
+        <h4>4. On-Site Quote Confirmation &amp; GST</h4>
+        <p>Our technician will confirm total square metre area, existing sealer layers, and exact scope on-site before commencing work. All published and quoted rates are plus 10% GST with an official tax invoice provided.</p>
+      </div>
+    </div>
+    <div class="sk-stc-foot">
+      <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-12" target="_blank" rel="noopener">Open full Terms &amp; Conditions ↗</a>
+      <button type="button" class="sk-stc-ok" id="sk-fl-tc-ok">I Understand — Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var backdrop = document.getElementById("sk-fl-tc-backdrop");
+  var closeBtn = document.getElementById("sk-fl-tc-close");
+  var okBtn = document.getElementById("sk-fl-tc-ok");
+  if (!backdrop) return;
+
+  function openModal(e) {
+    if (e) e.preventDefault();
+    backdrop.classList.add("is-open");
+    backdrop.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+  function closeModal() {
+    backdrop.classList.remove("is-open");
+    backdrop.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll('.sk-hq-terms a[href*="terms-and-conditions"]').forEach(function (link) {
+    link.addEventListener("click", openModal);
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  if (okBtn) okBtn.addEventListener("click", closeModal);
+  backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeModal(); });
+})();
+</script>
+<!-- SK-SVC-TC-MODAL-END -->
