@@ -534,7 +534,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
           <span class="sk-top-sep">•</span>
           <span class="sk-top-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> <b>100% Bond-Back Inspection Guarantee</b> (72-Hr Free Re-Clean)</span>
           <span class="sk-top-sep">•</span>
-          <span class="sk-top-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call <a href="tel:0290703139" class="sk-top-link">Call Us</a> • <a href="sms:0420141070" class="sk-top-link">SMS</a></span>
+          <span class="sk-top-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call <a href="tel:0290703139" class="sk-top-link">02 9070 3139</a> • <a href="sms:0420141070" class="sk-top-link">SMS</a></span>
         </div>
         <div class="sk-marquee-group" aria-hidden="true">
           <span class="sk-top-item"><span class="sk-pulse-dot"></span> <b>Sydney-Wide Mobile Dispatch</b> • 7 Days</span>
@@ -545,7 +545,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
           <span class="sk-top-sep">•</span>
           <span class="sk-top-item"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> <b>100% Bond-Back Inspection Guarantee</b> (72-Hr Free Re-Clean)</span>
           <span class="sk-top-sep">•</span>
-          <span class="sk-top-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call <a href="tel:0290703139" class="sk-top-link">Call Us</a> • <a href="sms:0420141070" class="sk-top-link">SMS</a></span>
+          <span class="sk-top-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call <a href="tel:0290703139" class="sk-top-link">02 9070 3139</a> • <a href="sms:0420141070" class="sk-top-link">SMS</a></span>
         </div>
       </div>
     </div>
@@ -718,7 +718,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
       </nav>
 
       <div class="sk-actions">
-        <a href="tel:0290703139" class="sk-phone-chip" title="Call 02 9070 3139">
+        <a href="tel:0290703139" class="sk-phone-chip" title="02 9070 3139">
           <span class="sk-phone-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
           <div class="sk-phone-details">
             <span class="sk-phone-sub">7 Days • Sydney</span>
@@ -733,7 +733,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
           <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           <span>Instant Quote</span>
         </a>
-        <a href="tel:0290703139" class="sk-mob-call-btn" aria-label="Call 02 9070 3139"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+        <a href="tel:0290703139" class="sk-mob-call-btn" aria-label="02 9070 3139"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#ffd23f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
         <button class="sk-toggle" id="sk-drawer-open-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sk-mobile-drawer">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#032524" stroke-width="2.3" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
@@ -910,7 +910,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
   </div>
 
   <div class="sk-drawer-foot">
-    <a href="tel:0290703139" class="sk-drawer-call">Call Us</a>
+    <a href="tel:0290703139" class="sk-drawer-call">02 9070 3139</a>
     <a href="/get-a-quote/" class="sk-drawer-quote">Instant Quote</a>
     <div class="sk-drawer-sms-row">Photo <a href="sms:0420141070">SMS</a> Dispatch • $10M Insured</div>
   </div>
@@ -918,7 +918,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
 
 <!-- data-* attributes stop WP Rocket / LiteSpeed / Autoptimize / SG Optimizer / Cloudflare from delaying this script -->
 <script data-cfasync="false" data-no-optimize="1" data-no-defer="1" data-no-minify="1" data-rocket-exclude>
-(function () {
+(function {
   var header = document.getElementById('sk-header');
   if (!header) return;
 
@@ -926,18 +926,18 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
   var backdrop = document.getElementById('sk-drawer-backdrop');
 
   // Remove duplicate instances if cached across templates/pages
-  document.querySelectorAll('#sk-header').forEach(function (h) { if (h !== header) h.remove(); });
-  document.querySelectorAll('#sk-mobile-drawer').forEach(function (d) { if (d !== drawer) d.remove(); });
+  document.querySelectorAll('#sk-header').forEach(function (h) { if (h !== header) h.remove; });
+  document.querySelectorAll('#sk-mobile-drawer').forEach(function (d) { if (d !== drawer) d.remove; });
 
-  function isEditorMode() {
+  function isEditorMode {
     return Boolean(
       (document.body && (document.body.classList.contains('elementor-editor-active') || document.body.classList.contains('elementor-editor-preview'))) ||
       window.location.search.indexOf('elementor-preview') !== -1
     );
   }
 
-  function mountToBody() {
-    if (isEditorMode()) return;
+  function mountToBody {
+    if (isEditorMode) return;
     if (document.body && header.parentNode !== document.body) {
       var oldHost = header.closest('.elementor-location-header, header:not(#sk-header), .site-header:not(#sk-header)');
       document.body.insertBefore(header, document.body.firstChild);
@@ -955,9 +955,9 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     }
   }
 
-  function syncBodySpacing() {
-    if (isEditorMode()) return;
-    var rect = header.getBoundingClientRect();
+  function syncBodySpacing {
+    if (isEditorMode) return;
+    var rect = header.getBoundingClientRect;
     var measured = rect && rect.height > 0 ? Math.max(0, Math.round(rect.height) - 1) : 0;
     var fallback = window.innerWidth <= 640 ? 92 : (window.innerWidth <= 1024 ? 98 : 112);
     var pad = (measured > 0 ? measured : fallback) + 'px';
@@ -975,9 +975,9 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     }
   }
 
-  function pin() {
-    if (isEditorMode()) return;
-    mountToBody();
+  function pin {
+    if (isEditorMode) return;
+    mountToBody;
     header.style.setProperty('position', 'fixed', 'important');
     header.style.setProperty('top', '0', 'important');
     header.style.setProperty('left', '0', 'important');
@@ -987,16 +987,16 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     header.style.setProperty('visibility', 'visible', 'important');
     header.style.setProperty('opacity', '1', 'important');
     header.style.setProperty('transform', 'none', 'important');
-    syncBodySpacing();
+    syncBodySpacing;
   }
 
-  pin();
+  pin;
   requestAnimationFrame(pin);
   document.addEventListener('DOMContentLoaded', pin);
-  window.addEventListener('load', function () { pin(); setTimeout(pin, 250); setTimeout(pin, 1000); });
+  window.addEventListener('load', function { pin; setTimeout(pin, 250); setTimeout(pin, 1000); });
   window.addEventListener('pageshow', pin);
 
-  function updateScrollState() {
+  function updateScrollState {
     var y = window.scrollY || window.pageYOffset || 0;
     header.classList.toggle('is-scrolled', y > 24);
     header.style.setProperty('position', 'fixed', 'important');
@@ -1005,7 +1005,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     header.style.setProperty('opacity', '1', 'important');
   }
   window.addEventListener('scroll', updateScrollState, { passive: true });
-  updateScrollState();
+  updateScrollState;
 
   // Desktop services mega menu: hover on desktop, tap/keyboard support
   var menuItem = document.getElementById('sk-services-menu-item');
@@ -1017,28 +1017,28 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     menuItem.classList.toggle('is-mega-open', open);
     if (dropLink) dropLink.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
-  function openMega() { clearTimeout(closeTimer); setMega(true); }
-  function scheduleCloseMega() { clearTimeout(openTimer); closeTimer = setTimeout(function () { setMega(false); }, 180); }
+  function openMega { clearTimeout(closeTimer); setMega(true); }
+  function scheduleCloseMega { clearTimeout(openTimer); closeTimer = setTimeout(function { setMega(false); }, 180); }
 
   if (menuItem) {
-    menuItem.addEventListener('mouseenter', function () {
+    menuItem.addEventListener('mouseenter', function {
       if (window.innerWidth > 1024) { clearTimeout(closeTimer); openTimer = setTimeout(openMega, 60); }
     });
-    menuItem.addEventListener('mouseleave', function () {
-      if (window.innerWidth > 1024) scheduleCloseMega();
+    menuItem.addEventListener('mouseleave', function {
+      if (window.innerWidth > 1024) scheduleCloseMega;
     });
     if (dropLink) {
       dropLink.addEventListener('click', function (e) {
         var isTouch = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
         if (isTouch && window.innerWidth > 1024 && !menuItem.classList.contains('is-mega-open')) {
-          e.preventDefault();
-          openMega();
+          e.preventDefault;
+          openMega;
         }
       });
       dropLink.addEventListener('keydown', function (e) {
         if ((e.key === 'ArrowDown' || e.key === ' ') && window.innerWidth > 1024) {
-          e.preventDefault();
-          openMega();
+          e.preventDefault;
+          openMega;
         }
       });
     }
@@ -1057,19 +1057,19 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     drawer.setAttribute('aria-hidden', open ? 'false' : 'true');
     if (openBtn) openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
-  if (openBtn) openBtn.addEventListener('click', function () { setDrawer(true); });
-  if (closeBtn) closeBtn.addEventListener('click', function () { setDrawer(false); });
-  if (backdrop) backdrop.addEventListener('click', function () { setDrawer(false); });
+  if (openBtn) openBtn.addEventListener('click', function { setDrawer(true); });
+  if (closeBtn) closeBtn.addEventListener('click', function { setDrawer(false); });
+  if (backdrop) backdrop.addEventListener('click', function { setDrawer(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setDrawer(false); setMega(false); } });
-  window.addEventListener('resize', function () {
+  window.addEventListener('resize', function {
     if (window.innerWidth > 1024) setDrawer(false);
-    syncBodySpacing();
+    syncBodySpacing;
   }, { passive: true });
 
   if (drawer) {
     // Services top-level dropdown toggle
     drawer.querySelectorAll('.sk-drawer-acc-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
+      btn.addEventListener('click', function {
         var parentAcc = btn.closest('.sk-drawer-acc');
         var isOpen = parentAcc.classList.toggle('is-open');
         btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
@@ -1078,7 +1078,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
 
     // Nested service category dropdowns inside Services (closes sibling categories)
     drawer.querySelectorAll('.sk-drawer-sub-acc-btn').forEach(function (btn) {
-      btn.addEventListener('click', function () {
+      btn.addEventListener('click', function {
         var subAcc = btn.closest('.sk-drawer-sub-acc');
         var willOpen = !subAcc.classList.contains('is-open');
         var container = subAcc.parentNode;
@@ -1095,13 +1095,13 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     });
 
     drawer.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () { setDrawer(false); setMega(false); });
+      a.addEventListener('click', function { setDrawer(false); setMega(false); });
     });
   }
 
   // Close mega-menu cleanly when jumping to an anchor on the same page
   header.querySelectorAll('.sk-mega-dropdown a[href*="#"]').forEach(function (a) {
-    a.addEventListener('click', function () { setMega(false); });
+    a.addEventListener('click', function { setMega(false); });
   });
 
   // Highlight active nav link (Desktop + Mobile Drawer + auto-expand active service category)
@@ -1128,5 +1128,5 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
       });
     }
   } catch (e) {}
-})();
+});
 </script>

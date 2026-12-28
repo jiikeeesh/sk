@@ -757,7 +757,7 @@
 
         <div class="sk-hm-hero-actions">
           <a href="#sk-home-quote" class="sk-hm-btn-primary">Get an Instant Quote →</a>
-          <a href="tel:0290703139" class="sk-hm-btn-ghost">Call Us</a>
+          <a href="tel:0290703139" class="sk-hm-btn-ghost">Call 02 9070 3139</a>
           <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS Us</a>
         </div>
 
@@ -1170,7 +1170,7 @@
         </p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
           <a href="#sk-home-quote" class="sk-hm-btn-primary">Book Your Suburb →</a>
-          <a href="tel:0290703139" style="display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;border:1.5px solid #cbd5e1;color:#032524;font-weight:800;font-size:14.5px;">Call Us</a>
+          <a href="tel:0290703139" style="display:inline-flex;align-items:center;padding:12px 22px;border-radius:999px;border:1.5px solid #cbd5e1;color:#032524;font-weight:800;font-size:14.5px;">Call 02 9070 3139</a>
         </div>
       </div>
 
@@ -1330,7 +1330,7 @@
               <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
             </button>
             <div class="sk-fq-mobile-answer">
-              Yes. Squeaky Kleaners Pty Ltd (ABN 69 671 705 552) carries $10 Million Public Liability Insurance, deploys national police-checked technicians, and emails official ABN GST tax invoices accepted by all Sydney agencies.
+              Yes. Squeaky Kleaners Pty Ltd carries $10 Million Public Liability Insurance, deploys national police-checked technicians, and emails official ABN GST tax invoices accepted by all Sydney agencies.
               <div><span class="sk-fq-mobile-fact">$10M Insured • Police Checked • ABN GST Invoice</span></div>
             </div>
           </div>
@@ -1357,7 +1357,7 @@
             <p class="sk-fq-foot-label">Ready to lock in your Sydney dispatch slot?</p>
             <div class="sk-fq-foot-btns">
               <a href="#sk-home-quote" class="sk-fq-cta-quote">Get Instant Quote ↑</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
             </div>
           </div>
         </aside>
@@ -1367,7 +1367,7 @@
         <p class="sk-fq-foot-label">Ready to lock in your Sydney dispatch slot?</p>
         <div class="sk-fq-foot-btns">
           <a href="#sk-home-quote" class="sk-fq-cta-quote">Get Instant Quote ↑</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
         </div>
       </div>
     </div>
@@ -1388,7 +1388,7 @@
           <li><i>✓</i><span>Official ABN GST tax invoice emailed immediately upon job completion</span></li>
         </ul>
         <div class="sk-hm-final-btns">
-          <a href="tel:0290703139" class="sk-hm-btn-primary">Call Us</a>
+          <a href="tel:0290703139" class="sk-hm-btn-primary">Call 02 9070 3139</a>
           <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS Us</a>
           <a href="mailto:info@squeakykleaners.com.au" class="sk-hm-btn-ghost">Email Us</a>
         </div>
@@ -1581,7 +1581,7 @@
 </div>
 
 <script>
-(function () {
+(function {
   "use strict";
 
   /* 1. HERO VIDEO AUTOPLAY (DESKTOP) */
@@ -1589,7 +1589,7 @@
   if (bgVid && window.innerWidth > 768) {
     bgVid.muted = true;
     bgVid.playsInline = true;
-    bgVid.play().catch(function () {});
+    bgVid.play.catch(function {});
   }
 
   /* 2. VISUAL SERVICE STUDIO (REPLACES CAROUSEL — ALL 30 REAL PHOTOS PRESERVED) */
@@ -1742,7 +1742,7 @@
   }
 
   studioTabs.forEach(function (tab) {
-    tab.addEventListener("click", function () {
+    tab.addEventListener("click", function {
       var key = tab.getAttribute("data-cat") || "main";
       studioTabs.forEach(function (t) {
         var isA = t === tab;
@@ -1760,8 +1760,8 @@
   var LEGACY_HOME_SCRIPT_URL =
     "https://script.google.com/macros/s/AKfycbygDrXIi56UaiA8vpsWlFfyMJY83-yPQtARMHtruOS3OaCjbfzSkbCc9uBWVD4X7Mw/exec";
 
-  function getTodayISO() {
-    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+  function getTodayISO {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date);
     var v = {};
     parts.forEach(function (p) { v[p.type] = p.value; });
     return v.year + "-" + v.month + "-" + v.day;
@@ -1771,7 +1771,7 @@
     return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : "";
   }
   function parseManualDate(txt) {
-    var raw = (txt || "").trim();
+    var raw = (txt || "").trim;
     var dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
     var ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
     var d, m, y;
@@ -1779,7 +1779,7 @@
     else if (ymd) { y = Number(ymd[1]); m = Number(ymd[2]); d = Number(ymd[3]); }
     else return null;
     if (y < 1000 || y > 9999 || m < 1 || m > 12) return null;
-    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate;
     if (d < 1 || d > maxD) return null;
     return String(y).padStart(4, "0") + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   }
@@ -1828,7 +1828,7 @@
       svcTrigger.setAttribute("aria-expanded", open ? "true" : "false");
     }
 
-    function updateEstimateAndAddons() {
+    function updateEstimateAndAddons {
       if (!svcSelect) return;
       var val = svcSelect.value;
       var opt = svcSelect.options[svcSelect.selectedIndex];
@@ -1852,7 +1852,7 @@
       }
     }
 
-    function syncServiceUI() {
+    function syncServiceUI {
       var val = svcSelect ? svcSelect.value : "";
       if (svcTriggerText) {
         svcTriggerText.textContent = val || "Choose a Service...";
@@ -1863,7 +1863,7 @@
         btn.classList.toggle("is-selected", m);
         btn.setAttribute("aria-selected", m ? "true" : "false");
       });
-      updateEstimateAndAddons();
+      updateEstimateAndAddons;
     }
 
     if (svcSelect && svcPanel && svcTrigger) {
@@ -1884,16 +1884,16 @@
           btn.setAttribute("data-value", opt.value);
 
           var lbl = document.createElement("span");
-          lbl.textContent = opt.textContent.trim();
+          lbl.textContent = opt.textContent.trim;
           var rt = document.createElement("span");
           rt.className = "sk-svc-opt-rate";
           rt.textContent = "from $" + (opt.getAttribute("data-start") || "0");
           btn.appendChild(lbl);
           btn.appendChild(rt);
 
-          btn.addEventListener("click", function () {
+          btn.addEventListener("click", function {
             svcSelect.value = opt.value;
-            syncServiceUI();
+            syncServiceUI;
             if (errEl) errEl.classList.remove("is-visible");
             setDropdownOpen(false);
           });
@@ -1903,7 +1903,7 @@
         svcPanel.appendChild(gWrap);
       });
 
-      svcTrigger.addEventListener("click", function () {
+      svcTrigger.addEventListener("click", function {
         setDropdownOpen(!svcDropdown.classList.contains("is-open"));
       });
       document.addEventListener("click", function (e) {
@@ -1916,18 +1916,18 @@
 
     /* Cross-Browser Working Calendar */
     if (datePickerInp && dateManualInp) {
-      datePickerInp.min = getTodayISO();
-      function openCal() {
-        datePickerInp.min = getTodayISO();
+      datePickerInp.min = getTodayISO;
+      function openCal {
+        datePickerInp.min = getTodayISO;
         if (typeof datePickerInp.showPicker === "function") {
-          try { datePickerInp.showPicker(); return; } catch (_) {}
+          try { datePickerInp.showPicker; return; } catch (_) {}
         }
-        datePickerInp.focus();
+        datePickerInp.focus;
       }
-      if (dateIconWrap) dateIconWrap.addEventListener("click", function (e) { if (e.target !== datePickerInp) openCal(); });
+      if (dateIconWrap) dateIconWrap.addEventListener("click", function (e) { if (e.target !== datePickerInp) openCal; });
       datePickerInp.addEventListener("click", openCal);
 
-      function syncCal() {
+      function syncCal {
         if (datePickerInp.value && /^\d{4}-\d{2}-\d{2}$/.test(datePickerInp.value)) {
           dateManualInp.value = formatDisplayDate(datePickerInp.value);
         }
@@ -1935,9 +1935,9 @@
       }
       datePickerInp.addEventListener("change", syncCal);
       datePickerInp.addEventListener("input", syncCal);
-      dateManualInp.addEventListener("input", function () {
+      dateManualInp.addEventListener("input", function {
         var parsed = parseManualDate(dateManualInp.value);
-        if (parsed && parsed >= getTodayISO()) datePickerInp.value = parsed;
+        if (parsed && parsed >= getTodayISO) datePickerInp.value = parsed;
         if (errEl) errEl.classList.remove("is-visible");
       });
     }
@@ -1945,7 +1945,7 @@
     /* GPS Use My Location */
     if (useLocBtn && addressInp) {
       var origBtnHtml = useLocBtn.innerHTML;
-      useLocBtn.addEventListener("click", function () {
+      useLocBtn.addEventListener("click", function {
         if (!navigator.geolocation) {
           if (addrStatus) { addrStatus.textContent = "Location not supported — enter address manually."; addrStatus.classList.add("is-visible", "is-error"); }
           return;
@@ -1956,7 +1956,7 @@
         navigator.geolocation.getCurrentPosition(
           function (pos) {
             fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
-              .then(function (r) { return r.json(); })
+              .then(function (r) { return r.json; })
               .then(function (d) {
                 var a = (d && d.address) || {};
                 var st = [a.house_number, a.road].filter(Boolean).join(" ");
@@ -1965,12 +1965,12 @@
                 addressInp.value = [st, loc].filter(Boolean).join(", ") || (d && d.display_name) || "";
                 if (addrStatus) { addrStatus.textContent = "Location filled — edit unit/street if needed."; addrStatus.classList.add("is-visible"); addrStatus.classList.remove("is-error"); }
               })
-              .catch(function () {
+              .catch(function {
                 if (addrStatus) { addrStatus.textContent = "Could not look up street — enter manually."; addrStatus.classList.add("is-visible", "is-error"); }
               })
-              .finally(function () { useLocBtn.disabled = false; useLocBtn.innerHTML = origBtnHtml; });
+              .finally(function { useLocBtn.disabled = false; useLocBtn.innerHTML = origBtnHtml; });
           },
-          function () {
+          function {
             if (addrStatus) { addrStatus.textContent = "Location permission denied — enter manually."; addrStatus.classList.add("is-visible", "is-error"); }
             useLocBtn.disabled = false;
             useLocBtn.innerHTML = origBtnHtml;
@@ -1982,29 +1982,29 @@
 
     /* Form Submit */
     form.addEventListener("submit", function (e) {
-      e.preventDefault();
+      e.preventDefault;
       if (hpInp && hpInp.value) return;
 
-      var service = svcSelect ? svcSelect.value.trim() : "";
-      var name = nameInp ? nameInp.value.trim() : "";
-      var phone = phoneInp ? phoneInp.value.trim() : "";
-      var email = emailInp ? emailInp.value.trim() : "";
-      var manualDate = dateManualInp ? dateManualInp.value.trim() : "";
+      var service = svcSelect ? svcSelect.value.trim : "";
+      var name = nameInp ? nameInp.value.trim : "";
+      var phone = phoneInp ? phoneInp.value.trim : "";
+      var email = emailInp ? emailInp.value.trim : "";
+      var manualDate = dateManualInp ? dateManualInp.value.trim : "";
       var isoDate = parseManualDate(manualDate);
-      var address = addressInp ? addressInp.value.trim() : "";
-      var details = detailsInp ? detailsInp.value.trim() : "";
+      var address = addressInp ? addressInp.value.trim : "";
+      var details = detailsInp ? detailsInp.value.trim : "";
 
       function fail(msg, el) {
         if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
-        if (el && el.focus) el.focus();
+        if (el && el.focus) el.focus;
       }
 
       if (!service) return fail("Please choose a service.", svcTrigger);
       if (!name) return fail("Please enter your name.", nameInp);
       if (!phone) return fail("Please enter your phone number.", phoneInp);
-      if (!email || !emailInp.checkValidity()) return fail("Please enter a valid email address.", emailInp);
+      if (!email || !emailInp.checkValidity) return fail("Please enter a valid email address.", emailInp);
       if (!manualDate || !isoDate) return fail("Please enter or select a valid date (DD/MM/YYYY).", dateManualInp);
-      if (isoDate < getTodayISO()) return fail("Please select today or a future date.", dateManualInp);
+      if (isoDate < getTodayISO) return fail("Please select today or a future date.", dateManualInp);
       if (!address) return fail("Please enter your Sydney address.", addressInp);
 
       if (errEl) errEl.classList.remove("is-visible");
@@ -2026,7 +2026,7 @@
       var gstAmt = (estExGst * 0.1).toFixed(2);
       var estInclGst = (estExGst * 1.1).toFixed(2);
       var displayDate = formatDisplayDate(isoDate);
-      var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+      var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
 
       var unifiedPayload = {
         timestamp: sydneyTime,
@@ -2074,30 +2074,30 @@
         method: "POST",
         mode: "no-cors",
         body: legacyPayload
-      }).catch(function () {});
+      }).catch(function {});
 
       Promise.all([req1, req2])
-        .then(function () {
+        .then(function {
           form.style.display = "none";
           if (successText) {
             successText.textContent = "Thanks " + name + "! Your quote request for " + service + " (" + displayDate + ") has been sent. Our Bankstown team will contact you on " + phone + " within 15 minutes.";
           }
           if (successBox) successBox.classList.add("is-visible");
         })
-        .catch(function () {
+        .catch(function {
           fail("Unable to send right now. Please call 02 9070 3139.", submitBtn);
         })
-        .finally(function () {
+        .finally(function {
           submitBtn.disabled = false;
           submitBtn.textContent = "Get My Instant Quote →";
         });
     });
 
     if (resetBtn) {
-      resetBtn.addEventListener("click", function () {
-        form.reset();
+      resetBtn.addEventListener("click", function {
+        form.reset;
         svcSelect.value = "";
-        syncServiceUI();
+        syncServiceUI;
         if (datePickerInp) datePickerInp.value = "";
         if (dateManualInp) dateManualInp.value = "";
         if (addrStatus) addrStatus.classList.remove("is-visible", "is-error");
@@ -2111,9 +2111,9 @@
       selectService: function (targetVal) {
         if (!svcSelect || !targetVal) return;
         for (var i = 0; i < svcSelect.options.length; i++) {
-          if (svcSelect.options[i].value.toLowerCase() === targetVal.toLowerCase()) {
+          if (svcSelect.options[i].value.toLowerCase === targetVal.toLowerCase) {
             svcSelect.selectedIndex = i;
-            syncServiceUI();
+            syncServiceUI;
             break;
           }
         }
@@ -2141,7 +2141,7 @@
       { tag: "Bond Guarantee", q: "How does your 72-hour free re-clean guarantee work?", a: "If your property manager or landlord flags any included item from your confirmed checklist within 72 hours of completion, forward us the inspection report and our team returns promptly to rectify it free of charge.", fact: "72-Hour Free Re-Clean • NSW Agent Checklist" },
       { tag: "Pricing & Quotes", q: "How quickly will I get my quote, and are there hidden fees?", a: "Our Bankstown dispatch team replies within 15–30 minutes (7 days a week) with a clear upfront quote. If site conditions differ on arrival, we always discuss and confirm with you before starting any work.", fact: "15–30 Min Reply • Upfront Written Pricing" },
       { tag: "Rubbish & EPA", q: "Do I need a council skip-bin permit for rubbish or furniture removal?", a: "No permit needed. Our two-person team hand-loads everything directly from your rooms, garage, or kerbside into our truck, sweeps the area clean, and sorts loads for recycling and lawful NSW EPA disposal.", fact: "No Skip Permits • Two-Person Hand Loading" },
-      { tag: "Insurance & Invoices", q: "Are your technicians insured and police-checked?", a: "Yes. Squeaky Kleaners Pty Ltd (ABN 69 671 705 552) carries $10 Million Public Liability Insurance, deploys national police-checked technicians, and emails official ABN GST tax invoices accepted by all Sydney agencies.", fact: "$10M Insured • Police Checked • ABN GST Invoice" }
+      { tag: "Insurance & Invoices", q: "Are your technicians insured and police-checked?", a: "Yes. Squeaky Kleaners Pty Ltd carries $10 Million Public Liability Insurance, deploys national police-checked technicians, and emails official ABN GST tax invoices accepted by all Sydney agencies.", fact: "$10M Insured • Police Checked • ABN GST Invoice" }
     ];
     var fqItems = Array.prototype.slice.call(fqRoot.querySelectorAll(".sk-fq-item"));
     var stTag = fqRoot.querySelector("#sk-fq-stage-tag");
@@ -2153,7 +2153,7 @@
     fqItems.forEach(function (item, idx) {
       var btn = item.querySelector(".sk-fq-btn");
       if (!btn) return;
-      btn.addEventListener("click", function () {
+      btn.addEventListener("click", function {
         var isMob = window.innerWidth <= 900;
         if (isMob && item.classList.contains("is-active")) {
           item.classList.remove("is-active");
@@ -2176,5 +2176,5 @@
       });
     });
   }
-})();
+});
 </script>

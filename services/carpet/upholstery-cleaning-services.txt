@@ -2212,7 +2212,7 @@
   </div>
 
   <script>
-    (function () {
+    (function {
       // =========================================================================
       // GOOGLE SHEETS WEBHOOK URL (Google Apps Script Web App Deployment Link)
       // Paste your deployed Web App URL (ending in /exec) between the quotes below:
@@ -2304,7 +2304,7 @@
           });
 
           const loyaltyNote = "Returning Customer (Loyalty discount requested)";
-          let currentNotes = (store.extraInfo || "").replace(loyaltyNote, "").trim();
+          let currentNotes = (store.extraInfo || "").replace(loyaltyNote, "").trim;
           if (state.isReturning) {
             currentNotes = currentNotes ? currentNotes + "\n" + loyaltyNote : loyaltyNote;
           }
@@ -2346,7 +2346,7 @@
       }
 
       function sendQuoteToGoogleSheets(payload) {
-        const url = (window.SK_SHEETS_WEBHOOK_URL || "").trim();
+        const url = (window.SK_SHEETS_WEBHOOK_URL || "").trim;
         if (!url || !/^https:\/\/script\.google\.com\//i.test(url)) {
           return Promise.resolve({ skipped: true, ok: false });
         }
@@ -2356,8 +2356,8 @@
           headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(payload)
         })
-          .then(function () { return { skipped: false, ok: true }; })
-          .catch(function () { return { skipped: false, ok: false }; });
+          .then(function { return { skipped: false, ok: true }; })
+          .catch(function { return { skipped: false, ok: false }; });
       }
 
       window.__skCcMountCalculator = function (cfg) {
@@ -2374,7 +2374,7 @@
         if (bgVid && window.innerWidth > 768) {
           bgVid.muted = true;
           bgVid.playsInline = true;
-          bgVid.play().catch(function () {});
+          bgVid.play.catch(function {});
         }
 
         const calcCard = $("#" + cfg.calcId);
@@ -2450,12 +2450,12 @@
             errorEl.classList.add("is-visible");
             if (invalidEl) {
               invalidEl.classList.add("is-invalid");
-              invalidEl.focus();
+              invalidEl.focus;
             }
           }
         }
 
-        function syncInputsFromStore() {
+        function syncInputsFromStore {
           const pairs = [
             [addressInput, store.address],
             [extraInput, store.extraInfo],
@@ -2490,7 +2490,7 @@
 
         function bindTextField(input, key) {
           if (!input) return;
-          input.addEventListener("input", function () {
+          input.addEventListener("input", function {
             input.classList.remove("is-invalid");
             if (errorEl && errorEl.classList.contains("is-visible")) showError("");
             store[key] = input.value;
@@ -2505,7 +2505,7 @@
         bindTextField(emailInput, "email");
 
         floorBtns.forEach(function (btn) {
-          btn.addEventListener("click", function () {
+          btn.addEventListener("click", function {
             store.floorLabel = btn.getAttribute("data-floor-label") || "House or ground floor (No stairs)";
             store.floorFee = parseInt(btn.getAttribute("data-floor-fee") || "0", 10) || 0;
             store.notify(cfg.rootId);
@@ -2513,32 +2513,32 @@
         });
 
         parkingBtns.forEach(function (btn) {
-          btn.addEventListener("click", function () {
+          btn.addEventListener("click", function {
             store.parkingLabel = btn.getAttribute("data-parking-label") || "Driveway or onsite (free parking)";
             store.notify(cfg.rootId);
           });
         });
 
         timePills.forEach(function (pill) {
-          pill.addEventListener("click", function () {
+          pill.addEventListener("click", function {
             store.startTime = pill.getAttribute("data-start-time") || "Not sure";
             store.notify(cfg.rootId);
           });
         });
 
         catTabs.forEach(function (tab) {
-          tab.addEventListener("click", function () {
+          tab.addEventListener("click", function {
             store.activeCat = tab.getAttribute("data-cc-cat") || "upholstery";
             store.notify(cfg.rootId);
           });
         });
 
-        function recalcTotal() {
-          syncInputsFromStore();
+        function recalcTotal {
+          syncInputsFromStore;
 
           let itemsSubtotal = 0;
           let totalItems = 0;
-          const activeCats = new Set();
+          const activeCats = new Set;
           const catTotals = { carpet: 0, couch: 0, upholstery: 0, mattress: 0, rug: 0 };
           const summaryParts = [];
 
@@ -2626,8 +2626,8 @@
               : "No items yet";
           }
 
-          const addrVal = (store.address || "").trim();
-          const extraVal = (store.extraInfo || "").trim();
+          const addrVal = (store.address || "").trim;
+          const extraVal = (store.extraInfo || "").trim;
           const serviceNames = Array.from(activeCats).map(function (c) { return CAT_LABELS[c] || c; });
           const serviceDisplay = serviceNames.length ? serviceNames.join(", ") : "Upholstery Cleaning";
 
@@ -2690,7 +2690,7 @@
           if (step1Btn) step1Btn.style.setProperty("display", step === 1 ? "inline-flex" : "none", "important");
           if (step2Btn) step2Btn.style.setProperty("display", step === 2 ? "inline-flex" : "none", "important");
           if (submitBtn) submitBtn.style.setProperty("display", step === 3 ? "inline-flex" : "none", "important");
-          recalcTotal();
+          recalcTotal;
 
           if (shouldScroll && calcCard && window.innerWidth <= 1024) {
             calcCard.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -2717,7 +2717,7 @@
         }
 
         if (clearItemsBtn) {
-          clearItemsBtn.addEventListener("click", function () {
+          clearItemsBtn.addEventListener("click", function {
             Object.keys(store.quantities).forEach(function (k) { delete store.quantities[k]; });
             showError("");
             store.notify(cfg.rootId);
@@ -2725,25 +2725,25 @@
         }
 
         stepNodes.forEach(function (node) {
-          node.addEventListener("click", function () {
+          node.addEventListener("click", function {
             const target = Number(node.getAttribute("data-step-nav"));
             if (target < currentStep) setStep(target, true);
           });
         });
 
         if (editItemsBtn) {
-          editItemsBtn.addEventListener("click", function () { setStep(1, true); });
+          editItemsBtn.addEventListener("click", function { setStep(1, true); });
         }
 
         if (backBtn) {
-          backBtn.addEventListener("click", function () {
+          backBtn.addEventListener("click", function {
             if (currentStep > 1) setStep(currentStep - 1, true);
           });
         }
 
         if (step1Btn) {
-          step1Btn.addEventListener("click", function () {
-            const res = recalcTotal();
+          step1Btn.addEventListener("click", function {
+            const res = recalcTotal;
             if (res.totalItems === 0) {
               showError("Please tap + to add at least 1 item before continuing.");
               return;
@@ -2753,8 +2753,8 @@
         }
 
         if (step2Btn) {
-          step2Btn.addEventListener("click", function () {
-            if (addressInput && !addressInput.value.trim()) {
+          step2Btn.addEventListener("click", function {
+            if (addressInput && !addressInput.value.trim) {
               showError("Please enter your property address to continue.", addressInput);
               return;
             }
@@ -2764,10 +2764,10 @@
 
         if (form) {
           form.addEventListener("submit", function (e) {
-            e.preventDefault();
-            const nameVal = nameInput ? nameInput.value.trim() : "";
-            const phoneVal = phoneInput ? phoneInput.value.trim() : "";
-            const emailVal = emailInput ? emailInput.value.trim() : "";
+            e.preventDefault;
+            const nameVal = nameInput ? nameInput.value.trim : "";
+            const phoneVal = phoneInput ? phoneInput.value.trim : "";
+            const emailVal = emailInput ? emailInput.value.trim : "";
             const phoneDigits = phoneVal.replace(/\D/g, "");
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -2776,7 +2776,7 @@
             if (!emailRegex.test(emailVal)) { showError("Please enter a valid email address.", emailInput); return; }
 
             showError("");
-            const calcRes = recalcTotal();
+            const calcRes = recalcTotal;
 
             if (submitBtn) {
               submitBtn.textContent = "Sending...";
@@ -2794,7 +2794,7 @@
                 "<div class='sk-cc-ty-total'>Final Price: $" + calcRes.total + " + GST ($" + calcRes.gstAmount + " GST) = <span style='color:#0a5f5e;'>$" + calcRes.inclGst + " incl. GST</span></div>";
             }
 
-            const sydneyTime = new Date().toLocaleString("en-AU", {
+            const sydneyTime = new Date.toLocaleString("en-AU", {
               timeZone: "Australia/Sydney",
               year: "numeric",
               month: "2-digit",
@@ -2817,8 +2817,8 @@
               floor_fee: calcRes.floorFee,
               van_parking: store.parkingLabel,
               when_needed: store.startTime,
-              address: (store.address || "").trim(),
-              additional_info: (store.extraInfo || "").trim(),
+              address: (store.address || "").trim,
+              additional_info: (store.extraInfo || "").trim,
               subtotal_ex_gst: calcRes.total,
               gst_amount: calcRes.gstAmount,
               total_incl_gst: calcRes.inclGst,
@@ -2832,9 +2832,9 @@
             const wpPromise = fetch(form.getAttribute("action"), { method: "POST", body: new FormData(form) })
               .then(function (res) {
                 if (!res.ok) return { ok: false };
-                return res.json().then(function (d) { return { ok: !!(d && d.success === true) }; }).catch(function () { return { ok: true }; });
+                return res.json.then(function (d) { return { ok: !!(d && d.success === true) }; }).catch(function { return { ok: true }; });
               })
-              .catch(function () { return { ok: false }; });
+              .catch(function { return { ok: false }; });
 
             Promise.all([sheetsPromise, wpPromise])
               .then(function (results) {
@@ -2847,7 +2847,7 @@
                   showError("Sorry, your request didn't send. Please call us on 02 9070 3139.");
                 }
               })
-              .finally(function () {
+              .finally(function {
                 if (submitBtn) {
                   submitBtn.textContent = "Request Booking";
                   submitBtn.disabled = false;
@@ -2857,14 +2857,14 @@
         }
 
         if (resetBtn && form) {
-          resetBtn.addEventListener("click", function () {
+          resetBtn.addEventListener("click", function {
             store.resetAll(cfg.rootId);
           });
         }
 
         store.subscribe(function (_sourceId, opts) {
           if (opts && opts.reset) {
-            if (form) form.reset();
+            if (form) form.reset;
             if (successBox) successBox.classList.remove("is-active");
             if (formShell) formShell.style.display = "block";
             setStep(1, false);
@@ -2877,7 +2877,7 @@
           if (opts && opts.forceStep) {
             setStep(opts.forceStep, false);
           } else {
-            recalcTotal();
+            recalcTotal;
           }
         });
 
@@ -2891,7 +2891,7 @@
         prefix: "cc-hero",
         sourceLabel: "Top Hero Calculator (Upholstery)"
       });
-    })();
+    });
   </script>
 </section>
 <!-- ==========================================================================
@@ -3610,14 +3610,14 @@
       </p>
       <div class="sk-rp-actions">
         <a href="#sk-cat-hero" class="sk-rp-btn-quote">Get My Instant Price →</a>
-        <a href="tel:0290703139" class="sk-rp-btn-call">Call Us</a>
+        <a href="tel:0290703139" class="sk-rp-btn-call">Call 02 9070 3139</a>
       </div>
     </div>
   </div>
 
   <script>
-    (function () {
-      function initResultsProcess() {
+    (function {
+      function initResultsProcess {
         var root = document.getElementById("sk-cu-before-after");
         if (!root || root.getAttribute("data-sk-rp-ready") === "1") return;
         root.setAttribute("data-sk-rp-ready", "1");
@@ -3699,14 +3699,14 @@
           range.value = String(clamped);
         }
 
-        range.addEventListener("input", function () { setSplit(range.value); });
-        range.addEventListener("change", function () { setSplit(range.value); });
-        range.addEventListener("pointerdown", function () { stage.classList.add("is-dragging"); });
-        window.addEventListener("pointerup", function () { stage.classList.remove("is-dragging"); });
-        window.addEventListener("pointercancel", function () { stage.classList.remove("is-dragging"); });
+        range.addEventListener("input", function { setSplit(range.value); });
+        range.addEventListener("change", function { setSplit(range.value); });
+        range.addEventListener("pointerdown", function { stage.classList.add("is-dragging"); });
+        window.addEventListener("pointerup", function { stage.classList.remove("is-dragging"); });
+        window.addEventListener("pointercancel", function { stage.classList.remove("is-dragging"); });
 
         pills.forEach(function (pill) {
-          pill.addEventListener("click", function () {
+          pill.addEventListener("click", function {
             var idx = parseInt(pill.getAttribute("data-rp-preset") || "3", 10);
             var item = presets[idx] || presets[3];
 
@@ -3723,7 +3723,7 @@
             if (badge) badge.textContent = item.badge;
             setSplit(50);
 
-            setTimeout(function () { stage.classList.remove("is-switching"); }, 180);
+            setTimeout(function { stage.classList.remove("is-switching"); }, 180);
           });
         });
 
@@ -3733,9 +3733,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initResultsProcess);
       } else {
-        initResultsProcess();
+        initResultsProcess;
       }
-    })();
+    });
   </script>
 </section>
 <!-- ==========================================================================
@@ -4284,13 +4284,13 @@
 
       <div class="sk-cch-rate-actions">
         <a href="#sk-cat-hero" class="sk-cch-btn-primary">Get my instant price →</a>
-        <a href="tel:0290703139" class="sk-cch-btn-secondary">Call Us</a>
+        <a href="tel:0290703139" class="sk-cch-btn-secondary">Call 02 9070 3139</a>
       </div>
     </div>
   </div>
 
   <script>
-    (function () {
+    (function {
       var root = document.getElementById("sk-cc-how-we-clean");
       if (!root) return;
 
@@ -4298,7 +4298,7 @@
       var priceEls = Array.prototype.slice.call(root.querySelectorAll("[data-ex][data-inc]"));
 
       btns.forEach(function (btn) {
-        btn.addEventListener("click", function () {
+        btn.addEventListener("click", function {
           var mode = btn.getAttribute("data-cch-gst") || "ex";
           btns.forEach(function (b) {
             var active = b === btn;
@@ -4310,7 +4310,7 @@
           });
         });
       });
-    })();
+    });
   </script>
 </section>
 <section id="sk-bundle-offer" class="sk-bnd-sec" aria-labelledby="sk-bnd-heading">
@@ -5312,7 +5312,7 @@
           <button type="button" class="sk-bnd-btn-primary" id="sk-bnd-quote-btn">
             <span id="sk-bnd-quote-label">Quote my 2-item bundle →</span>
           </button>
-          <a href="tel:0290703139" class="sk-bnd-btn-secondary">Call Us</a>
+          <a href="tel:0290703139" class="sk-bnd-btn-secondary">Call 02 9070 3139</a>
         </div>
         <p class="sk-bnd-toast" id="sk-bnd-toast" role="status" aria-live="polite"></p>
       </div>
@@ -5320,7 +5320,7 @@
   </div>
 
     <script>
-    (function () {
+    (function {
       const svcTiles = Array.from(document.querySelectorAll("#sk-bnd-tiles [data-bnd-svc]"));
       const loyaltyBtn = document.getElementById("sk-bnd-loyalty-btn");
       const resetBtn = document.getElementById("sk-bnd-reset");
@@ -5368,7 +5368,7 @@
         qtyMap[name] = defaultQtyFor(name);
       });
 
-      function getState() {
+      function getState {
         const selected = svcTiles
           .filter(function (el) { return el.classList.contains("is-selected"); })
           .map(function (el) {
@@ -5425,8 +5425,8 @@
         }).join("");
       }
 
-      function render() {
-        const state = getState();
+      function render {
+        const state = getState;
         const unlocked = state.count >= 2;
         const pct = state.count === 0 ? 0 : state.count === 1 ? 42 : state.count === 2 ? 72 : 100;
 
@@ -5474,7 +5474,7 @@
         toast.textContent = msg;
         toast.classList.add("is-visible");
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
+        toastTimer = setTimeout(function {
           toast.classList.remove("is-visible");
         }, 4200);
       }
@@ -5492,30 +5492,30 @@
           } else {
             qtyMap[svc] = Math.max(1, cur - 1);
           }
-          render();
+          render;
         });
       }
 
       svcTiles.forEach(function (tile) {
-        tile.addEventListener("click", function () {
+        tile.addEventListener("click", function {
           const active = tile.classList.toggle("is-selected");
           tile.setAttribute("aria-pressed", active ? "true" : "false");
           const svc = tile.getAttribute("data-bnd-svc") || "";
           if (active && !qtyMap[svc]) qtyMap[svc] = defaultQtyFor(svc);
-          render();
+          render;
         });
       });
 
       if (loyaltyBtn) {
-        loyaltyBtn.addEventListener("click", function () {
+        loyaltyBtn.addEventListener("click", function {
           const active = loyaltyBtn.classList.toggle("is-selected");
           loyaltyBtn.setAttribute("aria-pressed", active ? "true" : "false");
-          render();
+          render;
         });
       }
 
       if (resetBtn) {
-        resetBtn.addEventListener("click", function () {
+        resetBtn.addEventListener("click", function {
           svcTiles.forEach(function (t) {
             t.classList.remove("is-selected");
             t.setAttribute("aria-pressed", "false");
@@ -5526,13 +5526,13 @@
             loyaltyBtn.classList.remove("is-selected");
             loyaltyBtn.setAttribute("aria-pressed", "false");
           }
-          render();
+          render;
         });
       }
 
       if (quoteBtn) {
-        quoteBtn.addEventListener("click", function () {
-          const state = getState();
+        quoteBtn.addEventListener("click", function {
+          const state = getState;
           const summaryParts = state.selected.map(function (item) {
             return item.qty + "× " + (item.name === "Carpet Cleaning" ? "Carpet Rooms" : item.name);
           });
@@ -5542,9 +5542,9 @@
           window.dispatchEvent(new CustomEvent("sk:bundleSelected", { detail: state }));
 
           if (summaryText && navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(summaryText).then(function () {
+            navigator.clipboard.writeText(summaryText).then(function {
               showToast("Bundle loaded into the quote calculator above!");
-            }).catch(function () {
+            }).catch(function {
               showToast("Bundle loaded into the quote calculator above!");
             });
           } else if (summaryText) {
@@ -5556,8 +5556,8 @@
         });
       }
 
-      render();
-    })();
+      render;
+    });
   </script>
 </section>
 <!-- ==========================================================================
@@ -6107,7 +6107,7 @@
           Our own trained Sydney team. <span>Respectful care in every home.</span>
         </h2>
         <p class="sk-tc-copy">
-          <strong>Squeaky Kleaners Pty Ltd</strong> is a proud Australian-owned business (ABN 69 671 705 552) based in Bankstown NSW. When you invite us into your home or workplace, you are always greeted by our own trained, police-checked technicians—dedicated to thoughtful, checklist-guided results across Greater Sydney.
+          <strong>Squeaky Kleaners Pty Ltd</strong> is a proud Australian-owned business based in Bankstown NSW. When you invite us into your home or workplace, you are always greeted by our own trained, police-checked technicians—dedicated to thoughtful, checklist-guided results across Greater Sydney.
         </p>
 
         <div class="sk-tc-stats" aria-label="Squeaky Kleaners key trust highlights">
@@ -6305,7 +6305,7 @@
         </p>
         <div class="sk-tc-actions">
           <a href="#sk-cat-hero" class="sk-tc-btn-main">Request a Free Quote →</a>
-          <a href="tel:0290703139" class="sk-tc-btn-alt">Call Us</a>
+          <a href="tel:0290703139" class="sk-tc-btn-alt">Call 02 9070 3139</a>
         </div>
       </div>
     </div>
@@ -6313,8 +6313,8 @@
   </div>
 
   <script>
-    (function () {
-      function initTrustCoverage() {
+    (function {
+      function initTrustCoverage {
         var root = document.getElementById("sk-trust-coverage");
         if (!root || root.getAttribute("data-sk-tc-ready") === "1") return;
         root.setAttribute("data-sk-tc-ready", "1");
@@ -6325,8 +6325,8 @@
         var emptyEl = root.querySelector("#sk-tc-empty");
         var activeRegion = "all";
 
-        function applyFilters() {
-          var q = input ? input.value.trim().toLowerCase() : "";
+        function applyFilters {
+          var q = input ? input.value.trim.toLowerCase : "";
           var anyVisible = false;
 
           cards.forEach(function (card) {
@@ -6336,7 +6336,7 @@
             var cardHasMatch = false;
 
             chips.forEach(function (chip) {
-              var textMatch = !q || chip.textContent.toLowerCase().indexOf(q) !== -1;
+              var textMatch = !q || chip.textContent.toLowerCase.indexOf(q) !== -1;
               var showChip = regionMatch && textMatch;
               chip.classList.toggle("is-hidden", !showChip);
               if (showChip) cardHasMatch = true;
@@ -6352,21 +6352,21 @@
         }
 
         tabs.forEach(function (tab) {
-          tab.addEventListener("click", function () {
+          tab.addEventListener("click", function {
             activeRegion = tab.getAttribute("data-tc-region") || "all";
             tabs.forEach(function (t) {
               var active = t === tab;
               t.classList.toggle("is-active", active);
               t.setAttribute("aria-selected", active ? "true" : "false");
             });
-            applyFilters();
+            applyFilters;
           });
         });
 
         if (input) {
-          input.addEventListener("input", function () {
+          input.addEventListener("input", function {
             // If user starts typing while on a single region tab, search across all Sydney automatically
-            if (input.value.trim() && activeRegion !== "all") {
+            if (input.value.trim && activeRegion !== "all") {
               activeRegion = "all";
               tabs.forEach(function (t) {
                 var isAll = t.getAttribute("data-tc-region") === "all";
@@ -6374,7 +6374,7 @@
                 t.setAttribute("aria-selected", isAll ? "true" : "false");
               });
             }
-            applyFilters();
+            applyFilters;
           });
         }
       }
@@ -6382,9 +6382,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initTrustCoverage);
       } else {
-        initTrustCoverage();
+        initTrustCoverage;
       }
-    })();
+    });
   </script>
 </section>
 <!-- ==========================================================================
@@ -7145,8 +7145,8 @@
   </div>
 
   <script>
-    (function () {
-      function initPrepMachines() {
+    (function {
+      function initPrepMachines {
         var root = document.getElementById("sk-cu-prep-machines");
         if (!root || root.getAttribute("data-sk-pm-ready") === "1") return;
         root.setAttribute("data-sk-pm-ready", "1");
@@ -7179,7 +7179,7 @@
         var mBest = root.querySelector("#sk-pm-m-best");
 
         mTabs.forEach(function (tab) {
-          tab.addEventListener("click", function () {
+          tab.addEventListener("click", function {
             var idx = parseInt(tab.getAttribute("data-pm-machine") || "0", 10);
             var item = machines[idx] || machines[0];
             mTabs.forEach(function (t) {
@@ -7198,7 +7198,7 @@
         var stepBtns = Array.prototype.slice.call(root.querySelectorAll("#sk-pm-steps .sk-pm-step-btn"));
         var statusEl = root.querySelector("#sk-pm-prep-status");
 
-        function updatePrepCount() {
+        function updatePrepCount {
           var done = stepBtns.filter(function (b) { return b.classList.contains("is-checked"); }).length;
           if (!statusEl) return;
           statusEl.textContent = done === stepBtns.length ? "All set for our visit ✓" : done + " of " + stepBtns.length + " ready";
@@ -7206,12 +7206,12 @@
         }
 
         stepBtns.forEach(function (btn) {
-          btn.addEventListener("click", function () {
+          btn.addEventListener("click", function {
             var checked = btn.classList.toggle("is-checked");
             btn.setAttribute("aria-pressed", checked ? "true" : "false");
             var dot = btn.querySelector(".sk-pm-step-check");
             if (dot) dot.textContent = checked ? "✓" : dot.getAttribute("data-num");
-            updatePrepCount();
+            updatePrepCount;
           });
         });
       }
@@ -7219,9 +7219,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initPrepMachines);
       } else {
-        initPrepMachines();
+        initPrepMachines;
       }
-    })();
+    });
   </script>
 </section>
 <!-- ==========================================================================
@@ -7831,7 +7831,7 @@
           <p class="sk-fq-foot-label">Have a specific question about your upholstery?</p>
           <div class="sk-fq-foot-btns">
             <a href="#sk-cat-hero" class="sk-fq-cta-quote">Instant Quote →</a>
-            <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
+            <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
           </div>
         </div>
       </aside>
@@ -7842,14 +7842,14 @@
       <p class="sk-fq-foot-label">Have a specific question about your upholstery?</p>
       <div class="sk-fq-foot-btns">
         <a href="#sk-cat-hero" class="sk-fq-cta-quote">Instant Quote →</a>
-        <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
+        <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
       </div>
     </div>
   </div>
 
   <script>
-    (function () {
-      function initSkUpholsteryFaqs() {
+    (function {
+      function initSkUpholsteryFaqs {
         var root = document.getElementById("sk-uph-quick-faqs");
         if (!root || root.getAttribute("data-sk-fq-ready") === "1") return;
         root.setAttribute("data-sk-fq-ready", "1");
@@ -7931,7 +7931,7 @@
         items.forEach(function (item, idx) {
           var btn = item.querySelector(".sk-fq-btn");
           if (!btn) return;
-          btn.addEventListener("click", function () {
+          btn.addEventListener("click", function {
             selectFaq(idx, true);
           });
         });
@@ -7940,9 +7940,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", initSkUpholsteryFaqs);
       } else {
-        initSkUpholsteryFaqs();
+        initSkUpholsteryFaqs;
       }
-    })();
+    });
   </script>
 </section>
 <!-- SQUEAKY KLEANERS — UPHOLSTERY CLEANING: QUOTE SECTION (same 3-step calculator as hero)
@@ -9007,7 +9007,7 @@
         <div class="sk-cc-trust-item"><div class="sk-cc-trust-text">$0 Call-Out Fee<small>Pet & child safe</small></div></div>
       </div>
       <div class="sk-cc-cta-row" style="margin-bottom:0;">
-        <a href="tel:0290703139" class="sk-cc-btn-call">Call Us</a>
+        <a href="tel:0290703139" class="sk-cc-btn-call">Call 02 9070 3139</a>
       </div>
     </div>
 
@@ -9432,8 +9432,8 @@
   </div>
 
     <script>
-    (function () {
-      function mountBottom() {
+    (function {
+      function mountBottom {
         var root = document.getElementById("sk-upholstery");
         if (root) {
           var host = root.closest(".elementor-element, .e-con, .elementor-section, .entry-content, main");
@@ -9455,9 +9455,9 @@
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", mountBottom);
       } else {
-        mountBottom();
+        mountBottom;
       }
-    })();
+    });
   </script>
 </section>
 

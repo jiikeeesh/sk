@@ -543,7 +543,7 @@
       <div>
         <h3>Privacy Questions? Speak With Squeaky Kleaners</h3>
         <p>
-          Email <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a> • Call <a href="tel:0290703139">02 9070 3139</a> • SMS/Dispatch <a href="tel:0451220844">0451 220 844</a> or <a href="sms:0420141070">0420 141 070</a> • 200A Marion St, Bankstown NSW 2200
+          Email <a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a> • Call <a href="tel:0290703139">02 9070 3139</a> • SMS/Dispatch <a href="tel:0451220844">0451 220 844</a> or <a href="sms:0420141070">SMS Us</a> • 200A Marion St, Bankstown NSW 2200
         </p>
       </div>
       <a href="/terms-and-conditions/" class="sk-pp-btn-ghost">View Terms & Conditions →</a>

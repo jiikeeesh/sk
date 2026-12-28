@@ -541,7 +541,7 @@
 
         <div class="sk-ab-cta-row">
           <a href="/get-a-quote/" class="sk-ab-btn-primary">Get an Instant Quote →</a>
-          <a href="tel:0290703139" class="sk-ab-btn-ghost">Call Us</a>
+          <a href="tel:0290703139" class="sk-ab-btn-ghost">Call 02 9070 3139</a>
         </div>
 
         <div class="sk-ab-trust-grid">
@@ -847,7 +847,7 @@
           Letting a crew into your home, apartment block, or workplace starts with trust. Every technician is vetted, trained in-house, and backed by full Australian business credentials.
         </p>
         <ul class="sk-ab-cred-list">
-          <li><span class="sk-ab-cred-tick">✓</span><span><strong>Australian Registered Company:</strong> Squeaky Kleaners Pty Ltd (ABN 69 671 705 552, GST Registered).</span></li>
+          <li><span class="sk-ab-cred-tick">✓</span><span><strong>Australian Registered Company:</strong> Squeaky Kleaners Pty Ltd.</span></li>
           <li><span class="sk-ab-cred-tick">✓</span><span><strong>$10M Public Liability Insurance:</strong> Full coverage for residential homes, strata complexes, and commercial sites.</span></li>
           <li><span class="sk-ab-cred-tick">✓</span><span><strong>National Police-Checked Crew:</strong> Every technician is background-verified and trained on surface-safe methods.</span></li>
           <li><span class="sk-ab-cred-tick">✓</span><span><strong>SafeWork NSW &amp; EPA Disposal:</strong> SWMS-ready safety practices plus responsible recycling and lawful NSW waste sorting.</span></li>
@@ -932,7 +932,7 @@
               <span class="sk-fq-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></span>
             </button>
             <div class="sk-fq-mobile-answer">
-              Yes. Squeaky Kleaners Pty Ltd (ABN 69 671 705 552) carries $10 Million Public Liability Insurance, deploys police-checked technicians, and emails itemised GST tax invoices accepted by Sydney real estate agencies and businesses.
+              Yes. Squeaky Kleaners Pty Ltd carries $10 Million Public Liability Insurance, deploys police-checked technicians, and emails itemised GST tax invoices accepted by Sydney real estate agencies and businesses.
               <div><span class="sk-fq-mobile-fact">$10M Insured • ABN GST Tax Invoice Included</span></div>
             </div>
           </div>
@@ -993,7 +993,7 @@
             <p class="sk-fq-foot-label">Ready to discuss your property or load?</p>
             <div class="sk-fq-foot-btns">
               <a href="/get-a-quote/" class="sk-fq-cta-quote">Instant Quote →</a>
-              <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
+              <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
             </div>
           </div>
         </aside>
@@ -1003,7 +1003,7 @@
         <p class="sk-fq-foot-label">Ready to discuss your property or load?</p>
         <div class="sk-fq-foot-btns">
           <a href="/get-a-quote/" class="sk-fq-cta-quote">Instant Quote →</a>
-          <a href="tel:0290703139" class="sk-fq-cta-call">Call Us</a>
+          <a href="tel:0290703139" class="sk-fq-cta-call">Call 02 9070 3139</a>
         </div>
       </div>
     </div>
@@ -1037,8 +1037,8 @@
       </div>
       <div class="sk-ab-final-btns">
         <a href="/get-a-quote/" class="sk-ab-btn-primary">Request a Quote →</a>
-        <a href="tel:0290703139" class="sk-ab-btn-ghost">Call Us</a>
-        <a href="sms:0420141070" class="sk-ab-btn-ghost">SMS Photo</a>
+        <a href="tel:0290703139" class="sk-ab-btn-ghost">Call 02 9070 3139</a>
+        <a href="sms:0420141070" class="sk-ab-btn-ghost">SMS Us</a>
       </div>
     </div>
   </section>
@@ -1046,12 +1046,12 @@
 </div>
 
 <script>
-  (function () {
+  (function {
     var vid = document.getElementById("sk-ab-bg-vid");
     if (vid && window.innerWidth > 768) {
       vid.muted = true;
       vid.playsInline = true;
-      vid.play().catch(function () {});
+      vid.play.catch(function {});
     }
 
     /* 6 Core Services Shuffling Card Deck */
@@ -1068,7 +1068,7 @@
       var absAnim = false;
       var absTotal = absCards.length;
 
-      function syncAbsDeck() {
+      function syncAbsDeck {
         absCards.forEach(function (card, i) {
           var pos = (i - absIdx + absTotal) % absTotal;
           card.setAttribute("data-pos", String(pos));
@@ -1086,18 +1086,18 @@
         absAnim = true;
         var frontCard = absCards[absIdx];
         if (frontCard) frontCard.classList.add("is-shuffling-out");
-        setTimeout(function () {
+        setTimeout(function {
           if (frontCard) frontCard.classList.remove("is-shuffling-out");
           absIdx = (nextIdx + absTotal) % absTotal;
-          syncAbsDeck();
-          setTimeout(function () { absAnim = false; }, 140);
+          syncAbsDeck;
+          setTimeout(function { absAnim = false; }, 140);
         }, 240);
       }
 
-      if (absNext) absNext.addEventListener("click", function () { shuffleAbsTo((absIdx + 1) % absTotal); });
-      if (absPrev) absPrev.addEventListener("click", function () { shuffleAbsTo((absIdx - 1 + absTotal) % absTotal); });
+      if (absNext) absNext.addEventListener("click", function { shuffleAbsTo((absIdx + 1) % absTotal); });
+      if (absPrev) absPrev.addEventListener("click", function { shuffleAbsTo((absIdx - 1 + absTotal) % absTotal); });
       absPills.forEach(function (pill) {
-        pill.addEventListener("click", function () {
+        pill.addEventListener("click", function {
           var target = parseInt(pill.getAttribute("data-abs-pick") || "0", 10);
           shuffleAbsTo(target);
         });
@@ -1119,7 +1119,7 @@
         }
       }, { passive: true });
 
-      syncAbsDeck();
+      syncAbsDeck;
     }
 
     var root = document.getElementById("sk-about-faqs");
@@ -1142,7 +1142,7 @@
       {
         tag: "Insurance & Invoices",
         q: "Are you insured and do you issue GST tax invoices for agents?",
-        a: "Yes. Squeaky Kleaners Pty Ltd (ABN 69 671 705 552) carries $10 Million Public Liability Insurance, deploys police-checked technicians, and emails itemised GST tax invoices accepted by Sydney real estate agencies and businesses.",
+        a: "Yes. Squeaky Kleaners Pty Ltd carries $10 Million Public Liability Insurance, deploys police-checked technicians, and emails itemised GST tax invoices accepted by Sydney real estate agencies and businesses.",
         fact: "$10M Insured • ABN GST Tax Invoice Included"
       },
       {
@@ -1195,7 +1195,7 @@
 
     items.forEach(function (item, idx) {
       var btn = item.querySelector(".sk-fq-btn");
-      if (btn) btn.addEventListener("click", function () { selectFaq(idx, true); });
+      if (btn) btn.addEventListener("click", function { selectFaq(idx, true); });
     });
-  })();
+  });
 </script>

@@ -453,7 +453,7 @@
         </div>
 
         <div class="sk-hero-call-bar">
-          <a href="tel:0290703139" class="sk-hero-call-btn">Call Us</a>
+          <a href="tel:0290703139" class="sk-hero-call-btn">Call 02 9070 3139</a>
           <a href="sms:0420141070" class="sk-hero-sms-btn">SMS Us</a>
           <a href="#direct-contact" class="sk-hero-sms-btn">Dispatch Details ↓</a>
         </div>
@@ -656,13 +656,13 @@
             <h3>Direct Dispatch Contact</h3>
           </div>
           <div class="sk-ccard-body">
-            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Phone</span><span class="sk-ccard-val"><a href="tel:0290703139">Call Us</a></span></div>
-            <div class="sk-ccard-row"><span class="sk-ccard-lbl">SMS Photos</span><span class="sk-ccard-val"><a href="sms:0420141070">SMS Us</a></span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Phone</span><span class="sk-ccard-val"><a href="tel:0290703139">02 9070 3139</a></span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">SMS</span><span class="sk-ccard-val"><a href="sms:0420141070">SMS Us</a></span></div>
             <div class="sk-ccard-row"><span class="sk-ccard-lbl">Email</span><span class="sk-ccard-val"><a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></span></div>
-            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Hours</span><span class="sk-ccard-val">7:00 AM – 8:00 PM • 7 Days</span></div>
+            <div class="sk-ccard-row"><span class="sk-ccard-lbl">Hours</span><span class="sk-ccard-val">8:00 AM – 8:00 PM (Sydney Time) • 7 Days</span></div>
             <div class="sk-ccard-actions">
-              <a href="tel:0290703139" class="sk-ccard-btn">Call Now</a>
-              <a href="sms:0420141070" class="sk-ccard-btn is-soft">SMS Photo</a>
+              <a href="tel:0290703139" class="sk-ccard-btn">Call 02 9070 3139</a>
+              <a href="sms:0420141070" class="sk-ccard-btn is-soft">SMS Us</a>
             </div>
           </div>
         </article>
@@ -675,7 +675,6 @@
           </div>
           <div class="sk-ccard-body">
             <div class="sk-ccard-row"><span class="sk-ccard-lbl">Company</span><span class="sk-ccard-val">Squeaky Kleaners Pty Ltd</span></div>
-            <div class="sk-ccard-row"><span class="sk-ccard-lbl">ABN</span><span class="sk-ccard-val">69 671 705 552 (GST Reg.)</span></div>
             <div class="sk-ccard-row"><span class="sk-ccard-lbl">Headquarters</span><span class="sk-ccard-val">200A Marion St, Bankstown NSW 2200</span></div>
             <div class="sk-ccard-row"><span class="sk-ccard-lbl">Coverage</span><span class="sk-ccard-val">Greater Sydney Metro</span></div>
             <div class="sk-area-chips">
@@ -713,14 +712,14 @@
      JAVASCRIPT — PRESERVED FORM VALIDATION, LOCATION & UNIFIED SHEETS + CRM SYNC
      ========================================================================== -->
 <script>
-(function () {
+(function {
   "use strict";
 
   const bgVid = document.getElementById("sk-hero-bg-video");
   if (bgVid && window.innerWidth > 768) {
     bgVid.muted = true;
     bgVid.playsInline = true;
-    bgVid.play().catch(() => {});
+    bgVid.play.catch( => {});
   }
 
   // Primary Unified v2 Apps Script (Google Sheet + Email to info@squeakykleaners.com.au + CRM D1)
@@ -771,7 +770,7 @@
     }
   }
 
-  function syncServiceDropdownUI() {
+  function syncServiceDropdownUI {
     const val = serviceSelect ? serviceSelect.value : "";
     if (svcTriggerText) {
       svcTriggerText.textContent = val || "Choose a service...";
@@ -803,14 +802,14 @@
         optBtn.setAttribute("role", "option");
         optBtn.setAttribute("aria-selected", "false");
         optBtn.setAttribute("data-value", opt.value);
-        optBtn.textContent = opt.textContent.trim();
+        optBtn.textContent = opt.textContent.trim;
 
-        optBtn.addEventListener("click", function () {
+        optBtn.addEventListener("click", function {
           serviceSelect.value = opt.value;
-          syncServiceDropdownUI();
+          syncServiceDropdownUI;
           errorEl.classList.remove("is-visible");
           setDropdownOpen(false);
-          svcTrigger.focus();
+          svcTrigger.focus;
         });
 
         customOptionBtns.push(optBtn);
@@ -820,16 +819,16 @@
       svcPanel.appendChild(groupWrap);
     });
 
-    svcTrigger.addEventListener("click", function () {
+    svcTrigger.addEventListener("click", function {
       setDropdownOpen(!svcDropdown.classList.contains("is-open"));
     });
 
     svcTrigger.addEventListener("keydown", function (e) {
       if (e.key === "ArrowDown" || e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
+        e.preventDefault;
         setDropdownOpen(true);
         const target = svcPanel.querySelector(".sk-svc-opt.is-selected") || customOptionBtns[0];
-        if (target) target.focus();
+        if (target) target.focus;
       } else if (e.key === "Escape") {
         setDropdownOpen(false);
       }
@@ -838,17 +837,17 @@
     svcPanel.addEventListener("keydown", function (e) {
       const idx = customOptionBtns.indexOf(document.activeElement);
       if (e.key === "ArrowDown") {
-        e.preventDefault();
+        e.preventDefault;
         const next = customOptionBtns[idx + 1] || customOptionBtns[0];
-        if (next) next.focus();
+        if (next) next.focus;
       } else if (e.key === "ArrowUp") {
-        e.preventDefault();
+        e.preventDefault;
         const prev = customOptionBtns[idx - 1] || customOptionBtns[customOptionBtns.length - 1];
-        if (prev) prev.focus();
+        if (prev) prev.focus;
       } else if (e.key === "Escape") {
-        e.preventDefault();
+        e.preventDefault;
         setDropdownOpen(false);
-        svcTrigger.focus();
+        svcTrigger.focus;
       } else if (e.key === "Tab") {
         setDropdownOpen(false);
       }
@@ -888,7 +887,7 @@
     const street = [addr.house_number, addr.road].filter(Boolean).join(" ");
     const suburb = addr.suburb || addr.town || addr.city_district || addr.village || addr.city || "";
     const rawState = addr.state || "";
-    const state = AU_STATE_ABBR[rawState.toLowerCase()] || rawState;
+    const state = AU_STATE_ABBR[rawState.toLowerCase] || rawState;
     const postcode = addr.postcode || "";
     const locality = [suburb, state, postcode].filter(Boolean).join(" ");
     return [street, locality].filter(Boolean).join(", ") || (data && data.display_name) || "";
@@ -896,10 +895,10 @@
 
   if (useLocationBtn && addressInput) {
     const defaultBtnHTML = useLocationBtn.innerHTML;
-    useLocationBtn.addEventListener("click", function () {
+    useLocationBtn.addEventListener("click", function {
       if (!navigator.geolocation) {
         setAddressStatus("Location services are not supported on this browser. Please enter your address manually.", true);
-        addressInput.focus();
+        addressInput.focus;
         return;
       }
       useLocationBtn.disabled = true;
@@ -916,7 +915,7 @@
             encodeURIComponent(position.coords.longitude) +
             "&addressdetails=1";
           fetch(url, { headers: { Accept: "application/json" } })
-            .then(function (res) { if (!res.ok) throw new Error("Geocode failed"); return res.json(); })
+            .then(function (res) { if (!res.ok) throw new Error("Geocode failed"); return res.json; })
             .then(function (data) {
               const formatted = formatAustralianAddress(data);
               if (formatted) {
@@ -925,14 +924,14 @@
                 errorEl.classList.remove("is-visible");
               } else {
                 setAddressStatus("Couldn't match an exact street address. Please enter it manually.", true);
-                addressInput.focus();
+                addressInput.focus;
               }
             })
-            .catch(function () {
+            .catch(function {
               setAddressStatus("Unable to look up your street address. Please enter it manually.", true);
-              addressInput.focus();
+              addressInput.focus;
             })
-            .finally(function () {
+            .finally(function {
               useLocationBtn.disabled = false;
               useLocationBtn.innerHTML = defaultBtnHTML;
             });
@@ -944,22 +943,22 @@
           setAddressStatus(msg, true);
           useLocationBtn.disabled = false;
           useLocationBtn.innerHTML = defaultBtnHTML;
-          addressInput.focus();
+          addressInput.focus;
         },
         { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
       );
     });
 
-    addressInput.addEventListener("input", function () {
+    addressInput.addEventListener("input", function {
       if (addressStatus && addressStatus.classList.contains("is-error")) setAddressStatus("", false);
     });
   }
 
   /* DATE FUNCTIONS */
-  function getTodayISO() {
+  function getTodayISO {
     const parts = new Intl.DateTimeFormat("en-CA", {
       timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit"
-    }).formatToParts(new Date());
+    }).formatToParts(new Date);
     const v = {};
     parts.forEach(function (part) { v[part.type] = part.value; });
     return v.year + "-" + v.month + "-" + v.day;
@@ -972,7 +971,7 @@
   }
 
   function parseManualDate(text) {
-    const raw = text.trim();
+    const raw = text.trim;
     const dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
     const ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
     let day, month, year;
@@ -980,40 +979,40 @@
     else if (ymd) { year = Number(ymd[1]); month = Number(ymd[2]); day = Number(ymd[3]); }
     else return null;
     if (year < 1000 || year > 9999 || month < 1 || month > 12) return null;
-    const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate;
     if (day < 1 || day > daysInMonth) return null;
     return String(year).padStart(4, "0") + "-" + String(month).padStart(2, "0") + "-" + String(day).padStart(2, "0");
   }
 
-  function updateMinimumDate() {
-    if (datePickerInp) datePickerInp.min = getTodayISO();
+  function updateMinimumDate {
+    if (datePickerInp) datePickerInp.min = getTodayISO;
   }
-  updateMinimumDate();
+  updateMinimumDate;
 
   if (datePickerInp && dateManualInp) {
     const dateIconWrap = document.getElementById("sk-date-icon-wrap");
 
-    function openNativeDatePicker() {
-      updateMinimumDate();
+    function openNativeDatePicker {
+      updateMinimumDate;
       if (typeof datePickerInp.showPicker === "function") {
         try {
-          datePickerInp.showPicker();
+          datePickerInp.showPicker;
           return;
         } catch (_) {}
       }
-      datePickerInp.focus();
+      datePickerInp.focus;
     }
 
     if (dateIconWrap) {
       dateIconWrap.addEventListener("click", function (e) {
-        if (e.target !== datePickerInp) openNativeDatePicker();
+        if (e.target !== datePickerInp) openNativeDatePicker;
       });
     }
-    datePickerInp.addEventListener("click", function () {
-      openNativeDatePicker();
+    datePickerInp.addEventListener("click", function {
+      openNativeDatePicker;
     });
 
-    function syncFromDatePicker() {
+    function syncFromDatePicker {
       const val = datePickerInp.value;
       if (val && /^\d{4}-\d{2}-\d{2}$/.test(val)) {
         const parts = val.split("-");
@@ -1025,17 +1024,17 @@
     datePickerInp.addEventListener("change", syncFromDatePicker);
     datePickerInp.addEventListener("input", syncFromDatePicker);
 
-    dateManualInp.addEventListener("input", function () {
-      const raw = dateManualInp.value.trim();
+    dateManualInp.addEventListener("input", function {
+      const raw = dateManualInp.value.trim;
       const parsed = parseManualDate(raw);
-      if (parsed && parsed >= getTodayISO()) datePickerInp.value = parsed;
+      if (parsed && parsed >= getTodayISO) datePickerInp.value = parsed;
       else if (!raw) datePickerInp.value = "";
       errorEl.classList.remove("is-visible");
     });
 
-    dateManualInp.addEventListener("blur", function () {
+    dateManualInp.addEventListener("blur", function {
       const parsed = parseManualDate(dateManualInp.value);
-      if (parsed && parsed >= getTodayISO()) {
+      if (parsed && parsed >= getTodayISO) {
         dateManualInp.value = formatDisplayDate(parsed);
         datePickerInp.value = parsed;
       }
@@ -1049,41 +1048,41 @@
     if (svcParam) {
       for (let i = 0; i < serviceSelect.options.length; i++) {
         const option = serviceSelect.options[i];
-        if (option.value && option.value.toLowerCase() === svcParam.toLowerCase()) {
+        if (option.value && option.value.toLowerCase === svcParam.toLowerCase) {
           serviceSelect.selectedIndex = i;
           break;
         }
       }
     }
   } catch (_) {}
-  syncServiceDropdownUI();
+  syncServiceDropdownUI;
 
   function showError(message, element) {
     errorEl.textContent = message;
     errorEl.classList.add("is-visible");
-    if (element && typeof element.focus === "function") element.focus();
+    if (element && typeof element.focus === "function") element.focus;
   }
 
   /* SUBMIT TO UNIFIED SHEETS + EMAIL + CRM SCRIPT (AND LEGACY SCRIPT IN PARALLEL) */
   form.addEventListener("submit", function (e) {
-    e.preventDefault();
+    e.preventDefault;
 
-    const service = serviceSelect.value.trim();
-    const name = nameInput.value.trim();
-    const phone = phoneInput.value.trim();
-    const email = emailInput.value.trim();
-    const manualDate = dateManualInp.value.trim();
+    const service = serviceSelect.value.trim;
+    const name = nameInput.value.trim;
+    const phone = phoneInput.value.trim;
+    const email = emailInput.value.trim;
+    const manualDate = dateManualInp.value.trim;
     const date = parseManualDate(manualDate);
-    const address = addressInput.value.trim();
-    const details = detailsInput.value.trim();
+    const address = addressInput.value.trim;
+    const details = detailsInput.value.trim;
 
     if (!service) { showError("Please choose a service.", svcTrigger || serviceSelect); return; }
     if (!name) { showError("Please enter your name.", nameInput); return; }
     if (!phone) { showError("Please enter your phone number.", phoneInput); return; }
-    if (!email || !emailInput.checkValidity()) { showError("Please enter a valid email address.", emailInput); return; }
+    if (!email || !emailInput.checkValidity) { showError("Please enter a valid email address.", emailInput); return; }
     if (!manualDate) { showError("Please enter or select your preferred date.", dateManualInp); return; }
     if (!date) { showError("Please enter a valid date in DD/MM/YYYY format.", dateManualInp); return; }
-    if (date < getTodayISO()) { showError("Please select today or a future date.", dateManualInp); return; }
+    if (date < getTodayISO) { showError("Please select today or a future date.", dateManualInp); return; }
     if (!address) { showError("Please enter your address.", addressInput); return; }
 
     errorEl.classList.remove("is-visible");
@@ -1091,7 +1090,7 @@
     submitBtn.disabled = true;
 
     const displayDate = formatDisplayDate(date);
-    const sydneyTime = new Date().toLocaleString("en-AU", {
+    const sydneyTime = new Date.toLocaleString("en-AU", {
       timeZone: "Australia/Sydney",
       year: "numeric", month: "2-digit", day: "2-digit",
       hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
@@ -1145,39 +1144,39 @@
       method: "POST",
       mode: "no-cors",
       body: legacyPayload
-    }).catch(function () {});
+    }).catch(function {});
 
     Promise.all([unifiedReq, legacyReq])
-      .then(function () {
+      .then(function {
         form.style.display = "none";
         successText.textContent =
           "Thanks " + name + "! Your quote request for " + service +
           " (" + displayDate + ") has been submitted. We will contact you on " + phone + ".";
         successBox.classList.add("is-visible");
       })
-      .catch(function () {
+      .catch(function {
         showError("Unable to send your request. Please try again.", submitBtn);
       })
-      .finally(function () {
+      .finally(function {
         submitBtn.textContent = "Get an Instant Quote";
         submitBtn.disabled = false;
       });
   });
 
   /* RESET FORM */
-  resetBtn.addEventListener("click", function () {
-    form.reset();
+  resetBtn.addEventListener("click", function {
+    form.reset;
     serviceSelect.value = "";
-    syncServiceDropdownUI();
+    syncServiceDropdownUI;
     datePickerInp.value = "";
     dateManualInp.value = "";
     setAddressStatus("", false);
-    updateMinimumDate();
+    updateMinimumDate;
     errorEl.classList.remove("is-visible");
     successBox.classList.remove("is-visible");
     form.style.display = "block";
   });
-})();
+});
 </script>
 
 <!-- SK-HOME-QUOTE-SYNC-START -->
@@ -1322,7 +1321,7 @@
   }
 </style>
 <script>
-(function () {
+(function {
   "use strict";
   var form = document.getElementById("sk-hq-form");
   if (!form) return;
@@ -1357,8 +1356,8 @@
   var doneTxt = document.getElementById("sk-hq-success-text");
   var resetBtn = document.getElementById("sk-hq-reset");
 
-  function getTodayISO() {
-    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+  function getTodayISO {
+    var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date);
     var v = {}; parts.forEach(function (p) { v[p.type] = p.value; });
     return v.year + "-" + v.month + "-" + v.day;
   }
@@ -1367,7 +1366,7 @@
     return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : "";
   }
   function parseManualDate(txt) {
-    var raw = (txt || "").trim();
+    var raw = (txt || "").trim;
     var dmy = raw.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
     var ymd = raw.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
     var d, m, y;
@@ -1375,7 +1374,7 @@
     else if (ymd) { y = Number(ymd[1]); m = Number(ymd[2]); d = Number(ymd[3]); }
     else return null;
     if (y < 1000 || y > 9999 || m < 1 || m > 12) return null;
-    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    var maxD = new Date(Date.UTC(y, m, 0)).getUTCDate;
     if (d < 1 || d > maxD) return null;
     return String(y).padStart(4, "0") + "-" + String(m).padStart(2, "0") + "-" + String(d).padStart(2, "0");
   }
@@ -1386,7 +1385,7 @@
     svcDd.classList.toggle("is-open", open);
     svcTrigger.setAttribute("aria-expanded", open ? "true" : "false");
   }
-  function updateEst() {
+  function updateEst {
     if (!svcSelect) return;
     var val = svcSelect.value;
     var opt = svcSelect.options[svcSelect.selectedIndex];
@@ -1406,7 +1405,7 @@
       estVal.textContent = "From $" + total + " + GST";
     }
   }
-  function syncUI() {
+  function syncUI {
     var val = svcSelect ? svcSelect.value : "";
     if (svcTriggerText) {
       svcTriggerText.textContent = val || "Choose a Service...";
@@ -1417,7 +1416,7 @@
       b.classList.toggle("is-selected", m);
       b.setAttribute("aria-selected", m ? "true" : "false");
     });
-    updateEst();
+    updateEst;
   }
 
   if (svcSelect && svcPanel && svcTrigger) {
@@ -1436,14 +1435,14 @@
         b.setAttribute("role", "option");
         b.setAttribute("data-value", opt.value);
         var l = document.createElement("span");
-        l.textContent = opt.textContent.trim();
+        l.textContent = opt.textContent.trim;
         var r = document.createElement("span");
         r.className = "sk-hq-opt-rate";
         r.textContent = "from $" + (opt.getAttribute("data-start") || "0");
         b.appendChild(l); b.appendChild(r);
-        b.addEventListener("click", function () {
+        b.addEventListener("click", function {
           svcSelect.value = opt.value;
-          syncUI();
+          syncUI;
           if (errEl) errEl.classList.remove("is-visible");
           setOpen(false);
         });
@@ -1452,7 +1451,7 @@
       });
       svcPanel.appendChild(gWrap);
     });
-    svcTrigger.addEventListener("click", function () { setOpen(!svcDd.classList.contains("is-open")); });
+    svcTrigger.addEventListener("click", function { setOpen(!svcDd.classList.contains("is-open")); });
     document.addEventListener("click", function (e) { if (svcDd && !svcDd.contains(e.target)) setOpen(false); });
     svcSelect.addEventListener("change", syncUI);
   }
@@ -1464,33 +1463,33 @@
     var sp = new URLSearchParams(window.location.search).get("service");
     if (sp && svcSelect) {
       for (var i = 0; i < svcSelect.options.length; i++) {
-        if (svcSelect.options[i].value.toLowerCase() === sp.toLowerCase()) {
+        if (svcSelect.options[i].value.toLowerCase === sp.toLowerCase) {
           svcSelect.selectedIndex = i; break;
         }
       }
-      syncUI();
+      syncUI;
     }
   } catch (e) {}
 
   if (datePickerInp && dateManualInp) {
-    datePickerInp.min = getTodayISO();
-    datePickerInp.addEventListener("change", function () {
+    datePickerInp.min = getTodayISO;
+    datePickerInp.addEventListener("change", function {
       if (datePickerInp.value) dateManualInp.value = formatDisplayDate(datePickerInp.value);
       if (errEl) errEl.classList.remove("is-visible");
     });
-    dateManualInp.addEventListener("input", function () {
+    dateManualInp.addEventListener("input", function {
       var p = parseManualDate(dateManualInp.value);
-      if (p && p >= getTodayISO()) datePickerInp.value = p;
+      if (p && p >= getTodayISO) datePickerInp.value = p;
       if (errEl) errEl.classList.remove("is-visible");
     });
-    if (dateIcon) dateIcon.addEventListener("click", function () {
-      datePickerInp.min = getTodayISO();
-      if (typeof datePickerInp.showPicker === "function") { try { datePickerInp.showPicker(); } catch (e) {} }
+    if (dateIcon) dateIcon.addEventListener("click", function {
+      datePickerInp.min = getTodayISO;
+      if (typeof datePickerInp.showPicker === "function") { try { datePickerInp.showPicker; } catch (e) {} }
     });
   }
 
   if (useLocBtn && addrInp) {
-    useLocBtn.addEventListener("click", function () {
+    useLocBtn.addEventListener("click", function {
       if (!navigator.geolocation) {
         if (addrStat) { addrStat.textContent = "Geolocation not supported. Enter your address manually."; addrStat.className = "sk-hq-astat is-visible is-error"; }
         return;
@@ -1499,7 +1498,7 @@
       if (addrStat) { addrStat.textContent = "Detecting your Sydney address..."; addrStat.className = "sk-hq-astat is-visible"; }
       navigator.geolocation.getCurrentPosition(function (pos) {
         fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + pos.coords.latitude + "&lon=" + pos.coords.longitude + "&addressdetails=1")
-          .then(function (r) { return r.json(); })
+          .then(function (r) { return r.json; })
           .then(function (d) {
             var a = (d && d.address) || {};
             var st = [a.house_number, a.road].filter(Boolean).join(" ");
@@ -1507,9 +1506,9 @@
             var fmt = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
             if (fmt) { addrInp.value = fmt; if (addrStat) { addrStat.textContent = "Location filled — edit unit/street if needed."; addrStat.className = "sk-hq-astat is-visible"; } }
           })
-          .catch(function () { if (addrStat) { addrStat.textContent = "Couldn't detect address. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; } })
-          .finally(function () { useLocBtn.disabled = false; });
-      }, function () {
+          .catch(function { if (addrStat) { addrStat.textContent = "Couldn't detect address. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; } })
+          .finally(function { useLocBtn.disabled = false; });
+      }, function {
         useLocBtn.disabled = false;
         if (addrStat) { addrStat.textContent = "Location access denied. Please enter manually."; addrStat.className = "sk-hq-astat is-visible is-error"; }
       }, { timeout: 9000 });
@@ -1518,26 +1517,26 @@
 
   function fail(msg, el) {
     if (errEl) { errEl.textContent = msg; errEl.classList.add("is-visible"); }
-    if (el && el.focus) el.focus();
+    if (el && el.focus) el.focus;
   }
 
   form.addEventListener("submit", function (e) {
-    e.preventDefault();
+    e.preventDefault;
     if (hpInp && hpInp.value) return;
-    var sv = svcSelect ? svcSelect.value.trim() : "";
-    var nm = nameInp ? nameInp.value.trim() : "";
-    var ph = phoneInp ? phoneInp.value.trim() : "";
-    var em = emailInp ? emailInp.value.trim() : "";
-    var dtRaw = dateManualInp ? dateManualInp.value.trim() : "";
+    var sv = svcSelect ? svcSelect.value.trim : "";
+    var nm = nameInp ? nameInp.value.trim : "";
+    var ph = phoneInp ? phoneInp.value.trim : "";
+    var em = emailInp ? emailInp.value.trim : "";
+    var dtRaw = dateManualInp ? dateManualInp.value.trim : "";
     var dtIso = parseManualDate(dtRaw) || (datePickerInp ? datePickerInp.value : "");
-    var ad = addrInp ? addrInp.value.trim() : "";
-    var nt = detailsInp ? detailsInp.value.trim() : "";
+    var ad = addrInp ? addrInp.value.trim : "";
+    var nt = detailsInp ? detailsInp.value.trim : "";
 
     if (!sv) return fail("Please choose a service.", svcTrigger);
     if (!nm) return fail("Please enter your name.", nameInp);
     if (!ph) return fail("Please enter your phone number.", phoneInp);
     if (!em || em.indexOf("@") === -1) return fail("Please enter a valid email address.", emailInp);
-    if (!dtIso || dtIso < getTodayISO()) return fail("Please select today or a future date (DD/MM/YYYY).", dateManualInp);
+    if (!dtIso || dtIso < getTodayISO) return fail("Please select today or a future date (DD/MM/YYYY).", dateManualInp);
     if (!ad) return fail("Please enter your Sydney address.", addrInp);
 
     var opt = svcSelect.options[svcSelect.selectedIndex];
@@ -1554,7 +1553,7 @@
     var exGst = base + addonSum;
     var gst = Number((exGst * 0.1).toFixed(2));
     var inclGst = Number((exGst + gst).toFixed(2));
-    var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+    var sydneyTime = new Date.toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
 
     if (errEl) errEl.classList.remove("is-visible");
     submitBtn.disabled = true; submitBtn.textContent = "Sending...";
@@ -1595,24 +1594,24 @@
 
     Promise.all([
       fetch(UNIFIED_CRM_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(unifiedPayload) }),
-      fetch(LEGACY_URL, { method: "POST", mode: "no-cors", body: legacyPayload }).catch(function () {})
+      fetch(LEGACY_URL, { method: "POST", mode: "no-cors", body: legacyPayload }).catch(function {})
     ])
-    .then(function () {
+    .then(function {
       form.style.display = "none";
       if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + exGst + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
       if (doneBox) doneBox.classList.add("is-visible");
     })
-    .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
-    .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Get My Instant Quote →"; });
+    .catch(function { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
+    .finally(function { submitBtn.disabled = false; submitBtn.textContent = "Get My Instant Quote →"; });
   });
 
-  if (resetBtn) resetBtn.addEventListener("click", function () {
-    form.reset();
+  if (resetBtn) resetBtn.addEventListener("click", function {
+    form.reset;
     if (svcSelect) svcSelect.value = "";
-    syncUI();
+    syncUI;
     if (doneBox) doneBox.classList.remove("is-visible");
     form.style.display = "block";
   });
-})();
+});
 </script>
 <!-- SK-HOME-QUOTE-SYNC-END -->
