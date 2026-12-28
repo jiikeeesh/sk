@@ -10142,3 +10142,117 @@
   }
 </style>
 <!-- SK-CARPET-LEFT-FINAL-END -->
+
+<!-- SK-CARPET-TC-MODAL-START -->
+<style>
+  #sk-cc-tc-backdrop {
+    position: fixed; inset: 0; z-index: 2147483646;
+    background: rgba(2, 28, 27, 0.72);
+    backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+    display: none; align-items: center; justify-content: center;
+    padding: 18px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  #sk-cc-tc-backdrop.is-open { display: flex; }
+  #sk-cc-tc-backdrop *, #sk-cc-tc-backdrop *::before, #sk-cc-tc-backdrop *::after { box-sizing: border-box; }
+  .sk-ctc-modal {
+    width: 100%; max-width: 700px; max-height: 86vh; background: #ffffff;
+    border-radius: 22px; overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 30px 70px rgba(2, 28, 27, 0.48);
+    border: 1.5px solid rgba(255, 210, 63, 0.48);
+    animation: sk-ctc-pop 0.16s ease-out;
+  }
+  @keyframes sk-ctc-pop { from { opacity: 0; transform: scale(0.96) translateY(8px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+  .sk-ctc-head {
+    background: linear-gradient(135deg, #021c1b 0%, #074443 100%);
+    padding: 18px 22px; display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; border-bottom: 2px solid #ffd23f;
+  }
+  .sk-ctc-eyebrow { display: block; font-size: 10.5px; font-weight: 900; letter-spacing: 0.09em; text-transform: uppercase; color: #ffd23f; margin-bottom: 3px; }
+  .sk-ctc-title { margin: 0; font-size: clamp(17px, 2.2vw, 21px); font-weight: 900; color: #ffffff; letter-spacing: -0.02em; }
+  .sk-ctc-close {
+    width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.1); color: #ffffff; font-size: 20px; line-height: 1;
+    cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .sk-ctc-close:hover { background: rgba(255,210,63,0.22); border-color: #ffd23f; color: #ffd23f; }
+  .sk-ctc-body { padding: 20px 22px; overflow-y: auto; color: #1e293b; font-size: 13.7px; line-height: 1.62; }
+  .sk-ctc-sec { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid #e2e8f0; }
+  .sk-ctc-sec:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .sk-ctc-sec h4 { margin: 0 0 7px; font-size: 15px; font-weight: 900; color: #032524; }
+  .sk-ctc-sec p { margin: 0 0 8px; }
+  .sk-ctc-sec p:last-child { margin-bottom: 0; }
+  .sk-ctc-foot {
+    padding: 14px 22px; background: #f8fafc; border-top: 1px solid #e2e8f0;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  }
+  .sk-ctc-foot a { font-size: 12.5px; font-weight: 700; color: #0a5f5e; text-decoration: underline; }
+  .sk-ctc-ok {
+    padding: 10px 22px; border: none; border-radius: 999px;
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%);
+    color: #032524; font-size: 13.5px; font-weight: 900; cursor: pointer;
+    box-shadow: 0 6px 16px rgba(255,159,28,0.3);
+  }
+  .sk-ctc-ok:hover { filter: brightness(1.04); }
+</style>
+
+<div id="sk-cc-tc-backdrop" role="dialog" aria-modal="true" aria-labelledby="sk-ctc-heading" aria-hidden="true">
+  <div class="sk-ctc-modal">
+    <div class="sk-ctc-head">
+      <div>
+        <span class="sk-ctc-eyebrow">Squeaky Kleaners • Greater Sydney</span>
+        <h3 id="sk-ctc-heading" class="sk-ctc-title">Carpet &amp; Upholstery Steam Cleaning Terms</h3>
+      </div>
+      <button type="button" class="sk-ctc-close" id="sk-ctc-close" aria-label="Close Terms">&times;</button>
+    </div>
+    <div class="sk-ctc-body">
+      <div class="sk-ctc-sec">
+              <h4>11. Carpet, Upholstery, Mattress & Rug Steam Cleaning</h4>
+              <p><strong>11.1. No Guarantee of 100% Stain or Odour Removal:</strong> Our technicians utilise commercial truck-mount and portable hot-water extraction units (up to 110°C) and bio-enzyme preconditioners that remove up to 99% of everyday soil and stains. However, complete removal of all stains, marks, pet urine, or odours cannot be guaranteed. Permanent dye transfers, bleach discolouration, rust, ink, wine, food dyes, or pet contamination that has penetrated carpet underlay, subflooring, or upholstery foam may remain visible or emit residual odour after cleaning. Full service fees remain payable for the professional treatment performed regardless of permanent stain outcomes.</p>
+              <p><strong>11.2. Prior DIY & Third-Party Chemical Interference:</strong> Squeaky Kleaners is not liable for colour loss, dye bleed, cellulosic browning, fibre distortion, or set stains resulting from supermarket stain removers, bleach, optical brighteners, or prior cleaning performed by You or a third party before Our attendance.</p>
+              <p><strong>11.3. Estimated Drying Times:</strong> Quoted drying times (typically 4 to 6 hours) are estimates only and are not guaranteed. Actual drying time varies based on carpet pile thickness, fabric weave, level of soiling, ambient temperature, humidity, and airflow. You must maintain adequate ventilation (opening windows or running air conditioning/fans) and prevent foot traffic or furniture replacement on damp surfaces until fully dry.</p>
+              <p><strong>11.4. Delicate & Specialty Fibres:</strong> Natural or sensitive fibres—including viscose, art silk, jute, sisal, coir, Haitian cotton, velvet, and unbacked rugs—carry a high risk of shrinkage, water-marking, or browning under hot-water extraction. You must disclose delicate or manufacturer-restricted fabrics prior to booking. We reserve the right to switch to low-moisture encapsulation or decline service where wet cleaning poses a risk of fibre damage.</p>
+            </div>
+      <div class="sk-ctc-sec">
+        <h4>Room Sizes, Access, Parking &amp; GST</h4>
+        <p><strong>Standard Room Sizing &amp; On-Site Confirmation:</strong> Standard bedrooms are measured up to 3 × 3 m (9 sqm); oversized rooms, heavy pet/urine decontamination, or extra stains are confirmed with you on-site before work begins.</p>
+        <p><strong>Parking, Stairs &amp; Power/Water:</strong> Please provide safe van parking close to entry, active power/water on-site, and note any stair-only levels when booking. All quoted rates are plus 10% GST with an official tax invoice supplied.</p>
+      </div>
+    </div>
+    <div class="sk-ctc-foot">
+      <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-11" data-ctc-external="1" target="_blank" rel="noopener">Open full Terms &amp; Conditions ↗</a>
+      <button type="button" class="sk-ctc-ok" id="sk-ctc-ok">I Understand — Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var backdrop = document.getElementById("sk-cc-tc-backdrop");
+  var closeBtn = document.getElementById("sk-ctc-close");
+  var okBtn = document.getElementById("sk-ctc-ok");
+  if (!backdrop) return;
+
+  function openModal(e) {
+    if (e) e.preventDefault();
+    backdrop.classList.add("is-open");
+    backdrop.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+  function closeModal() {
+    backdrop.classList.remove("is-open");
+    backdrop.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll('.sk-cc-calc-card a[href*="terms-and-conditions"], .sk-cc-terms-note a[href*="terms-and-conditions"]').forEach(function (link) {
+    link.addEventListener("click", openModal);
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  if (okBtn) okBtn.addEventListener("click", closeModal);
+  backdrop.addEventListener("click", function (e) { if (e.target === backdrop) closeModal(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && backdrop.classList.contains("is-open")) closeModal(); });
+})();
+</script>
+<!-- SK-CARPET-TC-MODAL-END -->
