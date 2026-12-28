@@ -371,11 +371,18 @@
   .sk-bk-sec { background: #f8fafc; border-bottom: 1px solid var(--sk-border); scroll-margin-top: 100px; }
   .sk-bk-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
   .sk-bk-est-pill {
-    display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px;
-    background: var(--sk-teal-soft); border: 1.5px solid #bfe3da; color: var(--sk-teal-dark);
-    font-size: 13px; font-weight: 800; white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 10px 14px; flex-wrap: wrap;
+    padding: 14px 24px; border-radius: 18px;
+    background: linear-gradient(135deg, #021c1b 0%, #0a5f5e 100%);
+    border: 2px solid rgba(255,210,63,0.72); color: #e6f4f1;
+    font-size: 14px; font-weight: 700; line-height: 1.3;
+    box-shadow: 0 12px 28px rgba(3,37,36,0.22);
   }
-  .sk-bk-est-pill strong { color: var(--sk-teal-dark); font-weight: 900; }
+  .sk-bk-est-pill strong {
+    font-size: clamp(24px, 3vw, 32px); font-weight: 900; color: #ffd23f;
+    letter-spacing: -0.02em; line-height: 1.1; white-space: nowrap;
+  }
+  .sk-bk-est-pill.is-mobile-placed { width: 100%; justify-content: center; text-align: center; margin-bottom: 18px; padding: 14px 18px; }
 
   .sk-bk-grid { display: grid; grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr); gap: 22px; align-items: start; }
   .sk-bk-card {
@@ -441,6 +448,7 @@
   }
   .sk-bk-addon.is-active { border-color: var(--sk-teal-mid); background: var(--sk-teal-tint); }
   .sk-bk-addon.is-extra { display: none; }
+  .sk-bk-addon.is-cond-hidden { display: none !important; }
   .sk-bk-addons-grid.show-all .sk-bk-addon.is-extra { display: flex; }
   .sk-bk-addon-left { display: flex; align-items: flex-start; gap: 7px; min-width: 0; cursor: pointer; }
   .sk-bk-addon-left input { margin-top: 2px; accent-color: var(--sk-teal-mid); flex-shrink: 0; }
@@ -457,10 +465,21 @@
   .sk-bk-qty { min-width: 16px; text-align: center; font-size: 12.5px; font-weight: 900; color: var(--sk-teal-dark); }
 
   .sk-bk-note {
-    padding: 12px 14px; border-radius: 12px; background: var(--sk-teal-tint); border: 1.5px solid #cde5df;
-    font-size: 12px; line-height: 1.52; color: var(--sk-body); margin-bottom: 14px;
+    padding: 18px 20px; border-radius: 16px;
+    background: linear-gradient(145deg, #e6f4f1 0%, #f7fdfb 100%);
+    border: 2px solid #0a5f5e; box-shadow: 0 8px 22px rgba(3,37,36,0.08);
+    font-size: 13.5px; line-height: 1.55; color: var(--sk-body); margin-bottom: 16px;
   }
-  .sk-bk-note strong { color: var(--sk-teal-dark); }
+  .sk-bk-note strong { color: var(--sk-teal-dark); font-weight: 800; }
+  #sk-bk-note-est {
+    display: inline-block; font-size: clamp(24px, 2.8vw, 30px); font-weight: 900;
+    color: #032524; letter-spacing: -0.02em; line-height: 1.15;
+    padding: 2px 10px; margin: 4px 2px; border-radius: 10px;
+    background: #ffd23f; vertical-align: middle; white-space: nowrap;
+  }
+  #sk-bk-note-incl {
+    font-size: 14px; font-weight: 800; color: #0a5f5e; white-space: nowrap;
+  }
   .sk-bk-error { display: none; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; margin: 0 0 10px; }
   .sk-bk-error.is-visible { display: block; }
   .sk-bk-addr-status { display: none; margin-top: 4px; font-size: 11px; font-weight: 700; color: var(--sk-teal-mid); }
@@ -545,11 +564,38 @@
      SECTION 3: PROPERTY CONDITION GUIDE + 72-HR BOND-BACK TRUST ISLANDS
      ======================================================================== */
   .sk-cond-sec { background: var(--sk-teal-tint); border-bottom: 1px solid #d5ebe5; }
-  .sk-cond-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
+  .sk-cond-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
   .sk-cond-card { background: #ffffff; border: 1.5px solid #d5ebe5; border-radius: 18px; padding: 20px; box-shadow: 0 8px 22px rgba(3,37,36,0.05); }
   .sk-cond-tag { display: inline-block; padding: 4px 10px; border-radius: 8px; background: var(--sk-teal-dark); color: var(--sk-gold); font-size: 10.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 10px; }
   .sk-cond-card h3 { margin: 0 0 6px; font-size: 17px; font-weight: 900; color: var(--sk-teal-dark); }
   .sk-cond-card p { margin: 0; font-size: 13.4px; line-height: 1.55; color: var(--sk-body); }
+  .sk-cond-desc-wrap { margin-top: 6px; }
+  .sk-cond-toggle {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 4px 10px; border-radius: 999px;
+    border: 1px solid #bfe3da; background: #f0f9f7;
+    color: #0a5f5e; font-size: 11.5px; font-weight: 800;
+    cursor: pointer; font-family: inherit; line-height: 1.2;
+    transition: background .18s ease, border-color .18s ease, color .18s ease;
+  }
+  .sk-cond-toggle:hover { background: #e6f4f1; border-color: #0a5f5e; color: #032524; }
+  .sk-cond-toggle-ico {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 16px; height: 16px; border-radius: 50%;
+    background: #0a5f5e; color: #ffffff; font-size: 12px; font-weight: 900; line-height: 1;
+    flex-shrink: 0;
+  }
+  .sk-cond-toggle[aria-expanded="true"] .sk-cond-toggle-ico { background: #032524; color: #ffd23f; }
+  .sk-cond-desc {
+    margin: 0; padding: 0 10px; border-radius: 9px;
+    background: #f0f9f7; border-left: 3px solid #0a5f5e;
+    font-size: 11.8px; line-height: 1.45; color: #334155; font-weight: 500;
+    max-height: 0; opacity: 0; overflow: hidden;
+    transition: max-height .24s ease, opacity .2s ease, margin .24s ease, padding .24s ease;
+  }
+  .sk-cond-desc-wrap.is-open .sk-cond-desc {
+    max-height: 220px; opacity: 1; margin-top: 6px; padding: 8px 10px;
+  }
 
   .sk-keys-banner {
     margin-top: 22px; background: linear-gradient(135deg, #021c1b 0%, #032524 62%, #074443 100%);
@@ -661,6 +707,8 @@
     .sk-chk-card { padding: 16px; }
   }
   @media (max-width: 600px) {
+    .sk-bk-est-pill { width: 100%; justify-content: center; text-align: center; padding: 14px 16px; }
+    .sk-bk-note { padding: 16px; font-size: 13px; }
     .sk-el-grid-2, .sk-el-choice-grid, .sk-bk-form-grid2, .sk-bk-addons-grid, .sk-bk-trust-foot, .sk-bk-checks { grid-template-columns: 1fr; }
     .sk-el-input, .sk-el-textarea, .sk-bk-input, .sk-bk-select, .sk-bk-textarea { font-size: 16px; }
   }
@@ -820,14 +868,18 @@
                     <div class="sk-q60-dd" data-q60="size-dd">
                       <select class="sk-q60-native" data-q60="size" tabindex="-1" aria-hidden="true">
                         <option value="" data-price="0" selected>Choose your home size</option>
-                        <option value="Studio" data-price="229">Studio</option>
-                        <option value="1 bed, 1 bath" data-price="249">1 bed, 1 bath</option>
-                        <option value="2 bed, 1 bath" data-price="319">2 bed, 1 bath</option>
-                        <option value="2 bed, 2 bath" data-price="359">2 bed, 2 bath</option>
-                        <option value="3 bed, 1 bath" data-price="399">3 bed, 1 bath</option>
-                        <option value="3 bed, 2 bath" data-price="449">3 bed, 2 bath</option>
-                        <option value="4 bed, 2 bath" data-price="549">4 bed, 2 bath</option>
-                        <option value="5+ bed / Large home" data-price="649">5+ bed / Large home</option>
+                        <option value="Studio Apartment" data-price="284">Studio Apartment</option>
+                        <option value="1 Bedroom, 1 Bathroom" data-price="310">1 Bedroom, 1 Bathroom</option>
+                        <option value="2 Bedrooms, 1 Bathroom" data-price="390">2 Bedrooms, 1 Bathroom</option>
+                        <option value="2 Bedrooms, 2 Bathrooms" data-price="410">2 Bedrooms, 2 Bathrooms</option>
+                        <option value="3 Bedrooms, 1 Bathroom" data-price="440">3 Bedrooms, 1 Bathroom</option>
+                        <option value="3 Bedrooms, 2 Bathrooms" data-price="475">3 Bedrooms, 2 Bathrooms</option>
+                        <option value="4 Bedrooms, 2 Bathrooms" data-price="540">4 Bedrooms, 2 Bathrooms</option>
+                        <option value="4 Bedrooms, 3 Bathrooms" data-price="580">4 Bedrooms, 3 Bathrooms</option>
+                        <option value="5 Bedrooms, 3 Bathrooms" data-price="720">5 Bedrooms, 3 Bathrooms</option>
+                        <option value="5 Bedrooms, 4 Bathrooms" data-price="750">5 Bedrooms, 4 Bathrooms</option>
+                        <option value="6 Bedrooms, 5 Bathrooms" data-price="930">6 Bedrooms, 5 Bathrooms</option>
+                        <option value="Large Residence, Duplex or Prestige Home" data-price="1125">Large Residence, Duplex or Prestige Home</option>
                       </select>
                       <button type="button" class="sk-q60-trigger" data-q60="size-trigger" aria-expanded="false">
                         <span class="sk-q60-trigger-txt is-ph" data-q60="size-txt">Choose your home size</span>
@@ -891,21 +943,22 @@
                 <div class="sk-q60-field">
                   <label>Property condition</label>
                   <select class="sk-q60-input" data-q60="cond">
-                    <option value="Standard condition" data-mult="1" selected>Standard condition (Base rate)</option>
-                    <option value="Moderate build-up (+15%)" data-mult="1.15">Moderate build-up (+15%)</option>
-                    <option value="Heavy build-up (+30%)" data-mult="1.3">Heavy build-up / grease (+30%)</option>
-                    <option value="Furnished property (+20%)" data-mult="1.2">Furnished property (+20%)</option>
+                    <option value="Everyday Lived-In (Base rate)" data-mult="1" data-tier="base" data-desc="Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies." selected>Everyday Lived-In (Base rate)</option>
+                    <option value="Fresh &amp; Well-Kept (Base rate)" data-mult="1" data-tier="base" data-desc="Lightly used and neatly looked after, needing only a thorough freshen-up before handover or guests. Ideal for newer or regularly cleaned homes. Standard base rate applies.">Fresh &amp; Well-Kept (Base rate)</option>
+                    <option value="Built-Up &amp; Overdue (+15%)" data-mult="1.15" data-tier="poor" data-desc="Noticeable dust, scuff marks, soap scum, or kitchen grease that needs extra soaking and elbow grease. A 15% surcharge applies to the base rate, with deep-clean extras unlocked.">Built-Up &amp; Overdue (+15%)</option>
+                    <option value="Intensive Restoration (+30%)" data-mult="1.3" data-tier="poor" data-desc="Heavy grease, mould, sticky residue, or long-term neglect requiring extended crew time and commercial-grade detailing. A 30% surcharge applies to the base rate, with deep-clean extras unlocked.">Intensive Restoration (+30%)</option>
                   </select>
+                  <div class="sk-cond-desc-wrap"><button type="button" class="sk-cond-toggle" aria-expanded="false"><span class="sk-cond-toggle-ico" aria-hidden="true">+</span><span class="sk-cond-toggle-lbl">View condition details</span></button><p class="sk-cond-desc" data-q60="cond-desc" aria-live="polite">Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies.</p></div>
                 </div>
 
                 <div class="sk-q60-field">
                   <label>Optional bond add-ons</label>
                   <div class="sk-q60-chips" data-q60="addons">
-                    <label class="sk-q60-chip"><input type="checkbox" value="Carpet Steam ($99)" data-price="99"><span>+ Carpet Steam ($99)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Deep Oven Strip ($79)" data-price="79"><span>+ Oven Strip ($79)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Outside Balcony ($70)" data-price="70"><span>+ Balcony ($70)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Blinds Wipe ($45)" data-price="45"><span>+ Blinds ($45)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Flea & Pest Cert ($129)" data-price="129"><span>+ Pest Cert ($129)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Carpet Steam Refresh ($45/room + GST)" data-price="45"><span>+ Carpet Steam Refresh ($45/room + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Exterior Window Glass ($25/panel + GST)" data-price="25"><span>+ Exterior Window Glass ($25/panel + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Balcony Patio Scrub ($70/balcony + GST)" data-price="70"><span>+ Balcony Patio Scrub ($70/balcony + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Wall Scuff Spot-Clean ($25/wall + GST)" data-price="25"><span>+ Wall Scuff Spot-Clean ($25/wall + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Full Wall Wash-Down ($35/wall + GST)" data-price="35"><span>+ Full Wall Wash-Down ($35/wall + GST)</span></label>
                   </div>
                 </div>
 
@@ -1084,19 +1137,24 @@
 
       <div class="sk-cond-grid">
         <article class="sk-cond-card">
-          <span class="sk-cond-tag">Standard • Base Rate</span>
-          <h3>Vacated & Moderately Kept</h3>
-          <p>Empty home with normal everyday dust, standard oven use, and regular bathroom wear. Covered by our standard fixed-rate packages above.</p>
+          <span class="sk-cond-tag">Base Rate • 0%</span>
+          <h3>Everyday Lived-In</h3>
+          <p>Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard add-ons included.</p>
         </article>
         <article class="sk-cond-card">
-          <span class="sk-cond-tag">Heavy Build-Up</span>
-          <h3>Heavy Grease, Scale or Long Lease</h3>
-          <p>Baked-on oven carbon, thick shower calcifying, or years between deep cleans require extra soaking time and specialised degreasers—confirmed before starting.</p>
+          <span class="sk-cond-tag">Base Rate • 0%</span>
+          <h3>Fresh &amp; Well-Kept</h3>
+          <p>Lightly used and neatly looked after, needing only a thorough freshen-up before handover or guests. Ideal for newer or regularly cleaned homes. Standard add-ons included.</p>
         </article>
         <article class="sk-cond-card">
-          <span class="sk-cond-tag">Furnished / Pets</span>
-          <h3>Furnished or Pet Tenancy</h3>
-          <p>Extra dusting around remaining furniture plus pet hair extraction, enzyme odour treatment, and agency-required flea & pest certification.</p>
+          <span class="sk-cond-tag">+15% Surcharge</span>
+          <h3>Built-Up &amp; Overdue</h3>
+          <p>Noticeable dust, scuff marks, soap scum, or kitchen grease that needs extra soaking and elbow grease. Adds a 15% surcharge and unlocks deep-clean add-ons.</p>
+        </article>
+        <article class="sk-cond-card">
+          <span class="sk-cond-tag">+30% Surcharge</span>
+          <h3>Intensive Restoration</h3>
+          <p>Heavy grease, mould, sticky residue, or long-term neglect requiring extended crew time and commercial-grade detailing. Adds a 30% surcharge and unlocks deep-clean add-ons.</p>
         </article>
       </div>
 
@@ -1122,7 +1180,7 @@
           <h2 id="sk-bk-heading" class="sk-el-h2" style="margin:0;">Book <span>End of Lease Cleaning</span></h2>
         </div>
         <div class="sk-bk-est-pill" aria-live="polite">
-          Starting Estimate: <strong id="sk-bk-live-est">$0 + GST</strong> • <span id="sk-bk-live-cond">Standard condition</span>
+          Starting Estimate: <strong id="sk-bk-live-est">$0 + GST</strong> • <span id="sk-bk-live-cond">Everyday Lived-In (Base rate)</span>
         </div>
       </div>
 
@@ -1193,65 +1251,184 @@
                 <label for="sk-bk-size">1. Property Size *</label>
                 <select id="sk-bk-size" class="sk-bk-select" required>
                   <option value="" data-price="0" selected disabled>Choose a property size</option>
-                  <option value="Studio / 1 Bed, 1 Bath" data-price="249">Studio / 1 Bed, 1 Bath ($249)</option>
-                  <option value="2 Bed, 1 Bath" data-price="319">2 Bed, 1 Bath ($319)</option>
-                  <option value="2 Bed, 2 Bath" data-price="359">2 Bed, 2 Bath ($359)</option>
-                  <option value="3 Bed, 1 Bath" data-price="399">3 Bed, 1 Bath ($399)</option>
-                  <option value="3 Bed, 2 Bath" data-price="449">3 Bed, 2 Bath ($449)</option>
-                  <option value="4 Bed, 2 Bath" data-price="549">4 Bed, 2 Bath ($549)</option>
-                  <option value="5+ Bed / Large Home" data-price="649">5+ Bed / Large Home ($649+)</option>
+                  <option value="Studio Apartment" data-price="284">Studio Apartment ($284 + GST)</option>
+                  <option value="1 Bedroom, 1 Bathroom" data-price="310">1 Bedroom, 1 Bathroom ($310 + GST)</option>
+                  <option value="2 Bedrooms, 1 Bathroom" data-price="390">2 Bedrooms, 1 Bathroom ($390 + GST)</option>
+                  <option value="2 Bedrooms, 2 Bathrooms" data-price="410">2 Bedrooms, 2 Bathrooms ($410 + GST)</option>
+                  <option value="3 Bedrooms, 1 Bathroom" data-price="440">3 Bedrooms, 1 Bathroom ($440 + GST)</option>
+                  <option value="3 Bedrooms, 2 Bathrooms" data-price="475">3 Bedrooms, 2 Bathrooms ($475 + GST)</option>
+                  <option value="4 Bedrooms, 2 Bathrooms" data-price="540">4 Bedrooms, 2 Bathrooms ($540 + GST)</option>
+                  <option value="4 Bedrooms, 3 Bathrooms" data-price="580">4 Bedrooms, 3 Bathrooms ($580 + GST)</option>
+                  <option value="5 Bedrooms, 3 Bathrooms" data-price="720">5 Bedrooms, 3 Bathrooms ($720 + GST)</option>
+                  <option value="5 Bedrooms, 4 Bathrooms" data-price="750">5 Bedrooms, 4 Bathrooms ($750 + GST)</option>
+                  <option value="6 Bedrooms, 5 Bathrooms" data-price="930">6 Bedrooms, 5 Bathrooms ($930 + GST)</option>
+                  <option value="Large Residence, Duplex or Prestige Home" data-price="1125">Large Residence, Duplex or Prestige Home ($1125 + GST)</option>
                 </select>
               </div>
               <div class="sk-bk-field" style="margin-bottom:0;">
                 <label for="sk-bk-cond">2. Property Condition</label>
                 <select id="sk-bk-cond" class="sk-bk-select">
-                  <option value="Standard condition" data-mult="1" selected>Standard condition (Base rate)</option>
-                  <option value="Moderate build-up (+15%)" data-mult="1.15">Moderate build-up (+15%)</option>
-                  <option value="Heavy build-up / grease (+30%)" data-mult="1.3">Heavy build-up / grease (+30%)</option>
-                  <option value="Furnished property (+20%)" data-mult="1.2">Furnished property (+20%)</option>
+                  <option value="Everyday Lived-In (Base rate)" data-mult="1" data-tier="base" data-desc="Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies." selected>Everyday Lived-In (Base rate)</option>
+                  <option value="Fresh &amp; Well-Kept (Base rate)" data-mult="1" data-tier="base" data-desc="Lightly used and neatly looked after, needing only a thorough freshen-up before handover or guests. Ideal for newer or regularly cleaned homes. Standard base rate applies.">Fresh &amp; Well-Kept (Base rate)</option>
+                  <option value="Built-Up &amp; Overdue (+15%)" data-mult="1.15" data-tier="poor" data-desc="Noticeable dust, scuff marks, soap scum, or kitchen grease that needs extra soaking and elbow grease. A 15% surcharge applies to the base rate, with deep-clean extras unlocked.">Built-Up &amp; Overdue (+15%)</option>
+                  <option value="Intensive Restoration (+30%)" data-mult="1.3" data-tier="poor" data-desc="Heavy grease, mould, sticky residue, or long-term neglect requiring extended crew time and commercial-grade detailing. A 30% surcharge applies to the base rate, with deep-clean extras unlocked.">Intensive Restoration (+30%)</option>
                 </select>
+                <div class="sk-cond-desc-wrap"><button type="button" class="sk-cond-toggle" aria-expanded="false"><span class="sk-cond-toggle-ico" aria-hidden="true">+</span><span class="sk-cond-toggle-lbl">View condition details</span></button><p id="sk-bk-cond-desc" class="sk-cond-desc" aria-live="polite">Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies.</p></div>
               </div>
             </div>
 
             <div class="sk-bk-label-row" style="margin-top:14px;">
-              <label>3. Select Optional Add-Ons & Quantities (<span id="sk-bk-addon-cond-lbl">Standard condition</span>)</label>
-              <button type="button" id="sk-bk-viewall" class="sk-bk-viewall-btn">View all (8)</button>
+              <label>3. Select Optional Add-Ons & Quantities (<span id="sk-bk-addon-cond-lbl">Everyday Lived-In (Base rate)</span>)</label>
+              <button type="button" id="sk-bk-viewall" class="sk-bk-viewall-btn">View all (5)</button>
             </div>
 
             <div class="sk-bk-addons-grid" id="sk-bk-addons-grid">
-              <div class="sk-bk-addon" data-bk-addon="carpet" data-label="Standard carpet cleaning" data-price="45">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Standard carpet cleaning</span><span class="sk-bk-addon-rate">$45 per room</span></span></label>
+              <div class="sk-bk-addon" data-bk-addon="carpet" data-tier="both" data-label="Carpet Steam Refresh" data-price="45">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Carpet Steam Refresh</span><span class="sk-bk-addon-rate">$45 per room + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon" data-bk-addon="glass" data-label="Outside glass" data-price="25">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Outside glass</span><span class="sk-bk-addon-rate">$25 per panel</span></span></label>
+              <div class="sk-bk-addon" data-bk-addon="glass" data-tier="both" data-label="Exterior Window Glass" data-price="25">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Exterior Window Glass</span><span class="sk-bk-addon-rate">$25 per panel + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon" data-bk-addon="balcony" data-label="Outside balcony" data-price="70">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Outside balcony</span><span class="sk-bk-addon-rate">$70 per balcony</span></span></label>
+              <div class="sk-bk-addon" data-bk-addon="balcony" data-tier="base" data-label="Balcony Patio Scrub" data-price="70">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Balcony Patio Scrub</span><span class="sk-bk-addon-rate">$70 per balcony + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon" data-bk-addon="wallspot" data-label="Wall spot cleaning" data-price="25">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Wall spot cleaning</span><span class="sk-bk-addon-rate">$25 per wall</span></span></label>
+              <div class="sk-bk-addon" data-bk-addon="wallspot" data-tier="both" data-label="Wall Scuff Spot-Clean" data-price="25">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Wall Scuff Spot-Clean</span><span class="sk-bk-addon-rate">$25 per wall + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon" data-bk-addon="wallwash" data-label="Wall washing" data-price="35">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Wall washing</span><span class="sk-bk-addon-rate">$35 per wall</span></span></label>
+              <div class="sk-bk-addon" data-bk-addon="wallwash" data-tier="both" data-label="Full Wall Wash-Down" data-price="35">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Full Wall Wash-Down</span><span class="sk-bk-addon-rate">$35 per wall + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon is-extra" data-bk-addon="oven" data-label="Deep oven strip" data-price="79">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Deep oven strip</span><span class="sk-bk-addon-rate">$79 per oven</span></span></label>
+              <div class="sk-bk-addon is-cond-hidden" data-bk-addon="hallway_carpet" data-tier="poor" data-label="Hallway Carpet Steam" data-price="10">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Hallway Carpet Steam</span><span class="sk-bk-addon-rate">$10 per square metre + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon is-extra" data-bk-addon="pest" data-label="Flea & pest certificate" data-price="129">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Flea & pest cert</span><span class="sk-bk-addon-rate">$129 per property</span></span></label>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="stairs_carpet" data-tier="poor" data-label="Staircase Carpet Steam" data-price="70">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Staircase Carpet Steam</span><span class="sk-bk-addon-rate">$70 per item + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
-              <div class="sk-bk-addon is-extra" data-bk-addon="blinds" data-label="Blinds wipe-down" data-price="45">
-                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Blinds wipe-down</span><span class="sk-bk-addon-rate">$45 per set</span></span></label>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="fridge_gen" data-tier="poor" data-label="Fridge Interior Tidy-Clean" data-price="45">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Fridge Interior Tidy-Clean</span><span class="sk-bk-addon-rate">$45 per fridge + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="fridge_deep" data-tier="poor" data-label="Fridge Deep Sanitise" data-price="90">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Fridge Deep Sanitise</span><span class="sk-bk-addon-rate">$90 per fridge + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="kitchen_heavy" data-tier="poor" data-label="Kitchen Degrease Overhaul" data-price="160">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Kitchen Degrease Overhaul</span><span class="sk-bk-addon-rate">$160 per kitchen + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="oven_deep" data-tier="poor" data-label="Oven Heavy-Duty Detail" data-price="180">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Oven Heavy-Duty Detail</span><span class="sk-bk-addon-rate">$180 per oven + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="pantry" data-tier="poor" data-label="Pantry Shelf &amp; Wipe-Out" data-price="60">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Pantry Shelf &amp; Wipe-Out</span><span class="sk-bk-addon-rate">$60 per pantry + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="kitchen_cab" data-tier="poor" data-label="Extra Kitchen Joinery" data-price="60">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Extra Kitchen Joinery</span><span class="sk-bk-addon-rate">$60 per kitchen + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="outdoor_kitchen" data-tier="poor" data-label="Alfresco Kitchen &amp; Second Oven" data-price="250">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Alfresco Kitchen &amp; Second Oven</span><span class="sk-bk-addon-rate">$250 per kitchen + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="bath_heavy" data-tier="poor" data-label="Bathroom Intensive Descale" data-price="100">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Bathroom Intensive Descale</span><span class="sk-bk-addon-rate">$100 per bathroom + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="skirting_sticky" data-tier="poor" data-label="Tacky Skirting Board Scrub" data-price="100">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Tacky Skirting Board Scrub</span><span class="sk-bk-addon-rate">$100 per property + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="skirting_double" data-tier="poor" data-label="Tall / Double Skirting Clean" data-price="15">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Tall / Double Skirting Clean</span><span class="sk-bk-addon-rate">$15 per room + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="ceiling_fan" data-tier="poor" data-label="Ceiling Fan Blade Detail" data-price="20">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Ceiling Fan Blade Detail</span><span class="sk-bk-addon-rate">$20 per fan + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="ac_filter" data-tier="poor" data-label="Air-Con Filter Rinse" data-price="30">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Air-Con Filter Rinse</span><span class="sk-bk-addon-rate">$30 per unit + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="extra_room" data-tier="poor" data-label="Additional Study or Room" data-price="50">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Additional Study or Room</span><span class="sk-bk-addon-rate">$50 per room + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="double_storey" data-tier="poor" data-label="Two-Storey Home Allowance" data-price="100">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Two-Storey Home Allowance</span><span class="sk-bk-addon-rate">$100 per property + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="triple_storey" data-tier="poor" data-label="Three-Storey Home Allowance" data-price="150">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Three-Storey Home Allowance</span><span class="sk-bk-addon-rate">$150 per property + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="walkin_wardrobe" data-tier="poor" data-label="Walk-In Robe Detailing" data-price="45">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Walk-In Robe Detailing</span><span class="sk-bk-addon-rate">$45 per wardrobe + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="shoe_cabinet" data-tier="poor" data-label="Shoe Cupboard Wipe-Out" data-price="30">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Shoe Cupboard Wipe-Out</span><span class="sk-bk-addon-rate">$30 per cabinet + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="hall_cupboards" data-tier="poor" data-label="Extra Linen &amp; Hall Cupboards" data-price="45">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Extra Linen &amp; Hall Cupboards</span><span class="sk-bk-addon-rate">$45 per cupboard + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="add_furniture" data-tier="poor" data-label="Additional Furniture Dust &amp; Wipe" data-price="45">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Additional Furniture Dust &amp; Wipe</span><span class="sk-bk-addon-rate">$45 per item + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="int_glass_2m" data-tier="poor" data-label="High Interior Glass (Over 2m)" data-price="5">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">High Interior Glass (Over 2m)</span><span class="sk-bk-addon-rate">$5 per panel + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="mouldy_frame" data-tier="poor" data-label="Window Frame Mould Treatment" data-price="35">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Window Frame Mould Treatment</span><span class="sk-bk-addon-rate">$35 per frame + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="fly_screen" data-tier="poor" data-label="Internal Flyscreen Wash" data-price="15">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Internal Flyscreen Wash</span><span class="sk-bk-addon-rate">$15 per screen + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="blind_dust" data-tier="poor" data-label="Blind Dry-Dusting" data-price="15">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Blind Dry-Dusting</span><span class="sk-bk-addon-rate">$15 per blind + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="blind_sticky" data-tier="poor" data-label="Deep Blind Mould &amp; Grease Clean" data-price="25">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Deep Blind Mould &amp; Grease Clean</span><span class="sk-bk-addon-rate">$25 per blind + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="balcony_small" data-tier="poor" data-label="Compact Balcony Deep Scrub" data-price="70">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Compact Balcony Deep Scrub</span><span class="sk-bk-addon-rate">$70 per balcony + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="balcony_big" data-tier="poor" data-label="Large Balcony Deep Scrub" data-price="140">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Large Balcony Deep Scrub</span><span class="sk-bk-addon-rate">$140 per balcony + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="balcony_railing" data-tier="poor" data-label="Balcony Balustrade Glass" data-price="10">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Balcony Balustrade Glass</span><span class="sk-bk-addon-rate">$10 per panel + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="flea_treatment" data-tier="poor" data-label="End-of-Lease Flea Spray" data-price="145">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">End-of-Lease Flea Spray</span><span class="sk-bk-addon-rate">$145 per property + GST</span></span></label>
+                <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
+              </div>
+              <div class="sk-bk-addon is-extra is-cond-hidden" data-bk-addon="garage_sweep" data-tier="poor" data-label="Garage Floor Sweep &amp; Clear" data-price="25">
+                <label class="sk-bk-addon-left"><input type="checkbox" class="sk-bk-chk"><span><span class="sk-bk-addon-name">Garage Floor Sweep &amp; Clear</span><span class="sk-bk-addon-rate">$25 per garage + GST</span></span></label>
                 <div class="sk-bk-addon-step"><button type="button" class="sk-bk-step-btn sk-bk-minus">−</button><span class="sk-bk-qty">0</span><button type="button" class="sk-bk-step-btn sk-bk-plus">+</button></div>
               </div>
             </div>
+
 
             <div class="sk-bk-form-grid2">
               <div class="sk-bk-field" style="margin-bottom:0;">
@@ -1520,14 +1697,18 @@
                     <div class="sk-q60-dd" data-q60="size-dd">
                       <select class="sk-q60-native" data-q60="size" tabindex="-1" aria-hidden="true">
                         <option value="" data-price="0" selected>Choose your home size</option>
-                        <option value="Studio" data-price="229">Studio</option>
-                        <option value="1 bed, 1 bath" data-price="249">1 bed, 1 bath</option>
-                        <option value="2 bed, 1 bath" data-price="319">2 bed, 1 bath</option>
-                        <option value="2 bed, 2 bath" data-price="359">2 bed, 2 bath</option>
-                        <option value="3 bed, 1 bath" data-price="399">3 bed, 1 bath</option>
-                        <option value="3 bed, 2 bath" data-price="449">3 bed, 2 bath</option>
-                        <option value="4 bed, 2 bath" data-price="549">4 bed, 2 bath</option>
-                        <option value="5+ bed / Large home" data-price="649">5+ bed / Large home</option>
+                        <option value="Studio Apartment" data-price="284">Studio Apartment</option>
+                        <option value="1 Bedroom, 1 Bathroom" data-price="310">1 Bedroom, 1 Bathroom</option>
+                        <option value="2 Bedrooms, 1 Bathroom" data-price="390">2 Bedrooms, 1 Bathroom</option>
+                        <option value="2 Bedrooms, 2 Bathrooms" data-price="410">2 Bedrooms, 2 Bathrooms</option>
+                        <option value="3 Bedrooms, 1 Bathroom" data-price="440">3 Bedrooms, 1 Bathroom</option>
+                        <option value="3 Bedrooms, 2 Bathrooms" data-price="475">3 Bedrooms, 2 Bathrooms</option>
+                        <option value="4 Bedrooms, 2 Bathrooms" data-price="540">4 Bedrooms, 2 Bathrooms</option>
+                        <option value="4 Bedrooms, 3 Bathrooms" data-price="580">4 Bedrooms, 3 Bathrooms</option>
+                        <option value="5 Bedrooms, 3 Bathrooms" data-price="720">5 Bedrooms, 3 Bathrooms</option>
+                        <option value="5 Bedrooms, 4 Bathrooms" data-price="750">5 Bedrooms, 4 Bathrooms</option>
+                        <option value="6 Bedrooms, 5 Bathrooms" data-price="930">6 Bedrooms, 5 Bathrooms</option>
+                        <option value="Large Residence, Duplex or Prestige Home" data-price="1125">Large Residence, Duplex or Prestige Home</option>
                       </select>
                       <button type="button" class="sk-q60-trigger" data-q60="size-trigger" aria-expanded="false">
                         <span class="sk-q60-trigger-txt is-ph" data-q60="size-txt">Choose your home size</span>
@@ -1591,21 +1772,22 @@
                 <div class="sk-q60-field">
                   <label>Property condition</label>
                   <select class="sk-q60-input" data-q60="cond">
-                    <option value="Standard condition" data-mult="1" selected>Standard condition (Base rate)</option>
-                    <option value="Moderate build-up (+15%)" data-mult="1.15">Moderate build-up (+15%)</option>
-                    <option value="Heavy build-up (+30%)" data-mult="1.3">Heavy build-up / grease (+30%)</option>
-                    <option value="Furnished property (+20%)" data-mult="1.2">Furnished property (+20%)</option>
+                    <option value="Everyday Lived-In (Base rate)" data-mult="1" data-tier="base" data-desc="Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies." selected>Everyday Lived-In (Base rate)</option>
+                    <option value="Fresh &amp; Well-Kept (Base rate)" data-mult="1" data-tier="base" data-desc="Lightly used and neatly looked after, needing only a thorough freshen-up before handover or guests. Ideal for newer or regularly cleaned homes. Standard base rate applies.">Fresh &amp; Well-Kept (Base rate)</option>
+                    <option value="Built-Up &amp; Overdue (+15%)" data-mult="1.15" data-tier="poor" data-desc="Noticeable dust, scuff marks, soap scum, or kitchen grease that needs extra soaking and elbow grease. A 15% surcharge applies to the base rate, with deep-clean extras unlocked.">Built-Up &amp; Overdue (+15%)</option>
+                    <option value="Intensive Restoration (+30%)" data-mult="1.3" data-tier="poor" data-desc="Heavy grease, mould, sticky residue, or long-term neglect requiring extended crew time and commercial-grade detailing. A 30% surcharge applies to the base rate, with deep-clean extras unlocked.">Intensive Restoration (+30%)</option>
                   </select>
+                  <div class="sk-cond-desc-wrap"><button type="button" class="sk-cond-toggle" aria-expanded="false"><span class="sk-cond-toggle-ico" aria-hidden="true">+</span><span class="sk-cond-toggle-lbl">View condition details</span></button><p class="sk-cond-desc" data-q60="cond-desc" aria-live="polite">Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies.</p></div>
                 </div>
 
                 <div class="sk-q60-field">
                   <label>Optional bond add-ons</label>
                   <div class="sk-q60-chips" data-q60="addons">
-                    <label class="sk-q60-chip"><input type="checkbox" value="Carpet Steam ($99)" data-price="99"><span>+ Carpet Steam ($99)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Deep Oven Strip ($79)" data-price="79"><span>+ Oven Strip ($79)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Outside Balcony ($70)" data-price="70"><span>+ Balcony ($70)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Blinds Wipe ($45)" data-price="45"><span>+ Blinds ($45)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Flea & Pest Cert ($129)" data-price="129"><span>+ Pest Cert ($129)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Carpet Steam Refresh ($45/room + GST)" data-price="45"><span>+ Carpet Steam Refresh ($45/room + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Exterior Window Glass ($25/panel + GST)" data-price="25"><span>+ Exterior Window Glass ($25/panel + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Balcony Patio Scrub ($70/balcony + GST)" data-price="70"><span>+ Balcony Patio Scrub ($70/balcony + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Wall Scuff Spot-Clean ($25/wall + GST)" data-price="25"><span>+ Wall Scuff Spot-Clean ($25/wall + GST)</span></label>
+                    <label class="sk-q60-chip"><input type="checkbox" value="Full Wall Wash-Down ($35/wall + GST)" data-price="35"><span>+ Full Wall Wash-Down ($35/wall + GST)</span></label>
                   </div>
                 </div>
 
@@ -1700,7 +1882,7 @@
     "win-blinds": { cat: "windows", label: "Venetian / Roller Blinds Detail", price: 45 },
     "win-walls": { cat: "windows", label: "Wall Mark Detailing", price: 55 },
     "ext-balc": { cat: "extras", label: "Balcony / Garage Sweep & Wash", price: 59 },
-    "ext-pest": { cat: "extras", label: "Flea & Pest Certificate", price: 129 },
+    "ext-pest": { cat: "extras", label: "End-of-Lease Flea Spray", price: 145 },
     "ext-junk": { cat: "extras", label: "Leftover Rubbish Mini Load (1m³)", price: 99 }
   };
 
@@ -1934,6 +2116,22 @@
     });
   });
 
+  /* COLLAPSIBLE PROPERTY CONDITION DESCRIPTIONS */
+  document.querySelectorAll(".sk-cond-toggle").forEach(function (btn) {
+    if (btn.getAttribute("data-bound")) return;
+    btn.setAttribute("data-bound", "1");
+    btn.addEventListener("click", function () {
+      var wrap = btn.closest(".sk-cond-desc-wrap");
+      if (!wrap) return;
+      var open = wrap.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", String(open));
+      var ico = btn.querySelector(".sk-cond-toggle-ico");
+      var lbl = btn.querySelector(".sk-cond-toggle-lbl");
+      if (ico) ico.textContent = open ? "−" : "+";
+      if (lbl) lbl.textContent = open ? "Hide condition details" : "View condition details";
+    });
+  });
+
   /* 2. INTERACTIVE BEFORE / AFTER END OF LEASE SLIDER */
   var BA_DATA = [
     { title: "Full Vacate Room & Floor Reset", meta: "Greater Sydney • Passed Final Inspection", desc: "Complete empty-property floor, skirting, and window-frame reset ready for final real-estate handover.", before:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-before.jpg",after:"https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg" },
@@ -2022,6 +2220,28 @@
     var bkForm = document.getElementById("sk-bk-form");
     if (!bkForm) return;
 
+    (function syncEstPillPosition() {
+      var pill = document.querySelector("#sk-condition-quote .sk-bk-est-pill");
+      var topWrap = document.querySelector("#sk-condition-quote .sk-bk-top");
+      var formCard = bkForm.parentNode;
+      if (!pill || !topWrap || !formCard) return;
+      var mq = window.matchMedia("(max-width: 1024px)");
+      function place() {
+        if (mq.matches) {
+          if (pill.parentNode !== formCard) {
+            formCard.insertBefore(pill, bkForm);
+            pill.classList.add("is-mobile-placed");
+          }
+        } else if (pill.parentNode !== topWrap) {
+          topWrap.appendChild(pill);
+          pill.classList.remove("is-mobile-placed");
+        }
+      }
+      place();
+      if (typeof mq.addEventListener === "function") mq.addEventListener("change", place);
+      else if (typeof mq.addListener === "function") mq.addListener(place);
+    })();
+
     var sizeSel = document.getElementById("sk-bk-size");
     var condSel = document.getElementById("sk-bk-cond");
     var liveEst = document.getElementById("sk-bk-live-est");
@@ -2058,7 +2278,7 @@
     if (viewAllBtn && addonsGrid) {
       viewAllBtn.addEventListener("click", function () {
         var open = addonsGrid.classList.toggle("show-all");
-        viewAllBtn.textContent = open ? "Show fewer" : "View all (8)";
+        var vc = addonEls.filter(function (el) { return !el.classList.contains("is-cond-hidden"); }).length; viewAllBtn.textContent = open ? "Show fewer" : "View all (" + vc + ")";
       });
     }
 
@@ -2079,7 +2299,28 @@
       var basePrice = sizeOpt ? Number(sizeOpt.getAttribute("data-price") || 0) : 0;
       var condOpt = condSel && condSel.options[condSel.selectedIndex];
       var mult = condOpt ? Number(condOpt.getAttribute("data-mult") || 1) : 1;
-      var condName = condOpt ? condOpt.value : "Standard condition";
+      var condName = condOpt ? condOpt.value : "Everyday Lived-In (Base rate)";
+      var tier = condOpt ? (condOpt.getAttribute("data-tier") || "base") : "base";
+      var bkCondDesc = document.getElementById("sk-bk-cond-desc");
+      if (bkCondDesc && condOpt) bkCondDesc.textContent = condOpt.getAttribute("data-desc") || "";
+      var visibleCount = 0;
+      addonEls.forEach(function (el) {
+        var t = el.getAttribute("data-tier") || "both";
+        var show = (tier === "poor") ? (t === "both" || t === "poor") : (t === "both" || t === "base");
+        el.classList.toggle("is-cond-hidden", !show);
+        if (show) {
+          visibleCount++;
+          el.classList.toggle("is-extra", visibleCount > 6);
+        } else {
+          var hk = el.getAttribute("data-bk-addon");
+          if (hk && bkQtys[hk]) bkQtys[hk] = 0;
+        }
+      });
+      if (viewAllBtn) {
+        var isOpen = addonsGrid && addonsGrid.classList.contains("show-all");
+        viewAllBtn.style.display = visibleCount > 6 ? "inline-flex" : "none";
+        viewAllBtn.textContent = isOpen ? "Show fewer" : "View all (" + visibleCount + ")";
+      }
 
       var propTotal = Math.round(basePrice * mult);
       var addonsTotal = 0;
@@ -2508,18 +2749,12 @@
   .sk-q60-foot { text-align: center; font-size: 12px; color: #64748b; font-weight: 600; margin: 10px 0 0; }
 
   /* Step 2 Price Preview Box & Add-On Chips */
-  .sk-q60-preview {
-    background: linear-gradient(135deg, #032524 0%, #0a5f5e 100%);
-    color: #ffffff;
-    border-radius: 16px;
-    padding: 14px 16px;
-    margin-bottom: 14px;
-    border: 1px solid rgba(255, 210, 63, 0.4);
-  }
-  .sk-q60-prev-tag { display: block; font-size: 11.5px; font-weight: 700; color: #a7f3d0; margin-bottom: 3px; }
-  .sk-q60-prev-price strong { font-size: 28px; font-weight: 900; color: #ffd23f; letter-spacing: -0.02em; }
-  .sk-q60-prev-price span { font-size: 13px; font-weight: 800; color: #d1fae5; }
-  .sk-q60-preview small { display: block; font-size: 11.2px; color: #d1fae5; margin-top: 2px; }
+  .sk-q60-preview { background: linear-gradient(135deg, #021c1b 0%, #0a5f5e 100%); color: #ffffff; border-radius: 18px; padding: 20px 22px; margin-bottom: 16px; border: 2px solid rgba(255, 210, 63, 0.65); box-shadow: 0 12px 28px rgba(3, 37, 36, 0.24); }
+  .sk-q60-prev-tag { display: block; font-size: 13px; font-weight: 700; color: #a7f3d0; margin-bottom: 6px; }
+  .sk-q60-prev-price { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .sk-q60-prev-price strong { font-size: clamp(34px, 4.4vw, 44px); font-weight: 900; color: #ffd23f; letter-spacing: -0.025em; line-height: 1.05; }
+  .sk-q60-prev-price span { font-size: 16px; font-weight: 800; color: #d1fae5; }
+  .sk-q60-preview small { display: block; font-size: 13px; font-weight: 600; color: #d1fae5; margin-top: 6px; line-height: 1.45; }
 
   .sk-q60-chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .sk-q60-chip {
@@ -2601,6 +2836,7 @@
     var prevEx = card.querySelector('[data-q60="prev-ex"]');
     var prevIncl = card.querySelector('[data-q60="prev-incl"]');
     var condSel = card.querySelector('[data-q60="cond"]');
+    var condDesc = card.querySelector('[data-q60="cond-desc"]');
     var addonsWrap = card.querySelector('[data-q60="addons"]');
     var nameInp = card.querySelector('[data-q60="name"]');
     var phoneInp = card.querySelector('[data-q60="phone"]');
@@ -2701,11 +2937,14 @@
       var exGst = roomPrice + addSum;
       var gst = Number((exGst * 0.1).toFixed(2));
       var inclGst = Number((exGst + gst).toFixed(2));
-      return { exGst: exGst, gst: gst, inclGst: inclGst, addons: addons, condName: condOpt ? condOpt.value : "Standard condition" };
+      return { exGst: exGst, gst: gst, inclGst: inclGst, addons: addons, condName: condOpt ? condOpt.value : "Everyday Lived-In (Base rate)" };
     }
 
     function updatePrice() {
       var r = calc();
+      if (condDesc && condSel && condSel.options[condSel.selectedIndex]) {
+        condDesc.textContent = condSel.options[condSel.selectedIndex].getAttribute("data-desc") || "";
+      }
       if (prevSummary) prevSummary.textContent = svcSel.value + " • " + (sizeSel.value || "Select size") + (dateInp && dateInp.value ? " • " + dateInp.value : "");
       if (prevEx) prevEx.textContent = "$" + r.exGst;
       if (prevIncl) prevIncl.textContent = "$" + r.inclGst.toFixed(2) + " incl. GST • 72-Hr Free Re-Clean Included";
