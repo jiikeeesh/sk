@@ -11,10 +11,10 @@ html { scroll-behavior: smooth !important; scroll-padding-top: 112px !important;
 body.sk-drawer-open { overflow: hidden !important; touch-action: none; }
 
 /* Flush spacing beneath the pinned header (live frontend only — never inside Elementor Editor) */
-body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 112px !important; }
-body > #sk-header + * { margin-top: 0 !important; } 
-@media (max-width: 1024px) { body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 98px !important; } html { scroll-padding-top: 98px !important; } }
-@media (max-width: 640px) { body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 92px !important; } html { scroll-padding-top: 92px !important; } }
+body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 102px !important; margin-top: 0 !important; }
+body > #sk-header + * { margin-top: 0 !important; padding-top: 0 !important; } 
+@media (max-width: 1024px) { body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 90px !important; } html { scroll-padding-top: 90px !important; } }
+@media (max-width: 640px) { body:not(.elementor-editor-active):not(.elementor-editor-preview) { padding-top: 84px !important; } html { scroll-padding-top: 84px !important; } }
 
 /* Keep header editable inside Elementor Editor */
 body.elementor-editor-active #sk-header,
@@ -54,11 +54,37 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .entry-content
 body:not(.elementor-editor-active):not(.elementor-editor-preview) .page-content,
 body:not(.elementor-editor-active):not(.elementor-editor-preview) .ast-container,
 body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-location-single,
-body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-location-archive {
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-location-archive,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) article.page,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .ast-article-single,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .ast-article-post,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .wp-site-blocks,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .wp-block-post-content,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-section-wrap,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-top-section:first-child,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-top-section:first-child > .elementor-container,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-top-section:first-child > .elementor-container > .elementor-column > .elementor-widget-wrap,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .e-con:first-of-type,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .e-con:first-of-type > .e-con-inner,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-widget-html:first-child,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-widget-html:first-child > .elementor-widget-container {
   margin-top: 0 !important;
   padding-top: 0 !important;
+  margin-block-start: 0 !important;
+  padding-block-start: 0 !important;
+  border-top-width: 0 !important;
+  row-gap: 0 !important;
+  --padding-top: 0px !important;
+  --margin-top: 0px !important;
+  --padding-block-start: 0px !important;
+  --margin-block-start: 0px !important;
+  --row-gap: 0px !important;
+  --gap: 0px !important;
 }
 .site-content > .ast-container > .entry-header,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .entry-content > p:empty,
+body:not(.elementor-editor-active):not(.elementor-editor-preview) .page-content > p:empty,
 .entry-header:empty,
 .page-header:empty {
   display: none !important;
@@ -957,15 +983,85 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
     }
   }
 
+  function findFirstHero() {
+    var selectors = [
+      '.sk-qt-page > section:first-of-type',
+      '.sk-qt-page',
+      '#sk-home-page > section:first-of-type',
+      '#sk-home-page',
+      '#sk-cat-hero',
+      '.sk-cc-hero',
+      '.sk-el-hero',
+      '#sk-services-hero',
+      '#sk-about-hero',
+      '#sk-reviews-hero',
+      '#sk-results-hero',
+      '#sk-com-hero',
+      '#sk-hfe-hero',
+      '#sk-jrr-hero',
+      '#sk-ov-hero',
+      '[data-elementor-type="wp-page"] > .e-con:first-of-type',
+      '[data-elementor-type="wp-page"] > .elementor-section:first-of-type',
+      'main > section:first-of-type'
+    ];
+    for (var i = 0; i < selectors.length; i++) {
+      var el = document.querySelector(selectors[i]);
+      if (el && el.getBoundingClientRect().height > 40) return el;
+    }
+    return null;
+  }
+
+  function zeroTopGapToHero(hero) {
+    if (!hero) return;
+    // Zero margin-top on hero itself (never touch hero's inner padding-top!)
+    hero.style.setProperty('margin-top', '0px', 'important');
+    hero.style.setProperty('margin-block-start', '0px', 'important');
+    // Walk every ancestor between hero and document.body and kill all top gaps
+    var node = hero.parentElement;
+    while (node && node !== document.body && node !== document.documentElement) {
+      node.style.setProperty('margin-top', '0px', 'important');
+      node.style.setProperty('padding-top', '0px', 'important');
+      node.style.setProperty('margin-block-start', '0px', 'important');
+      node.style.setProperty('padding-block-start', '0px', 'important');
+      node.style.setProperty('border-top-width', '0px', 'important');
+      node.style.setProperty('row-gap', '0px', 'important');
+      node.style.setProperty('--padding-top', '0px', 'important');
+      node.style.setProperty('--margin-top', '0px', 'important');
+      node.style.setProperty('--padding-block-start', '0px', 'important');
+      node.style.setProperty('--margin-block-start', '0px', 'important');
+      node.style.setProperty('--row-gap', '0px', 'important');
+      node.style.setProperty('--gap', '0px', 'important');
+      // Hide empty spacer siblings sitting directly before this node
+      var prev = node.previousElementSibling;
+      while (prev) {
+        if (prev !== header && prev.tagName !== 'STYLE' && prev.tagName !== 'SCRIPT' && prev.id !== 'wpadminbar' && prev.id !== 'sk-mobile-drawer' && prev.id !== 'sk-drawer-backdrop') {
+          var isEmpty = !prev.querySelector('img, svg, video, input, select, textarea, iframe, button, a') && ((prev.textContent || '').trim() === '');
+          if (isEmpty && prev.getBoundingClientRect().height > 0) {
+            prev.style.setProperty('display', 'none', 'important');
+            prev.style.setProperty('height', '0px', 'important');
+            prev.style.setProperty('margin', '0px', 'important');
+            prev.style.setProperty('padding', '0px', 'important');
+          }
+        }
+        prev = prev.previousElementSibling;
+      }
+      node = node.parentElement;
+    }
+  }
+
   function syncBodySpacing() {
     if (isEditorMode()) return;
     var rect = header.getBoundingClientRect();
-    var measured = rect && rect.height > 0 ? Math.max(0, Math.round(rect.height) - 1) : 0;
-    var fallback = window.innerWidth <= 640 ? 92 : (window.innerWidth <= 1024 ? 98 : 112);
+    var measured = rect && rect.height > 0 ? Math.max(0, Math.floor(rect.height) - 1) : 0;
+    var fallback = window.innerWidth <= 640 ? 84 : (window.innerWidth <= 1024 ? 90 : 102);
     var pad = (measured > 0 ? measured : fallback) + 'px';
     document.documentElement.style.setProperty('scroll-padding-top', pad, 'important');
+    var padNum = measured > 0 ? measured : fallback;
+    document.documentElement.style.setProperty('scroll-padding-top', padNum + 'px', 'important');
     if (document.body) {
       document.body.style.setProperty('padding-top', pad, 'important');
+      document.body.style.setProperty('padding-top', padNum + 'px', 'important');
+      document.body.style.setProperty('margin-top', '0px', 'important');
       var nextEl = header.nextElementSibling;
       while (nextEl && (nextEl.tagName === 'STYLE' || nextEl.tagName === 'SCRIPT' || nextEl.id === 'sk-drawer-backdrop' || nextEl.id === 'sk-mobile-drawer' || nextEl.id === 'wpadminbar')) {
         nextEl = nextEl.nextElementSibling;
@@ -974,8 +1070,22 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .elementor-loc
         nextEl.style.setProperty('margin-top', '0px', 'important');
         nextEl.style.setProperty('padding-top', '0px', 'important');
       }
+      // Kill every ancestor gap above the first visible hero section
+      var hero = findFirstHero();
+      if (hero) {
+        zeroTopGapToHero(hero);
+        var headerBottom = header.getBoundingClientRect().bottom;
+        var heroTop = hero.getBoundingClientRect().top;
+        var gap = Math.round(heroTop - headerBottom);
+        if (gap > 0 && gap < 120) {
+          document.body.style.setProperty('padding-top', Math.max(0, padNum - gap) + 'px', 'important');
+        }
+      }
     }
   }
+
+  if (typeof ResizeObserver === 'function' && !isEditorMode()) { try { new ResizeObserver(syncBodySpacing).observe(header); } catch (e) {} }
+  window.addEventListener('load', syncBodySpacing);
 
   function pin() {
     if (isEditorMode()) return;
