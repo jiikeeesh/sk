@@ -883,6 +883,11 @@
             </div>
           </div>
 
+          <div class="sk-hq-addons" data-hq="addons" aria-live="polite">
+            <div class="sk-hq-addons-head">Optional Add-Ons</div>
+            <div class="sk-hq-addons-list" data-hq="addons-list"></div>
+          </div>
+
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
             <strong data-hq="est-val">$0</strong>
@@ -2363,6 +2368,11 @@
             </div>
           </div>
 
+          <div class="sk-hq-addons" data-hq="addons" aria-live="polite">
+            <div class="sk-hq-addons-head">Optional Add-Ons</div>
+            <div class="sk-hq-addons-list" data-hq="addons-list"></div>
+          </div>
+
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
             <strong data-hq="est-val">$0</strong>
@@ -3033,6 +3043,24 @@
   .sk-hq-est-bar { display: none; align-items: center; justify-content: space-between; gap: 8px; background: #fffbeb; border: 1px solid #fde68a; border-radius: 11px; padding: 8px 12px; margin-bottom: 11px; font-size: 12px; color: #78350f; }
   .sk-hq-est-bar.is-visible { display: flex; }
   .sk-hq-est-bar strong { font-size: 14px; font-weight: 900; color: #032524; }
+.sk-hq-est-bar.is-visible { flex-wrap: wrap; }
+.sk-hq-est-sub { font-size: 11px; font-weight: 700; color: #78350f; }
+.sk-hq-addons { display: none; margin: 0 0 11px; padding: 10px 12px; border-radius: 11px; background: #f8fafc; border: 1.5px solid #e2e8f0; }
+.sk-hq-addons.is-visible { display: block; }
+.sk-hq-addons-head { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: #032524; margin-bottom: 8px; }
+.sk-hq-addons-list { display: flex; flex-direction: column; gap: 7px; }
+.sk-hq-addon-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border-radius: 10px; background: #ffffff; border: 1.5px solid #e2e8f0; transition: border-color .16s ease, background .16s ease; }
+.sk-hq-addon-row.has-qty { border-color: #0a5f5e; background: #f0f9f7; }
+.sk-hq-addon-info { min-width: 0; flex: 1 1 auto; }
+.sk-hq-addon-name { display: block; font-size: 12.2px; font-weight: 800; color: #032524; line-height: 1.25; }
+.sk-hq-addon-price { display: block; font-size: 11px; font-weight: 700; color: #475569; margin-top: 2px; }
+.sk-hq-qty-ctrl { display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.sk-hq-qty-btn { width: 28px !important; height: 28px !important; min-width: 28px !important; padding: 0 !important; margin: 0 !important; border-radius: 8px !important; border: 1.5px solid #cbd5e1 !important; font-size: 15px !important; font-weight: 900 !important; line-height: 1 !important; display: inline-flex !important; align-items: center !important; justify-content: center !important; cursor: pointer !important; }
+.sk-hq-qty-minus { background: #f8fafc !important; color: #032524 !important; }
+.sk-hq-qty-plus { background: #032524 !important; border-color: #032524 !important; color: #ffd23f !important; }
+.sk-hq-qty-btn:disabled { opacity: .45 !important; cursor: not-allowed !important; }
+.sk-hq-qty-val { min-width: 18px; text-align: center; font-size: 12.6px; font-weight: 900; color: #032524; }
+@media (max-width: 600px) { .sk-hq-qty-btn { width: 30px !important; height: 30px !important; min-width: 30px !important; } }
   .sk-hq-date-combo { position: relative; display: flex; align-items: center; width: 100%; }
   .sk-hq-date-combo .sk-hq-input { padding-right: 40px; }
   .sk-hq-date-icon { position: absolute; right: 5px; top: 50%; transform: translateY(-50%); width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; border-radius: 8px; color: #0a5f5e; cursor: pointer; overflow: hidden; }
@@ -3123,6 +3151,87 @@
     var svcPanel = card.querySelector('[data-hq="panel"]');
     var estBar = card.querySelector('[data-hq="est-bar"]');
     var estVal = card.querySelector('[data-hq="est-val"]');
+    var addonsWrap = card.querySelector('[data-hq="addons"]');
+    var addonsList = card.querySelector('[data-hq="addons-list"]');
+    var ADDON_CATALOG = {
+      "Oven Cleaning": [
+        { key: "oven_deep", label: "Oven Heavy-Duty Detail", unit: "per oven", price: 180 },
+        { key: "kitchen_heavy", label: "Kitchen Degrease Overhaul", unit: "per kitchen", price: 160 },
+        { key: "outdoor_kitchen", label: "Alfresco Kitchen & Second Oven", unit: "per kitchen", price: 250 }
+      ],
+      "BBQ Cleaning": [
+        { key: "outdoor_kitchen", label: "Alfresco Kitchen & Second Oven", unit: "per kitchen", price: 250 },
+        { key: "oven_deep", label: "Oven Heavy-Duty Detail", unit: "per oven", price: 180 }
+      ],
+      "Oven & BBQ Cleaning": [
+        { key: "oven_deep", label: "Oven Heavy-Duty Detail", unit: "per oven", price: 180 },
+        { key: "kitchen_heavy", label: "Kitchen Degrease Overhaul", unit: "per kitchen", price: 160 },
+        { key: "outdoor_kitchen", label: "Alfresco Kitchen & Second Oven", unit: "per kitchen", price: 250 }
+      ]
+    };
+    var addonQtys = {};
+    function getActiveAddons(svcName) { return ADDON_CATALOG[svcName] || []; }
+    function calcTotals() {
+      var val = svcSelect ? svcSelect.value : "";
+      var opt = svcSelect ? svcSelect.options[svcSelect.selectedIndex] : null;
+      var base = t.exGst;
+      var addonSum = 0, totalQty = 0, selectedItems = [];
+      getActiveAddons(val).forEach(function (a) {
+        var q = Math.max(0, Number(addonQtys[a.key] || 0));
+        if (q > 0) {
+          var sub = a.price * q;
+          addonSum += sub; totalQty += q;
+          selectedItems.push(a.label + " x" + q + " ($" + sub + ")");
+        }
+      });
+      var exGst = base + addonSum;
+      var gst = Number((exGst * 0.1).toFixed(2));
+      var inclGst = Number((exGst + gst).toFixed(2));
+      return { base: base, addonSum: addonSum, exGst: exGst, gst: gst, inclGst: inclGst, selectedItems: selectedItems, totalQty: totalQty };
+    }
+    function updateEstimateUI() {
+      var t = calcTotals();
+      if (estBar && estVal) {
+        estBar.classList.toggle("is-visible", t.exGst > 0);
+        estVal.innerHTML = "From $" + t.exGst + ' <span class="sk-hq-est-sub">($' + t.inclGst.toFixed(2) + " incl. GST)</span>";
+      }
+    }
+    function renderAddons(svcName) {
+      if (!addonsWrap || !addonsList) return;
+      var active = getActiveAddons(svcName);
+      var validKeys = {};
+      active.forEach(function (a) { validKeys[a.key] = true; });
+      Object.keys(addonQtys).forEach(function (k) { if (!validKeys[k]) delete addonQtys[k]; });
+      addonsList.innerHTML = "";
+      if (!active.length) { addonsWrap.classList.remove("is-visible"); return; }
+      active.forEach(function (a) {
+        var q = Math.max(0, Number(addonQtys[a.key] || 0));
+        var row = document.createElement("div");
+        row.className = "sk-hq-addon-row" + (q > 0 ? " has-qty" : "");
+        var info = document.createElement("div"); info.className = "sk-hq-addon-info";
+        var nm = document.createElement("span"); nm.className = "sk-hq-addon-name"; nm.textContent = a.label;
+        var pr = document.createElement("span"); pr.className = "sk-hq-addon-price"; pr.textContent = "+$" + a.price + " " + a.unit;
+        info.appendChild(nm); info.appendChild(pr);
+        var ctrl = document.createElement("div"); ctrl.className = "sk-hq-qty-ctrl";
+        var minus = document.createElement("button"); minus.type = "button"; minus.className = "sk-hq-qty-btn sk-hq-qty-minus"; minus.setAttribute("aria-label", "Decrease " + a.label); minus.textContent = "−"; minus.disabled = q <= 0;
+        var qEl = document.createElement("span"); qEl.className = "sk-hq-qty-val"; qEl.textContent = String(q);
+        var plus = document.createElement("button"); plus.type = "button"; plus.className = "sk-hq-qty-btn sk-hq-qty-plus"; plus.setAttribute("aria-label", "Increase " + a.label); plus.textContent = "+";
+        minus.addEventListener("click", function () {
+          var next = Math.max(0, Number(addonQtys[a.key] || 0) - 1);
+          addonQtys[a.key] = next; qEl.textContent = String(next); minus.disabled = next <= 0;
+          row.classList.toggle("has-qty", next > 0); updateEstimateUI();
+        });
+        plus.addEventListener("click", function () {
+          var next = Math.min(20, Number(addonQtys[a.key] || 0) + 1);
+          addonQtys[a.key] = next; qEl.textContent = String(next); minus.disabled = next <= 0;
+          row.classList.toggle("has-qty", next > 0); updateEstimateUI();
+        });
+        ctrl.appendChild(minus); ctrl.appendChild(qEl); ctrl.appendChild(plus);
+        row.appendChild(info); row.appendChild(ctrl);
+        addonsList.appendChild(row);
+      });
+      addonsWrap.classList.add("is-visible");
+    }
 
     var nameInp = card.querySelector('[data-hq="name"]');
     var phoneInp = card.querySelector('[data-hq="phone"]');
@@ -3161,8 +3270,7 @@
         b.setAttribute("aria-selected", m ? "true" : "false");
       });
       if (estBar && estVal) {
-        estBar.classList.toggle("is-visible", start > 0);
-        estVal.textContent = "From $" + start + "";
+        renderAddons(val); updateEstimateUI();
       }
     }
     syncers.push({ select: svcSelect, sync: syncUI });
@@ -3268,10 +3376,10 @@
       if (!dtIso || dtIso < getTodayISO()) return fail("Please select today or a future date (DD/MM/YYYY).", dateManualInp);
       if (!ad) return fail("Please enter your Sydney address.", addrInp);
 
-      var opt = svcSelect.options[svcSelect.selectedIndex];
-      var base = opt ? Number(opt.getAttribute("data-start") || 0) : 0;
-      var gst = Number((base * 0.1).toFixed(2));
-      var inclGst = Number((base + gst).toFixed(2));
+      var t = calcTotals(); var itemsText = [sv].concat(t.selectedItems).join(" | ");
+      var base = t.exGst;
+      var gst = t.gst;
+      var inclGst = t.inclGst;
       var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
 
       if (errEl) errEl.classList.remove("is-visible");
@@ -3282,8 +3390,8 @@
         service_section: SERVICE_SECTION,
         source: DIVISION_NAME + " Quote (" + (card.getAttribute("data-gq-card") || "page") + ")",
         service: sv,
-        items: sv,
-        total_items: 1,
+        items: itemsText,
+        total_items: 1 + t.totalQty,
         base_subtotal: base,
         bundle_discount: 0,
         floor_access: "",
@@ -3323,6 +3431,7 @@
 
     if (resetBtn) resetBtn.addEventListener("click", function () {
       form.reset();
+      addonQtys = {};
       if (svcSelect) svcSelect.value = "";
       syncUI();
       if (doneBox) doneBox.classList.remove("is-visible");
