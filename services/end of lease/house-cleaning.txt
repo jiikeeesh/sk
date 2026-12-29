@@ -84,6 +84,14 @@
 </script>
 
 <style>
+/* SK-FORM-FIRSTPAINT-GUARD */
+.sk-q60-pane:not(.is-active),.sk-q60-dd:not(.is-open) .sk-q60-menu,.sk-q60-err:not(.is-visible),.sk-q60-done:not(.is-visible),.sk-q60-astat:not(.is-visible),.sk-dtc-backdrop:not(.is-open){display:none!important}
+.sk-q60-native{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;border:0!important;pointer-events:none!important}
+.sk-q60-chev{width:16px!important;height:16px!important;flex-shrink:0}
+.sk-q60-ico-lbl svg,.sk-q60-loc-btn svg{width:14px!important;height:14px!important;flex-shrink:0}
+.sk-q60-date-ico svg{width:18px!important;height:18px!important;flex-shrink:0}
+.sk-q60-ribbon-ico{width:14px!important;height:14px!important;flex-shrink:0}
+
   header, .site-header, .elementor-location-header { margin-bottom: 0 !important; }
   .entry-header, .page-header, .ast-archive-description { display: none !important; margin: 0 !important; padding: 0 !important; }
   .site-content, .entry-content, .elementor-section, .elementor-container,
@@ -829,7 +837,6 @@
           <div class="sk-q60-card" data-q60-card="hero">
             <div class="sk-q60-ribbon" aria-hidden="true">
               <span class="sk-q60-ribbon-dot"></span>
-              <svg class="sk-q60-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
               <span class="sk-q60-ribbon-text">15-Min Fast Reply</span>
               <span class="sk-q60-ribbon-sep"></span>
               <span class="sk-q60-ribbon-sub">Sydney Dispatch Live</span>
@@ -1660,7 +1667,6 @@
           <div class="sk-q60-card" data-q60-card="bottom">
             <div class="sk-q60-ribbon" aria-hidden="true">
               <span class="sk-q60-ribbon-dot"></span>
-              <svg class="sk-q60-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
               <span class="sk-q60-ribbon-text">15-Min Fast Reply</span>
               <span class="sk-q60-ribbon-sep"></span>
               <span class="sk-q60-ribbon-sub">Sydney Dispatch Live</span>

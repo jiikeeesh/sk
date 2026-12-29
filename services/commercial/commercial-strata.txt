@@ -6,6 +6,11 @@
      ========================================================================== -->
 
 <style>
+/* SK-FORM-FIRSTPAINT-GUARD */
+.sk-hq-hp,.sk-q-hp,.sk-hq-native-hidden,.sk-svc-native-hidden,.sk-hq-dd:not(.is-open) .sk-hq-dd-panel,.sk-svc-dd:not(.is-open) .sk-svc-dd-panel,.sk-hq-addons:not(.is-visible),.sk-q-svc-addons:not(.is-visible),.sk-hq-est-bar:not(.is-visible),.sk-q-est-bar:not(.is-visible),.sk-hq-error:not(.is-visible),.sk-q-error:not(.is-visible),.sk-hq-done:not(.is-visible),.sk-q-done:not(.is-visible),.sk-hq-astat:not(.is-visible),.sk-q-astat:not(.is-visible),.sk-dtc-backdrop:not(.is-open){display:none!important}
+.sk-hq-chevron,.sk-svc-chevron,.sk-hq-field svg,.sk-q-field svg{width:16px!important;height:16px!important;flex-shrink:0}
+.sk-hq-ribbon-ico,.sk-fast-ribbon-ico{width:14px!important;height:14px!important;flex-shrink:0}
+
   /* Remove WordPress / Elementor top & bottom gaps */
   main:has(#sk-com-page),
   .site-main:has(#sk-com-page),
@@ -717,7 +722,6 @@
 
         <div class="sk-hq-ribbon" aria-hidden="true">
           <span class="sk-hq-ribbon-dot"></span>
-          <svg class="sk-hq-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           <span class="sk-hq-ribbon-text">15-Min Fast Reply</span>
           <span class="sk-hq-ribbon-sep"></span>
           <span class="sk-hq-ribbon-sub">Sydney Dispatch Live</span>
@@ -1228,7 +1232,6 @@
 
         <div class="sk-hq-ribbon" aria-hidden="true">
           <span class="sk-hq-ribbon-dot"></span>
-          <svg class="sk-hq-ribbon-ico" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           <span class="sk-hq-ribbon-text">15-Min Fast Reply</span>
           <span class="sk-hq-ribbon-sep"></span>
           <span class="sk-hq-ribbon-sub">Sydney Dispatch Live</span>
