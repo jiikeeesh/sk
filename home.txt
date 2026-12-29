@@ -848,8 +848,8 @@
 
                   <optgroup label="End of Lease & Residential">
                     <option value="End of Lease Cleaning" data-start="284">End of Lease Cleaning</option>
-                    <option value="House Cleaning" data-start="159">House Cleaning</option>
-                    <option value="Air Bnb Cleaning" data-start="129">Air Bnb Cleaning</option>
+                    <option value="House Cleaning" data-start="284">House Cleaning</option>
+                    <option value="Air Bnb Cleaning" data-start="284">Air Bnb Cleaning</option>
                   </optgroup>
 
                   <optgroup label="Carpet & Upholstery">
@@ -1446,8 +1446,8 @@
 
                   <optgroup label="End of Lease & Residential">
                     <option value="End of Lease Cleaning" data-start="284">End of Lease Cleaning</option>
-                    <option value="House Cleaning" data-start="159">House Cleaning</option>
-                    <option value="Air Bnb Cleaning" data-start="129">Air Bnb Cleaning</option>
+                    <option value="House Cleaning" data-start="284">House Cleaning</option>
+                    <option value="Air Bnb Cleaning" data-start="284">Air Bnb Cleaning</option>
                   </optgroup>
 
                   <optgroup label="Carpet & Upholstery">
@@ -1844,10 +1844,11 @@
       var opt = svcSelect.options[svcSelect.selectedIndex];
       var base = opt ? Number(opt.getAttribute("data-start") || 0) : 0;
 
-      if (eolAddons) eolAddons.classList.toggle("is-visible", val === "End of Lease Cleaning");
+      var isEolGroup = val === "End of Lease Cleaning" || val === "House Cleaning" || val === "Air Bnb Cleaning";
+      if (eolAddons) eolAddons.classList.toggle("is-visible", isEolGroup);
       if (carpetAddons) carpetAddons.classList.toggle("is-visible", val === "Carpet Cleaning");
 
-      var activeBox = val === "End of Lease Cleaning" ? eolAddons : (val === "Carpet Cleaning" ? carpetAddons : null);
+      var activeBox = isEolGroup ? eolAddons : (val === "Carpet Cleaning" ? carpetAddons : null);
       var addonSum = 0;
       if (activeBox) {
         activeBox.querySelectorAll('input[type="checkbox"]:checked').forEach(function (cb) {
@@ -2038,7 +2039,7 @@
       submitBtn.textContent = "Sending...";
 
       var activeAddons = [];
-      var addonBox = service === "End of Lease Cleaning" ? eolAddons : (service === "Carpet Cleaning" ? carpetAddons : null);
+      var addonBox = (service === "End of Lease Cleaning" || service === "House Cleaning" || service === "Air Bnb Cleaning") ? eolAddons : (service === "Carpet Cleaning" ? carpetAddons : null);
       var addonSum = 0;
       if (addonBox) {
         addonBox.querySelectorAll('input[type="checkbox"]:checked').forEach(function (cb) {
