@@ -771,7 +771,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -868,7 +868,7 @@
           <div class="sk-svc5-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Flor.webp" alt="Rotary Hard Floor Scrubbing and Polishing Sydney" loading="lazy">
             <span class="sk-svc5-badge">01 • Rotary Machine Scrub</span>
-            <span class="sk-svc5-rate">From $149 + GST</span>
+            <span class="sk-svc5-rate">From $149</span>
           </div>
           <div class="sk-svc5-body">
             <h3 class="sk-svc5-title">Hard Floor <span>Cleaning &amp; Buffing</span></h3>
@@ -891,7 +891,7 @@
           <div class="sk-svc5-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/floor-strip.webp" alt="Commercial Vinyl Floor Stripping and Sealing Sydney" loading="lazy">
             <span class="sk-svc5-badge">02 • Specialist Finish</span>
-            <span class="sk-svc5-rate">From $269 + GST</span>
+            <span class="sk-svc5-rate">From $269</span>
           </div>
           <div class="sk-svc5-body">
             <h3 class="sk-svc5-title">Floor <span>Stripping &amp; Sealing</span></h3>
@@ -914,7 +914,7 @@
           <div class="sk-svc5-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-and-grout.webp" alt="Heated Tile and Grout Cleaning Restoration Sydney" loading="lazy">
             <span class="sk-svc5-badge">03 • Heated Extraction</span>
-            <span class="sk-svc5-rate">From $139 + GST</span>
+            <span class="sk-svc5-rate">From $139</span>
           </div>
           <div class="sk-svc5-body">
             <h3 class="sk-svc5-title">Tile &amp; Grout <span>Deep Restoration</span></h3>
@@ -937,7 +937,7 @@
           <div class="sk-svc5-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure-1.webp" alt="High Pressure Driveway and Concrete Cleaning Sydney" loading="lazy">
             <span class="sk-svc5-badge">04 • Up to 4,000 PSI</span>
-            <span class="sk-svc5-rate">From $149 + GST</span>
+            <span class="sk-svc5-rate">From $149</span>
           </div>
           <div class="sk-svc5-body">
             <h3 class="sk-svc5-title">High Pressure <span>Exterior Cleaning</span></h3>
@@ -960,7 +960,7 @@
           <div class="sk-svc5-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/window.jpg" alt="Streak-Free Interior and Exterior Window Cleaning Sydney" loading="lazy">
             <span class="sk-svc5-badge">05 • Pure-Water Streak-Free</span>
-            <span class="sk-svc5-rate">From $129 + GST</span>
+            <span class="sk-svc5-rate">From $129</span>
           </div>
           <div class="sk-svc5-body">
             <h3 class="sk-svc5-title">Interior &amp; Exterior <span>Window Cleaning</span></h3>
@@ -984,12 +984,12 @@
         <span class="sk-fl-eyebrow">+6 Exterior &amp; Surface Specialties • 11 Services Total</span>
         <h3 class="sk-fl-h2" style="font-size:clamp(21px,2.4vw,30px);">More outdoor &amp; commercial <span>surface services.</span></h3>
         <div class="sk-ext6-grid">
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patio.webp" alt="Driveway cleaning Sydney" loading="lazy"><div><h3>Driveway Cleaning</h3><p>Oil stains, black mould &amp; tyre marks</p><span class="sk-ext6-rate">From $169 + GST →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-1.webp" alt="Exterior house washing Sydney" loading="lazy"><div><h3>House Washing</h3><p>Full exterior walls, eaves &amp; fascia</p><span class="sk-ext6-rate">From $249 + GST →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-soft.webp" alt="House soft washing Sydney" loading="lazy"><div><h3>House Soft Washing</h3><p>Low-PSI wash safe on render &amp; paint</p><span class="sk-ext6-rate">From $249 + GST →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patiooo.webp" alt="Paver and patio cleaning Sydney" loading="lazy"><div><h3>Paver &amp; Patio Cleaning</h3><p>Courtyards, alfresco &amp; pool surrounds</p><span class="sk-ext6-rate">From $149 + GST →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/brick-conncrete.webp" alt="Brick and concrete cleaning Sydney" loading="lazy"><div><h3>Brick &amp; Concrete</h3><p>Retaining walls, footpaths &amp; garages</p><span class="sk-ext6-rate">From $149 + GST →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="floor"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commerial.webp" alt="Commercial hard floor cleaning Sydney" loading="lazy"><div><h3>Commercial Floors</h3><p>Retail, clinics, lobbies &amp; strata</p><span class="sk-ext6-rate">From $220 + GST →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patio.webp" alt="Driveway cleaning Sydney" loading="lazy"><div><h3>Driveway Cleaning</h3><p>Oil stains, black mould &amp; tyre marks</p><span class="sk-ext6-rate">From $169 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-1.webp" alt="Exterior house washing Sydney" loading="lazy"><div><h3>House Washing</h3><p>Full exterior walls, eaves &amp; fascia</p><span class="sk-ext6-rate">From $249 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-soft.webp" alt="House soft washing Sydney" loading="lazy"><div><h3>House Soft Washing</h3><p>Low-PSI wash safe on render &amp; paint</p><span class="sk-ext6-rate">From $249 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patiooo.webp" alt="Paver and patio cleaning Sydney" loading="lazy"><div><h3>Paver &amp; Patio Cleaning</h3><p>Courtyards, alfresco &amp; pool surrounds</p><span class="sk-ext6-rate">From $149 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/brick-conncrete.webp" alt="Brick and concrete cleaning Sydney" loading="lazy"><div><h3>Brick &amp; Concrete</h3><p>Retaining walls, footpaths &amp; garages</p><span class="sk-ext6-rate">From $149 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="floor"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commerial.webp" alt="Commercial hard floor cleaning Sydney" loading="lazy"><div><h3>Commercial Floors</h3><p>Retail, clinics, lobbies &amp; strata</p><span class="sk-ext6-rate">From $220 →</span></div></a>
         </div>
       </div>
     </div>
@@ -1264,7 +1264,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -1475,7 +1475,7 @@
           "<br><strong>Property &amp; Timing:</strong> " + state.propType + " • " + state.timing +
           (state.address ? " • " + state.address : "") +
           (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Multi-Surface Discount: -$25</span>" : "") +
-          "<br><strong>Guide Total:</strong> $" + t.exGst + " + GST ($" + t.inclGst + " incl. GST)";
+          "<br><strong>Guide Total:</strong> $" + t.exGst + " ($" + t.inclGst + " incl. GST)";
       }
 
       var cLbl = wb.querySelector("[data-fl-count-lbl]");
@@ -1592,7 +1592,7 @@
           var sc = w.querySelector(".sk-fl-success");
           var st = w.querySelector(".sk-fl-success-text");
           if (sh) sh.style.display = "none";
-          if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Hard Floors & Exterior estimate ($" + t.exGst + " + GST) has been sent. Our Sydney team will call or SMS you on " + state.phone.trim() + " within 15 minutes.";
+          if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Hard Floors & Exterior estimate ($" + t.exGst + ") has been sent. Our Sydney team will call or SMS you on " + state.phone.trim() + " within 15 minutes.";
           if (sc) sc.classList.add("is-active");
         });
       })
@@ -2010,7 +2010,7 @@
       });
       if (estBar && estVal) {
         estBar.classList.toggle("is-visible", start > 0);
-        estVal.textContent = "From $" + start + " + GST";
+        estVal.textContent = "From $" + start + "";
       }
     }
     syncers.push({ select: svcSelect, sync: syncUI });
@@ -2162,7 +2162,7 @@
       Promise.all(reqs)
         .then(function () {
           form.style.display = "none";
-          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
+          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + "</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
           if (doneBox) doneBox.classList.add("is-visible");
         })
         .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", subBtn); })

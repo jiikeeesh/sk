@@ -763,7 +763,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -859,7 +859,7 @@
           <div class="sk-svc4-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp" alt="General and Hard Rubbish Removal Sydney" loading="lazy">
             <span class="sk-svc4-badge">01 • Most Booked</span>
-            <span class="sk-svc4-rate">From $69 + GST</span>
+            <span class="sk-svc4-rate">From $69</span>
           </div>
           <div class="sk-svc4-body">
             <h3 class="sk-svc4-title">Hard Rubbish &amp; <span>Garage Clearances</span></h3>
@@ -882,7 +882,7 @@
           <div class="sk-svc4-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/furniture.webp" alt="Household Furniture and End-of-Lease Rubbish Removal Sydney" loading="lazy">
             <span class="sk-svc4-badge">02 • Heavy Lifting Included</span>
-            <span class="sk-svc4-rate">From $119 + GST</span>
+            <span class="sk-svc4-rate">From $119</span>
           </div>
           <div class="sk-svc4-body">
             <h3 class="sk-svc4-title">Bulky Furniture, <span>End-of-Lease &amp; Estates</span></h3>
@@ -905,7 +905,7 @@
           <div class="sk-svc4-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_uucprmuucprmuucp.jpeg" alt="Green and Garden Waste Removal Sydney" loading="lazy">
             <span class="sk-svc4-badge">03 • 100% Green Recycled</span>
-            <span class="sk-svc4-rate">From $99 + GST</span>
+            <span class="sk-svc4-rate">From $99</span>
           </div>
           <div class="sk-svc4-body">
             <h3 class="sk-svc4-title">Green Waste, <span>Branches &amp; Yard Clear-Outs</span></h3>
@@ -928,7 +928,7 @@
           <div class="sk-svc4-media">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_ni1k35ni1k35ni1k.jpeg" alt="Construction and Renovation Waste Removal Sydney" loading="lazy">
             <span class="sk-svc4-badge">04 • Reno &amp; Site Offcuts</span>
-            <span class="sk-svc4-rate">From $149 + GST</span>
+            <span class="sk-svc4-rate">From $149</span>
           </div>
           <div class="sk-svc4-body">
             <h3 class="sk-svc4-title">Light Construction, <span>Strip-Out &amp; Reno Waste</span></h3>
@@ -957,15 +957,15 @@
       <p class="sk-jr-lead">Every pickup includes two-person loading, sweep-up, and lawful NSW EPA sorting.</p>
 
       <div class="sk-jr-9-grid">
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="singles"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Cardboard.webp" alt="Cardboard removal" loading="lazy"><div><h3>Cardboard Removal</h3><p>Moving boxes &amp; flat-packed cartons</p><span class="sk-jr-9-rate">From $69 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="construction"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Rubbish-Removal-Crew-scaled.jpeg" alt="Commercial rubbish removal" loading="lazy"><div><h3>Commercial Rubbish</h3><p>Offices, retail &amp; hospitality waste</p><span class="sk-jr-9-rate">From $129 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="furniture"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/deceased.webp" alt="Deceased estate clearance" loading="lazy"><div><h3>Deceased Estate</h3><p>Respectful home &amp; room clearances</p><span class="sk-jr-9-rate">From $149 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="singles"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/electronic.webp" alt="Electronic waste disposal" loading="lazy"><div><h3>E-Waste Disposal</h3><p>TVs, computers, printers &amp; cables</p><span class="sk-jr-9-rate">From $69 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="furniture"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/furniture.webp" alt="Furniture removal" loading="lazy"><div><h3>Furniture Removal</h3><p>Sofas, beds, mattresses &amp; desks</p><span class="sk-jr-9-rate">From $119 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="rubbish"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/garage.webp" alt="Garage cleanups" loading="lazy"><div><h3>Garage Cleanups</h3><p>Stored clutter, tools &amp; old boxes</p><span class="sk-jr-9-rate">From $129 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="garden"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_uucprmuucprmuucp.jpeg" alt="Green waste removal" loading="lazy"><div><h3>Green Waste Removal</h3><p>Branches, palms &amp; yard clippings</p><span class="sk-jr-9-rate">From $99 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="rubbish"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp" alt="Hard rubbish removal" loading="lazy"><div><h3>Hard Rubbish Pickup</h3><p>General bulky household junk</p><span class="sk-jr-9-rate">From $99 + GST →</span></div></a>
-        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="construction"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_ni1k35ni1k35ni1k.jpeg" alt="Light construction waste" loading="lazy"><div><h3>Light Construction</h3><p>Timber offcuts, tiles &amp; reno debris</p><span class="sk-jr-9-rate">From $149 + GST →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="singles"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Cardboard.webp" alt="Cardboard removal" loading="lazy"><div><h3>Cardboard Removal</h3><p>Moving boxes &amp; flat-packed cartons</p><span class="sk-jr-9-rate">From $69 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="construction"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Rubbish-Removal-Crew-scaled.jpeg" alt="Commercial rubbish removal" loading="lazy"><div><h3>Commercial Rubbish</h3><p>Offices, retail &amp; hospitality waste</p><span class="sk-jr-9-rate">From $129 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="furniture"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/deceased.webp" alt="Deceased estate clearance" loading="lazy"><div><h3>Deceased Estate</h3><p>Respectful home &amp; room clearances</p><span class="sk-jr-9-rate">From $149 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="singles"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/electronic.webp" alt="Electronic waste disposal" loading="lazy"><div><h3>E-Waste Disposal</h3><p>TVs, computers, printers &amp; cables</p><span class="sk-jr-9-rate">From $69 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="furniture"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/furniture.webp" alt="Furniture removal" loading="lazy"><div><h3>Furniture Removal</h3><p>Sofas, beds, mattresses &amp; desks</p><span class="sk-jr-9-rate">From $119 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="rubbish"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/garage.webp" alt="Garage cleanups" loading="lazy"><div><h3>Garage Cleanups</h3><p>Stored clutter, tools &amp; old boxes</p><span class="sk-jr-9-rate">From $129 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="garden"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_uucprmuucprmuucp.jpeg" alt="Green waste removal" loading="lazy"><div><h3>Green Waste Removal</h3><p>Branches, palms &amp; yard clippings</p><span class="sk-jr-9-rate">From $99 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="rubbish"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp" alt="Hard rubbish removal" loading="lazy"><div><h3>Hard Rubbish Pickup</h3><p>General bulky household junk</p><span class="sk-jr-9-rate">From $99 →</span></div></a>
+        <a href="#sk-jrr-hero-wb" class="sk-jr-9-card" data-select-cat="construction"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_ni1k35ni1k35ni1k.jpeg" alt="Light construction waste" loading="lazy"><div><h3>Light Construction</h3><p>Timber offcuts, tiles &amp; reno debris</p><span class="sk-jr-9-rate">From $149 →</span></div></a>
       </div>
     </div>
   </section>
@@ -1327,7 +1327,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -1540,7 +1540,7 @@
           "<br><strong>Access &amp; Timing:</strong> " + state.access + " • " + state.urgency +
           (state.address ? " • " + state.address : "") +
           (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Multi-Load Discount: -$20</span>" : "") +
-          "<br><strong>Guide Total:</strong> $" + t.exGst + " + GST ($" + t.inclGst + " incl. GST)";
+          "<br><strong>Guide Total:</strong> $" + t.exGst + " ($" + t.inclGst + " incl. GST)";
       }
 
       var cLbl = wb.querySelector("[data-jr-count-lbl]");
@@ -1676,7 +1676,7 @@
             var sc = w.querySelector(".sk-jr-success");
             var st = w.querySelector(".sk-jr-success-text");
             if (sh) sh.style.display = "none";
-            if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Junk & Rubbish estimate ($" + t.exGst + " + GST) has been submitted. Our Bankstown dispatch team will call or SMS you on " + state.phone.trim() + " within 15 minutes.";
+            if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Junk & Rubbish estimate ($" + t.exGst + ") has been submitted. Our Bankstown dispatch team will call or SMS you on " + state.phone.trim() + " within 15 minutes.";
             if (sc) sc.classList.add("is-active");
           });
         })
@@ -2075,7 +2075,7 @@
       });
       if (estBar && estVal) {
         estBar.classList.toggle("is-visible", start > 0);
-        estVal.textContent = "From $" + start + " + GST";
+        estVal.textContent = "From $" + start + "";
       }
     }
     syncers.push({ select: svcSelect, sync: syncUI });
@@ -2227,7 +2227,7 @@
       Promise.all(reqs)
         .then(function () {
           form.style.display = "none";
-          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
+          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + "</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
           if (doneBox) doneBox.classList.add("is-visible");
         })
         .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", subBtn); })

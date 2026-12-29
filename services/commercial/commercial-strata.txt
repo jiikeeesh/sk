@@ -755,7 +755,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -846,7 +846,7 @@
       <div class="sk-div-media">
         <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/retail-cleaner.webp" alt="Commercial Cleaning Sydney retail and clinic spaces" loading="lazy">
         <span class="sk-div-num-badge">01 • SWMS &amp; WHS Compliant</span>
-        <span class="sk-div-rate-badge">From $180 + GST</span>
+        <span class="sk-div-rate-badge">From $180</span>
       </div>
       <div class="sk-div-copy">
         <span class="sk-cm-eyebrow">Division 01 • Commercial Cleaning</span>
@@ -884,7 +884,7 @@
       <div class="sk-div-media">
         <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial-2.webp" alt="Commercial Kitchen Cleaning Sydney stainless benches and cooklines" loading="lazy">
         <span class="sk-div-num-badge">02 • Food-Safety Degrease</span>
-        <span class="sk-div-rate-badge">From $290 + GST</span>
+        <span class="sk-div-rate-badge">From $290</span>
       </div>
       <div class="sk-div-copy">
         <span class="sk-cm-eyebrow">Division 02 • Commercial Kitchen Cleaning</span>
@@ -922,7 +922,7 @@
       <div class="sk-div-media">
         <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/office-after-hour.webp" alt="After-hours Office Cleaning Sydney workstations and boardrooms" loading="lazy">
         <span class="sk-div-num-badge">03 • After-Hours Ready</span>
-        <span class="sk-div-rate-badge">From $150 + GST</span>
+        <span class="sk-div-rate-badge">From $150</span>
       </div>
       <div class="sk-div-copy">
         <span class="sk-cm-eyebrow sk-cm-eyebrow--dark">Division 03 • Office Cleaning</span>
@@ -960,7 +960,7 @@
       <div class="sk-div-media">
         <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/starta-worker.webp" alt="Strata Cleaning Sydney apartment lobbies and stairwells" loading="lazy">
         <span class="sk-div-num-badge">04 • Body Corporate Ready</span>
-        <span class="sk-div-rate-badge">From $165 + GST</span>
+        <span class="sk-div-rate-badge">From $165</span>
       </div>
       <div class="sk-div-copy">
         <span class="sk-cm-eyebrow">Division 04 • Strata Cleaning</span>
@@ -998,7 +998,7 @@
       <div class="sk-div-media">
         <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/builders-1.webp" alt="Builders Cleaning Sydney post-construction handover" loading="lazy">
         <span class="sk-div-num-badge">05 • Practical Completion Ready</span>
-        <span class="sk-div-rate-badge">From $320 + GST</span>
+        <span class="sk-div-rate-badge">From $320</span>
       </div>
       <div class="sk-div-copy">
         <span class="sk-cm-eyebrow">Division 05 • Builders Cleaning</span>
@@ -1266,7 +1266,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -1484,7 +1484,7 @@
           "<br><strong>Schedule:</strong> " + state.frequency + " • " + state.windowSlot +
           (state.address ? " • " + state.address : "") +
           (t.discount ? "<br><span style='color:#15803d;font-weight:800;'>Multi-Scope Discount: -$25</span>" : "") +
-          "<br><strong>Guide Total:</strong> $" + t.exGst + " + GST ($" + t.inclGst + " incl. GST)";
+          "<br><strong>Guide Total:</strong> $" + t.exGst + " ($" + t.inclGst + " incl. GST)";
       }
 
       var cLbl = wb.querySelector("[data-cm-count-lbl]");
@@ -1618,7 +1618,7 @@
             var sc = w.querySelector(".sk-cm-success");
             var st = w.querySelector(".sk-cm-success-text");
             if (sh) sh.style.display = "none";
-            if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Commercial & Strata scope estimate ($" + t.exGst + " + GST) has been sent. Our Bankstown commercial team will reply on " + state.phone.trim() + " within 15–30 minutes.";
+            if (st) st.textContent = "Thanks " + state.name.trim() + "! Your Commercial & Strata scope estimate ($" + t.exGst + ") has been sent. Our Bankstown commercial team will reply on " + state.phone.trim() + " within 15–30 minutes.";
             if (sc) sc.classList.add("is-active");
           });
         })
@@ -2021,7 +2021,7 @@
       });
       if (estBar && estVal) {
         estBar.classList.toggle("is-visible", start > 0);
-        estVal.textContent = "From $" + start + " + GST";
+        estVal.textContent = "From $" + start + "";
       }
     }
     syncers.push({ select: svcSelect, sync: syncUI });
@@ -2173,7 +2173,7 @@
       Promise.all(reqs)
         .then(function () {
           form.style.display = "none";
-          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
+          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + "</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
           if (doneBox) doneBox.classList.add("is-visible");
         })
         .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", subBtn); })

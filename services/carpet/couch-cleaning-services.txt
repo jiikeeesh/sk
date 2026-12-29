@@ -1943,7 +1943,7 @@
           <input type="hidden" name="form_fields[destination_email]" value="teambatishbros@gmail.com">
           <input type="hidden" id="cc-hero-hidden-service" name="form_fields[service]" value="Couch Cleaning Services">
           <input type="hidden" id="cc-hero-hidden-size" name="form_fields[property_size]" value="">
-          <input type="hidden" id="cc-hero-hidden-price" name="form_fields[estimated_price]" value="$0 + GST ($0.00 incl. GST)">
+          <input type="hidden" id="cc-hero-hidden-price" name="form_fields[estimated_price]" value="$0 ($0.00 incl. GST)">
           <input type="hidden" id="cc-hero-hidden-floor" name="form_fields[floor_access]" value="House or ground floor (No stairs)">
           <input type="hidden" id="cc-hero-hidden-parking" name="form_fields[van_parking]" value="Driveway or onsite (free parking)">
           <input type="hidden" id="cc-hero-hidden-start-time" name="form_fields[start_time]" value="Not sure">
@@ -1956,7 +1956,7 @@
             <div class="sk-cc-pane is-active" data-cc-step="1">
               <div class="sk-cc-est-banner" aria-live="polite">
                 <span class="sk-cc-est-label">Starting Estimate</span>
-                <span class="sk-cc-est-val" id="cc-hero-start-est">$0 <small>+ GST</small></span>
+                <span class="sk-cc-est-val" id="cc-hero-start-est">$0</span>
               </div>
 
               <p class="sk-cc-hint">Tap any subcategory below to add items, then continue to pick your date and send your booking request.</p>
@@ -2197,7 +2197,7 @@
               </div>
 
               <p class="sk-cc-rate-footnote">
-                Bedrooms: 1–3 = $99 • 4 = $129 • 5 = $149 • 6 = $190 • then $30 each. $99 + GST min. booking. Room up to 3 × 3 m. $0 call-out.
+                Bedrooms: 1–3 = $99 • 4 = $129 • 5 = $149 • 6 = $190 • then $30 each. $99 min. booking. Room up to 3 × 3 m. $0 call-out.
               </p>
 
               <div class="sk-cc-disclaimer">
@@ -2355,7 +2355,7 @@
           <div class="sk-cc-total-bar" id="cc-hero-total-bar">
             <div class="sk-cc-total-meta">
               <span class="sk-cc-total-sub" id="cc-hero-item-summary">No items yet</span>
-              <div class="sk-cc-total-num" id="cc-hero-total-display">$0 <small>+ GST</small></div>
+              <div class="sk-cc-total-num" id="cc-hero-total-display">$0</div>
               <div class="sk-cc-total-incl" id="cc-hero-incl-display">= $0.00 incl. GST</div>
             </div>
 
@@ -2834,8 +2834,8 @@
           const gstAmount = (displayTotal * 0.1).toFixed(2);
           const inclGst = (displayTotal * 1.1).toFixed(2);
 
-          if (totalEl) totalEl.innerHTML = "$" + displayTotal + " <small>+ GST</small>";
-          if (startEstEl) startEstEl.innerHTML = "$" + displayTotal + " <small>+ GST</small>";
+          if (totalEl) totalEl.innerHTML = "$" + displayTotal + "";
+          if (startEstEl) startEstEl.innerHTML = "$" + displayTotal + "";
           if (inclEl) inclEl.textContent = "= $" + inclGst + " incl. GST";
           if (summaryEl) {
             summaryEl.textContent = totalItems > 0
@@ -2866,7 +2866,7 @@
           if (hiddenParking) hiddenParking.value = store.parkingLabel;
           if (hiddenStartTime) hiddenStartTime.value = store.startTime;
           if (hiddenSize) hiddenSize.value = summaryParts.join(", ") || serviceDisplay;
-          if (hiddenPrice) hiddenPrice.value = "$" + displayTotal + " + GST (= $" + inclGst + " incl. GST)";
+          if (hiddenPrice) hiddenPrice.value = "Subtotal $" + Number(displayTotal).toFixed(2) + " | GST (10%) $" + gstAmount + " | Total $" + inclGst + " incl. GST";
           if (hiddenNotes) {
             hiddenNotes.value =
               "Service: " + serviceDisplay +
@@ -2875,7 +2875,7 @@
               " | Floor: " + store.floorLabel +
               " | Parking: " + store.parkingLabel +
               " | When done: " + store.startTime +
-              " | Total: $" + displayTotal + " + GST ($" + inclGst + " incl. GST)" +
+              " | Subtotal: $" + Number(displayTotal).toFixed(2) + " | GST (10%): $" + gstAmount + " | Total: $" + inclGst + " incl. GST" +
               " | Extra: " + extraVal;
           }
 
@@ -3008,7 +3008,7 @@
                 "<strong>Selected Services &amp; Add-Ons:</strong> " + (calcRes.itemsText || calcRes.serviceDisplay) +
                 (calcRes.floorFee > 0 ? "<br><strong>Access / Floor Charge:</strong> +$" + calcRes.floorFee : "") +
                 (calcRes.bundleDiscount > 0 ? "<br><span style='color:#15803d;font-weight:800;'>Bundle Discount Applied: -$" + calcRes.bundleDiscount + "</span>" : "") +
-                "<div class='sk-cc-ty-total'>Final Price: $" + calcRes.total + " + GST ($" + calcRes.gstAmount + " GST) = <span style='color:#0a5f5e;'>$" + calcRes.inclGst + " incl. GST</span></div>";
+                "<div class='sk-cc-ty-total'>Subtotal (ex. GST): $" + Number(calcRes.total).toFixed(2) + " • GST (10%): $" + calcRes.gstAmount + " • Final Total (incl. GST): <span style='color:#0a5f5e;'>$" + calcRes.inclGst + " incl. GST</span></div>";
             }
 
             const sydneyTime = new Date().toLocaleString("en-AU", {
@@ -5500,7 +5500,7 @@
         <div class="sk-bnd-ticket-bottom">
           <div>
             <span class="sk-bnd-est-label">Est. base (before discount)</span>
-            <span class="sk-bnd-est-val" id="sk-bnd-est-val">$194 <small>+ GST</small></span>
+            <span class="sk-bnd-est-val" id="sk-bnd-est-val">$194</span>
             <span class="sk-bnd-est-note" id="sk-bnd-est-note">Bundle savings applied on final quote</span>
           </div>
           <span class="sk-bnd-stamp is-active" id="sk-bnd-stamp">Bundle<br>Applied</span>
@@ -5656,7 +5656,7 @@
           countTag.textContent = state.count + (state.count === 1 ? " service" : " services") +
             (state.totalUnits > state.count ? " (" + state.totalUnits + " qty)" : "");
         }
-        if (estVal) estVal.innerHTML = "$" + state.baseTotal + " <small>+ GST</small>";
+        if (estVal) estVal.innerHTML = "$" + state.baseTotal + "";
 
         ticket.classList.toggle("is-unlocked", unlocked);
 
@@ -7981,8 +7981,8 @@
             </span>
           </button>
           <div class="sk-fq-mobile-answer">
-            Fixed-cushion couches start from $99 + GST, while detachable-cushion and L-shape or modular lounges are typically $35–$40 + GST per seat (a chaise counts as one seat). Armchairs and recliners are $40 + GST each, with a $0 call-out fee across Greater Sydney—and you can bundle with carpet cleaning in the same visit to save.
-            <div><span class="sk-fq-mobile-fact">From $99 + GST • $35–$40/Seat • $0 Call-Out</span></div>
+            Fixed-cushion couches start from $99, while detachable-cushion and L-shape or modular lounges are typically $35–$40 per seat (a chaise counts as one seat). Armchairs and recliners are $40 each, with a $0 call-out fee across Greater Sydney—and you can bundle with carpet cleaning in the same visit to save.
+            <div><span class="sk-fq-mobile-fact">From $99 • $35–$40/Seat • $0 Call-Out</span></div>
           </div>
         </div>
 
@@ -8093,8 +8093,8 @@
           {
             tag: "Seats & Rates",
             q: "How is couch and modular lounge cleaning priced?",
-            a: "Fixed-cushion couches start from $99 + GST, while detachable-cushion and L-shape or modular lounges are typically $35–$40 + GST per seat (a chaise counts as one seat). Armchairs and recliners are $40 + GST each, with a $0 call-out fee across Greater Sydney—and you can bundle with carpet cleaning in the same visit to save.",
-            fact: "From $99 + GST • $35–$40/Seat • $0 Call-Out"
+            a: "Fixed-cushion couches start from $99, while detachable-cushion and L-shape or modular lounges are typically $35–$40 per seat (a chaise counts as one seat). Armchairs and recliners are $40 each, with a $0 call-out fee across Greater Sydney—and you can bundle with carpet cleaning in the same visit to save.",
+            fact: "From $99 • $35–$40/Seat • $0 Call-Out"
           },
           {
             tag: "Stains & Odours",
@@ -9383,7 +9383,7 @@
           <input type="hidden" name="form_fields[destination_email]" value="teambatishbros@gmail.com">
           <input type="hidden" id="couch-hidden-service" name="form_fields[service]" value="Couch Cleaning">
           <input type="hidden" id="couch-hidden-size" name="form_fields[property_size]" value="">
-          <input type="hidden" id="couch-hidden-price" name="form_fields[estimated_price]" value="$0 + GST ($0.00 incl. GST)">
+          <input type="hidden" id="couch-hidden-price" name="form_fields[estimated_price]" value="$0 ($0.00 incl. GST)">
           <input type="hidden" id="couch-hidden-floor" name="form_fields[floor_access]" value="House or ground floor (No stairs)">
           <input type="hidden" id="couch-hidden-parking" name="form_fields[van_parking]" value="Driveway or onsite (free parking)">
           <input type="hidden" id="couch-hidden-start-time" name="form_fields[start_time]" value="Not sure">
@@ -9396,7 +9396,7 @@
             <div class="sk-cc-pane is-active" data-cc-step="1">
               <div class="sk-cc-est-banner" aria-live="polite">
                 <span class="sk-cc-est-label">Starting Estimate</span>
-                <span class="sk-cc-est-val" id="couch-start-est">$0 <small>+ GST</small></span>
+                <span class="sk-cc-est-val" id="couch-start-est">$0</span>
               </div>
 
               <p class="sk-cc-hint">Tap any subcategory below to add items, then continue to pick your date and send your booking request.</p>
@@ -9637,7 +9637,7 @@
               </div>
 
               <p class="sk-cc-rate-footnote">
-                Bedrooms: 1–3 = $99 • 4 = $129 • 5 = $149 • 6 = $190 • then $30 each. $99 + GST min. booking. Room up to 3 × 3 m. $0 call-out.
+                Bedrooms: 1–3 = $99 • 4 = $129 • 5 = $149 • 6 = $190 • then $30 each. $99 min. booking. Room up to 3 × 3 m. $0 call-out.
               </p>
 
               <div class="sk-cc-disclaimer">
@@ -9795,7 +9795,7 @@
           <div class="sk-cc-total-bar" id="couch-total-bar">
             <div class="sk-cc-total-meta">
               <span class="sk-cc-total-sub" id="couch-item-summary">No items yet</span>
-              <div class="sk-cc-total-num" id="couch-total-display">$0 <small>+ GST</small></div>
+              <div class="sk-cc-total-num" id="couch-total-display">$0</div>
               <div class="sk-cc-total-incl" id="couch-incl-display">= $0.00 incl. GST</div>
             </div>
 

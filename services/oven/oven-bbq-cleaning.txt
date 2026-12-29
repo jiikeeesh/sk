@@ -881,7 +881,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -2362,7 +2362,7 @@
 
           <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0 + GST</strong>
+            <strong data-hq="est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -2714,7 +2714,7 @@
         var gstAmount = (displayTotal * 0.1).toFixed(2);
         var inclGst = (displayTotal * 1.1).toFixed(2);
 
-        if (totalEl) totalEl.innerHTML = "$" + displayTotal + " <small>+ GST</small>";
+        if (totalEl) totalEl.innerHTML = "$" + displayTotal + "";
         if (inclEl) inclEl.textContent = "= $" + inclGst + " incl. GST";
         if (summaryEl) {
           summaryEl.textContent = totalItems > 0
@@ -2738,7 +2738,7 @@
 
         if (hiddenService) hiddenService.value = serviceDisplay;
         if (hiddenSize) hiddenSize.value = summaryParts.join(", ") || serviceDisplay;
-        if (hiddenPrice) hiddenPrice.value = "$" + displayTotal + " + GST (= $" + inclGst + " incl. GST)";
+        if (hiddenPrice) hiddenPrice.value = "Subtotal $" + Number(displayTotal).toFixed(2) + " | GST (10%) $" + gstAmount + " | Total $" + inclGst + " incl. GST";
         if (hiddenCond) hiddenCond.value = store.condLabel;
         if (hiddenStartTime) hiddenStartTime.value = store.startTime;
         if (hiddenNotes) {
@@ -2748,7 +2748,7 @@
             " | Condition: " + store.condLabel +
             " | Address: " + (store.address || "").trim() +
             " | When needed: " + store.startTime +
-            " | Total: $" + displayTotal + " + GST ($" + inclGst + " incl. GST)" +
+            " | Subtotal: $" + Number(displayTotal).toFixed(2) + " | GST (10%): $" + gstAmount + " | Total: $" + inclGst + " incl. GST" +
             " | Notes: " + (store.extraInfo || "").trim();
         }
 
@@ -3159,7 +3159,7 @@
       });
       if (estBar && estVal) {
         estBar.classList.toggle("is-visible", start > 0);
-        estVal.textContent = "From $" + start + " + GST";
+        estVal.textContent = "From $" + start + "";
       }
     }
     syncers.push({ select: svcSelect, sync: syncUI });
@@ -3311,7 +3311,7 @@
       Promise.all(reqs)
         .then(function () {
           form.style.display = "none";
-          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
+          if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + base + "</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
           if (doneBox) doneBox.classList.add("is-visible");
         })
         .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", subBtn); })

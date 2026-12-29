@@ -905,7 +905,7 @@
             <!-- Live Starting Guide -->
             <div class="sk-q-est-bar" id="sk-q-est-bar" aria-live="polite">
               <span>Guide starting rate:</span>
-              <strong id="sk-q-est-val">$0 + GST</strong>
+              <strong id="sk-q-est-val">$0</strong>
             </div>
 
             <!-- NAME & PHONE -->
@@ -989,7 +989,7 @@
           <h2 id="sk-studio-heading" class="sk-hm-h2">What We <span>Clean &amp; Clear</span></h2>
         </div>
         <p class="sk-hm-lead">
-          Select a service category below to compare real starting rates (+ GST), see what each visit covers, and lock in your quote in seconds.
+          Select a service category below to compare real starting rates, see what each visit covers, and lock in your quote in seconds.
         </p>
       </div>
 
@@ -1020,7 +1020,7 @@
             <div class="sk-spot-price-row">
               <span class="sk-spot-price-lbl">Starting from</span>
               <span class="sk-spot-price" id="sk-spot-price">$69</span>
-              <span class="sk-spot-gst">+ GST • Upfront written scope</span>
+              <span class="sk-spot-gst">Upfront written scope</span>
             </div>
             <div class="sk-spot-actions" style="margin-top:16px;">
               <a href="#sk-home-quote" class="sk-hm-btn-primary" id="sk-spot-quote-btn" data-preselect="Hard rubbish removal">Instant Quote for This →</a>
@@ -1035,7 +1035,7 @@
 
       <!-- ACCC Disclosure -->
       <div class="sk-accc-note">
-        <strong>ACCC Pricing &amp; Booking Disclosure:</strong> Commercial rates exclude GST (+ GST); residential quotes confirm the full GST-inclusive total upfront with $0 hidden fees. Upfront deposit locks your booking slot • Call-out terms depend on selected service.
+        <strong>ACCC Pricing &amp; Booking Disclosure:</strong> Commercial rates exclude GST; residential quotes confirm the full GST-inclusive total upfront with $0 hidden fees. Upfront deposit locks your booking slot • Call-out terms depend on selected service.
       </div>
 
       <!-- Bundle & Save Banner -->
@@ -1505,7 +1505,7 @@
             <!-- Live Starting Guide -->
             <div class="sk-q-est-bar" id="sk-q-est-bar-end" aria-live="polite">
               <span>Guide starting rate:</span>
-              <strong id="sk-q-est-val-end">$0 + GST</strong>
+              <strong id="sk-q-est-val-end">$0</strong>
             </div>
 
             <!-- NAME & PHONE -->
@@ -1695,7 +1695,7 @@
       tag.textContent = item.badge;
       var rate = document.createElement("span");
       rate.className = "sk-bento-rate";
-      rate.textContent = "From " + item.price + " + GST";
+      rate.textContent = "From " + item.price + "";
       imgWrap.appendChild(img);
       imgWrap.appendChild(tag);
       imgWrap.appendChild(rate);
@@ -1848,7 +1848,7 @@
       var total = base + addonSum;
       if (estBar && estVal) {
         estBar.classList.toggle("is-visible", total > 0);
-        estVal.textContent = "From $" + total + " + GST";
+        estVal.textContent = "From $" + total + "";
       }
     }
 

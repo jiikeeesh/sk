@@ -597,7 +597,7 @@
 
           <div class="sk-hq-est-bar" id="sk-hq-est-bar" aria-live="polite">
             <span>Guide starting rate:</span>
-            <strong id="sk-hq-est-val">$0 + GST</strong>
+            <strong id="sk-hq-est-val">$0</strong>
           </div>
 
           <div class="sk-hq-grid2">
@@ -1531,7 +1531,7 @@
     var total = base + sum;
     if (estBar && estVal) {
       estBar.classList.toggle("is-visible", total > 0);
-      estVal.textContent = "From $" + total + " + GST";
+      estVal.textContent = "From $" + total + "";
     }
   }
   function syncUI() {
@@ -1727,7 +1727,7 @@
     ])
     .then(function () {
       form.style.display = "none";
-      if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + exGst + " + GST</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
+      if (doneTxt) doneTxt.innerHTML = "Thanks <strong>" + nm + "</strong>! Your quote request for <strong>" + sv + "</strong> (" + formatDisplayDate(dtIso) + ", guide from <strong>$" + exGst + "</strong>) has been received. We will contact you on <strong>" + ph + "</strong> within 15–30 minutes.";
       if (doneBox) doneBox.classList.add("is-visible");
     })
     .catch(function () { fail("Unable to send right now. Please call 02 9070 3139.", submitBtn); })
