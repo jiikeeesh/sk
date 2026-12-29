@@ -911,13 +911,22 @@
             <div class="sk-q-svc-addons" id="sk-q-carpet-addons">
               <p class="sk-q-addons-label">Optional Carpet Cleaning Add-Ons</p>
               <div class="sk-q-addons-list">
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Pet Stain & Odour Treatment" data-price="35"><span>Pet Stain &amp; Odour Treatment</span></span><span class="sk-q-addon-price">+$35</span></label>
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Stain-Guard Fabric Protector" data-price="45"><span>Stain-Guard Fabric Protector</span></span><span class="sk-q-addon-price">+$45</span></label>
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Hallway & Staircase Steam" data-price="40"><span>Hallway &amp; Staircase Steam</span></span><span class="sk-q-addon-price">+$40</span></label>
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Deodorise & Sanitise" data-price="25"><span>Deodorise &amp; Sanitise</span></span><span class="sk-q-addon-price">+$25</span></label>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Pet Stain &amp; Odour Treatment" data-price="35" data-qty="0"><span>Pet Stain &amp; Odour Treatment <small style="color:#64748b;font-weight:600;">(+$35)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Pet Stain &amp; Odour Treatment">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Pet Stain &amp; Odour Treatment">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Stain-Guard Fabric Protector" data-price="45" data-qty="0"><span>Stain-Guard Fabric Protector <small style="color:#64748b;font-weight:600;">(+$45)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Stain-Guard Fabric Protector">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Stain-Guard Fabric Protector">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Hallway &amp; Staircase Steam" data-price="40" data-qty="0"><span>Hallway &amp; Staircase Steam <small style="color:#64748b;font-weight:600;">(+$40)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Hallway &amp; Staircase Steam">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Hallway &amp; Staircase Steam">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Deodorise &amp; Sanitise" data-price="25" data-qty="0"><span>Deodorise &amp; Sanitise <small style="color:#64748b;font-weight:600;">(+$25)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Deodorise &amp; Sanitise">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Deodorise &amp; Sanitise">+</button></span></div>
               </div>
             </div>
 
+            <!-- Conditional Oven & BBQ Add-Ons -->
+            <div class="sk-q-svc-addons" id="sk-q-oven-addons">
+              <p class="sk-q-addons-label">Optional Oven &amp; BBQ Add-Ons</p>
+              <div class="sk-q-addons-list">
+                <div class="sk-q-addon-item" data-eol-qty-row="1" data-oven-svcs="Oven Cleaning,BBQ Cleaning,Oven &amp; BBQ Cleaning"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Oven Heavy-Duty Detail" data-price="180" data-qty="0"><span>Oven Heavy-Duty Detail <small style="color:#64748b;font-weight:600;">(+$180/oven)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Oven Heavy-Duty Detail">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Oven Heavy-Duty Detail">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1" data-oven-svcs="Oven Cleaning,Oven &amp; BBQ Cleaning"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Kitchen Degrease Overhaul" data-price="160" data-qty="0"><span>Kitchen Degrease Overhaul <small style="color:#64748b;font-weight:600;">(+$160/kitchen)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Kitchen Degrease Overhaul">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Kitchen Degrease Overhaul">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1" data-oven-svcs="Oven Cleaning,BBQ Cleaning,Oven &amp; BBQ Cleaning"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Alfresco Kitchen &amp; Second Oven" data-price="250" data-qty="0"><span>Alfresco Kitchen &amp; Second Oven <small style="color:#64748b;font-weight:600;">(+$250/kitchen)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Alfresco Kitchen &amp; Second Oven">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Alfresco Kitchen &amp; Second Oven">+</button></span></div>
+              </div>
+            </div>
             <!-- Live Starting Guide -->
             <div class="sk-q-est-bar" id="sk-q-est-bar" aria-live="polite">
               <span>Guide starting rate:</span>
@@ -1508,13 +1517,22 @@
             <div class="sk-q-svc-addons" id="sk-q-carpet-addons-end">
               <p class="sk-q-addons-label">Optional Carpet Cleaning Add-Ons</p>
               <div class="sk-q-addons-list">
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Pet Stain & Odour Treatment" data-price="35"><span>Pet Stain &amp; Odour Treatment</span></span><span class="sk-q-addon-price">+$35</span></label>
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Stain-Guard Fabric Protector" data-price="45"><span>Stain-Guard Fabric Protector</span></span><span class="sk-q-addon-price">+$45</span></label>
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Hallway & Staircase Steam" data-price="40"><span>Hallway &amp; Staircase Steam</span></span><span class="sk-q-addon-price">+$40</span></label>
-                <label class="sk-q-addon-item"><span class="sk-q-addon-left"><input type="checkbox" value="Deodorise & Sanitise" data-price="25"><span>Deodorise &amp; Sanitise</span></span><span class="sk-q-addon-price">+$25</span></label>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Pet Stain &amp; Odour Treatment" data-price="35" data-qty="0"><span>Pet Stain &amp; Odour Treatment <small style="color:#64748b;font-weight:600;">(+$35)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Pet Stain &amp; Odour Treatment">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Pet Stain &amp; Odour Treatment">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Stain-Guard Fabric Protector" data-price="45" data-qty="0"><span>Stain-Guard Fabric Protector <small style="color:#64748b;font-weight:600;">(+$45)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Stain-Guard Fabric Protector">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Stain-Guard Fabric Protector">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Hallway &amp; Staircase Steam" data-price="40" data-qty="0"><span>Hallway &amp; Staircase Steam <small style="color:#64748b;font-weight:600;">(+$40)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Hallway &amp; Staircase Steam">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Hallway &amp; Staircase Steam">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Deodorise &amp; Sanitise" data-price="25" data-qty="0"><span>Deodorise &amp; Sanitise <small style="color:#64748b;font-weight:600;">(+$25)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Deodorise &amp; Sanitise">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Deodorise &amp; Sanitise">+</button></span></div>
               </div>
             </div>
 
+            <!-- Conditional Oven & BBQ Add-Ons -->
+            <div class="sk-q-svc-addons" id="sk-q-oven-addons-end">
+              <p class="sk-q-addons-label">Optional Oven &amp; BBQ Add-Ons</p>
+              <div class="sk-q-addons-list">
+                <div class="sk-q-addon-item" data-eol-qty-row="1" data-oven-svcs="Oven Cleaning,BBQ Cleaning,Oven &amp; BBQ Cleaning"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Oven Heavy-Duty Detail" data-price="180" data-qty="0"><span>Oven Heavy-Duty Detail <small style="color:#64748b;font-weight:600;">(+$180/oven)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Oven Heavy-Duty Detail">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Oven Heavy-Duty Detail">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1" data-oven-svcs="Oven Cleaning,Oven &amp; BBQ Cleaning"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Kitchen Degrease Overhaul" data-price="160" data-qty="0"><span>Kitchen Degrease Overhaul <small style="color:#64748b;font-weight:600;">(+$160/kitchen)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Kitchen Degrease Overhaul">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Kitchen Degrease Overhaul">+</button></span></div>
+                <div class="sk-q-addon-item" data-eol-qty-row="1" data-oven-svcs="Oven Cleaning,BBQ Cleaning,Oven &amp; BBQ Cleaning"><label class="sk-q-addon-left" style="cursor:pointer;"><input type="checkbox" value="Alfresco Kitchen &amp; Second Oven" data-price="250" data-qty="0"><span>Alfresco Kitchen &amp; Second Oven <small style="color:#64748b;font-weight:600;">(+$250/kitchen)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Alfresco Kitchen &amp; Second Oven">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Alfresco Kitchen &amp; Second Oven">+</button></span></div>
+              </div>
+            </div>
             <!-- Live Starting Guide -->
             <div class="sk-q-est-bar" id="sk-q-est-bar-end" aria-live="polite">
               <span>Guide starting rate:</span>
@@ -1812,7 +1830,7 @@
     var svcTriggerText = byId("sk-q-service-trigger-text");
     var svcPanel = byId("sk-q-service-panel");
     var eolAddons = byId("sk-q-eol-addons");
-    var carpetAddons = byId("sk-q-carpet-addons");
+    var carpetAddons = byId("sk-q-carpet-addons"); var ovenAddons = byId("sk-q-oven-addons");
     var estBar = byId("sk-q-est-bar");
     var estVal = byId("sk-q-est-val");
 
@@ -1849,9 +1867,9 @@
 
       var isEolGroup = val === "End of Lease Cleaning" || val === "House Cleaning" || val === "Air Bnb Cleaning";
       if (eolAddons) eolAddons.classList.toggle("is-visible", isEolGroup);
-      if (carpetAddons) carpetAddons.classList.toggle("is-visible", val === "Carpet Cleaning");
+      var isOvenGroup = val === "Oven Cleaning" || val === "BBQ Cleaning" || val === "Oven & BBQ Cleaning"; if (carpetAddons) carpetAddons.classList.toggle("is-visible", val === "Carpet Cleaning"); if (ovenAddons) { ovenAddons.classList.toggle("is-visible", isOvenGroup); ovenAddons.querySelectorAll("[data-oven-svcs]").forEach(function (r) { var show = isOvenGroup && r.getAttribute("data-oven-svcs").split(",").indexOf(val) !== -1; r.style.display = show ? "" : "none"; if (!show) { var cb = r.querySelector("input[type=\"checkbox\"]"); var qv = r.querySelector(".sk-eol-qval"); if (cb) { cb.checked = false; cb.setAttribute("data-qty", "0"); } if (qv) qv.textContent = "0"; } }); }
 
-      var activeBox = isEolGroup ? eolAddons : (val === "Carpet Cleaning" ? carpetAddons : null);
+      var activeBox = isEolGroup ? eolAddons : (val === "Carpet Cleaning" ? carpetAddons : (isOvenGroup ? ovenAddons : null));
       var addonSum = 0;
       if (activeBox) {
         activeBox.querySelectorAll('input[type="checkbox"]:checked').forEach(function (cb) {
@@ -1925,8 +1943,7 @@
       });
     }
 
-    if (eolAddons) {
-      eolAddons.querySelectorAll('[data-eol-qty-row]').forEach(function (row) {
+    [eolAddons, carpetAddons, ovenAddons].forEach(function (box) { if (!box) return; box.querySelectorAll('[data-eol-qty-row]').forEach(function (row) {
         var cb = row.querySelector('input[type="checkbox"]');
         var valEl = row.querySelector('.sk-eol-qval');
         var minus = row.querySelector('.sk-eol-qminus');
@@ -1941,7 +1958,7 @@
         if (minus) minus.addEventListener('click', function () { setQty((Number(cb.getAttribute('data-qty') || 0)) - 1); });
         if (cb) cb.addEventListener('change', function () { setQty(cb.checked ? Math.max(1, Number(cb.getAttribute('data-qty') || 0)) : 0); });
       });
-    }
+    });
     if (carpetAddons) carpetAddons.addEventListener("change", updateEstimateAndAddons);
 
     /* Cross-Browser Working Calendar */
@@ -2042,7 +2059,7 @@
       submitBtn.textContent = "Sending...";
 
       var activeAddons = [];
-      var addonBox = (service === "End of Lease Cleaning" || service === "House Cleaning" || service === "Air Bnb Cleaning") ? eolAddons : (service === "Carpet Cleaning" ? carpetAddons : null);
+      var addonBox = (service === "End of Lease Cleaning" || service === "House Cleaning" || service === "Air Bnb Cleaning") ? eolAddons : (service === "Carpet Cleaning" ? carpetAddons : ((service === "Oven Cleaning" || service === "BBQ Cleaning" || service === "Oven & BBQ Cleaning") ? ovenAddons : null));
       var addonSum = 0;
       if (addonBox) {
         addonBox.querySelectorAll('input[type="checkbox"]:checked').forEach(function (cb) {
