@@ -468,7 +468,7 @@
 
         <div class="sk-hero-call-bar">
           <a href="tel:0290703139" class="sk-hero-call-btn">Call 02 9070 3139</a>
-          <a href="sms:0420141070" class="sk-hero-sms-btn">SMS Us</a>
+          <a href="sms:0420141070" class="sk-hero-sms-btn">SMS</a>
           <a href="#direct-contact" class="sk-hero-sms-btn">Dispatch Details ↓</a>
         </div>
       </div>
@@ -669,12 +669,11 @@
           </div>
           <div class="sk-ccard-body">
             <div class="sk-ccard-row"><span class="sk-ccard-lbl">Phone</span><span class="sk-ccard-val"><a href="tel:0290703139">02 9070 3139</a></span></div>
-            <div class="sk-ccard-row"><span class="sk-ccard-lbl">SMS</span><span class="sk-ccard-val"><a href="sms:0420141070">SMS Us</a></span></div>
             <div class="sk-ccard-row"><span class="sk-ccard-lbl">Email</span><span class="sk-ccard-val"><a href="mailto:info@squeakykleaners.com.au">info@squeakykleaners.com.au</a></span></div>
             <div class="sk-ccard-row"><span class="sk-ccard-lbl">Hours</span><span class="sk-ccard-val">8:00 AM – 8:00 PM (Sydney Time) • 7 Days</span></div>
             <div class="sk-ccard-actions">
               <a href="tel:0290703139" class="sk-ccard-btn">Call 02 9070 3139</a>
-              <a href="sms:0420141070" class="sk-ccard-btn is-soft">SMS Us</a>
+              <a href="sms:0420141070" class="sk-ccard-btn is-soft">SMS</a>
             </div>
           </div>
         </article>

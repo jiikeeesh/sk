@@ -548,7 +548,7 @@
         <div class="sk-sp-hero-links">
           <a href="#sk-all-services-hub" class="sk-sp-btn-primary">Browse All 6 Divisions ↓</a>
           <a href="tel:0290703139" class="sk-sp-btn-ghost">Call 02 9070 3139</a>
-          <a href="sms:0420141070" class="sk-sp-btn-ghost">SMS Us</a>
+          <a href="sms:0420141070" class="sk-sp-btn-ghost">SMS</a>
         </div>
       </div>
 

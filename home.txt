@@ -772,7 +772,7 @@
         <div class="sk-hm-hero-actions">
           <a href="#sk-home-quote" class="sk-hm-btn-primary">Get an Instant Quote →</a>
           <a href="tel:0290703139" class="sk-hm-btn-ghost">Call 02 9070 3139</a>
-          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS Us</a>
+          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS</a>
         </div>
 
         <div class="sk-hm-trust-grid">
@@ -1401,7 +1401,7 @@
         </ul>
         <div class="sk-hm-final-btns">
           <a href="tel:0290703139" class="sk-hm-btn-primary">Call 02 9070 3139</a>
-          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS Us</a>
+          <a href="sms:0420141070" class="sk-hm-btn-ghost">SMS</a>
           <a href="mailto:info@squeakykleaners.com.au" class="sk-hm-btn-ghost">Email Us</a>
         </div>
       </div>
