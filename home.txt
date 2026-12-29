@@ -833,7 +833,7 @@
                   </optgroup>
 
                   <optgroup label="End of Lease & Residential">
-                    <option value="End of Lease Cleaning" data-start="319">End of Lease Cleaning</option>
+                    <option value="End of Lease Cleaning" data-start="284">End of Lease Cleaning</option>
                     <option value="House Cleaning" data-start="159">House Cleaning</option>
                     <option value="Air Bnb Cleaning" data-start="129">Air Bnb Cleaning</option>
                   </optgroup>
@@ -1433,7 +1433,7 @@
                   </optgroup>
 
                   <optgroup label="End of Lease & Residential">
-                    <option value="End of Lease Cleaning" data-start="319">End of Lease Cleaning</option>
+                    <option value="End of Lease Cleaning" data-start="284">End of Lease Cleaning</option>
                     <option value="House Cleaning" data-start="159">House Cleaning</option>
                     <option value="Air Bnb Cleaning" data-start="129">Air Bnb Cleaning</option>
                   </optgroup>
@@ -1596,7 +1596,7 @@
   var SK_CATALOG = {
     main: [
       { num: "CORE • 01", badge: "EPA-Sorted Disposal", title: "Junk & Rubbish Removal", desc: "Fast household & furniture clearance, end-of-lease rubbish removal, and green garden waste haulage across Greater Sydney.", price: "$69", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp", url: "/junk-rubbish-removal/", quoteValue: "Hard rubbish removal" },
-      { num: "CORE • 02", badge: "72-Hr Free Re-Clean", title: "End of Lease & Residential Cleaning", desc: "Inspection-ready vacate cleans, deep house refreshes, and Airbnb turnovers across Greater Sydney.", price: "$319", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp", url: "/end-of-lease-residential/", quoteValue: "End of Lease Cleaning" },
+      { num: "CORE • 02", badge: "72-Hr Free Re-Clean", title: "End of Lease & Residential Cleaning", desc: "Inspection-ready vacate cleans, deep house refreshes, and Airbnb turnovers across Greater Sydney.", price: "$284", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp", url: "/end-of-lease-residential/", quoteValue: "End of Lease Cleaning" },
       { num: "CORE • 03", badge: "110°C Steam Extraction", title: "Carpet & Upholstery Steam Cleaning", desc: "Deep hot-water steam extraction and bio-enzyme stain removal for carpets, couches, mattresses, and wool rugs.", price: "$99", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet.webp", url: "/carpet-upholstery/", quoteValue: "Carpet Cleaning" },
       { num: "CORE • 04", badge: "Rotary Scrub & Seal", title: "Hard Floors, Tile & Exterior Cleaning", desc: "Commercial floor stripping & sealing, tile & grout scrubbing, 4000 PSI pressure washing, and streak-free windows.", price: "$120", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/floor-strip.webp", url: "/hard-floors/", quoteValue: "Floor Cleaning" },
       { num: "CORE • 05", badge: "Caustic-Free Degrease", title: "Oven & BBQ Cleaning", desc: "Fume-free deep carbon, rack, cooktop, rangehood, and outdoor BBQ restoration—cook again the same day.", price: "$210", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.webp", url: "/oven-bbq-cleaning/", quoteValue: "Oven & BBQ Cleaning" },
@@ -1614,7 +1614,7 @@
       { num: "JNK • 09", badge: "Reno & Site Offcuts", title: "Light construction waste removal", desc: "Clearance of light renovation offcuts, timber scraps, cabinetry, and packaging from home or site work.", price: "$149", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Gemini_Generated_Image_ni1k35ni1k35ni1k.jpeg", url: "/junk-rubbish-removal/", quoteValue: "Light construction waste removal" }
     ],
     eol: [
-      { num: "EOL • 01", badge: "100% Bond-Back Shield", title: "End of Lease Cleaning", desc: "Full real estate inspection-ready vacate clean covering kitchen, oven, bathrooms, cupboards, tracks & skirting boards.", price: "$319", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp", url: "/end-of-lease-residential/end-of-lease-cleaning/", quoteValue: "End of Lease Cleaning" },
+      { num: "EOL • 01", badge: "100% Bond-Back Shield", title: "End of Lease Cleaning", desc: "Full real estate inspection-ready vacate clean covering kitchen, oven, bathrooms, cupboards, tracks & skirting boards.", price: "$284", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/end.webp", url: "/end-of-lease-residential/end-of-lease-cleaning/", quoteValue: "End of Lease Cleaning" },
       { num: "EOL • 02", badge: "Top-to-Bottom Refresh", title: "House Cleaning", desc: "Regular or one-off spring deep cleaning for Sydney apartments, townhouses, and family homes.", price: "$159", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-cleaning-worker.webp", url: "/end-of-lease-residential/house-cleaning/", quoteValue: "House Cleaning" },
       { num: "EOL • 03", badge: "Same-Day Turnaround", title: "Air Bnb Cleaning", desc: "Fast hotel-standard guest turnovers, linen resets, amenity staging, and inspection photo verification.", price: "$129", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/air.webp", url: "/end-of-lease-residential/airbnb-cleaning/", quoteValue: "Air Bnb Cleaning" }
     ],

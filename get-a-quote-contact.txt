@@ -497,7 +497,7 @@
                 </optgroup>
 
                 <optgroup label="End of Lease &amp; Residential">
-                  <option value="End of Lease Cleaning" data-start="319">End of Lease Cleaning</option>
+                  <option value="End of Lease Cleaning" data-start="284">End of Lease Cleaning</option>
                   <option value="House Cleaning" data-start="159">House Cleaning</option>
                   <option value="Air Bnb Cleaning" data-start="129">Air Bnb Cleaning</option>
                 </optgroup>

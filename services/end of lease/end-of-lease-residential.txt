@@ -932,7 +932,7 @@
                 <div class="sk-q60-preview">
                   <div>
                     <span class="sk-q60-prev-tag" data-q60="prev-summary">End of Lease Cleaning • 2 bed, 1 bath</span>
-                    <div class="sk-q60-prev-price"><strong data-q60="prev-ex">$319</strong></div>
+                    <div class="sk-q60-prev-price"><strong data-q60="prev-ex">$284</strong></div>
                     <small data-q60="prev-incl">$350.90 incl. GST • 72-Hr Free Re-Clean Included</small>
                   </div>
                 </div>
@@ -1878,7 +1878,7 @@
                 <div class="sk-q60-preview">
                   <div>
                     <span class="sk-q60-prev-tag" data-q60="prev-summary">End of Lease Cleaning • 2 bed, 1 bath</span>
-                    <div class="sk-q60-prev-price"><strong data-q60="prev-ex">$319</strong></div>
+                    <div class="sk-q60-prev-price"><strong data-q60="prev-ex">$284</strong></div>
                     <small data-q60="prev-incl">$350.90 incl. GST • 72-Hr Free Re-Clean Included</small>
                   </div>
                 </div>
