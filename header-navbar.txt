@@ -625,7 +625,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .page-content 
                 <!-- 2) End of Lease & Residential -->
                 <div class="sk-mega-col">
                   <div class="sk-main-heading-wrap">
-                    <a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/" class="sk-main-heading-link">
+                    <a href="https://squeakykleaners.com.au/end-of-lease-residential/" class="sk-main-heading-link">
                       <span class="sk-col-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
                       <div class="sk-main-heading-text">
                         <span class="sk-main-heading-title">End of Lease &amp; Residential</span>
@@ -837,7 +837,7 @@ body:not(.elementor-editor-active):not(.elementor-editor-preview) .page-content 
               <svg class="acc-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="sk-drawer-sub-acc-panel">
-              <a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/" class="sk-drawer-cat-overview">All End of Lease &amp; Residential ›</a>
+              <a href="https://squeakykleaners.com.au/end-of-lease-residential/" class="sk-drawer-cat-overview">All End of Lease &amp; Residential ›</a>
               <a href="https://squeakykleaners.com.au/end-of-lease-residential/end-of-lease-cleaning/"><span>End of Lease Cleaning</span><span class="sk-drawer-badge">Top Pick</span></a>
               <a href="https://squeakykleaners.com.au/end-of-lease-residential/house-cleaning/">House Cleaning</a>
               <a href="https://squeakykleaners.com.au/end-of-lease-residential/airbnb-cleaning/">Airbnb Cleaning</a>

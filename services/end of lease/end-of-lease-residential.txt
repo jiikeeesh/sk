@@ -1094,7 +1094,7 @@
           <div class="sk-hub-img-wrap">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/end-of-lease-and-res-after.jpg" alt="End of Lease Cleaning Sydney" loading="lazy">
             <span class="sk-hub-badge">72-Hr Free Re-Clean</span>
-            <span class="sk-hub-price">From $249</span>
+            <span class="sk-hub-price">From $284</span>
           </div>
           <div class="sk-hub-body">
             <h3>End of Lease Cleaning</h3>
@@ -1115,7 +1115,7 @@
           <div class="sk-hub-img-wrap">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-cleaning-worker.webp" alt="House Cleaning Sydney" loading="lazy">
             <span class="sk-hub-badge">Regular &amp; Deep Clean</span>
-            <span class="sk-hub-price">From $159</span>
+            <span class="sk-hub-price">From $284</span>
           </div>
           <div class="sk-hub-body">
             <h3>House Cleaning</h3>
@@ -1136,7 +1136,7 @@
           <div class="sk-hub-img-wrap">
             <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/airbnb-k-after.webp" alt="Airbnb Cleaning Sydney" loading="lazy">
             <span class="sk-hub-badge">Same-Day Turnover</span>
-            <span class="sk-hub-price">From $119</span>
+            <span class="sk-hub-price">From $284</span>
           </div>
           <div class="sk-hub-body">
             <h3>Airbnb Cleaning</h3>
