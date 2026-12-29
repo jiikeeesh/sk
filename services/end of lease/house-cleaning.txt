@@ -1026,38 +1026,15 @@
         <div>
           <span class="sk-el-eyebrow">House Cleaning Checklist</span>
           <h2 id="sk-chk-heading" class="sk-el-h2">What's included in your <span>house clean?</span></h2>
-          <p class="sk-el-lead">Our professional room-by-room cleaning checklist is designed to prepare your property for its final rental inspection. Personalise your cleaning package with additional services based on your property's requirements.</p>
+          <p class="sk-el-lead">Every Sydney home clean follows a structured room-by-room system so nothing gets skipped.</p>
         </div>
       </div>
 
       <div class="sk-chk-grid">
-        <!-- 01. Bedrooms, living & common areas -->
+        <!-- 01. Kitchen -->
         <article class="sk-chk-card">
           <div class="sk-chk-card-head">
             <span class="sk-chk-badge">01 • Included</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 14h18"/><path d="M5 10V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/></svg></span>
-            <h3 class="sk-chk-panel-title">Bedrooms, living &amp; common areas</h3>
-          </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Remove accessible cobwebs</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust and wipe accessible surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean internal windows, sills and tracks</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and glass surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe doors, doorframes and handles</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean switches and power points</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust accessible light fittings</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean empty wardrobes and cupboards</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe skirting boards</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Vacuum carpets and mop hard floors</span></li>
-          </ul>
-        </article>
-
-        <!-- 02. Kitchen -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">02 • Included</span>
           </div>
           <div class="sk-chk-title-row">
             <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11h16v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6z"/><path d="M6 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/><path d="M9 6V4h6v2"/></svg></span>
@@ -1065,103 +1042,69 @@
           </div>
           <ul class="sk-chk-list">
             <li><span class="sk-chk-tick">✓</span><span>Clean benchtops and splashbacks</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean and polish sinks and tapware</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean cooktop surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe exterior of oven and appliances</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe exterior of rangehood</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean empty cupboards and drawers</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe accessible shelving</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean doors, handles and switches</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean internal windows and sills</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Vacuum and mop floors</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean sinks and polish tapware</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe cooktop surfaces</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe exterior of kitchen appliances</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe cupboard handles</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Empty bins and replace liners</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean gas burners and removable trivets</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean microwave interior</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe cupboard and drawer exteriors</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean accessible surfaces behind appliances</span></li>
           </ul>
         </article>
 
-        <!-- 03. Bathroom & laundry -->
+        <!-- 02. Bathroom & Laundry -->
         <article class="sk-chk-card">
+          <div class="sk-chk-card-head">
+            <span class="sk-chk-badge">02 • Included</span>
+          </div>
+          <div class="sk-chk-title-row">
+            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2z"/><path d="M6 13V7a2 2 0 0 1 2-2h1"/><path d="M7 20l-1 2"/><path d="M17 20l1 2"/></svg></span>
+            <h3 class="sk-chk-panel-title">Bathroom &amp; Laundry</h3>
+          </div>
+          <ul class="sk-chk-list">
+            <li><span class="sk-chk-tick">✓</span><span>Clean and sanitise toilets</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean showers and bathtubs</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean vanities, basins and tapware</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and shower screens</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe laundry sink and benchtop</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean bathroom cabinet exteriors</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Detailed shower tile and grout cleaning</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Remove surface soap scum</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Dust accessible exhaust fan covers</span></li>
+          </ul>
+        </article>
+
+        <!-- 03. Bedrooms, Living & Common Areas -->
+        <article class="sk-chk-card" style="grid-column: 1 / -1;">
           <div class="sk-chk-card-head">
             <span class="sk-chk-badge">03 • Included</span>
           </div>
           <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2z"/><path d="M6 13V7a2 2 0 0 1 2-2h1"/><path d="M7 20l-1 2"/><path d="M17 20l1 2"/></svg></span>
-            <h3 class="sk-chk-panel-title">Bathroom &amp; laundry</h3>
+            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 14h18"/><path d="M5 10V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/></svg></span>
+            <h3 class="sk-chk-panel-title">Bedrooms, Living &amp; Common Areas</h3>
           </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Clean and sanitise toilets</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean vanities, basins and tapware</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and shower screens</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe accessible wall tiles</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean empty cabinets and drawers</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust accessible exhaust vent covers</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe laundry sinks and benches</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe appliance exteriors</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Vacuum and mop floors</span></li>
-          </ul>
-        </article>
-
-        <!-- 04. Hallways, entrance & stairs -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">04 • Included</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 20V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v15"/><path d="M4 20h16"/><path d="M14 12h.01"/></svg></span>
-            <h3 class="sk-chk-panel-title">Hallways, entrance &amp; stairs</h3>
-          </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Remove accessible cobwebs</span></li>
+          <ul class="sk-chk-list" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:9px;">
+            <li><span class="sk-chk-tick">✓</span><span>Dust accessible furniture and surfaces</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Make beds with existing linen</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and glass surfaces</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Vacuum carpets and rugs</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Vacuum and mop hard floors</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Empty household bins</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Wipe doors, frames and handles</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean light switches and power points</span></li>
             <li><span class="sk-chk-tick">✓</span><span>Dust and wipe skirting boards</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean handrails and balustrades</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe doors and door frames</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean switches and handles</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean accessible internal glass</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust accessible light fittings</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Vacuum stairs and hallways</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Mop hard floor surfaces</span></li>
-          </ul>
-        </article>
-      </div>
-
-      <div class="sk-chk-grid sk-chk-grid--addons">
-        <!-- 05. Balcony & outdoor areas -->
-        <article class="sk-chk-card sk-chk-card--addon">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">05 • Optional add-on</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h16"/><path d="M4 15h16"/><path d="M6 6v12"/><path d="M10 6v12"/><path d="M14 6v12"/><path d="M18 6v12"/></svg></span>
-            <h3 class="sk-chk-panel-title">Balcony &amp; outdoor areas</h3>
-          </div>
-          <p class="sk-chk-panel-sub">Optional add-on</p>
-          <ul class="sk-chk-list">
             <li><span class="sk-chk-tick">✓</span><span>Remove accessible cobwebs</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Sweep and mop suitable floors</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean accessible glass and railings</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean sliding door tracks</span></li>
-          </ul>
-        </article>
-
-        <!-- 06. Garage & car space -->
-        <article class="sk-chk-card sk-chk-card--addon">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">06 • Optional add-on</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 16h14l-1.5-6.5A2 2 0 0 0 15.56 8H8.44A2 2 0 0 0 6.5 9.5L5 16z"/><path d="M5 16v3"/><path d="M19 16v3"/><circle cx="8.5" cy="13" r="1"/><circle cx="15.5" cy="13" r="1"/></svg></span>
-            <h3 class="sk-chk-panel-title">Garage &amp; car space</h3>
-          </div>
-          <p class="sk-chk-panel-sub">Optional add-on</p>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Remove accessible cobwebs</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Sweep garage floors</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust accessible surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>General garage cleaning</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Dust accessible light fittings and ceiling fans</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean accessible internal windows</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean window sills and tracks</span></li>
+            <li><span class="sk-chk-tick">✓</span><span>Clean accessible areas beneath furniture</span></li>
           </ul>
         </article>
       </div>
     </div>
   </section>
-
   <!-- SECTION 3: CONDITION GUIDE & SUPPORT BANNER -->
   <section id="sk-cond-guide" class="sk-el-sec sk-cond-sec" aria-labelledby="sk-cond-heading">
     <div class="sk-el-wrap">
