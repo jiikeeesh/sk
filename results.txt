@@ -430,6 +430,20 @@
     .sk-rs-hero-grid > div:not(.sk-q-card) { order: 2 !important; }
   }
   /* SK-LEFT-ALIGN-END */
+  .sk-eol-qty-wrap { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; margin-left: 6px; }
+  .sk-eol-qbtn {
+    width: 24px !important; height: 24px !important; min-width: 24px !important; padding: 0 !important; margin: 0 !important;
+    border-radius: 6px !important; border: 1px solid #cbd5e1 !important; line-height: 1 !important;
+    font-size: 14px !important; font-weight: 900 !important; cursor: pointer !important;
+    display: inline-flex !important; align-items: center !important; justify-content: center !important;
+  }
+  .sk-eol-qminus { background: #f8fafc !important; color: #032524 !important; }
+  .sk-eol-qplus { background: #032524 !important; border-color: #032524 !important; color: #ffd23f !important; }
+  .sk-eol-qval { min-width: 18px; text-align: center; font-size: 12.5px; font-weight: 900; color: #032524; }
+  .sk-eol-right-wrap { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+  @media (max-width: 600px) {
+    .sk-eol-qbtn { width: 28px !important; height: 28px !important; min-width: 28px !important; font-size: 15px !important; }
+  }
 </style>
 
 <div id="sk-results-page">
@@ -577,13 +591,11 @@
           <div class="sk-hq-addons" id="sk-hq-eol-addons">
             <p class="sk-hq-addons-lbl">Optional End of Lease Add-Ons</p>
             <div class="sk-hq-addons-list">
-              <label class="sk-hq-addon-item"><span class="sk-hq-addon-left"><input type="checkbox" value="Oven heavy duty" data-price="99"><span>Oven heavy duty</span></span><span class="sk-hq-addon-price">+$99</span></label>
-              <label class="sk-hq-addon-item"><span class="sk-hq-addon-left"><input type="checkbox" value="Rangehood &amp; Filter Degrease" data-price="45"><span>Rangehood &amp; Filter Degrease</span></span><span class="sk-hq-addon-price">+$45</span></label>
-              <label class="sk-hq-addon-item"><span class="sk-hq-addon-left"><input type="checkbox" value="Inside Fridge &amp; Freezer Clean" data-price="45"><span>Inside Fridge &amp; Freezer Clean</span></span><span class="sk-hq-addon-price">+$45</span></label>
-              <label class="sk-hq-addon-item"><span class="sk-hq-addon-left"><input type="checkbox" value="Carpet Steam Cleaning" data-price="45"><span>Carpet Steam Cleaning</span></span><span class="sk-hq-addon-price">+$45+</span></label>
-              <label class="sk-hq-addon-item"><span class="sk-hq-addon-left"><input type="checkbox" value="Exterior Window Glass" data-price="45"><span>Exterior Window Glass</span></span><span class="sk-hq-addon-price">+$45+</span></label>
-              <label class="sk-hq-addon-item"><span class="sk-hq-addon-left"><input type="checkbox" value="Balcony, Patio or Garage Sweep / Wash" data-price="40"><span>Balcony / Garage Wash</span></span><span class="sk-hq-addon-price">+$40+</span></label>
-              <label class="sk-hq-addon-item"><span class="sk-hq-addon-left"><input type="checkbox" value="Wall Spot &amp; Mark Cleaning" data-price="35"><span>Wall Spot &amp; Mark Cleaning</span></span><span class="sk-hq-addon-price">+$35+</span></label>
+              <div class="sk-hq-addon-item" data-eol-qty-row="1"><label class="sk-hq-addon-left" style="cursor:pointer;"><input type="checkbox" value="Carpet Steam Cleaning" data-price="45" data-qty="0"><span>Carpet Steam Cleaning <small style="color:#64748b;font-weight:600;">(+$45/room)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Carpet Steam Cleaning">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Carpet Steam Cleaning">+</button></span></div>
+              <div class="sk-hq-addon-item" data-eol-qty-row="1"><label class="sk-hq-addon-left" style="cursor:pointer;"><input type="checkbox" value="Exterior Glass Cleaning" data-price="25" data-qty="0"><span>Exterior Glass Cleaning <small style="color:#64748b;font-weight:600;">(+$25/panel)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Exterior Glass Cleaning">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Exterior Glass Cleaning">+</button></span></div>
+              <div class="sk-hq-addon-item" data-eol-qty-row="1"><label class="sk-hq-addon-left" style="cursor:pointer;"><input type="checkbox" value="Balcony Cleaning" data-price="70" data-qty="0"><span>Balcony Cleaning <small style="color:#64748b;font-weight:600;">(+$70/balcony)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Balcony Cleaning">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Balcony Cleaning">+</button></span></div>
+              <div class="sk-hq-addon-item" data-eol-qty-row="1"><label class="sk-hq-addon-left" style="cursor:pointer;"><input type="checkbox" value="Wall Mark Removal" data-price="25" data-qty="0"><span>Wall Mark Removal <small style="color:#64748b;font-weight:600;">(+$25/wall)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Wall Mark Removal">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Wall Mark Removal">+</button></span></div>
+              <div class="sk-hq-addon-item" data-eol-qty-row="1"><label class="sk-hq-addon-left" style="cursor:pointer;"><input type="checkbox" value="Complete Wall Cleaning" data-price="35" data-qty="0"><span>Complete Wall Cleaning <small style="color:#64748b;font-weight:600;">(+$35/wall)</small></span></label><span class="sk-eol-qty-wrap"><button type="button" class="sk-eol-qbtn sk-eol-qminus" aria-label="Decrease Complete Wall Cleaning">−</button><span class="sk-eol-qval">0</span><button type="button" class="sk-eol-qbtn sk-eol-qplus" aria-label="Increase Complete Wall Cleaning">+</button></span></div>
             </div>
           </div>
 
@@ -1389,13 +1401,13 @@
     var sum = 0;
     if (activeBox) {
       activeBox.querySelectorAll('input[type="checkbox"]:checked').forEach(function (cb) {
-        sum += Number(cb.getAttribute("data-price") || 0);
+        var q = cb.hasAttribute("data-qty") ? Math.max(0, Number(cb.getAttribute("data-qty") || 0)) : 1; sum += Number(cb.getAttribute("data-price") || 0) * q;
       });
     }
     var total = base + sum;
     if (estBar && estVal) {
       estBar.classList.toggle("is-visible", total > 0);
-      estVal.textContent = "From $" + total + "";
+      estVal.textContent = "From $" + total;
     }
   }
   function syncUI() {
@@ -1448,7 +1460,23 @@
     document.addEventListener("click", function (e) { if (svcDd && !svcDd.contains(e.target)) setOpen(false); });
     svcSelect.addEventListener("change", syncUI);
   }
-  if (eolAddons) eolAddons.addEventListener("change", updateEst);
+    if (eolAddons) {
+      eolAddons.querySelectorAll('[data-eol-qty-row]').forEach(function (row) {
+        var cb = row.querySelector('input[type="checkbox"]');
+        var valEl = row.querySelector('.sk-eol-qval');
+        var minus = row.querySelector('.sk-eol-qminus');
+        var plus = row.querySelector('.sk-eol-qplus');
+        function setQty(q) {
+          q = Math.max(0, Math.min(20, q));
+          if (cb) { cb.setAttribute('data-qty', String(q)); cb.checked = q > 0; }
+          if (valEl) valEl.textContent = String(q);
+          updateEst();
+        }
+        if (plus) plus.addEventListener('click', function () { setQty((Number(cb.getAttribute('data-qty') || 0)) + 1); });
+        if (minus) minus.addEventListener('click', function () { setQty((Number(cb.getAttribute('data-qty') || 0)) - 1); });
+        if (cb) cb.addEventListener('change', function () { setQty(cb.checked ? Math.max(1, Number(cb.getAttribute('data-qty') || 0)) : 0); });
+      });
+    }
   if (carpetAddons) carpetAddons.addEventListener("change", updateEst);
 
   // URL ?service= pre-selection
@@ -1539,8 +1567,8 @@
     var addonSum = 0;
     if (activeBox) {
       activeBox.querySelectorAll('input[type="checkbox"]:checked').forEach(function (cb) {
-        addons.push(cb.value);
-        addonSum += Number(cb.getAttribute("data-price") || 0);
+        var qL = cb.hasAttribute("data-qty") ? Math.max(0, Number(cb.getAttribute("data-qty") || 0)) : 1; addons.push(qL > 1 ? qL + "x " + cb.value : cb.value);
+        var q = cb.hasAttribute("data-qty") ? Math.max(0, Number(cb.getAttribute("data-qty") || 0)) : 1; addonSum += Number(cb.getAttribute("data-price") || 0) * q;
       });
     }
     var exGst = base + addonSum;
