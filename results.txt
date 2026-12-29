@@ -638,7 +638,7 @@
                 <span>Use my location</span>
               </button>
             </div>
-            <input type="text" id="sk-hq-address" class="sk-hq-input" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address" required>
+            <input type="text" id="sk-hq-address" class="sk-hq-input" placeholder="e.g. 200A Marion St, Bankstown NSW 2009, Australia" autocomplete="street-address" required>
             <span id="sk-hq-addr-status" class="sk-hq-astat" role="status" aria-live="polite"></span>
           </div>
 

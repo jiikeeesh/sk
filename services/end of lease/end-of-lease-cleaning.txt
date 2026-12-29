@@ -898,7 +898,7 @@
                       <span>Use my location</span>
                     </button>
                   </div>
-                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address">
+                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 200A Marion St, Bankstown NSW 2009, Australia" autocomplete="street-address">
                   <span class="sk-q60-astat" data-q60="addr-stat" role="status" aria-live="polite"></span>
                 </div>
 
@@ -1730,7 +1730,7 @@
                       <span>Use my location</span>
                     </button>
                   </div>
-                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 24 George St, Parramatta NSW 2150" autocomplete="street-address">
+                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 200A Marion St, Bankstown NSW 2009, Australia" autocomplete="street-address">
                   <span class="sk-q60-astat" data-q60="addr-stat" role="status" aria-live="polite"></span>
                 </div>
 
