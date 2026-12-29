@@ -870,6 +870,7 @@
 
                 <p class="sk-q60-err" data-q60="err1" role="alert"></p>
 
+                <p class="sk-q60-agree">By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-3" data-sk-policy="tc">Terms &amp; Conditions</a> and <a href="https://squeakykleaners.com.au/privacy-policy/" data-sk-policy="privacy">Privacy Policy</a>.</p>
                 <button type="button" class="sk-q60-cta" data-q60="next-btn">Preview my quote →</button>
                 <p class="sk-q60-foot">Free quote • No payment required</p>
               </div>
@@ -1631,6 +1632,7 @@
 
                 <p class="sk-q60-err" data-q60="err1" role="alert"></p>
 
+                <p class="sk-q60-agree">By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-3" data-sk-policy="tc">Terms &amp; Conditions</a> and <a href="https://squeakykleaners.com.au/privacy-policy/" data-sk-policy="privacy">Privacy Policy</a>.</p>
                 <button type="button" class="sk-q60-cta" data-q60="next-btn">Preview my quote →</button>
                 <p class="sk-q60-foot">Free quote • No payment required</p>
               </div>
