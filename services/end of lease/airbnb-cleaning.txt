@@ -1143,7 +1143,6 @@
             <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h16"/><path d="M4 15h16"/><path d="M6 6v12"/><path d="M10 6v12"/><path d="M14 6v12"/><path d="M18 6v12"/></svg></span>
             <h3 class="sk-chk-panel-title">Balcony &amp; Outdoor Areas</h3>
           </div>
-          <p class="sk-chk-panel-sub">Optional / Detailed Add-On</p>
           <ul class="sk-chk-list">
             <li><span class="sk-chk-tick">✓</span><span>Sweep and tidy accessible balcony</span></li>
           </ul>

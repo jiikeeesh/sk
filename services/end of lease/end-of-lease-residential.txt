@@ -1268,7 +1268,6 @@
             <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h16"/><path d="M4 15h16"/><path d="M6 6v12"/><path d="M10 6v12"/><path d="M14 6v12"/><path d="M18 6v12"/></svg></span>
             <h3 class="sk-chk-panel-title">Balcony &amp; outdoor areas</h3>
           </div>
-          <p class="sk-chk-panel-sub">Optional add-on</p>
           <ul class="sk-chk-list">
             <li><span class="sk-chk-tick">✓</span><span>Remove accessible cobwebs</span></li>
             <li><span class="sk-chk-tick">✓</span><span>Sweep and mop suitable floors</span></li>
@@ -1286,7 +1285,6 @@
             <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 16h14l-1.5-6.5A2 2 0 0 0 15.56 8H8.44A2 2 0 0 0 6.5 9.5L5 16z"/><path d="M5 16v3"/><path d="M19 16v3"/><circle cx="8.5" cy="13" r="1"/><circle cx="15.5" cy="13" r="1"/></svg></span>
             <h3 class="sk-chk-panel-title">Garage &amp; car space</h3>
           </div>
-          <p class="sk-chk-panel-sub">Optional add-on</p>
           <ul class="sk-chk-list">
             <li><span class="sk-chk-tick">✓</span><span>Remove accessible cobwebs</span></li>
             <li><span class="sk-chk-tick">✓</span><span>Sweep garage floors</span></li>
