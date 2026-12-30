@@ -1161,8 +1161,8 @@
                         <div class="sk-obq-row-info"><div class="sk-obq-row-name">Single Oven with Grill Cavity</div><div class="sk-obq-row-rate">$280 • Full oven + dedicated grill trays</div></div>
                         <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
                       </div>
-                      <div class="sk-obq-row" data-obq-id="range-oven" data-cat="ovens" data-label="Dual-Cavity Range Cooker" data-price="340">
-                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Dual-Cavity Range Cooker</div><div class="sk-obq-row-rate">$340 • Multi-door glass, racks &amp; carbon lift</div></div>
+                      <div class="sk-obq-row" data-obq-id="range-oven" data-cat="ovens" data-label="Range oven" data-price="340">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Range oven</div><div class="sk-obq-row-rate">$340 • Multi-door glass, racks &amp; carbon lift</div></div>
                         <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
                       </div>
                     </div>
@@ -1186,16 +1186,16 @@
                   </button>
                   <div class="sk-obq-acc-body">
                     <div class="sk-obq-list">
-                      <div class="sk-obq-row" data-obq-id="cook-4" data-cat="cooktop" data-label="Cooktop (4 Burners)" data-price="100">
-                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Gas &amp; Electric Cooktop (4 Burners)</div><div class="sk-obq-row-rate">$100 • Deep steel, trivets, rinse &amp; polish</div></div>
+                      <div class="sk-obq-row" data-obq-id="cook-4" data-cat="cooktop" data-label="CookTop / Stove Top (4 Burners)" data-price="100">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">CookTop / Stove Top (4 Burners)</div><div class="sk-obq-row-rate">$100 • Deep steel, trivets, rinse &amp; polish</div></div>
                         <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
                       </div>
-                      <div class="sk-obq-row" data-obq-id="cook-5" data-cat="cooktop" data-label="Cooktop (5 Burners)" data-price="110">
-                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Gas &amp; Electric Cooktop (5 Burners)</div><div class="sk-obq-row-rate">$110 • Deep steel, trivets, rinse &amp; polish</div></div>
+                      <div class="sk-obq-row" data-obq-id="cook-5" data-cat="cooktop" data-label="CookTop / Stove Top (5 Burners)" data-price="110">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">CookTop / Stove Top (5 Burners)</div><div class="sk-obq-row-rate">$110 • Deep steel, trivets, rinse &amp; polish</div></div>
                         <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
                       </div>
-                      <div class="sk-obq-row" data-obq-id="cook-6" data-cat="cooktop" data-label="Cooktop (6 Burners)" data-price="120">
-                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Gas &amp; Electric Cooktop (6 Burners)</div><div class="sk-obq-row-rate">$120 • Deep steel, trivets, rinse &amp; polish</div></div>
+                      <div class="sk-obq-row" data-obq-id="cook-6" data-cat="cooktop" data-label="CookTop / Stove Top (6 Burners)" data-price="120">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">CookTop / Stove Top (6 Burners)</div><div class="sk-obq-row-rate">$120 • Deep steel, trivets, rinse &amp; polish</div></div>
                         <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
                       </div>
                       <div class="sk-obq-row" data-obq-id="hood-dom" data-cat="cooktop" data-label="Domestic Rangehood" data-price="100">
@@ -1944,13 +1944,13 @@
         </div>
       </article>
 
-      <!-- 02. Gas & Electric Cooktops -->
+      <!-- 02. CookTop / Stove Top -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
           <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Cooktops.jpg" alt="Spotless gas cooktop after deep degreasing and stainless-steel polishing" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
-          <h3 class="sk-obs-title">Gas &amp; Electric Cooktops</h3>
+          <h3 class="sk-obs-title">CookTop / Stove Top</h3>
           <div class="sk-obs-price-block">
             <div class="sk-obs-price-tiers">
               <div class="sk-obs-tier"><strong>$100</strong><span>Four burners</span></div>
@@ -1969,13 +1969,13 @@
         </div>
       </article>
 
-      <!-- 03. Dual-Cavity Range Cooker -->
+      <!-- 03. Range oven -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
           <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Dual-cavity-range-cooker.jpg" alt="Freshly detailed dual-cavity range cooker interior ready for everyday cooking" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
-          <h3 class="sk-obs-title">Dual-Cavity Range Cooker</h3>
+          <h3 class="sk-obs-title">Range oven</h3>
           <div class="sk-obs-price-block">
             <div class="sk-obs-price-single">
               <span class="sk-obs-price-main">$340</span>
