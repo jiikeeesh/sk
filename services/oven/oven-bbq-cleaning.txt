@@ -1923,7 +1923,7 @@
       <!-- 01. Standard Single Oven -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-interior-door-cleaning-sydney.jpg" alt="Sparkling clean standard single wall oven interior, wire racks, and inner glass door" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Standard-single-oven.jpg" alt="Sparkling clean standard single wall oven interior, wire racks, and inner glass door" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">Standard Single Oven</h3>
@@ -1947,7 +1947,7 @@
       <!-- 02. Gas & Electric Cooktops -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Stovetop-after.jpeg" alt="Spotless gas cooktop after deep degreasing and stainless-steel polishing" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Cooktops.jpg" alt="Spotless gas cooktop after deep degreasing and stainless-steel polishing" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">Gas &amp; Electric Cooktops</h3>
@@ -1972,7 +1972,7 @@
       <!-- 03. Dual-Cavity Range Cooker -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.jpg" alt="Freshly detailed dual-cavity range cooker interior ready for everyday cooking" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Dual-cavity-range-cooker.jpg" alt="Freshly detailed dual-cavity range cooker interior ready for everyday cooking" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">Dual-Cavity Range Cooker</h3>
@@ -1996,7 +1996,7 @@
       <!-- 04. 90cm Freestanding Oven -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-after.jpg" alt="Deep-cleaned 90cm freestanding oven interior with spotless enamel walls and clear glass" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/90cm-freestanding-oven.jpg" alt="Deep-cleaned 90cm freestanding oven interior with spotless enamel walls and clear glass" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">90cm Freestanding Oven</h3>
@@ -2020,7 +2020,7 @@
       <!-- 05. Single Oven with Grill Cavity -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/heavy-carbon-oven-bbq-detailing-sydney.jpg" alt="Restored oven racks, grill trays, and stainless-steel fittings after heavy-duty degreasing" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-with-grill.jpg" alt="Restored oven racks, grill trays, and stainless-steel fittings after heavy-duty degreasing" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">Single Oven with Grill Cavity</h3>
@@ -2045,7 +2045,7 @@
       <!-- 06. Domestic Rangehoods -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/cooktop-rangehood-cleaning-sydney.jpg" alt="Clean brushed stainless-steel domestic rangehood canopy and degreased grease filters" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/rangehoods.jpg" alt="Clean brushed stainless-steel domestic rangehood canopy and degreased grease filters" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">Domestic Rangehoods</h3>
@@ -2068,7 +2068,7 @@
       <!-- 07. Commercial Canopy & Filter Clean -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial-kitchen.jpg" alt="Degreased commercial kitchen exhaust canopy and stainless-steel baffle filters" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/filter-clean.jpg" alt="Degreased commercial kitchen exhaust canopy and stainless-steel baffle filters" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">Commercial Canopy &amp; Filter Clean</h3>
@@ -2086,7 +2086,7 @@
       <!-- 08. Outdoor BBQ Detailing -->
       <article class="sk-obs-card">
         <div class="sk-obs-media">
-          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/outdoor-bbq-cleaning-sydney.jpg" alt="Restored stainless-steel built-in outdoor BBQ on a sunlit Australian alfresco patio" loading="lazy" decoding="async">
+          <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/outdoor.jpg" alt="Restored stainless-steel built-in outdoor BBQ on a sunlit Australian alfresco patio" loading="lazy" decoding="async">
         </div>
         <div class="sk-obs-body">
           <h3 class="sk-obs-title">Outdoor BBQ Detailing</h3>
