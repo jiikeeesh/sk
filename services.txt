@@ -616,8 +616,8 @@
                 </optgroup>
 
                 <optgroup label="Oven &amp; BBQ Cleaning">
-                  <option value="Oven Cleaning" data-start="210">Oven Cleaning</option>
-                  <option value="BBQ Cleaning" data-start="230">BBQ Cleaning</option>
+                  <option value="Oven Cleaning" data-start="230">Oven Cleaning</option>
+                  <option value="BBQ Cleaning" data-start="280">BBQ Cleaning</option>
                   <option value="Oven &amp; BBQ Cleaning" data-start="299">Oven &amp; BBQ Cleaning</option>
                 </optgroup>
 

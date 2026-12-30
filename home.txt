@@ -873,8 +873,8 @@
                   </optgroup>
 
                   <optgroup label="Oven & BBQ Cleaning">
-                    <option value="Oven Cleaning" data-start="210">Oven Cleaning</option>
-                    <option value="BBQ Cleaning" data-start="230">BBQ Cleaning</option>
+                    <option value="Oven Cleaning" data-start="230">Oven Cleaning</option>
+                    <option value="BBQ Cleaning" data-start="280">BBQ Cleaning</option>
                     <option value="Oven & BBQ Cleaning" data-start="299">Oven &amp; BBQ Cleaning</option>
                   </optgroup>
 
@@ -1479,8 +1479,8 @@
                   </optgroup>
 
                   <optgroup label="Oven & BBQ Cleaning">
-                    <option value="Oven Cleaning" data-start="210">Oven Cleaning</option>
-                    <option value="BBQ Cleaning" data-start="230">BBQ Cleaning</option>
+                    <option value="Oven Cleaning" data-start="230">Oven Cleaning</option>
+                    <option value="BBQ Cleaning" data-start="280">BBQ Cleaning</option>
                     <option value="Oven & BBQ Cleaning" data-start="299">Oven &amp; BBQ Cleaning</option>
                   </optgroup>
 
@@ -1630,7 +1630,7 @@
       { num: "CORE • 02", badge: "72-Hr Free Re-Clean", title: "End of Lease & Residential Cleaning", desc: "Inspection-ready vacate cleans, deep house refreshes, and Airbnb turnovers across Greater Sydney.", price: "$284", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-cleaning-worker.jpg", url: "/end-of-lease-residential/", quoteValue: "End of Lease Cleaning" },
       { num: "CORE • 03", badge: "110°C Steam Extraction", title: "Carpet & Upholstery Steam Cleaning", desc: "Deep hot-water steam extraction and bio-enzyme stain removal for carpets, couches, mattresses, and wool rugs.", price: "$99", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet.jpg", url: "/carpet-upholstery/", quoteValue: "Carpet Cleaning" },
       { num: "CORE • 04", badge: "Rotary Scrub & Seal", title: "Hard Floors, Tile & Exterior Cleaning", desc: "Commercial floor stripping & sealing, tile & grout scrubbing, 4000 PSI pressure washing, and streak-free windows.", price: "$120", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/floor-strip.jpg", url: "/hard-floors/", quoteValue: "Floor Cleaning" },
-      { num: "CORE • 05", badge: "Caustic-Free Degrease", title: "Oven & BBQ Cleaning", desc: "Fume-free deep carbon, rack, cooktop, rangehood, and outdoor BBQ restoration—cook again the same day.", price: "$210", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven & BBQ Cleaning" },
+      { num: "CORE • 05", badge: "Caustic-Free Degrease", title: "Oven & BBQ Cleaning", desc: "Fume-free deep carbon, rack, cooktop, rangehood, and outdoor BBQ restoration—cook again the same day.", price: "$230", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven & BBQ Cleaning" },
       { num: "CORE • 06", badge: "SWMS & SafeWork NSW", title: "Commercial & Strata Cleaning", desc: "Reliable office maintenance, commercial kitchens, strata common areas, and post-build handovers.", price: "$150", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial.jpg", url: "/commercial-strata/", quoteValue: "Commercial Cleaning" }
     ],
     junk: [
@@ -1664,9 +1664,14 @@
       { num: "FLR • 05", badge: "Streak-Free Glass", title: "Window Cleaning", desc: "Interior and exterior window glass, frames, flyscreens, and balcony glass balustrades.", price: "$110", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/window.jpg", url: "/hard-floors/?sub=window#sk-hfe-window", quoteValue: "Window Cleaning" }
     ],
     oven: [
-      { num: "OVN • 01", badge: "Deep Carbon Lift", title: "Oven Cleaning", desc: "Caustic-free detailing of oven door glass, racks, trays, interior cavity, and baked-on grease.", price: "$210", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/cooktop-rangehood-cleaning-sydney.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },
-      { num: "OVN • 02", badge: "Grill & Burner Care", title: "BBQ Cleaning", desc: "Degreasing and scrubbing of BBQ grill plates, grates, burners, and drip trays.", price: "$230", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.jpg", url: "/oven-bbq-cleaning/", quoteValue: "BBQ Cleaning" },
-      { num: "OVN • 03", badge: "Combined Package", title: "Oven & BBQ Cleaning", desc: "Complete combined clean for both your indoor oven and outdoor BBQ in one visit.", price: "$299", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven & BBQ Cleaning" }
+      { num: "OVN • 01", badge: "Flat-Rate Package", title: "Standard Single Oven", desc: "Degreasing for baking trays, wire racks, door seals, inner glass, heating elements, and rear fan baffle.", price: "$230", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-interior-door-cleaning-sydney.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },
+      { num: "OVN • 02", badge: "4, 5 & 6 Burners", title: "Gas & Electric Cooktops", desc: "Deep stainless-steel and trivet clean, burnt-on grime removal, warm-water rinse, and streak-free polish.", price: "$90", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/Stovetop-after.jpeg", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },
+      { num: "OVN • 03", badge: "Dual Cavity", title: "Dual-Cavity Range Cooker", desc: "Racks, trays, multi-door glass, heavy carbon deposits, heating elements, and behind-fan panel cleaned.", price: "$340", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },
+      { num: "OVN • 04", badge: "90cm Wide Oven", title: "90cm Freestanding Oven", desc: "Wide racks, trays, inner glass, carbon and oil lift, heating elements, and rear fan housing detailed.", price: "$280", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven-after.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },
+      { num: "OVN • 05", badge: "Oven + Grill", title: "Single Oven with Grill Cavity", desc: "Full oven degrease covering racks, glass, elements, rear fan panel, plus dedicated grill trays.", price: "$280", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/heavy-carbon-oven-bbq-detailing-sydney.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },
+      { num: "OVN • 06", badge: "Mesh & Canopy", title: "Domestic Rangehoods", desc: "Exterior canopy degrease, stainless-steel polish, accessible fan clean, and soaked grease mesh filters.", price: "$100", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/cooktop-rangehood-cleaning-sydney.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven Cleaning" },
+      { num: "OVN • 07", badge: "Per Filter", title: "Commercial Canopy & Filter Clean", desc: "Grease-trap safe baffle filter degreasing for Sydney cafés, restaurants, and commercial kitchens.", price: "$70", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial-kitchen.jpg", url: "/oven-bbq-cleaning/", quoteValue: "Oven & BBQ Cleaning" },
+      { num: "OVN • 08", badge: "Small to 6-Burner", title: "Outdoor BBQ Detailing", desc: "Deep stainless-steel hood and body scrub, built-up fat and char removal, and warm-water wipe-down.", price: "$280", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/outdoor-bbq-cleaning-sydney.jpg", url: "/oven-bbq-cleaning/", quoteValue: "BBQ Cleaning" }
     ],
     commercial: [
       { num: "COM • 01", badge: "$10M Insured • SWMS", title: "Commercial Cleaning", desc: "Custom hygiene programs for Sydney retail stores, showrooms, gyms, warehouses, and medical clinics.", price: "$180", image: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/office-after-hour.jpg", url: "/commercial-strata/", quoteValue: "Commercial Cleaning" },
