@@ -870,7 +870,7 @@
         <!-- 01 FLOOR CLEANING -->
         <article id="sk-hfe-floor" class="sk-svc5-card" data-svc5-card="floor">
           <div class="sk-svc5-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Flor.webp" alt="Rotary Hard Floor Scrubbing and Polishing Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/Flor.jpg" alt="Rotary Hard Floor Scrubbing and Polishing Sydney" loading="lazy">
             <span class="sk-svc5-badge">01 • Rotary Machine Scrub</span>
             <span class="sk-svc5-rate">From $149</span>
           </div>
@@ -893,7 +893,7 @@
         <!-- 02 FLOOR STRIPPING & SEALING -->
         <article id="sk-hfe-strip" class="sk-svc5-card" data-svc5-card="strip">
           <div class="sk-svc5-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/floor-strip.webp" alt="Commercial Vinyl Floor Stripping and Sealing Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/floor-strip.jpg" alt="Commercial Vinyl Floor Stripping and Sealing Sydney" loading="lazy">
             <span class="sk-svc5-badge">02 • Specialist Finish</span>
             <span class="sk-svc5-rate">From $269</span>
           </div>
@@ -916,7 +916,7 @@
         <!-- 03 TILE & GROUT CLEANING -->
         <article id="sk-hfe-grout" class="sk-svc5-card" data-svc5-card="grout">
           <div class="sk-svc5-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-and-grout.webp" alt="Heated Tile and Grout Cleaning Restoration Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-and-grout.jpg" alt="Heated Tile and Grout Cleaning Restoration Sydney" loading="lazy">
             <span class="sk-svc5-badge">03 • Heated Extraction</span>
             <span class="sk-svc5-rate">From $139</span>
           </div>
@@ -939,7 +939,7 @@
         <!-- 04 HIGH PRESSURE CLEANING -->
         <article id="sk-hfe-pressure" class="sk-svc5-card" data-svc5-card="pressure">
           <div class="sk-svc5-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure-1.webp" alt="High Pressure Driveway and Concrete Cleaning Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure-1.jpg" alt="High Pressure Driveway and Concrete Cleaning Sydney" loading="lazy">
             <span class="sk-svc5-badge">04 • Up to 4,000 PSI</span>
             <span class="sk-svc5-rate">From $149</span>
           </div>
@@ -988,12 +988,12 @@
         <span class="sk-fl-eyebrow">+6 Exterior &amp; Surface Specialties • 11 Services Total</span>
         <h3 class="sk-fl-h2" style="font-size:clamp(21px,2.4vw,30px);">More outdoor &amp; commercial <span>surface services.</span></h3>
         <div class="sk-ext6-grid">
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patio.webp" alt="Driveway cleaning Sydney" loading="lazy"><div><h3>Driveway Cleaning</h3><p>Oil stains, black mould &amp; tyre marks</p><span class="sk-ext6-rate">From $169 →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-1.webp" alt="Exterior house washing Sydney" loading="lazy"><div><h3>House Washing</h3><p>Full exterior walls, eaves &amp; fascia</p><span class="sk-ext6-rate">From $249 →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-soft.webp" alt="House soft washing Sydney" loading="lazy"><div><h3>House Soft Washing</h3><p>Low-PSI wash safe on render &amp; paint</p><span class="sk-ext6-rate">From $249 →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patiooo.webp" alt="Paver and patio cleaning Sydney" loading="lazy"><div><h3>Paver &amp; Patio Cleaning</h3><p>Courtyards, alfresco &amp; pool surrounds</p><span class="sk-ext6-rate">From $149 →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/brick-conncrete.webp" alt="Brick and concrete cleaning Sydney" loading="lazy"><div><h3>Brick &amp; Concrete</h3><p>Retaining walls, footpaths &amp; garages</p><span class="sk-ext6-rate">From $149 →</span></div></a>
-          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="floor"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commerial.webp" alt="Commercial hard floor cleaning Sydney" loading="lazy"><div><h3>Commercial Floors</h3><p>Retail, clinics, lobbies &amp; strata</p><span class="sk-ext6-rate">From $220 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patio.jpg" alt="Driveway cleaning Sydney" loading="lazy"><div><h3>Driveway Cleaning</h3><p>Oil stains, black mould &amp; tyre marks</p><span class="sk-ext6-rate">From $169 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-1.jpg" alt="Exterior house washing Sydney" loading="lazy"><div><h3>House Washing</h3><p>Full exterior walls, eaves &amp; fascia</p><span class="sk-ext6-rate">From $249 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house-soft.jpg" alt="House soft washing Sydney" loading="lazy"><div><h3>House Soft Washing</h3><p>Low-PSI wash safe on render &amp; paint</p><span class="sk-ext6-rate">From $249 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/patiooo.jpg" alt="Paver and patio cleaning Sydney" loading="lazy"><div><h3>Paver &amp; Patio Cleaning</h3><p>Courtyards, alfresco &amp; pool surrounds</p><span class="sk-ext6-rate">From $149 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="pressure"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/brick-conncrete.jpg" alt="Brick and concrete cleaning Sydney" loading="lazy"><div><h3>Brick &amp; Concrete</h3><p>Retaining walls, footpaths &amp; garages</p><span class="sk-ext6-rate">From $149 →</span></div></a>
+          <a href="#sk-hfe-hero-wb" class="sk-ext6-card" data-select-cat="floor"><img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commerial.jpg" alt="Commercial hard floor cleaning Sydney" loading="lazy"><div><h3>Commercial Floors</h3><p>Retail, clinics, lobbies &amp; strata</p><span class="sk-ext6-rate">From $220 →</span></div></a>
         </div>
       </div>
     </div>
@@ -1088,9 +1088,9 @@
 
       <div class="sk-ba-stage">
         <div class="sk-split-box">
-          <img id="sk-fba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive-after.webp" alt="After driveway high pressure cleaning Sydney">
+          <img id="sk-fba-after" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure-1.jpg" alt="After driveway high pressure cleaning Sydney">
           <div class="sk-split-before-wrap" id="sk-fba-bwrap">
-            <img id="sk-fba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive.webp" alt="Before driveway high pressure cleaning Sydney">
+            <img id="sk-fba-before" class="sk-split-img" src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure.jpg" alt="Before driveway high pressure cleaning Sydney">
           </div>
           <span class="sk-split-pill sk-split-pill--b">Before</span>
           <span class="sk-split-pill sk-split-pill--a">After</span>
@@ -1684,9 +1684,9 @@
 
   /* 4. INTERACTIVE BEFORE / AFTER RESTORATION SLIDER */
   var BA_DATA = [
-    { cat: "pressure", title: "Front Entry Driveway Restoration", meta: "Greater Sydney • 4,000 PSI Rotary Surface Deck", desc: "Lifted years of black algae, weathered dirt, and slippery organic build-up cleanly without wand lines or surface etching.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive.webp", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/hardfloor-drive-after.webp" },
-    { cat: "grout", title: "Tile & Grout Deep Restoration", meta: "Greater Sydney • Heated Rotary Extraction", desc: "Flushed dark grease and soap residue out of porous grout lines, restoring original tile brightness without harsh acid burn.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tilr-before.webp", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-after.webp" },
-    { cat: "strip", title: "Hard Floor Scrub & Commercial Seal", meta: "Greater Sydney • Strip, Neutralise & 3-Coat Seal", desc: "Stripped dull, scuffed old floor polish and laid fresh commercial slip-rated gloss coats ready for heavy daily traffic.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/scrub-before.webp", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/scrub-aftter.webp" }
+    { cat: "pressure", title: "Front Entry Driveway Restoration", meta: "Greater Sydney • 4,000 PSI Rotary Surface Deck", desc: "Lifted years of black algae, weathered dirt, and slippery organic build-up cleanly without wand lines or surface etching.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure-1.jpg" },
+    { cat: "grout", title: "Tile & Grout Deep Restoration", meta: "Greater Sydney • Heated Rotary Extraction", desc: "Flushed dark grease and soap residue out of porous grout lines, restoring original tile brightness without harsh acid burn.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/tile-after.jpg" },
+    { cat: "strip", title: "Hard Floor Scrub & Commercial Seal", meta: "Greater Sydney • Strip, Neutralise & 3-Coat Seal", desc: "Stripped dull, scuffed old floor polish and laid fresh commercial slip-rated gloss coats ready for heavy daily traffic.", before: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/scrub-before.jpg", after: "https://squeakykleaners.com.au/wp-content/uploads/2026/12/scrub-aftter.jpg" }
   ];
 
   var baRange = document.getElementById("sk-fba-range");
