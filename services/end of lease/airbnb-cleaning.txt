@@ -1026,126 +1026,230 @@
   <!-- SECTION 1B: 2-COLUMN BOOKING CALCULATOR (#sk-condition-quote) -->
   
 
-  <!-- SECTION 2: INTERACTIVE ROOM CHECKLIST CONSOLE -->
+  <!-- SECTION 2: AIRBNB & SHORT-TERM RENTAL COMPARISON CHECKLIST -->
   <section id="sk-air-checklist" class="sk-el-sec sk-chk-sec" aria-labelledby="sk-chk-heading">
+    <style>
+      #sk-air-checklist .sk-cmt-wrap {
+        background: #ffffff;
+        border: 1.5px solid #e2e8f0;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 12px 28px rgba(3,37,36,0.06);
+        margin-top: 24px;
+      }
+      #sk-air-checklist .sk-cmt-scroll {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      #sk-air-checklist .sk-cmt-table {
+        width: 100%;
+        min-width: 540px;
+        border-collapse: collapse;
+        margin: 0 !important;
+        background: #ffffff;
+        font-family: inherit;
+      }
+      #sk-air-checklist .sk-cmt-table thead th {
+        padding: 16px 20px;
+        font-size: 13.5px;
+        font-weight: 800;
+        color: #032524;
+        background: #ffffff;
+        border-bottom: 1.5px solid #e2e8f0;
+        text-align: left;
+      }
+      #sk-air-checklist .sk-cmt-table thead th.sk-cmt-col {
+        text-align: center;
+        width: 170px;
+      }
+      #sk-air-checklist .sk-cmt-table tbody tr.sk-cmt-group td {
+        padding: 12px 20px;
+        font-size: 13.5px;
+        font-weight: 800;
+        color: #032524;
+        background: #f4f6f6;
+        border-bottom: 1px solid #e2e8f0;
+      }
+      #sk-air-checklist .sk-cmt-table tbody tr.sk-cmt-row td {
+        padding: 13px 20px;
+        font-size: 13.5px;
+        line-height: 1.45;
+        color: #1e293b;
+        border-bottom: 1px solid #eef2f3;
+        vertical-align: middle;
+      }
+      #sk-air-checklist .sk-cmt-table tbody tr.sk-cmt-row:last-child td {
+        border-bottom: none;
+      }
+      #sk-air-checklist .sk-cmt-table tbody tr.sk-cmt-row:hover td {
+        background: #f8fbfa;
+      }
+      #sk-air-checklist .sk-cmt-table td.sk-cmt-col {
+        text-align: center;
+        width: 170px;
+      }
+      #sk-air-checklist .sk-cmt-tick {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+        font-weight: 900;
+        color: #0a5f5e;
+        line-height: 1;
+      }
+      #sk-air-checklist .sk-cmt-dash {
+        display: inline-block;
+        color: #94a3b8;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1;
+      }
+      #sk-air-checklist .sk-cmt-cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        margin-top: 18px;
+      }
+      #sk-air-checklist .sk-cmt-card {
+        background: #f8faf9;
+        border: 1.5px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 20px 22px;
+      }
+      #sk-air-checklist .sk-cmt-card-ico {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 30px;
+        color: #0a5f5e;
+        margin-bottom: 10px;
+      }
+      #sk-air-checklist .sk-cmt-card-ico svg {
+        width: 24px;
+        height: 24px;
+        stroke: currentColor;
+        fill: none;
+        stroke-width: 1.9;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      #sk-air-checklist .sk-cmt-card h3 {
+        margin: 0 0 6px !important;
+        font-size: 17px;
+        font-weight: 800;
+        color: #032524;
+        line-height: 1.25;
+      }
+      #sk-air-checklist .sk-cmt-card p {
+        margin: 0 !important;
+        font-size: 14px;
+        line-height: 1.55;
+        color: #475569;
+      }
+      @media (max-width: 640px) {
+        #sk-air-checklist .sk-cmt-table thead th,
+        #sk-air-checklist .sk-cmt-table tbody tr.sk-cmt-group td,
+        #sk-air-checklist .sk-cmt-table tbody tr.sk-cmt-row td {
+          padding: 11px 12px;
+          font-size: 12.6px;
+        }
+        #sk-air-checklist .sk-cmt-table thead th.sk-cmt-col,
+        #sk-air-checklist .sk-cmt-table td.sk-cmt-col {
+          width: 110px;
+        }
+        #sk-air-checklist .sk-cmt-cards {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+
     <div class="sk-el-wrap">
-      <div class="sk-chk-head">
+      <div class="sk-chk-head" style="margin-bottom:0;">
         <div>
-          <span class="sk-el-eyebrow">Airbnb Cleaning Checklist</span>
-          <h2 id="sk-chk-heading" class="sk-el-h2">What's included in your <span>Airbnb turnover clean?</span></h2>
-          <p class="sk-el-lead">Consistent hotel-grade presentation on every stay so your reviews stay at 5.0 stars.</p>
+          <span class="sk-el-eyebrow">Airbnb &amp; Short-Term Rental Cleaning Checklist</span>
+          <h2 id="sk-chk-heading" class="sk-el-h2">Guest-ready. <span>Every stay. Every time.</span></h2>
+          <p class="sk-el-lead">Our Airbnb cleaning service is designed to help hosts maintain a consistently clean, welcoming and professionally presented property between guest stays.</p>
         </div>
       </div>
 
-      <div class="sk-chk-grid">
-        <!-- 01. Kitchen -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">01 • Included</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11h16v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6z"/><path d="M6 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/><path d="M9 6V4h6v2"/></svg></span>
-            <h3 class="sk-chk-panel-title">Kitchen</h3>
-          </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Clean benchtops and splashbacks</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean and polish sinks and tapware</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean cooktop surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean microwave inside and outside</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe appliance exteriors</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Check fridge for leftover guest food</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wash or load a reasonable amount of dishes</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Empty bins and replace liners</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe cupboard and drawer exteriors</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean gas burners and removable trivets</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean fridge interior</span></li>
-          </ul>
-        </article>
+      <div class="sk-cmt-wrap">
+        <div class="sk-cmt-scroll">
+          <table class="sk-cmt-table" aria-label="Airbnb Cleaning Checklist: Standard turnover vs Detailed turnover">
+            <thead>
+              <tr>
+                <th scope="col">Cleaning tasks</th>
+                <th scope="col" class="sk-cmt-col">Standard turnover</th>
+                <th scope="col" class="sk-cmt-col">Detailed turnover</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="sk-cmt-group"><td colspan="3">Kitchen</td></tr>
+              <tr class="sk-cmt-row"><td>Clean benchtops and splashbacks</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean and polish sinks and tapware</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean cooktop surfaces</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean microwave inside and outside</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Wipe appliance exteriors</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Check fridge for leftover guest food</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Wash or load a reasonable amount of dishes</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Empty bins and replace liners</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Wipe cupboard and drawer exteriors</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean gas burners and removable trivets</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean fridge interior</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
 
-        <!-- 02. Bathroom & Laundry -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">02 • Included</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2z"/><path d="M6 13V7a2 2 0 0 1 2-2h1"/><path d="M7 20l-1 2"/><path d="M17 20l1 2"/></svg></span>
-            <h3 class="sk-chk-panel-title">Bathroom &amp; Laundry</h3>
-          </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Clean and sanitise toilets</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean showers and bathtubs</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean vanities, basins and tapware</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and shower screens</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Replace used towels with fresh towels</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Replenish supplied toiletries and toilet paper</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Empty bathroom bins</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Detailed shower tile and grout cleaning</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Remove surface soap scum</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust accessible exhaust fan covers</span></li>
-          </ul>
-        </article>
+              <tr class="sk-cmt-group"><td colspan="3">Bathroom &amp; laundry</td></tr>
+              <tr class="sk-cmt-row"><td>Clean and sanitise toilets</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean showers and bathtubs</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean vanities, basins and tapware</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean mirrors and shower screens</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Replace used towels with fresh towels</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Replenish supplied toiletries and toilet paper</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Empty bathroom bins</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Detailed shower tile and grout cleaning</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Remove surface soap scum</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Dust accessible exhaust fan covers</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
 
-        <!-- 03. Bedrooms & Living Areas -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">03 • Included</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 14h18"/><path d="M5 10V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/></svg></span>
-            <h3 class="sk-chk-panel-title">Bedrooms &amp; Living Areas</h3>
-          </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Strip used bed linen</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Make beds with fresh supplied linen</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust furniture and accessible surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Vacuum carpets and rugs</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Vacuum and mop hard floors</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Arrange cushions and furniture</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean mirrors and glass surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe frequently touched surfaces</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Remove accessible cobwebs</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Wipe skirting boards</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Dust accessible ceiling fans and light fittings</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean accessible internal windows</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean window sills and tracks</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Clean accessible areas beneath furniture</span></li>
-          </ul>
-        </article>
+              <tr class="sk-cmt-group"><td colspan="3">Bedrooms &amp; living areas</td></tr>
+              <tr class="sk-cmt-row"><td>Strip used bed linen</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Make beds with fresh supplied linen</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Dust furniture and accessible surfaces</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Vacuum carpets and rugs</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Vacuum and mop hard floors</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Arrange cushions and furniture</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean mirrors and glass surfaces</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Wipe frequently touched surfaces</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Remove accessible cobwebs</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Wipe skirting boards</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Dust accessible ceiling fans and light fittings</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean accessible internal windows</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean window sills and tracks</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Clean accessible areas beneath furniture</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
 
-        <!-- 04. Guest-Ready Presentation -->
-        <article class="sk-chk-card">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">04 • Included</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
-            <h3 class="sk-chk-panel-title">Guest-Ready Presentation</h3>
-          </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Replenish supplied guest essentials</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Check for belongings left by guests</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Report visible damage or maintenance concerns</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Report low stock of essential supplies</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Reset property presentation for next guest</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Final room-by-room quality check</span></li>
-            <li><span class="sk-chk-tick">✓</span><span>Completion photographs</span></li>
-          </ul>
-        </article>
+              <tr class="sk-cmt-group"><td colspan="3">Guest-ready presentation</td></tr>
+              <tr class="sk-cmt-row"><td>Replenish supplied guest essentials</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Check for belongings left by guests</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Report visible damage or maintenance concerns</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Report low stock of essential supplies</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Reset property presentation for next guest</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Final room-by-room quality check</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Completion photographs</td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+              <tr class="sk-cmt-row"><td>Sweep and tidy accessible balcony</td><td class="sk-cmt-col"><span class="sk-cmt-dash" aria-label="Not included">—</span></td><td class="sk-cmt-col"><span class="sk-cmt-tick" aria-label="Included">✓</span></td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
-      <div class="sk-chk-grid sk-chk-grid--addons">
-        <!-- 05. Balcony & Outdoor Areas -->
-        <article class="sk-chk-card sk-chk-card--addon" style="grid-column: 1 / -1;">
-          <div class="sk-chk-card-head">
-            <span class="sk-chk-badge">05 • Optional add-on</span>
-          </div>
-          <div class="sk-chk-title-row">
-            <span class="sk-chk-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9h16"/><path d="M4 15h16"/><path d="M6 6v12"/><path d="M10 6v12"/><path d="M14 6v12"/><path d="M18 6v12"/></svg></span>
-            <h3 class="sk-chk-panel-title">Balcony &amp; Outdoor Areas</h3>
-          </div>
-          <ul class="sk-chk-list">
-            <li><span class="sk-chk-tick">✓</span><span>Sweep and tidy accessible balcony</span></li>
-          </ul>
+      <div class="sk-cmt-cards">
+        <article class="sk-cmt-card">
+          <span class="sk-cmt-card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="15.5" cy="8.5" r="4"/><path d="M12.5 11.5L4 20"/><path d="M7 17l2 2"/><path d="M5 19l2 2"/></svg></span>
+          <h3>Standard turnover cleaning</h3>
+          <p>Ideal for routine guest check-outs and same-day changeovers.</p>
+        </article>
+        <article class="sk-cmt-card">
+          <span class="sk-cmt-card-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
+          <h3>Detailed turnover cleaning</h3>
+          <p>Ideal for periodic property refreshes, extended guest stays and seasonal maintenance.</p>
         </article>
       </div>
     </div>
