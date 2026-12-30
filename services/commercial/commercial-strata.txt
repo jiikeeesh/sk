@@ -848,7 +848,7 @@
   <section id="sk-com-commercial" class="sk-div-sec sk-div-sec--white" aria-labelledby="sk-h-com">
     <div class="sk-div-grid">
       <div class="sk-div-media">
-        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/retail-cleaner.webp" alt="Commercial Cleaning Sydney retail and clinic spaces" loading="lazy">
+        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/retail-cleaner.jpg" alt="Commercial Cleaning Sydney retail and clinic spaces" loading="lazy">
         <span class="sk-div-num-badge">01 • SWMS &amp; WHS Compliant</span>
         <span class="sk-div-rate-badge">From $180</span>
       </div>
@@ -886,7 +886,7 @@
   <section id="sk-com-kitchen" class="sk-div-sec sk-div-sec--mint" aria-labelledby="sk-h-kit">
     <div class="sk-div-grid sk-div-grid--flip">
       <div class="sk-div-media">
-        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial-2.webp" alt="Commercial Kitchen Cleaning Sydney stainless benches and cooklines" loading="lazy">
+        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial-2.jpg" alt="Commercial Kitchen Cleaning Sydney stainless benches and cooklines" loading="lazy">
         <span class="sk-div-num-badge">02 • Food-Safety Degrease</span>
         <span class="sk-div-rate-badge">From $290</span>
       </div>
@@ -924,7 +924,7 @@
   <section id="sk-com-office" class="sk-div-sec sk-div-sec--dark" aria-labelledby="sk-h-off">
     <div class="sk-div-grid">
       <div class="sk-div-media">
-        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/office-after-hour.webp" alt="After-hours Office Cleaning Sydney workstations and boardrooms" loading="lazy">
+        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/office-after-hour.jpg" alt="After-hours Office Cleaning Sydney workstations and boardrooms" loading="lazy">
         <span class="sk-div-num-badge">03 • After-Hours Ready</span>
         <span class="sk-div-rate-badge">From $150</span>
       </div>
@@ -962,7 +962,7 @@
   <section id="sk-com-strata" class="sk-div-sec sk-div-sec--white" aria-labelledby="sk-h-str">
     <div class="sk-div-grid sk-div-grid--flip">
       <div class="sk-div-media">
-        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/starta-worker.webp" alt="Strata Cleaning Sydney apartment lobbies and stairwells" loading="lazy">
+        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/starta-worker.jpg" alt="Strata Cleaning Sydney apartment lobbies and stairwells" loading="lazy">
         <span class="sk-div-num-badge">04 • Body Corporate Ready</span>
         <span class="sk-div-rate-badge">From $165</span>
       </div>
@@ -1000,7 +1000,7 @@
   <section id="sk-com-builders" class="sk-div-sec sk-div-sec--mint" aria-labelledby="sk-h-bld">
     <div class="sk-div-grid">
       <div class="sk-div-media">
-        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/builders-1.webp" alt="Builders Cleaning Sydney post-construction handover" loading="lazy">
+        <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/builders-1.jpg" alt="Builders Cleaning Sydney post-construction handover" loading="lazy">
         <span class="sk-div-num-badge">05 • Practical Completion Ready</span>
         <span class="sk-div-rate-badge">From $320</span>
       </div>
