@@ -845,117 +845,881 @@
       </div>
     </div>
 
-    <!-- RIGHT COLUMN: TOP 3-STEP OVEN & BBQ CALCULATOR -->
-    <div class="sk-ob-calc sk-gq-card" id="sk-ob-hero-calc" data-gq-card="hero">
+    <!-- RIGHT COLUMN: TOP 3-STEP OVEN & BBQ INSTANT QUOTE & BOOKING FORM (CARPET-MATCHED) -->
+    <div class="sk-obq-card" id="sk-ob-hero-calc">
+      <style>
+        #sk-ob-hero-calc.sk-obq-card {
+          width: 100%; max-width: 520px; margin: 0; border-radius: 22px; overflow: hidden;
+          background: #ffffff; color: #0f172a; text-align: left;
+          border: 1.5px solid rgba(255,210,63,0.48);
+          box-shadow: 0 28px 64px rgba(0,0,0,0.42);
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+          box-sizing: border-box;
+        }
+        #sk-ob-hero-calc *, #sk-ob-hero-calc *::before, #sk-ob-hero-calc *::after { box-sizing: border-box; }
+        #sk-ob-hero-calc .sk-obq-head {
+          background: linear-gradient(125deg, #021c1b 0%, #053837 68%, #0a5f5e 100%);
+          padding: 16px 18px 14px; border-bottom: 2px solid #ffd23f; color: #ffffff;
+        }
+        #sk-ob-hero-calc .sk-obq-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+        #sk-ob-hero-calc .sk-obq-title { margin: 0; font-size: clamp(18px, 2vw, 21px); font-weight: 900; color: #ffffff; letter-spacing: -0.02em; line-height: 1.15; }
+        #sk-ob-hero-calc .sk-obq-live {
+          display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px;
+          background: rgba(255,210,63,0.16); border: 1px solid rgba(255,210,63,0.45);
+          color: #ffd23f; font-size: 11px; font-weight: 800; white-space: nowrap;
+        }
+        #sk-ob-hero-calc .sk-obq-live i { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; display: inline-block; }
+        #sk-ob-hero-calc .sk-obq-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+        #sk-ob-hero-calc .sk-obq-step {
+          display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 6px !important;
+          padding: 7px 8px !important; border-radius: 999px !important; cursor: pointer !important;
+          background: rgba(255,255,255,0.1) !important; border: 1px solid rgba(255,255,255,0.22) !important;
+          color: rgba(255,255,255,0.78) !important; font-size: 12px !important; font-weight: 800 !important;
+          font-family: inherit !important;
+        }
+        #sk-ob-hero-calc .sk-obq-step.is-current { background: #ffd23f !important; border-color: #ffd23f !important; color: #021c1b !important; }
+        #sk-ob-hero-calc .sk-obq-step.is-done { background: rgba(16,185,129,0.24) !important; border-color: rgba(16,185,129,0.5) !important; color: #d1fae5 !important; }
+        #sk-ob-hero-calc .sk-obq-step-n {
+          width: 18px; height: 18px; border-radius: 50%; background: rgba(0,0,0,0.22);
+          display: inline-flex; align-items: center; justify-content: center; font-size: 10.5px; font-weight: 900;
+        }
+        #sk-ob-hero-calc .sk-obq-step.is-current .sk-obq-step-n { background: #021c1b; color: #ffd23f; }
 
-        <div class="sk-hq-ribbon" aria-hidden="true">
-          <span class="sk-hq-ribbon-dot"></span>
-          <span class="sk-hq-ribbon-text">15-Min Fast Reply</span>
-          <span class="sk-hq-ribbon-sep"></span>
-          <span class="sk-hq-ribbon-sub">Sydney Dispatch Live</span>
+        #sk-ob-hero-calc .sk-obq-body { padding: 14px 16px 12px; background: #f5fbf9; }
+        #sk-ob-hero-calc .sk-obq-pane { display: none; }
+        #sk-ob-hero-calc .sk-obq-pane.is-active { display: block; }
+        #sk-ob-hero-calc .sk-obq-err { display: none; margin: 0 0 10px; padding: 8px 11px; border-radius: 10px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; }
+        #sk-ob-hero-calc .sk-obq-err.is-visible { display: block; }
+
+        #sk-ob-hero-calc .sk-obq-est {
+          display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+          padding: 10px 14px; margin-bottom: 9px; border-radius: 12px;
+          background: linear-gradient(135deg, #021c1b 0%, #0a5f5e 100%);
+          border: 1.5px solid rgba(255,210,63,0.68); color: #e6f4f1;
+          box-shadow: 0 8px 18px rgba(3,37,36,0.16);
+        }
+        #sk-ob-hero-calc .sk-obq-est-lbl { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: #a7f3d0; }
+        #sk-ob-hero-calc .sk-obq-est-val { font-size: clamp(20px, 2.2vw, 24px); font-weight: 900; color: #ffd23f; letter-spacing: -0.02em; line-height: 1.1; }
+        #sk-ob-hero-calc .sk-obq-hint { margin: 0 0 8px !important; font-size: 11.4px; font-weight: 600; color: #475569; line-height: 1.35; }
+
+        #sk-ob-hero-calc .sk-obq-bundle {
+          display: flex; align-items: center; justify-content: space-between; gap: 10px;
+          padding: 9px 12px; margin-bottom: 9px; border-radius: 12px;
+          background: linear-gradient(120deg, #032524 0%, #095251 100%);
+          border-left: 4px solid #ffd23f; color: #ffffff;
+        }
+        #sk-ob-hero-calc .sk-obq-bundle.is-unlocked { background: linear-gradient(120deg, #065f46 0%, #047857 100%); border-left-color: #6ee7b7; }
+        #sk-ob-hero-calc .sk-obq-bundle-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+        #sk-ob-hero-calc .sk-obq-bundle-left svg { flex-shrink: 0; stroke: #ffd23f; fill: none; stroke-width: 2.1; }
+        #sk-ob-hero-calc .sk-obq-bundle.is-unlocked .sk-obq-bundle-left svg { stroke: #a7f3d0; }
+        #sk-ob-hero-calc .sk-obq-bundle-left strong { display: block; font-size: 11.8px; font-weight: 900; line-height: 1.2; }
+        #sk-ob-hero-calc .sk-obq-bundle-left span { display: block; font-size: 10.5px; color: #d1fae5; line-height: 1.25; }
+        #sk-ob-hero-calc .sk-obq-bundle-pill {
+          padding: 4px 9px; border-radius: 999px; background: #ffd23f; color: #021c1b;
+          font-size: 10.5px; font-weight: 900; white-space: nowrap; flex-shrink: 0;
+        }
+        #sk-ob-hero-calc .sk-obq-bundle-pill.is-unlocked { background: #dcfce7; color: #065f46; }
+
+        #sk-ob-hero-calc .sk-obq-tray {
+          display: none; align-items: center; justify-content: space-between; gap: 8px;
+          padding: 8px 11px; margin-bottom: 9px; border-radius: 11px;
+          background: #ffffff; border: 1.5px solid #bfe3da; font-size: 11.4px; font-weight: 700; color: #032524;
+        }
+        #sk-ob-hero-calc .sk-obq-tray.is-visible { display: flex; }
+        #sk-ob-hero-calc .sk-obq-clear {
+          border: none !important; background: transparent !important; color: #dc2626 !important;
+          font-size: 11.2px !important; font-weight: 800 !important; text-decoration: underline !important;
+          cursor: pointer !important; padding: 0 !important; flex-shrink: 0;
+        }
+
+        #sk-ob-hero-calc .sk-obq-acc-stack { display: flex; flex-direction: column; gap: 7px; margin-bottom: 10px; }
+        #sk-ob-hero-calc .sk-obq-acc {
+          border: 1.5px solid #cde4de; border-radius: 13px; background: #ffffff; overflow: hidden;
+          transition: border-color .2s ease, box-shadow .2s ease;
+        }
+        #sk-ob-hero-calc .sk-obq-acc.is-open { border-color: #0a5f5e; box-shadow: 0 8px 20px rgba(3,37,36,0.09); }
+        #sk-ob-hero-calc .sk-obq-acc-head {
+          width: 100% !important; display: flex !important; align-items: center !important;
+          justify-content: space-between !important; gap: 10px !important;
+          padding: 10px 12px !important; margin: 0 !important; border: none !important;
+          background: #f5fbf9 !important; color: #032524 !important; cursor: pointer !important;
+          text-align: left !important; font-family: inherit !important;
+        }
+        #sk-ob-hero-calc .sk-obq-acc.is-open > .sk-obq-acc-head {
+          background: linear-gradient(125deg, #032524 0%, #0a5f5e 100%) !important; color: #ffffff !important;
+        }
+        #sk-ob-hero-calc .sk-obq-acc-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+        #sk-ob-hero-calc .sk-obq-acc-ico {
+          width: 32px; height: 32px; border-radius: 9px; background: #e6f4f1; color: #0a5f5e;
+          display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+        }
+        #sk-ob-hero-calc .sk-obq-acc-ico svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+        #sk-ob-hero-calc .sk-obq-acc.is-open .sk-obq-acc-ico { background: rgba(255,210,63,0.2); color: #ffd23f; }
+        #sk-ob-hero-calc .sk-obq-acc-title { display: block; font-size: 13.2px; font-weight: 900; line-height: 1.2; color: #032524; }
+        #sk-ob-hero-calc .sk-obq-acc-sub { display: block; font-size: 10.6px; font-weight: 600; line-height: 1.25; color: #64748b; margin-top: 2px; }
+        #sk-ob-hero-calc .sk-obq-acc.is-open .sk-obq-acc-title { color: #ffffff; }
+        #sk-ob-hero-calc .sk-obq-acc.is-open .sk-obq-acc-sub { color: #a7f3d0; }
+        #sk-ob-hero-calc .sk-obq-acc-right { display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0; }
+        #sk-ob-hero-calc .sk-obq-cat-cnt {
+          min-width: 22px; height: 22px; padding: 0 7px; border-radius: 999px;
+          background: #0a5f5e; color: #ffffff; font-size: 11px; font-weight: 900;
+          display: none; align-items: center; justify-content: center;
+        }
+        #sk-ob-hero-calc .sk-obq-cat-cnt.has-items { display: inline-flex; }
+        #sk-ob-hero-calc .sk-obq-acc.is-open .sk-obq-cat-cnt { background: #ffd23f; color: #021c1b; }
+        #sk-ob-hero-calc .sk-obq-acc-tog {
+          width: 24px; height: 24px; border-radius: 50%; background: #e6f4f1; color: #0a5f5e;
+          font-size: 16px; font-weight: 900; line-height: 1;
+          display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+        }
+        #sk-ob-hero-calc .sk-obq-acc.is-open .sk-obq-acc-tog { background: #ffd23f; color: #021c1b; }
+        #sk-ob-hero-calc .sk-obq-acc-body { display: none; padding: 9px 10px; background: #ffffff; border-top: 1px solid #e2e8f0; }
+        #sk-ob-hero-calc .sk-obq-acc.is-open > .sk-obq-acc-body { display: block; }
+        #sk-ob-hero-calc .sk-obq-list { display: flex; flex-direction: column; gap: 7px; }
+
+        #sk-ob-hero-calc .sk-obq-row {
+          display: flex; align-items: center; justify-content: space-between; gap: 10px;
+          padding: 9px 10px; border-radius: 11px; border: 1.5px solid #e2e8f0; background: #f8fafc;
+          transition: border-color .16s ease, background .16s ease;
+        }
+        #sk-ob-hero-calc .sk-obq-row.has-qty { border-color: #0a5f5e; background: #e6f4f1; }
+        #sk-ob-hero-calc .sk-obq-row-info { min-width: 0; }
+        #sk-ob-hero-calc .sk-obq-row-name { font-size: 12.6px; font-weight: 800; color: #032524; line-height: 1.25; }
+        #sk-ob-hero-calc .sk-obq-row-rate { font-size: 10.9px; font-weight: 700; color: #0a5f5e; line-height: 1.3; margin-top: 2px; }
+        #sk-ob-hero-calc .sk-obq-stepper {
+          display: inline-grid; grid-template-columns: 30px 26px 30px; align-items: center;
+          background: #eaf4f1; border: 1px solid #c4dfd8; border-radius: 9px; padding: 2px; flex-shrink: 0;
+        }
+        #sk-ob-hero-calc .sk-obq-sbtn {
+          width: 30px !important; height: 28px !important; min-width: 30px !important; padding: 0 !important; margin: 0 !important;
+          border: none !important; border-radius: 7px !important; font-size: 16px !important; font-weight: 900 !important;
+          line-height: 1 !important; cursor: pointer !important; display: inline-flex !important; align-items: center !important; justify-content: center !important;
+        }
+        #sk-ob-hero-calc .sk-obq-minus { background: #ffffff !important; color: #032524 !important; }
+        #sk-ob-hero-calc .sk-obq-minus:disabled { opacity: 0.35 !important; cursor: not-allowed !important; }
+        #sk-ob-hero-calc .sk-obq-plus { background: linear-gradient(135deg, #032524 0%, #0a5f5e 100%) !important; color: #ffd23f !important; }
+        #sk-ob-hero-calc .sk-obq-row.has-qty .sk-obq-plus { background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important; }
+        #sk-ob-hero-calc .sk-obq-qty { text-align: center; font-size: 13px; font-weight: 900; color: #032524; }
+
+        #sk-ob-hero-calc .sk-obq-rate-footnote {
+          margin: 0 0 8px !important; padding: 0 2px !important;
+          font-size: 10.6px; font-weight: 600; line-height: 1.45; color: #64748b;
+        }
+        #sk-ob-hero-calc .sk-obq-note {
+          background: rgba(10,95,94,0.06); border-left: 3px solid #0a5f5e;
+          border-radius: 0 8px 8px 0; padding: 7px 10px; font-size: 10.9px; line-height: 1.42; color: #334155;
+        }
+        #sk-ob-hero-calc .sk-obq-note p { margin: 0 0 3px !important; }
+        #sk-ob-hero-calc .sk-obq-note p:last-child { margin-bottom: 0 !important; }
+
+        #sk-ob-hero-calc .sk-obq-field { margin-bottom: 10px; }
+        #sk-ob-hero-calc .sk-obq-field label { display: block; font-size: 11.8px; font-weight: 800; color: #032524; margin-bottom: 4px; }
+        #sk-ob-hero-calc .sk-obq-lrow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+        #sk-ob-hero-calc .sk-obq-lrow label { margin-bottom: 0; }
+        #sk-ob-hero-calc .sk-obq-loc {
+          padding: 3px 9px !important; border-radius: 999px !important; border: 1px solid rgba(10,95,94,0.28) !important;
+          background: #e6f4f1 !important; color: #0a5f5e !important; font-size: 10.6px !important; font-weight: 800 !important; cursor: pointer !important;
+        }
+        #sk-ob-hero-calc .sk-obq-input, #sk-ob-hero-calc .sk-obq-textarea {
+          width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 10px;
+          font-size: 13.4px; font-weight: 600; color: #0f172a; background: #ffffff; font-family: inherit; outline: none;
+        }
+        #sk-ob-hero-calc .sk-obq-input { height: 42px; }
+        #sk-ob-hero-calc .sk-obq-textarea { min-height: 62px; padding: 8px 12px; resize: vertical; }
+        #sk-ob-hero-calc .sk-obq-input:focus, #sk-ob-hero-calc .sk-obq-textarea:focus { border-color: #0a5f5e; box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+        #sk-ob-hero-calc .sk-obq-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+        #sk-ob-hero-calc .sk-obq-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+        #sk-ob-hero-calc .sk-obq-choice {
+          padding: 8px 8px !important; border-radius: 10px !important; border: 1.5px solid #cbd5e1 !important;
+          background: #ffffff !important; color: #032524 !important; font-size: 11.4px !important; font-weight: 800 !important;
+          cursor: pointer !important; text-align: center !important; font-family: inherit !important;
+        }
+        #sk-ob-hero-calc .sk-obq-choice.is-selected { background: #032524 !important; border-color: #032524 !important; color: #ffd23f !important; }
+        #sk-ob-hero-calc .sk-obq-astat { display: none; margin-top: 4px; font-size: 11px; font-weight: 700; color: #0a5f5e; }
+        #sk-ob-hero-calc .sk-obq-astat.is-visible { display: block; }
+        #sk-ob-hero-calc .sk-obq-astat.is-error { color: #dc2626; }
+
+        #sk-ob-hero-calc .sk-obq-summary {
+          background: #ffffff; border: 1.5px solid #cde4de; border-radius: 13px; padding: 12px 13px; margin-bottom: 12px;
+        }
+        #sk-ob-hero-calc .sk-obq-sum-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font-size: 12.8px; font-weight: 900; color: #032524; }
+        #sk-ob-hero-calc .sk-obq-edit {
+          border: none !important; background: transparent !important; color: #0a5f5e !important;
+          font-size: 11.5px !important; font-weight: 800 !important; text-decoration: underline !important; cursor: pointer !important; padding: 0 !important;
+        }
+        #sk-ob-hero-calc .sk-obq-sum-line { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; color: #334155; padding: 3px 0; line-height: 1.4; }
+        #sk-ob-hero-calc .sk-obq-sum-line.is-disc { color: #15803d; font-weight: 800; }
+        #sk-ob-hero-calc .sk-obq-sum-div { height: 1px; background: #e2e8f0; margin: 7px 0; }
+        #sk-ob-hero-calc .sk-obq-sum-total { font-size: 14px; font-weight: 900; color: #032524; }
+        #sk-ob-hero-calc .sk-obq-terms { margin: 8px 0 0 !important; font-size: 11px; color: #64748b; line-height: 1.4; }
+        #sk-ob-hero-calc .sk-obq-terms a { color: #0a5f5e; font-weight: 700; text-decoration: underline; }
+
+        #sk-ob-hero-calc .sk-obq-dock {
+          display: flex; align-items: center; justify-content: space-between; gap: 10px;
+          background: linear-gradient(125deg, #021c1b 0%, #043231 100%);
+          border-top: 2px solid rgba(255,210,63,0.45); padding: 12px 16px; color: #ffffff;
+        }
+        #sk-ob-hero-calc .sk-obq-dock-sub { display: block; font-size: 10.5px; font-weight: 700; color: #99f6e4; }
+        #sk-ob-hero-calc .sk-obq-dock-num { font-size: clamp(24px, 2.8vw, 30px); font-weight: 900; color: #ffd23f; line-height: 1.06; }
+        #sk-ob-hero-calc .sk-obq-dock-incl { font-size: 10.8px; font-weight: 700; color: #a7f3d0; }
+        #sk-ob-hero-calc .sk-obq-nav { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+        #sk-ob-hero-calc .sk-obq-back {
+          width: 40px !important; height: 42px !important; padding: 0 !important; border-radius: 11px !important;
+          background: rgba(255,255,255,0.12) !important; border: 1px solid rgba(255,255,255,0.28) !important;
+          color: #ffffff !important; font-size: 16px !important; font-weight: 900 !important; cursor: pointer !important;
+          display: none; align-items: center; justify-content: center;
+        }
+        #sk-ob-hero-calc .sk-obq-next {
+          height: 44px !important; padding: 0 20px !important; border-radius: 999px !important; border: none !important;
+          background: linear-gradient(135deg, #ffe066 0%, #ff9f1c 100%) !important; color: #021c1b !important;
+          font-size: 13.5px !important; font-weight: 900 !important; cursor: pointer !important;
+          box-shadow: 0 8px 20px rgba(255,159,28,0.34) !important; white-space: nowrap !important;
+        }
+        #sk-ob-hero-calc .sk-obq-next:disabled { opacity: 0.65 !important; cursor: not-allowed !important; }
+        #sk-ob-hero-calc .sk-obq-done { display: none; text-align: center; padding: 30px 18px; background: #ffffff; }
+        #sk-ob-hero-calc .sk-obq-done.is-visible { display: block; }
+        #sk-ob-hero-calc .sk-obq-done-box {
+          text-align: left; background: #f0f9f7; border: 1.5px solid #bfe3da; border-radius: 13px;
+          padding: 12px 14px; margin: 12px 0 16px; font-size: 12.6px; color: #334155; line-height: 1.5;
+        }
+        @media (max-width: 600px) {
+          #sk-ob-hero-calc.sk-obq-card { max-width: 100%; border-radius: 18px; }
+          #sk-ob-hero-calc .sk-obq-grid2, #sk-ob-hero-calc .sk-obq-choices { grid-template-columns: 1fr; }
+          #sk-ob-hero-calc .sk-obq-input, #sk-ob-hero-calc .sk-obq-textarea { font-size: 16px; }
+          #sk-ob-hero-calc .sk-obq-next { padding: 0 15px !important; height: 42px !important; font-size: 13px !important; }
+        }
+      </style>
+
+      <div id="obq-shell">
+        <div class="sk-obq-head">
+          <div class="sk-obq-top">
+            <h2 class="sk-obq-title">Instant Quote &amp; Booking</h2>
+            <span class="sk-obq-live"><i></i>7 Days • Sydney</span>
+          </div>
+          <div class="sk-obq-steps" aria-label="Calculator steps">
+            <button type="button" class="sk-obq-step is-current" data-obq-nav="1"><span class="sk-obq-step-n">1</span>Items</button>
+            <button type="button" class="sk-obq-step" data-obq-nav="2"><span class="sk-obq-step-n">2</span>Details</button>
+            <button type="button" class="sk-obq-step" data-obq-nav="3"><span class="sk-obq-step-n">3</span>Book</button>
+          </div>
         </div>
 
-        <div class="sk-hq-head">
-          <h2 class="sk-hq-title">Get a Quote</h2>
-          <p class="sk-hq-sub">Upfront pricing • Service-based call-out • GST invoice included</p>
-        </div>
+        <form id="sk-obq-form" novalidate>
+          <div class="sk-obq-body">
+            <p class="sk-obq-err" id="obq-error" role="alert"></p>
 
-        <form class="sk-hq-form" data-hq-form="hero" novalidate>
-          <input type="text" name="website_hp" class="sk-hq-hp" data-hq="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <!-- STEP 1: ESTIMATE + OFFER + 4 AUTO-COLLAPSING SUBCATEGORIES -->
+            <div class="sk-obq-pane is-active" data-obq-pane="1">
+              <div class="sk-obq-est" aria-live="polite">
+                <span class="sk-obq-est-lbl">Starting Estimate</span>
+                <span class="sk-obq-est-val" id="obq-est-top">$0</span>
+              </div>
+              <p class="sk-obq-hint">Tap any category below to add services and quantities, then continue to confirm your booking details.</p>
 
-          <div class="sk-hq-field">
-            <label>Choose a Service *</label>
-            <div class="sk-hq-dd" data-hq="dd">
-              <select class="sk-hq-native-hidden" data-gq="service" data-hq="service" tabindex="-1" aria-hidden="true" required>
-                <option value="" data-start="0">Choose a Service</option>
-                <optgroup label="Oven & BBQ Cleaning">
-                <option value="Oven Cleaning" data-start="230" data-cat-key="oven">Oven Cleaning</option>
-                <option value="BBQ Cleaning" data-start="280" data-cat-key="bbq">BBQ Cleaning</option>
-                <option value="Oven & BBQ Cleaning" data-start="299" data-cat-key="combo">Oven & BBQ Cleaning</option>
-                </optgroup>
-              </select>
+              <div class="sk-obq-bundle" id="obq-bundle" aria-live="polite">
+                <div class="sk-obq-bundle-left">
+                  <svg width="16" height="16" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/></svg>
+                  <div>
+                    <strong>Combine 2+ categories &amp; save $15</strong>
+                    <span id="obq-bundle-sub">e.g. Oven + Rangehood or Oven + BBQ in one visit</span>
+                  </div>
+                </div>
+                <span class="sk-obq-bundle-pill" id="obq-bundle-pill">Mix 2+</span>
+              </div>
 
-              <button type="button" class="sk-hq-trigger" data-hq="trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false">
-                <span class="sk-hq-trigger-text is-placeholder" data-hq="trigger-text">Choose a Service...</span>
-                <svg class="sk-hq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-              </button>
-              <div class="sk-hq-panel" data-hq="panel" role="listbox"></div>
+              <div class="sk-obq-tray" id="obq-tray">
+                <span id="obq-tray-txt"></span>
+                <button type="button" class="sk-obq-clear" id="obq-clear">Clear all</button>
+              </div>
+
+              <div class="sk-obq-acc-stack">
+                <!-- 1. Ovens & Range Cookers -->
+                <div class="sk-obq-acc is-open" data-obq-acc="ovens">
+                  <button type="button" class="sk-obq-acc-head" aria-expanded="true">
+                    <span class="sk-obq-acc-left">
+                      <span class="sk-obq-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="7" cy="6.5" r="0.8"/><circle cx="10.5" cy="6.5" r="0.8"/><circle cx="14" cy="6.5" r="0.8"/></svg></span>
+                      <span>
+                        <span class="sk-obq-acc-title">Ovens &amp; Range Cookers</span>
+                        <span class="sk-obq-acc-sub">Racks, trays, door glass, elements &amp; rear fan baffle</span>
+                      </span>
+                    </span>
+                    <span class="sk-obq-acc-right">
+                      <span class="sk-obq-cat-cnt" data-obq-cnt="ovens">0</span>
+                      <span class="sk-obq-acc-tog" aria-hidden="true">−</span>
+                    </span>
+                  </button>
+                  <div class="sk-obq-acc-body">
+                    <div class="sk-obq-list">
+                      <div class="sk-obq-row" data-obq-id="std-oven" data-cat="ovens" data-label="Standard Single Oven" data-price="230">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Standard Single Oven</div><div class="sk-obq-row-rate">$230 • Trays, racks, glass, elements &amp; fan baffle</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="large-oven" data-cat="ovens" data-label="90cm Freestanding Oven" data-price="280">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">90cm Freestanding Oven</div><div class="sk-obq-row-rate">$280 • Wide racks, inner glass &amp; rear fan</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="oven-grill" data-cat="ovens" data-label="Single Oven with Grill Cavity" data-price="280">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Single Oven with Grill Cavity</div><div class="sk-obq-row-rate">$280 • Full oven + dedicated grill trays</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="range-oven" data-cat="ovens" data-label="Dual-Cavity Range Cooker" data-price="340">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Dual-Cavity Range Cooker</div><div class="sk-obq-row-rate">$340 • Multi-door glass, racks &amp; carbon lift</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Cooktops & Rangehoods -->
+                <div class="sk-obq-acc" data-obq-acc="cooktop">
+                  <button type="button" class="sk-obq-acc-head" aria-expanded="false">
+                    <span class="sk-obq-acc-left">
+                      <span class="sk-obq-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="10" r="2"/><circle cx="16" cy="10" r="2"/><circle cx="8" cy="15" r="1.5"/><circle cx="16" cy="15" r="1.5"/></svg></span>
+                      <span>
+                        <span class="sk-obq-acc-title">Cooktops &amp; Rangehoods</span>
+                        <span class="sk-obq-acc-sub">Gas/electric burners, domestic &amp; commercial filters</span>
+                      </span>
+                    </span>
+                    <span class="sk-obq-acc-right">
+                      <span class="sk-obq-cat-cnt" data-obq-cnt="cooktop">0</span>
+                      <span class="sk-obq-acc-tog" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-obq-acc-body">
+                    <div class="sk-obq-list">
+                      <div class="sk-obq-row" data-obq-id="cook-4" data-cat="cooktop" data-label="Cooktop (4 Burners)" data-price="100">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Gas &amp; Electric Cooktop (4 Burners)</div><div class="sk-obq-row-rate">$100 • Deep steel, trivets, rinse &amp; polish</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="cook-5" data-cat="cooktop" data-label="Cooktop (5 Burners)" data-price="110">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Gas &amp; Electric Cooktop (5 Burners)</div><div class="sk-obq-row-rate">$110 • Deep steel, trivets, rinse &amp; polish</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="cook-6" data-cat="cooktop" data-label="Cooktop (6 Burners)" data-price="120">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Gas &amp; Electric Cooktop (6 Burners)</div><div class="sk-obq-row-rate">$120 • Deep steel, trivets, rinse &amp; polish</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="hood-dom" data-cat="cooktop" data-label="Domestic Rangehood" data-price="100">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Domestic Rangehood</div><div class="sk-obq-row-rate">$100 • Canopy wipe, polish, fan &amp; mesh filters</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="hood-com" data-cat="cooktop" data-label="Commercial Canopy Filter" data-price="70">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Commercial Canopy &amp; Filter</div><div class="sk-obq-row-rate">$70 per filter • Baffle filter degreasing</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 3. Outdoor BBQ Detailing -->
+                <div class="sk-obq-acc" data-obq-acc="bbq">
+                  <button type="button" class="sk-obq-acc-head" aria-expanded="false">
+                    <span class="sk-obq-acc-left">
+                      <span class="sk-obq-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 11h14v2a7 7 0 0 1-14 0v-2z"/><line x1="8" y1="19" x2="6" y2="22"/><line x1="16" y1="19" x2="18" y2="22"/><line x1="9" y1="5" x2="9" y2="8"/><line x1="15" y1="5" x2="15" y2="8"/></svg></span>
+                      <span>
+                        <span class="sk-obq-acc-title">Outdoor BBQ Detailing</span>
+                        <span class="sk-obq-acc-sub">Deep stainless scrub, fat &amp; char removal, rinse</span>
+                      </span>
+                    </span>
+                    <span class="sk-obq-acc-right">
+                      <span class="sk-obq-cat-cnt" data-obq-cnt="bbq">0</span>
+                      <span class="sk-obq-acc-tog" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-obq-acc-body">
+                    <div class="sk-obq-list">
+                      <div class="sk-obq-row" data-obq-id="bbq-sm" data-cat="bbq" data-label="Small BBQ" data-price="280">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Small BBQ</div><div class="sk-obq-row-rate">$280 • Hood, hotplate, grill &amp; fat removal</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="bbq-3" data-cat="bbq" data-label="Three-Burner BBQ" data-price="300">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Three-Burner BBQ</div><div class="sk-obq-row-rate">$300 • Hood, hotplate, grill &amp; fat removal</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="bbq-4" data-cat="bbq" data-label="Four-Burner BBQ" data-price="320">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Four-Burner BBQ</div><div class="sk-obq-row-rate">$320 • Hood, hotplate, grill &amp; fat removal</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="bbq-5" data-cat="bbq" data-label="Five-Burner BBQ" data-price="340">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Five-Burner BBQ</div><div class="sk-obq-row-rate">$340 • Hood, hotplate, grill &amp; fat removal</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="bbq-6" data-cat="bbq" data-label="Six-Burner BBQ" data-price="370">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Six-Burner BBQ</div><div class="sk-obq-row-rate">$370 • Hood, hotplate, grill &amp; fat removal</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 4. Heavy Carbon & Extras -->
+                <div class="sk-obq-acc" data-obq-acc="extras">
+                  <button type="button" class="sk-obq-acc-head" aria-expanded="false">
+                    <span class="sk-obq-acc-left">
+                      <span class="sk-obq-acc-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg></span>
+                      <span>
+                        <span class="sk-obq-acc-title">Heavy Carbon &amp; Extras</span>
+                        <span class="sk-obq-acc-sub">Deep carbon detailing, kitchen degrease &amp; alfresco</span>
+                      </span>
+                    </span>
+                    <span class="sk-obq-acc-right">
+                      <span class="sk-obq-cat-cnt" data-obq-cnt="extras">0</span>
+                      <span class="sk-obq-acc-tog" aria-hidden="true">+</span>
+                    </span>
+                  </button>
+                  <div class="sk-obq-acc-body">
+                    <div class="sk-obq-list">
+                      <div class="sk-obq-row" data-obq-id="ex-oven-deep" data-cat="extras" data-label="Oven Heavy-Duty Detail" data-price="180">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Oven Heavy-Duty Detail</div><div class="sk-obq-row-rate">$180 per oven • Heavy baked-on carbon</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="ex-kitchen" data-cat="extras" data-label="Kitchen Degrease Overhaul" data-price="160">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Kitchen Degrease Overhaul</div><div class="sk-obq-row-rate">$160 per kitchen • Grease zones &amp; splashbacks</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                      <div class="sk-obq-row" data-obq-id="ex-alfresco" data-cat="extras" data-label="Alfresco Kitchen &amp; Second Oven" data-price="250">
+                        <div class="sk-obq-row-info"><div class="sk-obq-row-name">Alfresco Kitchen &amp; Second Oven</div><div class="sk-obq-row-rate">$250 per kitchen • Outdoor suite or 2nd oven</div></div>
+                        <div class="sk-obq-stepper"><button type="button" class="sk-obq-sbtn sk-obq-minus" disabled>−</button><span class="sk-obq-qty">0</span><button type="button" class="sk-obq-sbtn sk-obq-plus">+</button></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <p class="sk-obq-rate-footnote">
+                Ovens: Single = $230 • 90cm / Grill = $280 • Range = $340. Cooktops: 4 = $100 • 5 = $110 • 6 = $120. Rangehood: $100 • Commercial filter = $70 ea. BBQs: Small = $280 • 3B = $300 • 4B = $320 • 5B = $340 • 6B = $370. $0 call-out.
+              </p>
+
+              <div class="sk-obq-note">
+                <p><strong>Estimate only:</strong> Final quote confirmed before starting if carbon build-up or appliance count differs on site. Displayed prices exclude 10% GST.</p>
+                <p><strong>Booking request:</strong> Sending this form requests a preferred slot — our Sydney team confirms availability first.</p>
+              </div>
             </div>
-          </div>
 
-          <div class="sk-hq-addons" data-hq="addons" aria-live="polite">
-            <div class="sk-hq-addons-head">Optional Add-Ons</div>
-            <div class="sk-hq-addons-list" data-hq="addons-list"></div>
-          </div>
+            <!-- STEP 2: ADDRESS, CONDITION, TIMING & NOTES -->
+            <div class="sk-obq-pane" data-obq-pane="2">
+              <div class="sk-obq-field">
+                <div class="sk-obq-lrow">
+                  <label for="obq-address">Property Address *</label>
+                  <button type="button" class="sk-obq-loc" id="obq-loc">Use my location</button>
+                </div>
+                <input type="text" id="obq-address" class="sk-obq-input" placeholder="e.g. 200A Marion St, Bankstown NSW 2009" autocomplete="street-address" required>
+                <span class="sk-obq-astat" id="obq-astat" role="status" aria-live="polite"></span>
+              </div>
 
-          <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
-            <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0</strong>
-          </div>
+              <div class="sk-obq-field">
+                <label>Appliance condition</label>
+                <div class="sk-obq-choices" data-obq-grp="condition">
+                  <button type="button" class="sk-obq-choice is-selected" data-val="Everyday Grease">Everyday Grease</button>
+                  <button type="button" class="sk-obq-choice" data-val="Moderate Baked-On">Moderate Baked-On</button>
+                  <button type="button" class="sk-obq-choice" data-val="Heavy Carbon">Heavy Carbon</button>
+                </div>
+              </div>
 
-          <div class="sk-hq-grid2">
-            <div class="sk-hq-field">
-              <label>Name *</label>
-              <input type="text" class="sk-hq-input" data-hq="name" placeholder="Your name" autocomplete="name" required>
+              <div class="sk-obq-field">
+                <label>Preferred date <span style="color:#64748b;font-weight:500;">(Optional)</span></label>
+                <input type="date" id="obq-date" class="sk-obq-input">
+              </div>
+
+              <div class="sk-obq-field">
+                <label>When do you want this cleaned?</label>
+                <div class="sk-obq-choices" data-obq-grp="timing">
+                  <button type="button" class="sk-obq-choice" data-val="Tomorrow">Tomorrow</button>
+                  <button type="button" class="sk-obq-choice" data-val="This week">This week</button>
+                  <button type="button" class="sk-obq-choice is-selected" data-val="Not sure">Not sure</button>
+                </div>
+              </div>
+
+              <div class="sk-obq-field" style="margin-bottom:4px;">
+                <label for="obq-notes">Additional info <span style="color:#64748b;font-weight:500;">(Optional)</span></label>
+                <textarea id="obq-notes" class="sk-obq-textarea" placeholder="Built-in vs freestanding, LPG BBQ access, parking or gate codes..."></textarea>
+              </div>
             </div>
-            <div class="sk-hq-field">
-              <label>Phone number *</label>
-              <input type="tel" class="sk-hq-input" data-hq="phone" placeholder="04XX XXX XXX" autocomplete="tel" required>
-            </div>
-          </div>
 
-          <div class="sk-hq-grid2">
-            <div class="sk-hq-field">
-              <label>Email *</label>
-              <input type="email" class="sk-hq-input" data-hq="email" placeholder="you@email.com" autocomplete="email" required>
-            </div>
-            <div class="sk-hq-field">
-              <label>Preferred Date *</label>
-              <div class="sk-hq-date-combo">
-                <input type="text" class="sk-hq-input" data-hq="date-manual" placeholder="DD/MM/YYYY" inputmode="text" autocomplete="off" required>
-                <div class="sk-hq-date-icon" data-hq="date-icon" title="Pick from calendar">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                  <input type="date" class="sk-hq-date-native" data-hq="date-picker" aria-label="Pick Preferred Date from Calendar">
+            <!-- STEP 3: FULL SUMMARY & CONTACT DETAILS -->
+            <div class="sk-obq-pane" data-obq-pane="3">
+              <div class="sk-obq-summary">
+                <div class="sk-obq-sum-head">
+                  <span>Oven &amp; BBQ Quote Summary</span>
+                  <button type="button" class="sk-obq-edit" id="obq-edit">Edit items</button>
+                </div>
+                <div id="obq-sum-items"></div>
+                <div class="sk-obq-sum-line is-disc" id="obq-sum-disc-row" style="display:none;">
+                  <span>Combine 2+ categories discount</span>
+                  <span>-$15.00</span>
+                </div>
+                <div class="sk-obq-sum-div"></div>
+                <div class="sk-obq-sum-line"><span>Subtotal (ex. GST)</span><span id="obq-sum-ex">$0.00</span></div>
+                <div class="sk-obq-sum-line"><span>GST (10%)</span><span id="obq-sum-gst">+$0.00</span></div>
+                <div class="sk-obq-sum-line sk-obq-sum-total"><span>Estimated Total (incl. GST)</span><span id="obq-sum-incl">$0.00</span></div>
+              </div>
+
+              <div class="sk-obq-field">
+                <label for="obq-name">Full name *</label>
+                <input type="text" id="obq-name" class="sk-obq-input" placeholder="Your full name" autocomplete="name" required>
+              </div>
+              <div class="sk-obq-grid2">
+                <div class="sk-obq-field" style="margin-bottom:0;">
+                  <label for="obq-phone">Phone number *</label>
+                  <input type="tel" id="obq-phone" class="sk-obq-input" placeholder="04XX XXX XXX" autocomplete="tel" required>
+                </div>
+                <div class="sk-obq-field" style="margin-bottom:0;">
+                  <label for="obq-email">Email *</label>
+                  <input type="email" id="obq-email" class="sk-obq-input" placeholder="you@email.com" autocomplete="email" required>
                 </div>
               </div>
             </div>
+
+            <p class="sk-obq-terms">
+              By requesting a quote, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-9">Terms &amp; Conditions</a> &amp; <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.
+            </p>
           </div>
 
-          <div class="sk-hq-field">
-            <div class="sk-hq-lrow">
-              <label>Sydney Address *</label>
-              <button type="button" class="sk-hq-loc-btn" data-hq="loc-btn" aria-label="Use my current location">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                <span>Use my location</span>
-              </button>
+          <div class="sk-obq-dock">
+            <div>
+              <span class="sk-obq-dock-sub" id="obq-dock-sub">No items yet</span>
+              <div class="sk-obq-dock-num" id="obq-dock-ex">$0</div>
+              <div class="sk-obq-dock-incl" id="obq-dock-incl">= $0.00 incl. GST</div>
             </div>
-            <input type="text" class="sk-hq-input" data-hq="address" placeholder="e.g. 200A Marion St, Bankstown NSW 2009, Australia" autocomplete="street-address" required>
-            <span class="sk-hq-astat" data-hq="addr-status" role="status" aria-live="polite"></span>
+            <div class="sk-obq-nav">
+              <button type="button" class="sk-obq-back" id="obq-back" aria-label="Previous step">←</button>
+              <button type="button" class="sk-obq-next" id="obq-next">Next →</button>
+            </div>
           </div>
-
-          <div class="sk-hq-field">
-            <label>Job details (rooms, load size, parking)</label>
-            <textarea class="sk-hq-textarea" data-hq="details" placeholder="e.g. 90cm freestanding oven, 4-burner built-in BBQ, and rangehood filters..."></textarea>
-          </div>
-
-          <div class="sk-hq-err" data-hq="error" role="alert"></div>
-
-          <p class="sk-hq-terms">
-            By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-3">Terms &amp; Conditions</a> and <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.
-          </p>
-
-          <button type="submit" class="sk-hq-btn" data-hq="submit">Get My Instant Quote →</button>
-          <p class="sk-hq-foot">No payment required now • Dispatched from Bankstown</p>
         </form>
-
-        <div class="sk-hq-done" data-hq="done" role="status">
-          <div style="width:52px;height:52px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;margin-bottom:10px;">✓</div>
-          <h3 style="margin:0 0 6px;font-size:20px;font-weight:900;color:#032524;">Quote Request Received!</h3>
-          <p data-hq="done-text" style="margin:0 0 16px;font-size:13.5px;color:#475569;line-height:1.55;"></p>
-          <button type="button" class="sk-hq-reset" data-hq="reset">Send Another Request</button>
-        </div>
-
       </div>
+
+      <div class="sk-obq-done" id="obq-done" role="status">
+        <div style="width:54px;height:54px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;margin-bottom:10px;">✓</div>
+        <h3 style="margin:0 0 8px;font-size:20px;font-weight:900;color:#032524;">Oven &amp; BBQ Request Received!</h3>
+        <p style="margin:0;font-size:13.5px;color:#475569;line-height:1.55;">Our Sydney team will call or SMS <strong id="obq-done-phone" style="color:#032524;"></strong> within 15–30 minutes with your confirmed price.</p>
+        <div class="sk-obq-done-box" id="obq-done-box"></div>
+        <button type="button" class="sk-obq-next" id="obq-reset">Start New Quote</button>
+      </div>
+
+      <script>
+        (function () {
+          "use strict";
+          var root = document.getElementById("sk-ob-hero-calc");
+          if (!root) return;
+
+          var UNIFIED_URL = "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+          var BUNDLE_DISCOUNT = 15;
+
+          var step = 1;
+          var qtys = {};
+          var condition = "Everyday Grease";
+          var timing = "Not sure";
+
+          var shell = root.querySelector("#obq-shell");
+          var form = root.querySelector("#sk-obq-form");
+          var errEl = root.querySelector("#obq-error");
+          var estTop = root.querySelector("#obq-est-top");
+          var bundle = root.querySelector("#obq-bundle");
+          var bundleSub = root.querySelector("#obq-bundle-sub");
+          var bundlePill = root.querySelector("#obq-bundle-pill");
+          var tray = root.querySelector("#obq-tray");
+          var trayTxt = root.querySelector("#obq-tray-txt");
+          var clearBtn = root.querySelector("#obq-clear");
+          var accItems = Array.prototype.slice.call(root.querySelectorAll(".sk-obq-acc"));
+          var rows = Array.prototype.slice.call(root.querySelectorAll(".sk-obq-row"));
+          var navBtns = Array.prototype.slice.call(root.querySelectorAll(".sk-obq-step"));
+          var panes = Array.prototype.slice.call(root.querySelectorAll(".sk-obq-pane"));
+          var backBtn = root.querySelector("#obq-back");
+          var nextBtn = root.querySelector("#obq-next");
+          var dockSub = root.querySelector("#obq-dock-sub");
+          var dockEx = root.querySelector("#obq-dock-ex");
+          var dockIncl = root.querySelector("#obq-dock-incl");
+          var sumItems = root.querySelector("#obq-sum-items");
+          var sumDiscRow = root.querySelector("#obq-sum-disc-row");
+          var sumEx = root.querySelector("#obq-sum-ex");
+          var sumGst = root.querySelector("#obq-sum-gst");
+          var sumIncl = root.querySelector("#obq-sum-incl");
+          var editBtn = root.querySelector("#obq-edit");
+          var addrInp = root.querySelector("#obq-address");
+          var locBtn = root.querySelector("#obq-loc");
+          var astat = root.querySelector("#obq-astat");
+          var dateInp = root.querySelector("#obq-date");
+          var notesInp = root.querySelector("#obq-notes");
+          var nameInp = root.querySelector("#obq-name");
+          var phoneInp = root.querySelector("#obq-phone");
+          var emailInp = root.querySelector("#obq-email");
+          var doneBox = root.querySelector("#obq-done");
+          var donePhone = root.querySelector("#obq-done-phone");
+          var doneDetail = root.querySelector("#obq-done-box");
+          var resetBtn = root.querySelector("#obq-reset");
+
+          if (dateInp) {
+            var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+            var mp = {}; parts.forEach(function (p) { mp[p.type] = p.value; });
+            dateInp.min = mp.year + "-" + mp.month + "-" + mp.day;
+          }
+
+          function setErr(msg) {
+            if (!errEl) return;
+            errEl.textContent = msg || "";
+            errEl.classList.toggle("is-visible", Boolean(msg));
+          }
+
+          function openAcc(cat) {
+            accItems.forEach(function (acc) {
+              var open = acc.getAttribute("data-obq-acc") === cat;
+              acc.classList.toggle("is-open", open);
+              var head = acc.querySelector(".sk-obq-acc-head");
+              var tog = acc.querySelector(".sk-obq-acc-tog");
+              if (head) head.setAttribute("aria-expanded", String(open));
+              if (tog) tog.textContent = open ? "−" : "+";
+            });
+          }
+
+          accItems.forEach(function (acc) {
+            var head = acc.querySelector(".sk-obq-acc-head");
+            if (!head) return;
+            head.addEventListener("click", function () {
+              var willOpen = !acc.classList.contains("is-open");
+              accItems.forEach(function (other) {
+                var isTarget = other === acc && willOpen;
+                other.classList.toggle("is-open", isTarget);
+                var h = other.querySelector(".sk-obq-acc-head");
+                var t = other.querySelector(".sk-obq-acc-tog");
+                if (h) h.setAttribute("aria-expanded", String(isTarget));
+                if (t) t.textContent = isTarget ? "−" : "+";
+              });
+            });
+          });
+
+          function calc() {
+            var base = 0, totalQty = 0, catQty = {}, lines = [];
+            rows.forEach(function (row) {
+              var id = row.getAttribute("data-obq-id");
+              var cat = row.getAttribute("data-cat");
+              var lbl = row.getAttribute("data-label");
+              var price = Number(row.getAttribute("data-price") || 0);
+              var q = Math.max(0, Number(qtys[id] || 0));
+              if (q > 0) {
+                var sub = q * price;
+                base += sub;
+                totalQty += q;
+                catQty[cat] = (catQty[cat] || 0) + q;
+                lines.push({ label: lbl, qty: q, unit: price, sub: sub, text: q + "x " + lbl + " ($" + sub + ")" });
+              }
+            });
+            var catCount = Object.keys(catQty).length;
+            var discount = catCount >= 2 ? BUNDLE_DISCOUNT : 0;
+            var exGst = Math.max(0, base - discount);
+            var gst = Number((exGst * 0.1).toFixed(2));
+            var inclGst = Number((exGst + gst).toFixed(2));
+            return { base: base, discount: discount, exGst: exGst, gst: gst, inclGst: inclGst, totalQty: totalQty, catQty: catQty, catCount: catCount, lines: lines };
+          }
+
+          function render() {
+            var t = calc();
+            navBtns.forEach(function (b) {
+              var n = Number(b.getAttribute("data-obq-nav"));
+              b.classList.toggle("is-current", n === step);
+              b.classList.toggle("is-done", n < step);
+            });
+            panes.forEach(function (p) {
+              p.classList.toggle("is-active", Number(p.getAttribute("data-obq-pane")) === step);
+            });
+            rows.forEach(function (row) {
+              var id = row.getAttribute("data-obq-id");
+              var q = Math.max(0, Number(qtys[id] || 0));
+              row.classList.toggle("has-qty", q > 0);
+              var qEl = row.querySelector(".sk-obq-qty");
+              var mBtn = row.querySelector(".sk-obq-minus");
+              if (qEl) qEl.textContent = String(q);
+              if (mBtn) mBtn.disabled = q <= 0;
+            });
+            root.querySelectorAll("[data-obq-cnt]").forEach(function (el) {
+              var v = t.catQty[el.getAttribute("data-obq-cnt")] || 0;
+              el.textContent = String(v);
+              el.classList.toggle("has-items", v > 0);
+            });
+
+            if (estTop) estTop.textContent = "$" + t.exGst;
+            if (bundle && bundlePill) {
+              var ok = t.catCount >= 2;
+              bundle.classList.toggle("is-unlocked", ok);
+              bundlePill.classList.toggle("is-unlocked", ok);
+              bundlePill.textContent = ok ? "✓ -$15 Applied" : "Mix 2+";
+              if (bundleSub) bundleSub.textContent = ok ? "Multi-category bundle discount unlocked!" : "e.g. Oven + Rangehood or Oven + BBQ in one visit";
+            }
+            if (tray && trayTxt) {
+              tray.classList.toggle("is-visible", t.totalQty > 0);
+              trayTxt.textContent = t.lines.map(function (l) { return l.text; }).join(" • ");
+            }
+            if (sumItems) {
+              sumItems.innerHTML = t.lines.length
+                ? t.lines.map(function (l) { return '<div class="sk-obq-sum-line"><span>' + l.qty + '× ' + l.label + '</span><span>$' + l.sub.toFixed(2) + '</span></div>'; }).join("")
+                : '<div class="sk-obq-sum-line"><span>No items selected</span><span>$0.00</span></div>';
+            }
+            if (sumDiscRow) sumDiscRow.style.display = t.discount > 0 ? "flex" : "none";
+            if (sumEx) sumEx.textContent = "$" + t.exGst.toFixed(2);
+            if (sumGst) sumGst.textContent = "+$" + t.gst.toFixed(2);
+            if (sumIncl) sumIncl.textContent = "$" + t.inclGst.toFixed(2);
+
+            if (dockSub) dockSub.textContent = t.totalQty > 0 ? t.totalQty + " item" + (t.totalQty > 1 ? "s" : "") + " selected" : "No items yet";
+            if (dockEx) dockEx.textContent = "$" + t.exGst;
+            if (dockIncl) dockIncl.textContent = "= $" + t.inclGst.toFixed(2) + " incl. GST";
+
+            if (backBtn) backBtn.style.display = step > 1 ? "inline-flex" : "none";
+            if (nextBtn) nextBtn.textContent = step === 1 ? "Next →" : (step === 2 ? "Continue →" : "Request Booking");
+          }
+
+          rows.forEach(function (row) {
+            var id = row.getAttribute("data-obq-id");
+            var minus = row.querySelector(".sk-obq-minus");
+            var plus = row.querySelector(".sk-obq-plus");
+            if (plus) plus.addEventListener("click", function () { qtys[id] = Math.min(10, (qtys[id] || 0) + 1); setErr(""); render(); });
+            if (minus) minus.addEventListener("click", function () { qtys[id] = Math.max(0, (qtys[id] || 0) - 1); setErr(""); render(); });
+          });
+
+          if (clearBtn) clearBtn.addEventListener("click", function () { qtys = {}; setErr(""); render(); });
+          if (editBtn) editBtn.addEventListener("click", function () { step = 1; setErr(""); render(); });
+
+          root.querySelectorAll(".sk-obq-choice").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              var grp = btn.parentNode.getAttribute("data-obq-grp");
+              var val = btn.getAttribute("data-val");
+              Array.prototype.slice.call(btn.parentNode.querySelectorAll(".sk-obq-choice")).forEach(function (b) { b.classList.toggle("is-selected", b === btn); });
+              if (grp === "condition") condition = val;
+              if (grp === "timing") timing = val;
+            });
+          });
+
+          navBtns.forEach(function (b) {
+            b.addEventListener("click", function () {
+              var target = Number(b.getAttribute("data-obq-nav"));
+              if (target < step) { step = target; setErr(""); render(); }
+            });
+          });
+          if (backBtn) backBtn.addEventListener("click", function () { if (step > 1) { step--; setErr(""); render(); } });
+
+          if (locBtn && addrInp) {
+            locBtn.addEventListener("click", function () {
+              if (!navigator.geolocation) {
+                if (astat) { astat.textContent = "Location unavailable — please enter manually."; astat.className = "sk-obq-astat is-visible is-error"; }
+                return;
+              }
+              locBtn.disabled = true; locBtn.textContent = "Locating...";
+              navigator.geolocation.getCurrentPosition(function (pos) {
+                fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
+                  .then(function (r) { return r.json(); })
+                  .then(function (d) {
+                    var a = (d && d.address) || {};
+                    var st = [a.house_number, a.road].filter(Boolean).join(" ");
+                    var sub = a.suburb || a.town || a.city || "";
+                    addrInp.value = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+                    if (astat) { astat.textContent = "Location filled — edit unit or street number if needed."; astat.className = "sk-obq-astat is-visible"; }
+                  })
+                  .catch(function () { if (astat) { astat.textContent = "Unable to detect address — please type manually."; astat.className = "sk-obq-astat is-visible is-error"; } })
+                  .finally(function () { locBtn.disabled = false; locBtn.textContent = "Use my location"; });
+              }, function () {
+                if (astat) { astat.textContent = "Location permission denied — please type manually."; astat.className = "sk-obq-astat is-visible is-error"; }
+                locBtn.disabled = false; locBtn.textContent = "Use my location";
+              }, { timeout: 9000 });
+            });
+          }
+
+          if (nextBtn) nextBtn.addEventListener("click", function (e) {
+            if (step < 3) {
+              e.preventDefault();
+              var t = calc();
+              if (step === 1) {
+                if (t.totalQty === 0) return setErr("Please add at least 1 Oven or BBQ cleaning service.");
+                step = 2; setErr(""); render(); return;
+              }
+              if (step === 2) {
+                if (!addrInp || !addrInp.value.trim()) { if (addrInp) addrInp.focus(); return setErr("Please enter your Sydney property address."); }
+                step = 3; setErr(""); render(); return;
+              }
+            }
+          });
+
+          if (form) form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var t = calc();
+            if (t.totalQty === 0) { step = 1; render(); return setErr("Please add at least 1 service."); }
+            if (!addrInp.value.trim()) { step = 2; render(); return setErr("Please enter your Sydney property address."); }
+            var nm = nameInp.value.trim();
+            var ph = phoneInp.value.trim();
+            var em = emailInp.value.trim();
+            if (!nm) { nameInp.focus(); return setErr("Please enter your full name."); }
+            if (!ph) { phoneInp.focus(); return setErr("Please enter your phone number."); }
+            if (!em || em.indexOf("@") === -1) { emailInp.focus(); return setErr("Please enter a valid email address."); }
+
+            setErr("");
+            nextBtn.disabled = true; nextBtn.textContent = "Sending...";
+
+            var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+            var payload = {
+              timestamp: sydneyTime,
+              service_section: "Oven & BBQ Cleaning",
+              source: "Oven & BBQ Cleaning Hero 3-Step Quote",
+              service: "Oven & BBQ Cleaning",
+              items: t.lines.map(function (l) { return l.text; }).join(" | "),
+              total_items: t.totalQty,
+              base_subtotal: t.base,
+              bundle_discount: t.discount,
+              floor_access: condition,
+              floor_fee: 0,
+              van_parking: timing,
+              when_needed: (dateInp && dateInp.value) || timing,
+              address: addrInp.value.trim(),
+              additional_info: (notesInp && notesInp.value.trim()) || "None provided",
+              subtotal_ex_gst: t.exGst,
+              gst_amount: t.gst.toFixed(2),
+              total_incl_gst: t.inclGst.toFixed(2),
+              full_name: nm,
+              phone: ph,
+              email: em,
+              page_url: window.location.href
+            };
+
+            fetch(UNIFIED_URL, {
+              method: "POST", mode: "no-cors",
+              headers: { "Content-Type": "text/plain;charset=utf-8" },
+              body: JSON.stringify(payload)
+            })
+            .then(function () {
+              if (shell) shell.style.display = "none";
+              if (donePhone) donePhone.textContent = ph;
+              if (doneDetail) {
+                doneDetail.innerHTML =
+                  "<strong>Selected:</strong> " + t.lines.map(function (l) { return l.text; }).join(", ") +
+                  (t.discount > 0 ? "<br><span style='color:#15803d;font-weight:800;'>Bundle Discount: -$15.00</span>" : "") +
+                  "<br><strong>Subtotal (ex. GST):</strong> $" + t.exGst.toFixed(2) +
+                  " • <strong>GST (10%):</strong> $" + t.gst.toFixed(2) +
+                  "<br><strong>Estimated Total (incl. GST):</strong> <span style='color:#0a5f5e;font-weight:900;'>$" + t.inclGst.toFixed(2) + "</span>";
+              }
+              if (doneBox) doneBox.classList.add("is-visible");
+            })
+            .catch(function () { setErr("Unable to send right now. Please call 02 9070 3139."); })
+            .finally(function () { nextBtn.disabled = false; render(); });
+          });
+
+          if (resetBtn) resetBtn.addEventListener("click", function () {
+            form.reset(); qtys = {}; step = 1; condition = "Everyday Grease"; timing = "Not sure";
+            openAcc("ovens");
+            if (doneBox) doneBox.classList.remove("is-visible");
+            if (shell) shell.style.display = "block";
+            render();
+          });
+
+          // Hook package showcase "Book Now" buttons to jump & auto-open matching accordion
+          document.addEventListener("click", function (e) {
+            var btn = e.target && e.target.closest ? e.target.closest(".sk-obs-btn[data-select-cat]") : null;
+            if (!btn) return;
+            var cat = btn.getAttribute("data-select-cat");
+            var map = { oven: "ovens", cooktop: "cooktop", bbq: "bbq", combo: "extras" };
+            step = 1; render();
+            openAcc(map[cat] || "ovens");
+          });
+
+          render();
+        })();
+      </script>
+    </div>
   </div>
 </section>
 
@@ -1189,9 +1953,9 @@
           <h3 class="sk-obs-title">Gas &amp; Electric Cooktops</h3>
           <div class="sk-obs-price-block">
             <div class="sk-obs-price-tiers">
-              <div class="sk-obs-tier"><strong>$90</strong><span>Four burners</span></div>
-              <div class="sk-obs-tier"><strong>$90</strong><span>Five burners</span></div>
-              <div class="sk-obs-tier"><strong>$90</strong><span>Six burners</span></div>
+              <div class="sk-obs-tier"><strong>$100</strong><span>Four burners</span></div>
+              <div class="sk-obs-tier"><strong>$110</strong><span>Five burners</span></div>
+              <div class="sk-obs-tier"><strong>$120</strong><span>Six burners</span></div>
             </div>
           </div>
           <p class="sk-obs-inc-lbl">What's included:</p>
@@ -1881,7 +2645,7 @@
           <ul class="sk-obc-list">
             <li><span class="sk-obc-tick">✓</span><span>Extended carbon-soak time for neglected or heavily baked appliances</span></li>
             <li><span class="sk-obc-tick">✓</span><span>Second ovens, built-in microwaves &amp; outdoor alfresco kitchens</span></li>
-            <li><span class="sk-obc-tick">✓</span><span>Save $20 automatically when mixing 2+ categories in one visit</span></li>
+            <li><span class="sk-obc-tick">✓</span><span>Save $15 automatically when mixing 2+ categories in one visit</span></li>
             <li><span class="sk-obc-tick">✓</span><span>Combine with End of Lease or Carpet Cleaning on one GST invoice</span></li>
           </ul>
           <div class="sk-obc-card-foot">
@@ -2839,7 +3603,7 @@
   (function () {
     window.SK_SHEETS_WEBHOOK_URL = window.SK_SHEETS_WEBHOOK_URL || "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
 
-    var BUNDLE_DISCOUNT = 20;
+    var BUNDLE_DISCOUNT = 15;
     var CAT_LABELS = {
       ovens: "Oven Cleaning",
       cooktop: "Cooktop & Rangehood Cleaning",
@@ -3866,7 +4630,9 @@
       align-items: start !important;
     }
     body #sk-cat-hero .sk-ob-inner > .sk-gq-card,
+    body #sk-cat-hero .sk-ob-inner > .sk-obq-card,
     body section.sk-ob-hero .sk-ob-inner > .sk-gq-card,
+    body section.sk-ob-hero .sk-ob-inner > .sk-obq-card,
     body #sk-ob-bottom .sk-ob-inner > .sk-gq-card {
       grid-column: 1 !important;
       grid-row: 1 !important;
@@ -3876,8 +4642,8 @@
       margin: 0 !important;
       justify-self: stretch !important;
     }
-    body #sk-cat-hero .sk-ob-inner > div:not(.sk-gq-card),
-    body section.sk-ob-hero .sk-ob-inner > div:not(.sk-gq-card),
+    body #sk-cat-hero .sk-ob-inner > div:not(.sk-gq-card):not(.sk-obq-card),
+    body section.sk-ob-hero .sk-ob-inner > div:not(.sk-gq-card):not(.sk-obq-card),
     body #sk-ob-bottom .sk-ob-inner > div:not(.sk-gq-card) {
       grid-column: 2 !important;
       grid-row: 1 !important;
@@ -4017,7 +4783,7 @@
     document.body.style.overflow = "";
   }
 
-  document.querySelectorAll('.sk-hq-terms a[href*="terms-and-conditions"]').forEach(function (link) {
+  document.querySelectorAll('.sk-hq-terms a[href*="terms-and-conditions"], .sk-obq-terms a[href*="terms-and-conditions"]').forEach(function (link) {
     link.addEventListener("click", openModal);
   });
 
