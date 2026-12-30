@@ -989,8 +989,8 @@
                 </div>
 
                 <div class="sk-q60-field">
-                  <label>Street address / access notes (optional)</label>
-                  <input type="text" class="sk-q60-input" data-q60="notes" placeholder="Unit/street, parking, lockbox or priority notes">
+                  <label>Key Notes (Optional)</label>
+                  <input type="text" class="sk-q60-input" data-q60="notes" placeholder="Add any special instructions, parking details, access information or other notes...">
                 </div>
 
                 <p class="sk-q60-err" data-q60="err2" role="alert"></p>
@@ -1762,8 +1762,8 @@
                 </div>
 
                 <div class="sk-q60-field">
-                  <label>Street address / access notes (optional)</label>
-                  <input type="text" class="sk-q60-input" data-q60="notes" placeholder="Unit/street, parking, lockbox or priority notes">
+                  <label>Key Notes (Optional)</label>
+                  <input type="text" class="sk-q60-input" data-q60="notes" placeholder="Add any special instructions, parking details, access information or other notes...">
                 </div>
 
                 <p class="sk-q60-err" data-q60="err2" role="alert"></p>

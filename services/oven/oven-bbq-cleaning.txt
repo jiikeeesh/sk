@@ -112,9 +112,24 @@
     }
 
     /* Left Column */
+    #sk-cat-hero .sk-ob-crumb,
     .sk-ob-crumb { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 7px; font-size: 12px; font-weight: 700; color: #99f6e4; margin-bottom: 16px; }
-    .sk-ob-crumb a { color: #fff; text-decoration: none; opacity: 0.82; transition: opacity .16s ease, color .16s ease; }
-    .sk-ob-crumb a:hover { color: var(--sk-gold); opacity: 1; }
+    #sk-cat-hero .sk-ob-crumb a,
+    #sk-cat-hero .sk-ob-crumb a:link,
+    #sk-cat-hero .sk-ob-crumb a:visited,
+    #sk-cat-hero .sk-ob-crumb a:hover,
+    #sk-cat-hero .sk-ob-crumb a:focus,
+    #sk-cat-hero .sk-ob-crumb a:focus-visible,
+    #sk-cat-hero .sk-ob-crumb a:active,
+    #sk-cat-hero .sk-ob-crumb span {
+      text-decoration: none !important;
+      text-decoration-line: none !important;
+      border-bottom: none !important;
+      box-shadow: none !important;
+    }
+    #sk-cat-hero .sk-ob-crumb a { color: #fff; opacity: 0.85; transition: opacity .16s ease, color .16s ease; }
+    #sk-cat-hero .sk-ob-crumb a:hover,
+    #sk-cat-hero .sk-ob-crumb a:focus { color: var(--sk-gold); opacity: 1; }
     .sk-ob-eyebrow {
       display: inline-flex; align-items: center; gap: 8px;
       background: rgba(255, 210, 63, 0.12); border: 1px solid rgba(255, 210, 63, 0.42);
@@ -849,6 +864,7 @@
     <div class="sk-obq-card" id="sk-ob-hero-calc">
       <style>
         #sk-ob-hero-calc.sk-obq-card {
+          scroll-margin-top: 110px;
           width: 100%; max-width: 520px; margin: 0; border-radius: 22px; overflow: hidden;
           background: #ffffff; color: #0f172a; text-align: left;
           border: 1.5px solid rgba(255,210,63,0.48);
@@ -1083,7 +1099,8 @@
           padding: 12px 14px; margin: 12px 0 16px; font-size: 12.6px; color: #334155; line-height: 1.5;
         }
         @media (max-width: 600px) {
-          #sk-ob-hero-calc.sk-obq-card { max-width: 100%; border-radius: 18px; }
+          #sk-ob-hero-calc.sk-obq-card {
+          scroll-margin-top: 110px; max-width: 100%; border-radius: 18px; }
           #sk-ob-hero-calc .sk-obq-grid2, #sk-ob-hero-calc .sk-obq-choices { grid-template-columns: 1fr; }
           #sk-ob-hero-calc .sk-obq-input, #sk-ob-hero-calc .sk-obq-textarea { font-size: 16px; }
           #sk-ob-hero-calc .sk-obq-next { padding: 0 15px !important; height: 42px !important; font-size: 13px !important; }
@@ -3438,19 +3455,100 @@
 </section>
 
 <!-- ==========================================================================
-     SECTION 6: BOTTOM CTA + SYNCED 3-STEP OVEN & BBQ CALCULATOR
+     SECTION 6: BALANCED FINAL CTA SECTION
      ========================================================================== -->
-<section id="sk-ob-bottom" class="sk-ob-hero" aria-labelledby="sk-ob-bottom-title">
+<section id="sk-ob-bottom" class="sk-ob-hero sk-ob-final-cta" aria-labelledby="sk-ob-bottom-title">
+  <style>
+    #sk-ob-bottom.sk-ob-final-cta {
+      padding: clamp(56px, 6.5vw, 84px) clamp(16px, 4vw, 48px) !important;
+      border-top: 1px solid rgba(255,210,63,0.22);
+    }
+    #sk-ob-bottom .sk-ob-final-wrap {
+      position: relative; z-index: 2; max-width: 1180px; margin: 0 auto;
+      display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(28px, 4vw, 56px); align-items: center;
+    }
+    #sk-ob-bottom .sk-ob-final-left { min-width: 0; }
+    #sk-ob-bottom .sk-ob-final-actions {
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 24px;
+    }
+    #sk-ob-bottom .sk-ob-bottom-quote-btn {
+      display: inline-flex !important; align-items: center !important; justify-content: center !important;
+      min-height: 52px; padding: 14px 30px !important; border-radius: 999px !important; border: none !important;
+      background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important;
+      color: #021c1b !important; font-size: 15.5px !important; font-weight: 900 !important;
+      line-height: 1.2 !important; text-decoration: none !important; white-space: nowrap;
+      box-shadow: 0 12px 28px rgba(255,159,28,0.36) !important;
+      transition: transform .18s ease, box-shadow .18s ease, filter .18s ease !important;
+    }
+    #sk-ob-bottom .sk-ob-bottom-quote-btn:hover {
+      transform: translateY(-2px) !important;
+      box-shadow: 0 16px 34px rgba(255,159,28,0.46) !important;
+      filter: brightness(1.04) !important;
+    }
+    #sk-ob-bottom .sk-ob-final-call-btn {
+      display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px;
+      min-height: 52px; padding: 13px 24px !important; border-radius: 999px !important;
+      background: rgba(255,255,255,0.08) !important; border: 1.5px solid rgba(255,255,255,0.28) !important;
+      color: #ffffff !important; font-size: 14.5px !important; font-weight: 800 !important;
+      text-decoration: none !important; white-space: nowrap;
+      transition: background .18s ease, border-color .18s ease, transform .18s ease !important;
+    }
+    #sk-ob-bottom .sk-ob-final-call-btn:hover {
+      background: rgba(255,255,255,0.16) !important; border-color: #ffd23f !important; transform: translateY(-1px);
+    }
+    #sk-ob-bottom .sk-ob-final-card {
+      background: rgba(255,255,255,0.055);
+      border: 1px solid rgba(255,210,63,0.28);
+      border-radius: 22px; padding: 22px;
+      box-shadow: 0 20px 46px rgba(0,0,0,0.26);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    }
+    #sk-ob-bottom .sk-ob-final-card .sk-ob-trust-grid {
+      display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 12px !important; margin: 0 !important;
+    }
+    #sk-ob-bottom .sk-ob-final-card-foot {
+      margin-top: 14px; padding: 13px 16px; border-radius: 14px;
+      background: rgba(2,28,27,0.65); border: 1px solid rgba(255,255,255,0.12);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    #sk-ob-bottom .sk-ob-final-card-foot strong { display: block; font-size: 13.5px; font-weight: 900; color: #ffffff; }
+    #sk-ob-bottom .sk-ob-final-card-foot span { display: block; font-size: 12px; color: #a7f3d0; font-weight: 600; }
+    #sk-ob-bottom .sk-ob-final-card-foot a {
+      color: #ffd23f !important; font-size: 13px; font-weight: 900; text-decoration: none !important; white-space: nowrap;
+    }
+    #sk-ob-bottom .sk-ob-final-card-foot a:hover { text-decoration: underline !important; }
+    @media (max-width: 959px) {
+      #sk-ob-bottom .sk-ob-final-wrap { grid-template-columns: 1fr; gap: 26px; }
+    }
+    @media (max-width: 599px) {
+      #sk-ob-bottom .sk-ob-final-actions { flex-direction: column; align-items: stretch; }
+      #sk-ob-bottom .sk-ob-bottom-quote-btn, #sk-ob-bottom .sk-ob-final-call-btn { width: 100%; }
+      #sk-ob-bottom .sk-ob-final-card { padding: 16px; }
+      #sk-ob-bottom .sk-ob-final-card .sk-ob-trust-grid { grid-template-columns: 1fr !important; }
+    }
+  </style>
+
   <div class="sk-ob-vid-scrim sk-ob-scrim-dots" aria-hidden="true"></div>
 
-  <div class="sk-ob-inner">
-    <div>
+  <div class="sk-ob-final-wrap">
+    <div class="sk-ob-final-left">
       <span class="sk-ob-eyebrow"><span class="sk-ob-eyebrow-dot" aria-hidden="true"></span><span>Ready When You Are</span></span>
       <h2 id="sk-ob-bottom-title" class="sk-ob-title">Get Your Oven &amp; BBQ <strong>Sparkling Again</strong></h2>
       <p class="sk-ob-lead">
         Lock in your Sydney oven, cooktop, rangehood, or outdoor BBQ clean in three quick steps—zero harsh fumes, upfront pricing, and a 72-hour bond-ready guarantee.
       </p>
+      <div class="sk-ob-final-actions">
+        <a href="#sk-ob-hero-calc" class="sk-ob-bottom-quote-btn" id="sk-ob-bottom-quote-btn">Get My Instant Quote →</a>
+        <a href="tel:0290703139" class="sk-ob-final-call-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>Call Us</span>
+        </a>
+      </div>
+    </div>
 
+    <div class="sk-ob-final-card">
       <div class="sk-ob-trust-grid">
         <div class="sk-ob-trust-item">
           <span class="sk-ob-trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg></span>
@@ -3470,130 +3568,28 @@
         </div>
       </div>
 
-      <div class="sk-ob-cta-panel">
-        <a href="tel:0290703139" class="sk-ob-btn-quote" style="padding:11px 22px !important;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span>Call Us</span>
-        </a>
-        <div class="sk-ob-cta-meta">
+      <div class="sk-ob-final-card-foot">
+        <div>
           <strong>Prefer to talk?</strong>
           <span>Speak directly with our Sydney team • 7 days</span>
         </div>
+        <a href="tel:0290703139">02 9070 3139 →</a>
       </div>
     </div>
-
-    <!-- RIGHT COLUMN: BOTTOM SYNCED CALCULATOR (MOUNTED VIA SHARED ENGINE) -->
-    <div class="sk-ob-calc sk-gq-card" id="sk-ob-bottom-calc" data-gq-card="bottom">
-
-        <div class="sk-hq-ribbon" aria-hidden="true">
-          <span class="sk-hq-ribbon-dot"></span>
-          <span class="sk-hq-ribbon-text">15-Min Fast Reply</span>
-          <span class="sk-hq-ribbon-sep"></span>
-          <span class="sk-hq-ribbon-sub">Sydney Dispatch Live</span>
-        </div>
-
-        <div class="sk-hq-head">
-          <h2 class="sk-hq-title">Get a Quote</h2>
-          <p class="sk-hq-sub">Upfront pricing • Service-based call-out • GST invoice included</p>
-        </div>
-
-        <form class="sk-hq-form" data-hq-form="bottom" novalidate>
-          <input type="text" name="website_hp" class="sk-hq-hp" data-hq="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-          <div class="sk-hq-field">
-            <label>Choose a Service *</label>
-            <div class="sk-hq-dd" data-hq="dd">
-              <select class="sk-hq-native-hidden" data-gq="service" data-hq="service" tabindex="-1" aria-hidden="true" required>
-                <option value="" data-start="0">Choose a Service</option>
-                <optgroup label="Oven & BBQ Cleaning">
-                <option value="Oven Cleaning" data-start="230" data-cat-key="oven">Oven Cleaning</option>
-                <option value="BBQ Cleaning" data-start="280" data-cat-key="bbq">BBQ Cleaning</option>
-                <option value="Oven & BBQ Cleaning" data-start="299" data-cat-key="combo">Oven & BBQ Cleaning</option>
-                </optgroup>
-              </select>
-
-              <button type="button" class="sk-hq-trigger" data-hq="trigger" role="combobox" aria-haspopup="listbox" aria-expanded="false">
-                <span class="sk-hq-trigger-text is-placeholder" data-hq="trigger-text">Choose a Service...</span>
-                <svg class="sk-hq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-              </button>
-              <div class="sk-hq-panel" data-hq="panel" role="listbox"></div>
-            </div>
-          </div>
-
-          <div class="sk-hq-addons" data-hq="addons" aria-live="polite">
-            <div class="sk-hq-addons-head">Optional Add-Ons</div>
-            <div class="sk-hq-addons-list" data-hq="addons-list"></div>
-          </div>
-
-          <div class="sk-hq-est-bar" data-hq="est-bar" aria-live="polite">
-            <span>Guide starting rate:</span>
-            <strong data-hq="est-val">$0</strong>
-          </div>
-
-          <div class="sk-hq-grid2">
-            <div class="sk-hq-field">
-              <label>Name *</label>
-              <input type="text" class="sk-hq-input" data-hq="name" placeholder="Your name" autocomplete="name" required>
-            </div>
-            <div class="sk-hq-field">
-              <label>Phone number *</label>
-              <input type="tel" class="sk-hq-input" data-hq="phone" placeholder="04XX XXX XXX" autocomplete="tel" required>
-            </div>
-          </div>
-
-          <div class="sk-hq-grid2">
-            <div class="sk-hq-field">
-              <label>Email *</label>
-              <input type="email" class="sk-hq-input" data-hq="email" placeholder="you@email.com" autocomplete="email" required>
-            </div>
-            <div class="sk-hq-field">
-              <label>Preferred Date *</label>
-              <div class="sk-hq-date-combo">
-                <input type="text" class="sk-hq-input" data-hq="date-manual" placeholder="DD/MM/YYYY" inputmode="text" autocomplete="off" required>
-                <div class="sk-hq-date-icon" data-hq="date-icon" title="Pick from calendar">
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                  <input type="date" class="sk-hq-date-native" data-hq="date-picker" aria-label="Pick Preferred Date from Calendar">
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="sk-hq-field">
-            <div class="sk-hq-lrow">
-              <label>Sydney Address *</label>
-              <button type="button" class="sk-hq-loc-btn" data-hq="loc-btn" aria-label="Use my current location">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                <span>Use my location</span>
-              </button>
-            </div>
-            <input type="text" class="sk-hq-input" data-hq="address" placeholder="e.g. 200A Marion St, Bankstown NSW 2009, Australia" autocomplete="street-address" required>
-            <span class="sk-hq-astat" data-hq="addr-status" role="status" aria-live="polite"></span>
-          </div>
-
-          <div class="sk-hq-field">
-            <label>Job details (rooms, load size, parking)</label>
-            <textarea class="sk-hq-textarea" data-hq="details" placeholder="e.g. 90cm freestanding oven, 4-burner built-in BBQ, and rangehood filters..."></textarea>
-          </div>
-
-          <div class="sk-hq-err" data-hq="error" role="alert"></div>
-
-          <p class="sk-hq-terms">
-            By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-3">Terms &amp; Conditions</a> and <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.
-          </p>
-
-          <button type="submit" class="sk-hq-btn" data-hq="submit">Get My Instant Quote →</button>
-          <p class="sk-hq-foot">No payment required now • Dispatched from Bankstown</p>
-        </form>
-
-        <div class="sk-hq-done" data-hq="done" role="status">
-          <div style="width:52px;height:52px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;font-size:26px;font-weight:900;margin-bottom:10px;">✓</div>
-          <h3 style="margin:0 0 6px;font-size:20px;font-weight:900;color:#032524;">Quote Request Received!</h3>
-          <p data-hq="done-text" style="margin:0 0 16px;font-size:13.5px;color:#475569;line-height:1.55;"></p>
-          <button type="button" class="sk-hq-reset" data-hq="reset">Send Another Request</button>
-        </div>
-
-      </div>
   </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("sk-ob-bottom-quote-btn");
+      if (!btn) return;
+      btn.addEventListener("click", function (e) {
+        var target = document.getElementById("sk-ob-hero-calc");
+        if (!target) return;
+        e.preventDefault();
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    })();
+  </script>
 </section>
 
 <!-- ==========================================================================
@@ -4622,38 +4618,56 @@
   @media (min-width: 960px) {
     body #sk-cat-hero .sk-ob-inner, body section.sk-ob-hero .sk-ob-inner, body #sk-ob-bottom .sk-ob-inner {
       display: grid !important;
-      grid-template-columns: minmax(0, 520px) minmax(0, 1fr) !important;
+      grid-template-columns: minmax(0, 560px) minmax(0, 1fr) !important;
       max-width: 1220px !important;
       margin-left: auto !important;
       margin-right: auto !important;
-      gap: clamp(28px, 3.8vw, 52px) !important;
-      align-items: start !important;
+      gap: clamp(28px, 3.6vw, 48px) !important;
+      align-items: center !important;
     }
     body #sk-cat-hero .sk-ob-inner > .sk-gq-card,
     body #sk-cat-hero .sk-ob-inner > .sk-obq-card,
     body section.sk-ob-hero .sk-ob-inner > .sk-gq-card,
     body section.sk-ob-hero .sk-ob-inner > .sk-obq-card,
-    body #sk-ob-bottom .sk-ob-inner > .sk-gq-card {
+    body #sk-ob-bottom .sk-ob-inner > .sk-gq-card,
+    body #sk-ob-bottom .sk-ob-inner > .sk-ob-bottom-cta {
       grid-column: 1 !important;
       grid-row: 1 !important;
       order: 1 !important;
       width: 100% !important;
-      max-width: 520px !important;
+      max-width: 560px !important;
       margin: 0 !important;
       justify-self: stretch !important;
     }
+    body #sk-ob-bottom .sk-ob-inner > .sk-ob-bottom-cta {
+      align-self: center !important;
+    }
     body #sk-cat-hero .sk-ob-inner > div:not(.sk-gq-card):not(.sk-obq-card),
     body section.sk-ob-hero .sk-ob-inner > div:not(.sk-gq-card):not(.sk-obq-card),
-    body #sk-ob-bottom .sk-ob-inner > div:not(.sk-gq-card) {
+    body #sk-ob-bottom .sk-ob-inner > div:not(.sk-gq-card):not(.sk-ob-bottom-cta) {
       grid-column: 2 !important;
       grid-row: 1 !important;
       order: 2 !important;
       min-width: 0 !important;
+      align-self: center !important;
+    }
+    body #sk-cat-hero .sk-ob-lead {
+      max-width: 100% !important;
     }
     body #sk-cat-hero .sk-ob-trust-grid, body section.sk-ob-hero .sk-ob-trust-grid, body #sk-ob-bottom .sk-ob-trust-grid {
       display: grid !important;
       grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-      gap: 10px !important;
+      gap: 12px !important;
+    }
+  }
+  @media (min-width: 960px) and (max-width: 1120px) {
+    body #sk-cat-hero .sk-ob-inner, body section.sk-ob-hero .sk-ob-inner {
+      grid-template-columns: minmax(0, 450px) minmax(0, 1fr) !important;
+      gap: 28px !important;
+    }
+    body #sk-cat-hero .sk-ob-inner > .sk-obq-card,
+    body section.sk-ob-hero .sk-ob-inner > .sk-obq-card {
+      max-width: 450px !important;
     }
   }
   body .sk-gq-card {
