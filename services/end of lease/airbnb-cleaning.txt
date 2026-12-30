@@ -971,11 +971,11 @@
                 <div class="sk-q60-field">
                   <label>Optional add-ons</label>
                   <div class="sk-q60-chips" data-q60="addons">
-                    <label class="sk-q60-chip"><input type="checkbox" value="Carpet Steam Refresh ($45/room)" data-price="45"><span>+ Carpet Steam Refresh ($45/room)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Exterior Window Glass ($25/panel)" data-price="25"><span>+ Exterior Window Glass ($25/panel)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Balcony Patio Scrub ($70/balcony)" data-price="70"><span>+ Balcony Patio Scrub ($70/balcony)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Wall Scuff Spot-Clean ($25/wall)" data-price="25"><span>+ Wall Scuff Spot-Clean ($25/wall)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Full Wall Wash-Down ($35/wall)" data-price="35"><span>+ Full Wall Wash-Down ($35/wall)</span></label>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Carpet Steam Refresh ($45/room)" data-price="45"><span>Carpet Steam Refresh ($45/room)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Exterior Window Glass ($25/panel)" data-price="25"><span>Exterior Window Glass ($25/panel)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Balcony Patio Scrub ($70/balcony)" data-price="70"><span>Balcony Patio Scrub ($70/balcony)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Wall Scuff Spot-Clean ($25/wall)" data-price="25"><span>Wall Scuff Spot-Clean ($25/wall)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Full Wall Wash-Down ($35/wall)" data-price="35"><span>Full Wall Wash-Down ($35/wall)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
                   </div>
                 </div>
 
@@ -1783,11 +1783,11 @@
                 <div class="sk-q60-field">
                   <label>Optional add-ons</label>
                   <div class="sk-q60-chips" data-q60="addons">
-                    <label class="sk-q60-chip"><input type="checkbox" value="Carpet Steam Refresh ($45/room)" data-price="45"><span>+ Carpet Steam Refresh ($45/room)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Exterior Window Glass ($25/panel)" data-price="25"><span>+ Exterior Window Glass ($25/panel)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Balcony Patio Scrub ($70/balcony)" data-price="70"><span>+ Balcony Patio Scrub ($70/balcony)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Wall Scuff Spot-Clean ($25/wall)" data-price="25"><span>+ Wall Scuff Spot-Clean ($25/wall)</span></label>
-                    <label class="sk-q60-chip"><input type="checkbox" value="Full Wall Wash-Down ($35/wall)" data-price="35"><span>+ Full Wall Wash-Down ($35/wall)</span></label>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Carpet Steam Refresh ($45/room)" data-price="45"><span>Carpet Steam Refresh ($45/room)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Exterior Window Glass ($25/panel)" data-price="25"><span>Exterior Window Glass ($25/panel)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Balcony Patio Scrub ($70/balcony)" data-price="70"><span>Balcony Patio Scrub ($70/balcony)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Wall Scuff Spot-Clean ($25/wall)" data-price="25"><span>Wall Scuff Spot-Clean ($25/wall)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
+                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Full Wall Wash-Down ($35/wall)" data-price="35"><span>Full Wall Wash-Down ($35/wall)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
                   </div>
                 </div>
 
@@ -2722,9 +2722,15 @@
       var addons = [];
       var addSum = 0;
       if (addonsWrap) {
-        addonsWrap.querySelectorAll('input[type="checkbox"]:checked').forEach(function (cb) {
-          addons.push(cb.value);
-          addSum += Number(cb.getAttribute("data-price") || 0);
+        addonsWrap.querySelectorAll('.sk-q60-chip-row').forEach(function (row) {
+          var cb = row.querySelector('input[type="checkbox"]');
+          var q = Number(row.getAttribute("data-q60-qty") || 0);
+          if (cb && q > 0) {
+            var unit = Number(cb.getAttribute("data-price") || 0);
+            var sub = unit * q;
+            addons.push(q + "x " + cb.value.replace(/\s*\([^)]*\)\s*$/, "") + " ($" + sub + ")");
+            addSum += sub;
+          }
         });
       }
       var exGst = roomPrice + addSum;
@@ -2744,7 +2750,34 @@
     }
 
     if (condSel) condSel.addEventListener("change", updatePrice);
-    if (addonsWrap) addonsWrap.addEventListener("change", updatePrice);
+    function setAddonQty(row, nextQty) {
+      var q = Math.max(0, Math.min(10, Number(nextQty) || 0));
+      row.setAttribute("data-q60-qty", String(q));
+      row.classList.toggle("is-on", q > 0);
+      var cb = row.querySelector('input[type="checkbox"]');
+      var qtyEl = row.querySelector(".sk-q60-sqty");
+      var minusBtn = row.querySelector(".sk-q60-sminus");
+      if (cb) cb.checked = q > 0;
+      if (qtyEl) qtyEl.textContent = String(q);
+      if (minusBtn) minusBtn.disabled = q <= 0;
+      updatePrice();
+    }
+    if (addonsWrap) {
+      addonsWrap.querySelectorAll(".sk-q60-chip-row").forEach(function (row) {
+        var cb = row.querySelector('input[type="checkbox"]');
+        var minusBtn = row.querySelector(".sk-q60-sminus");
+        var plusBtn = row.querySelector(".sk-q60-splus");
+        if (cb) cb.addEventListener("change", function () {
+          setAddonQty(row, cb.checked ? Math.max(1, Number(row.getAttribute("data-q60-qty") || 0)) : 0);
+        });
+        if (minusBtn) minusBtn.addEventListener("click", function () {
+          setAddonQty(row, Number(row.getAttribute("data-q60-qty") || 0) - 1);
+        });
+        if (plusBtn) plusBtn.addEventListener("click", function () {
+          setAddonQty(row, Number(row.getAttribute("data-q60-qty") || 0) + 1);
+        });
+      });
+    }
 
     function goStep(n) {
       pane1.classList.toggle("is-active", n === 1);
@@ -2849,6 +2882,7 @@
 
     if (resetBtn) resetBtn.addEventListener("click", function () {
       form.reset();
+      if (addonsWrap) addonsWrap.querySelectorAll(".sk-q60-chip-row").forEach(function (row) { setAddonQty(row, 0); });
       svcSel.value = DEFAULT_SVC;
       sizeSel.value = "";
       syncSvc(); syncSize();
@@ -3263,3 +3297,97 @@
 })();
 </script>
 <!-- SK-DYNAMIC-TC-MODAL-END -->
+
+<!-- SK-Q60-STEPPER-CSS-START -->
+<style>
+  body .sk-q60-card .sk-q60-chips {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 7px !important;
+  }
+  body .sk-q60-card .sk-q60-chip-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    width: 100% !important;
+    padding: 7px 10px !important;
+    border-radius: 12px !important;
+    border: 1.5px solid #dbe4e8 !important;
+    background: #ffffff !important;
+    transition: border-color 0.15s ease, background 0.15s ease !important;
+  }
+  body .sk-q60-card .sk-q60-chip-row.is-on {
+    border-color: #0a5f5e !important;
+    background: #eef8f5 !important;
+  }
+  body .sk-q60-card .sk-q60-chip-left {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin: 0 !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    font-size: 12.2px !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+    cursor: pointer !important;
+    line-height: 1.25 !important;
+  }
+  body .sk-q60-card .sk-q60-chip-left input {
+    accent-color: #0a5f5e !important;
+    width: 15px !important;
+    height: 15px !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+    cursor: pointer !important;
+  }
+  body .sk-q60-card .sk-q60-step {
+    display: inline-grid !important;
+    grid-template-columns: 26px 24px 26px !important;
+    align-items: center !important;
+    background: #edf5f3 !important;
+    border: 1px solid #c9e0da !important;
+    border-radius: 8px !important;
+    padding: 2px !important;
+    flex-shrink: 0 !important;
+  }
+  body .sk-q60-card .sk-q60-sbtn {
+    width: 26px !important;
+    height: 26px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    border-radius: 6px !important;
+    font-size: 15px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    cursor: pointer !important;
+  }
+  body .sk-q60-card .sk-q60-sminus {
+    background: #ffffff !important;
+    color: #032524 !important;
+  }
+  body .sk-q60-card .sk-q60-splus {
+    background: linear-gradient(135deg, #032524 0%, #0a5f5e 100%) !important;
+    color: #ffd23f !important;
+  }
+  body .sk-q60-card .sk-q60-chip-row.is-on .sk-q60-splus {
+    background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important;
+    color: #032524 !important;
+  }
+  body .sk-q60-card .sk-q60-sbtn:disabled {
+    opacity: 0.42 !important;
+    cursor: not-allowed !important;
+  }
+  body .sk-q60-card .sk-q60-sqty {
+    text-align: center !important;
+    font-size: 12.5px !important;
+    font-weight: 900 !important;
+    color: #032524 !important;
+  }
+</style>
+<!-- SK-Q60-STEPPER-CSS-END -->
