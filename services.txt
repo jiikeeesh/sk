@@ -766,7 +766,7 @@
         <!-- 1. JUNK & RUBBISH REMOVAL -->
         <article class="sk-hub-card" data-hub-tags="removal residential" data-hub-search="junk rubbish removal furniture end of lease green garden waste construction renovation cardboard ewaste garage deceased estate">
           <div class="sk-hub-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.webp" alt="Same-Day Junk and Rubbish Removal Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/junk.jpg" alt="Same-Day Junk and Rubbish Removal Sydney" loading="lazy">
             <span class="sk-hub-badge">01 • Most Booked</span>
             <span class="sk-hub-count">9 Services • From $69</span>
           </div>
@@ -790,7 +790,7 @@
         <!-- 2. END OF LEASE & RESIDENTIAL -->
         <article class="sk-hub-card" data-hub-tags="residential" data-hub-search="end of lease bond back cleaning house cleaning airbnb turnaround residential inspection checklist">
           <div class="sk-hub-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house.webp" alt="End of Lease and Residential House Cleaning Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/house.jpg" alt="End of Lease and Residential House Cleaning Sydney" loading="lazy">
             <span class="sk-hub-badge">02 • 72-Hr Free Re-Clean</span>
             <span class="sk-hub-count">3 Services</span>
           </div>
@@ -812,7 +812,7 @@
         <!-- 3. CARPET & UPHOLSTERY -->
         <article class="sk-hub-card" data-hub-tags="specialist residential" data-hub-search="carpet steam cleaning couch sofa upholstery mattress rug stain odour pet sanitise hot water extraction">
           <div class="sk-hub-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet.webp" alt="110 Degree Carpet and Upholstery Steam Cleaning Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/carpet.jpg" alt="110 Degree Carpet and Upholstery Steam Cleaning Sydney" loading="lazy">
             <span class="sk-hub-badge">03 • 110°C Hot Extraction</span>
             <span class="sk-hub-count">5 Services • From $99</span>
           </div>
@@ -836,7 +836,7 @@
         <!-- 4. HARD FLOORS & EXTERIOR -->
         <article class="sk-hub-card" data-hub-tags="specialist residential" data-hub-search="hard floor cleaning stripping sealing vinyl tile grout high pressure driveway patio pavers brick concrete house soft wash window cleaning">
           <div class="sk-hub-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure.webp" alt="Hard Floor Restoration and Exterior Pressure Washing Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/pressure.jpg" alt="Hard Floor Restoration and Exterior Pressure Washing Sydney" loading="lazy">
             <span class="sk-hub-badge">04 • Rotary Scrub &amp; 4,000 PSI</span>
             <span class="sk-hub-count">11 Services • From $129</span>
           </div>
@@ -860,7 +860,7 @@
         <!-- 5. OVEN & BBQ CLEANING -->
         <article class="sk-hub-card" data-hub-tags="specialist residential" data-hub-search="oven bbq barbecue cleaning rangehood cooktop carbon grease strip caustic free racks glass">
           <div class="sk-hub-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.webp" alt="Caustic-Free Oven and BBQ Cleaning Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/oven.jpg" alt="Caustic-Free Oven and BBQ Cleaning Sydney" loading="lazy">
             <span class="sk-hub-badge">05 • Caustic-Free Dip</span>
             <span class="sk-hub-count">Heavy-Duty Strip</span>
           </div>
@@ -882,7 +882,7 @@
         <!-- 6. COMMERCIAL & STRATA (LAST POSITION MATCHING NAVBAR) -->
         <article class="sk-hub-card" data-hub-tags="commercial" data-hub-search="commercial kitchen office strata builders cleaning swms safework nsw retail clinic warehouse handover">
           <div class="sk-hub-media">
-            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial.webp" alt="Commercial, Office, Kitchen, Strata and Builders Cleaning Sydney" loading="lazy">
+            <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/commercial.jpg" alt="Commercial, Office, Kitchen, Strata and Builders Cleaning Sydney" loading="lazy">
             <span class="sk-hub-badge">06 • SWMS &amp; SafeWork NSW</span>
             <span class="sk-hub-count">5 Divisions • From $150</span>
           </div>
