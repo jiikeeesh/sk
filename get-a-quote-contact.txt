@@ -3,7 +3,16 @@
      Brand-Matched Dark-Teal/Gold System • Preserved Form Details • Sheets + CRM Sync
      ========================================================================== -->
 
+<script>
+  if (window.location.hash === "#sk-gaq-bundle") {
+    try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
+    document.documentElement.classList.add("sk-gaq-instant-jump");
+    document.documentElement.style.scrollBehavior = "auto";
+  }
+</script>
+
 <style>
+html.sk-gaq-instant-jump,html.sk-gaq-instant-jump body{scroll-behavior:auto!important}
 /* SK-FORM-FIRSTPAINT-GUARD */
 .sk-hq-hp,.sk-q-hp,.sk-hq-native-hidden,.sk-svc-native-hidden,.sk-hq-dd:not(.is-open) .sk-hq-dd-panel,.sk-svc-dd:not(.is-open) .sk-svc-dd-panel,.sk-hq-addons:not(.is-visible),.sk-q-svc-addons:not(.is-visible),.sk-hq-est-bar:not(.is-visible),.sk-q-est-bar:not(.is-visible),.sk-hq-error:not(.is-visible),.sk-q-error:not(.is-visible),.sk-hq-done:not(.is-visible),.sk-q-done:not(.is-visible),.sk-hq-astat:not(.is-visible),.sk-q-astat:not(.is-visible),.sk-dtc-backdrop:not(.is-open){display:none!important}
 .sk-hq-chevron,.sk-svc-chevron,.sk-hq-field svg,.sk-q-field svg{width:16px!important;height:16px!important;flex-shrink:0}
@@ -728,6 +737,777 @@
         </article>
       </div>
     </div>
+  </section>
+
+  <!-- ==========================================================================
+       ALL-SERVICES BUNDLE INSTANT QUOTE & BOOKING FORM (CARPET-MATCHED)
+       ========================================================================== -->
+  <section id="sk-gaq-bundle" class="sk-gb-sec" aria-labelledby="sk-gb-heading">
+    <style>
+      #sk-gaq-bundle.sk-gb-sec {
+        scroll-margin-top: 100px;
+        width: 100vw; max-width: 100vw; position: relative; left: 50%; right: 50%;
+        margin-left: -50vw; margin-right: -50vw; overflow-x: clip;
+        background:
+          radial-gradient(circle at 12% 20%, rgba(16,185,129,0.16) 0%, transparent 45%),
+          radial-gradient(circle at 88% 82%, rgba(255,210,63,0.11) 0%, transparent 48%),
+          linear-gradient(145deg, #021c1b 0%, #032826 52%, #053533 100%);
+        border-top: 1px solid rgba(255,210,63,0.28);
+        padding: clamp(54px, 6.5vw, 88px) clamp(16px, 4vw, 48px);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        color: #f8fafc;
+      }
+      #sk-gaq-bundle *, #sk-gaq-bundle *::before, #sk-gaq-bundle *::after { box-sizing: border-box; }
+      #sk-gaq-bundle .sk-gb-wrap {
+        max-width: 1220px; margin: 0 auto;
+        display: grid; grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+        gap: clamp(28px, 4.2vw, 56px); align-items: center;
+      }
+
+      /* LEFT COLUMN */
+      #sk-gaq-bundle .sk-gb-eyebrow {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: rgba(255,210,63,0.12); border: 1px solid rgba(255,210,63,0.42);
+        color: #ffd23f; font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase;
+        padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
+      }
+      #sk-gaq-bundle .sk-gb-eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: #ffd23f; display: inline-block; }
+      #sk-gaq-bundle .sk-gb-h2 {
+        margin: 0 0 16px; font-size: clamp(32px, 4.2vw, 50px); font-weight: 900;
+        line-height: 1.05; letter-spacing: -0.03em; color: #ffffff;
+      }
+      #sk-gaq-bundle .sk-gb-h2 span {
+        display: block;
+        background: linear-gradient(90deg, #5eead4 0%, #fde047 68%, #fbbf24 100%);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      #sk-gaq-bundle .sk-gb-lead {
+        margin: 0 0 26px; font-size: clamp(14.5px, 1.3vw, 16px); line-height: 1.62; color: #cbd5e1; max-width: 480px;
+      }
+      #sk-gaq-bundle .sk-gb-benefits { list-style: none; margin: 0 0 28px; padding: 0; display: flex; flex-direction: column; gap: 13px; }
+      #sk-gaq-bundle .sk-gb-benefits li {
+        display: flex; align-items: flex-start; gap: 11px; font-size: 14px; line-height: 1.48; font-weight: 700; color: #f1f5f9;
+      }
+      #sk-gaq-bundle .sk-gb-bico {
+        width: 24px; height: 24px; border-radius: 50%;
+        background: rgba(16,185,129,0.2); border: 1px solid rgba(45,212,191,0.45);
+        color: #5eead4; font-size: 11px; font-weight: 900;
+        display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px;
+      }
+      #sk-gaq-bundle .sk-gb-cta-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+      #sk-gaq-bundle .sk-gb-btn-main {
+        display: inline-flex !important; align-items: center !important; justify-content: center !important; gap: 8px;
+        min-height: 50px; padding: 13px 26px !important; border-radius: 999px !important; border: none !important;
+        background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important;
+        color: #021c1b !important; font-size: 14.5px !important; font-weight: 900 !important;
+        cursor: pointer !important; text-decoration: none !important;
+        box-shadow: 0 12px 28px rgba(255,159,28,0.34) !important;
+        transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+      }
+      #sk-gaq-bundle .sk-gb-btn-main:hover { transform: translateY(-2px); filter: brightness(1.04); box-shadow: 0 16px 34px rgba(255,159,28,0.46) !important; }
+      #sk-gaq-bundle .sk-gb-btn-call {
+        display: inline-flex !important; align-items: center !important; justify-content: center !important;
+        min-height: 50px; padding: 12px 24px !important; border-radius: 999px !important;
+        background: rgba(255,255,255,0.06) !important; border: 1.5px solid rgba(255,255,255,0.22) !important;
+        color: #ffffff !important; font-size: 14px !important; font-weight: 800 !important;
+        text-decoration: none !important; transition: background .18s ease, border-color .18s ease;
+      }
+      #sk-gaq-bundle .sk-gb-btn-call:hover { background: rgba(255,255,255,0.14) !important; border-color: #ffd23f !important; }
+
+      /* RIGHT COLUMN — DARK GLASS BUNDLE CONSOLE */
+      #sk-gb-console {
+        background: rgba(3, 37, 36, 0.72);
+        border: 1.5px solid rgba(45, 212, 191, 0.22);
+        border-radius: 26px; padding: 20px;
+        box-shadow: 0 28px 64px rgba(0,0,0,0.38);
+        backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      }
+      #sk-gb-console .sk-gb-ctop {
+        display: flex; align-items: center; justify-content: space-between; gap: 10px;
+        margin-bottom: 14px;
+      }
+      #sk-gb-console .sk-gb-clbl {
+        font-size: 11px; font-weight: 900; letter-spacing: .09em; text-transform: uppercase; color: #cbd5e1;
+      }
+      #sk-gb-console .sk-gb-clear {
+        border: none !important; background: transparent !important; color: #5eead4 !important;
+        font-size: 12px !important; font-weight: 800 !important; text-decoration: underline !important;
+        cursor: pointer !important; padding: 0 !important;
+      }
+      #sk-gb-console .sk-gb-clear:hover { color: #ffd23f !important; }
+
+      /* 3x2 CATEGORY TILE GRID */
+      #sk-gb-console .sk-gb-grid {
+        display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px;
+      }
+      #sk-gb-console .sk-gb-cat-tile {
+        position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between;
+        min-height: 98px; padding: 13px 13px 12px; border-radius: 16px; text-align: left;
+        background: rgba(255,255,255,0.045) !important;
+        border: 1.5px solid rgba(255,255,255,0.14) !important;
+        cursor: pointer !important; font-family: inherit !important; color: #ffffff !important;
+        transition: transform .16s ease, border-color .18s ease, background .18s ease, box-shadow .18s ease;
+      }
+      #sk-gb-console .sk-gb-cat-tile:hover { border-color: rgba(45,212,191,0.55) !important; transform: translateY(-2px); }
+      #sk-gb-console .sk-gb-cat-tile.is-open {
+        border-color: #ffd23f !important;
+        box-shadow: 0 0 0 2px rgba(255,210,63,0.22) !important;
+      }
+      #sk-gb-console .sk-gb-cat-tile.has-items {
+        background: linear-gradient(145deg, rgba(16,185,129,0.26) 0%, rgba(10,95,94,0.42) 100%) !important;
+        border-color: #2dd4bf !important;
+        box-shadow: 0 10px 24px rgba(13,148,136,0.24) !important;
+      }
+      #sk-gb-console .sk-gb-cat-top { width: 100%; display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+      #sk-gb-console .sk-gb-cat-ico { width: 22px; height: 22px; color: #cbd5e1; display: inline-flex; align-items: center; justify-content: center; }
+      #sk-gb-console .sk-gb-cat-ico svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+      #sk-gb-console .sk-gb-cat-tile.has-items .sk-gb-cat-ico { color: #5eead4; }
+      #sk-gb-console .sk-gb-cat-check {
+        width: 22px; height: 22px; border-radius: 50%;
+        border: 1.5px solid rgba(255,255,255,0.28); background: transparent;
+        color: transparent; font-size: 11px; font-weight: 900;
+        display: inline-flex; align-items: center; justify-content: center;
+      }
+      #sk-gb-console .sk-gb-cat-tile.has-items .sk-gb-cat-check {
+        border-color: #2dd4bf; background: #2dd4bf; color: #021c1b;
+      }
+      #sk-gb-console .sk-gb-cat-name { display: block; font-size: 13.5px; font-weight: 900; color: #ffffff; line-height: 1.2; }
+      #sk-gb-console .sk-gb-cat-price { display: block; font-size: 11.2px; font-weight: 600; color: #94a3b8; margin-top: 3px; }
+      #sk-gb-console .sk-gb-cat-tile.has-items .sk-gb-cat-price { color: #a7f3d0; }
+
+      /* EXPANDABLE SUBCATEGORY DRAWER */
+      #sk-gb-console .sk-gb-subpanel {
+        display: none; margin-bottom: 14px;
+        background: rgba(2,28,27,0.72); border: 1.5px solid rgba(45,212,191,0.28);
+        border-radius: 16px; padding: 13px 14px;
+      }
+      #sk-gb-console .sk-gb-subpanel.is-open { display: block; }
+      #sk-gb-console .sk-gb-subpanel-head {
+        display: flex; align-items: center; justify-content: space-between; gap: 10px;
+        margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.1);
+      }
+      #sk-gb-console .sk-gb-subpanel-head strong { font-size: 12.8px; font-weight: 900; color: #ffd23f; }
+      #sk-gb-console .sk-gb-subpanel-close {
+        border: none !important; background: rgba(255,255,255,0.1) !important; color: #e2e8f0 !important;
+        border-radius: 999px !important; padding: 3px 10px !important; font-size: 11px !important; font-weight: 800 !important; cursor: pointer !important;
+      }
+      #sk-gb-console .sk-gb-sublist {
+        display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px;
+        max-height: 250px; overflow-y: auto; padding-right: 2px;
+      }
+      #sk-gb-console .sk-gb-subhead { grid-column: 1 / -1; margin: 6px 0 1px; font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; color: #5eead4; }
+      #sk-gb-console .sk-gb-sitem {
+        display: flex; align-items: center; justify-content: space-between; gap: 8px;
+        padding: 8px 10px; border-radius: 11px;
+        background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12);
+      }
+      #sk-gb-console .sk-gb-sitem.has-qty { background: rgba(16,185,129,0.2); border-color: #2dd4bf; }
+      #sk-gb-console .sk-gb-sitem-info { min-width: 0; }
+      #sk-gb-console .sk-gb-sitem-name { font-size: 11.8px; font-weight: 800; color: #ffffff; line-height: 1.25; }
+      #sk-gb-console .sk-gb-sitem-rate { font-size: 10.5px; font-weight: 600; color: #99f6e4; margin-top: 2px; }
+
+      /* SELECTED QUANTITIES CONSOLE */
+      #sk-gb-console .sk-gb-qtybox {
+        background: rgba(2,28,27,0.56); border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px; padding: 13px 14px; margin-bottom: 14px;
+      }
+      #sk-gb-console .sk-gb-qtyhead {
+        display: flex; align-items: center; justify-content: space-between; gap: 8px;
+        font-size: 10.5px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: #94a3b8; margin-bottom: 9px;
+      }
+      #sk-gb-console .sk-gb-qtylist { display: flex; flex-direction: column; gap: 8px; }
+      #sk-gb-console .sk-gb-qempty { font-size: 12.4px; color: #94a3b8; padding: 6px 2px; }
+      #sk-gb-console .sk-gb-qrow {
+        display: flex; align-items: center; justify-content: space-between; gap: 10px;
+        padding: 9px 12px; border-radius: 12px;
+        background: rgba(255,255,255,0.045); border: 1px solid rgba(255,255,255,0.12);
+      }
+      #sk-gb-console .sk-gb-qname { font-size: 13px; font-weight: 800; color: #ffffff; line-height: 1.2; }
+      #sk-gb-console .sk-gb-qmath { font-size: 11px; color: #99f6e4; margin-top: 2px; }
+      #sk-gb-console .sk-gb-stepper { display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; }
+      #sk-gb-console .sk-gb-sbtn {
+        width: 28px !important; height: 28px !important; min-width: 28px !important; padding: 0 !important; margin: 0 !important;
+        border-radius: 50% !important; border: none !important; font-size: 15px !important; font-weight: 900 !important;
+        display: inline-flex !important; align-items: center !important; justify-content: center !important; cursor: pointer !important; line-height: 1 !important;
+      }
+      #sk-gb-console .sk-gb-minus { background: rgba(255,255,255,0.12) !important; color: #ffffff !important; border: 1px solid rgba(255,255,255,0.2) !important; }
+      #sk-gb-console .sk-gb-minus:disabled { opacity: 0.35 !important; cursor: not-allowed !important; }
+      #sk-gb-console .sk-gb-plus { background: linear-gradient(135deg, #ffe066 0%, #fbbf24 100%) !important; color: #021c1b !important; }
+      #sk-gb-console .sk-gb-qval { min-width: 18px; text-align: center; font-size: 13.5px; font-weight: 900; color: #ffffff; }
+
+      /* WHITE PERFORATED TICKET RECEIPT */
+      #sk-gb-console .sk-gb-ticket {
+        position: relative; background: #ffffff; color: #0f172a;
+        border: 2px solid #ffd23f; border-radius: 18px; overflow: hidden;
+        box-shadow: 0 14px 32px rgba(0,0,0,0.28);
+      }
+      #sk-gb-console .sk-gb-ticket-top { padding: 14px 18px 12px; }
+      #sk-gb-console .sk-gb-ticket-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+      #sk-gb-console .sk-gb-ticket-status { font-size: 13.2px; font-weight: 900; color: #032524; }
+      #sk-gb-console .sk-gb-ticket-pill {
+        padding: 4px 10px; border-radius: 999px; background: #e6f4f1; color: #0a5f5e;
+        font-size: 11px; font-weight: 800; white-space: nowrap;
+      }
+      #sk-gb-console .sk-gb-prog { width: 100%; height: 6px; border-radius: 999px; background: #e2e8f0; overflow: hidden; }
+      #sk-gb-console .sk-gb-prog-fill {
+        height: 100%; width: 0%; border-radius: 999px;
+        background: linear-gradient(90deg, #f59e0b 0%, #0a5f5e 100%);
+        transition: width .28s ease;
+      }
+      #sk-gb-console .sk-gb-perf {
+        position: relative; border-top: 2px dashed #cbd5e1; margin: 0 16px;
+      }
+      #sk-gb-console .sk-gb-perf::before, #sk-gb-console .sk-gb-perf::after {
+        content: ""; position: absolute; top: -9px; width: 16px; height: 16px; border-radius: 50%; background: #032826;
+      }
+      #sk-gb-console .sk-gb-perf::before { left: -24px; }
+      #sk-gb-console .sk-gb-perf::after { right: -24px; }
+      #sk-gb-console .sk-gb-ticket-bot {
+        padding: 13px 18px 15px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      }
+      #sk-gb-console .sk-gb-est-kicker { display: block; font-size: 10px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: #64748b; }
+      #sk-gb-console .sk-gb-est-big { font-size: clamp(26px, 3vw, 32px); font-weight: 900; color: #032524; line-height: 1.08; letter-spacing: -0.02em; }
+      #sk-gb-console .sk-gb-est-meta { font-size: 11.4px; font-weight: 700; color: #0a5f5e; margin-top: 2px; line-height: 1.35; }
+      #sk-gb-console .sk-gb-stamp {
+        display: none; padding: 6px 11px; border: 2px solid #0a5f5e; border-radius: 9px;
+        color: #0a5f5e; font-size: 10.5px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase;
+        text-align: center; line-height: 1.2; transform: rotate(-4deg);
+      }
+      #sk-gb-console .sk-gb-stamp.is-on { display: inline-block; }
+
+      /* INLINE BOOKING FORM DRAWER */
+      #sk-gb-console .sk-gb-form-wrap {
+        display: none; margin-top: 14px; padding: 16px; border-radius: 16px;
+        background: #ffffff; color: #0f172a; border: 1.5px solid #cde4de;
+      }
+      #sk-gb-console .sk-gb-form-wrap.is-open { display: block; }
+      #sk-gb-console .sk-gb-form-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+      #sk-gb-console .sk-gb-form-head strong { font-size: 15px; font-weight: 900; color: #032524; }
+      #sk-gb-console .sk-gb-form-close {
+        border: none !important; background: #f1f5f9 !important; color: #334155 !important;
+        border-radius: 999px !important; padding: 4px 10px !important; font-size: 11.5px !important; font-weight: 800 !important; cursor: pointer !important;
+      }
+      #sk-gb-console .sk-gb-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      #sk-gb-console .sk-gb-field { margin-bottom: 10px; }
+      #sk-gb-console .sk-gb-field label { display: block; font-size: 11.6px; font-weight: 800; color: #032524; margin-bottom: 4px; }
+      #sk-gb-console .sk-gb-lrow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+      #sk-gb-console .sk-gb-lrow label { margin-bottom: 0; }
+      #sk-gb-console .sk-gb-loc {
+        padding: 3px 9px !important; border-radius: 999px !important; border: 1px solid rgba(10,95,94,0.28) !important;
+        background: #e6f4f1 !important; color: #0a5f5e !important; font-size: 10.5px !important; font-weight: 800 !important; cursor: pointer !important;
+      }
+      #sk-gb-console .sk-gb-input, #sk-gb-console .sk-gb-textarea {
+        width: 100%; padding: 0 12px; border: 1.5px solid #cbd5e1; border-radius: 10px;
+        font-size: 13.4px; font-weight: 600; color: #0f172a; background: #f8fafc; font-family: inherit; outline: none;
+      }
+      #sk-gb-console .sk-gb-input { height: 41px; }
+      #sk-gb-console .sk-gb-textarea { min-height: 58px; padding: 8px 12px; resize: vertical; }
+      #sk-gb-console .sk-gb-input:focus, #sk-gb-console .sk-gb-textarea:focus { background: #ffffff; border-color: #0a5f5e; box-shadow: 0 0 0 3px rgba(10,95,94,0.12); }
+      #sk-gb-console .sk-gb-err { display: none; margin: 0 0 10px; padding: 8px 10px; border-radius: 9px; background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 12px; font-weight: 700; }
+      #sk-gb-console .sk-gb-err.is-visible { display: block; }
+      #sk-gb-console .sk-gb-astat { display: none; margin-top: 3px; font-size: 11px; font-weight: 700; color: #0a5f5e; }
+      #sk-gb-console .sk-gb-astat.is-visible { display: block; }
+      #sk-gb-console .sk-gb-astat.is-error { color: #dc2626; }
+      #sk-gb-console .sk-gb-terms { margin: 6px 0 10px !important; font-size: 11px; color: #64748b; line-height: 1.4; }
+      #sk-gb-console .sk-gb-terms a { color: #0a5f5e; font-weight: 700; text-decoration: underline; }
+      #sk-gb-console .sk-gb-submit {
+        width: 100% !important; height: 46px !important; border: none !important; border-radius: 999px !important;
+        background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important; color: #021c1b !important;
+        font-size: 14.5px !important; font-weight: 900 !important; cursor: pointer !important;
+        box-shadow: 0 10px 22px rgba(255,159,28,0.3) !important;
+      }
+      #sk-gb-console .sk-gb-submit:disabled { opacity: 0.65 !important; cursor: not-allowed !important; }
+      #sk-gb-console .sk-gb-done {
+        display: none; margin-top: 14px; text-align: center; padding: 24px 16px; border-radius: 16px; background: #ffffff; color: #0f172a;
+      }
+      #sk-gb-console .sk-gb-done.is-visible { display: block; }
+      #sk-gb-console .sk-gb-done-box {
+        text-align: left; background: #f0f9f7; border: 1.5px solid #bfe3da; border-radius: 12px;
+        padding: 11px 13px; margin: 12px 0 14px; font-size: 12.4px; color: #334155; line-height: 1.5;
+      }
+
+      @media (max-width: 1023px) {
+        #sk-gaq-bundle .sk-gb-wrap { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 640px) {
+        #sk-gb-console { padding: 14px; border-radius: 20px; }
+        #sk-gb-console .sk-gb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        #sk-gb-console .sk-gb-sublist, #sk-gb-console .sk-gb-grid2 { grid-template-columns: 1fr; }
+        #sk-gb-console .sk-gb-input, #sk-gb-console .sk-gb-textarea { font-size: 16px; }
+        #sk-gaq-bundle .sk-gb-cta-row { flex-direction: column; align-items: stretch; }
+        #sk-gaq-bundle .sk-gb-btn-main, #sk-gaq-bundle .sk-gb-btn-call { width: 100%; }
+      }
+    </style>
+
+    <div class="sk-gb-wrap">
+      <!-- LEFT COLUMN -->
+      <div>
+        <span class="sk-gb-eyebrow"><i></i>Bundle &amp; Save • One Visit</span>
+        <h2 id="sk-gb-heading" class="sk-gb-h2">Got mixed services?<span>Bundle them up.</span></h2>
+        <p class="sk-gb-lead">Combine rubbish removal, end of lease, carpet &amp; upholstery, hard floors, oven &amp; BBQ, or commercial cleaning in one trip—one insured Sydney crew with bundle savings applied automatically.</p>
+        <ul class="sk-gb-benefits">
+          <li><span class="sk-gb-bico">✓</span><span>Combine any 2+ service categories to unlock $15 multi-service bundle savings</span></li>
+          <li><span class="sk-gb-bico">+</span><span>Tap any category tile to choose exact subcategories, add-ons &amp; quantities</span></li>
+          <li><span class="sk-gb-bico">$0</span><span>$0 call-out fee with subtotal, 10% GST &amp; final estimate confirmed upfront</span></li>
+        </ul>
+        <div class="sk-gb-cta-row">
+          <button type="button" class="sk-gb-btn-main" id="sk-gb-open-form">Get My Bundle Quote →</button>
+          <a href="tel:0290703139" class="sk-gb-btn-call">Call Us</a>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: INTERACTIVE BUNDLE CONSOLE -->
+      <div id="sk-gb-console">
+        <div class="sk-gb-ctop">
+          <span class="sk-gb-clbl">Tap 2+ categories to build your combo</span>
+          <button type="button" class="sk-gb-clear" id="sk-gb-clear">Clear all</button>
+        </div>
+
+        <div class="sk-gb-grid" id="sk-gb-grid"></div>
+
+        <div class="sk-gb-subpanel" id="sk-gb-subpanel">
+          <div class="sk-gb-subpanel-head">
+            <strong id="sk-gb-subpanel-title">Select services</strong>
+            <button type="button" class="sk-gb-subpanel-close" id="sk-gb-subpanel-close">Done</button>
+          </div>
+          <div class="sk-gb-sublist" id="sk-gb-sublist"></div>
+        </div>
+
+        <div class="sk-gb-qtybox">
+          <div class="sk-gb-qtyhead">
+            <span>Adjust services / quantities</span>
+            <span>Up to 10 per service</span>
+          </div>
+          <div class="sk-gb-qtylist" id="sk-gb-qtylist">
+            <div class="sk-gb-qempty">Tap any category tile above to add services and adjust quantities.</div>
+          </div>
+        </div>
+
+        <div class="sk-gb-ticket" aria-live="polite">
+          <div class="sk-gb-ticket-top">
+            <div class="sk-gb-ticket-row">
+              <span class="sk-gb-ticket-status" id="sk-gb-tstatus">Add 2+ categories to unlock $15 off</span>
+              <span class="sk-gb-ticket-pill" id="sk-gb-tpill">0 categories (0 qty)</span>
+            </div>
+            <div class="sk-gb-prog"><div class="sk-gb-prog-fill" id="sk-gb-pfill"></div></div>
+          </div>
+          <div class="sk-gb-perf"></div>
+          <div class="sk-gb-ticket-bot">
+            <div>
+              <span class="sk-gb-est-kicker">Est. Subtotal (ex. GST)</span>
+              <div class="sk-gb-est-big" id="sk-gb-est-ex">$0</div>
+              <div class="sk-gb-est-meta" id="sk-gb-est-meta">GST (10%): $0.00 • Final Total: $0.00 incl. GST</div>
+            </div>
+            <span class="sk-gb-stamp" id="sk-gb-stamp">Bundle<br>Applied</span>
+          </div>
+        </div>
+
+        <!-- EXPANDABLE BOOKING DETAILS FORM -->
+        <div class="sk-gb-form-wrap" id="sk-gb-form-wrap">
+          <div class="sk-gb-form-head">
+            <strong>Complete Your Bundle Quote</strong>
+            <button type="button" class="sk-gb-form-close" id="sk-gb-form-close">Hide</button>
+          </div>
+          <form id="sk-gb-form" novalidate>
+            <p class="sk-gb-err" id="sk-gb-err" role="alert"></p>
+            <div class="sk-gb-grid2">
+              <div class="sk-gb-field">
+                <label for="sk-gb-name">Full name *</label>
+                <input type="text" id="sk-gb-name" class="sk-gb-input" placeholder="Your full name" autocomplete="name" required>
+              </div>
+              <div class="sk-gb-field">
+                <label for="sk-gb-phone">Phone number *</label>
+                <input type="tel" id="sk-gb-phone" class="sk-gb-input" placeholder="04XX XXX XXX" autocomplete="tel" required>
+              </div>
+            </div>
+            <div class="sk-gb-grid2">
+              <div class="sk-gb-field">
+                <label for="sk-gb-email">Email *</label>
+                <input type="email" id="sk-gb-email" class="sk-gb-input" placeholder="you@email.com" autocomplete="email" required>
+              </div>
+              <div class="sk-gb-field">
+                <label for="sk-gb-date">Preferred Date (Optional)</label>
+                <input type="date" id="sk-gb-date" class="sk-gb-input">
+              </div>
+            </div>
+            <div class="sk-gb-field">
+              <div class="sk-gb-lrow">
+                <label for="sk-gb-address">Sydney Address *</label>
+                <button type="button" class="sk-gb-loc" id="sk-gb-loc">Use my location</button>
+              </div>
+              <input type="text" id="sk-gb-address" class="sk-gb-input" placeholder="e.g. 200A Marion St, Bankstown NSW 2009, Australia" autocomplete="street-address" required>
+              <span class="sk-gb-astat" id="sk-gb-astat" role="status" aria-live="polite"></span>
+            </div>
+            <div class="sk-gb-field">
+              <label for="sk-gb-notes">Key Notes (Optional)</label>
+              <textarea id="sk-gb-notes" class="sk-gb-textarea" placeholder="Add any special instructions, parking details, access information or other notes..."></textarea>
+            </div>
+            <p class="sk-gb-terms sk-hq-terms">
+              By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/">Terms &amp; Conditions</a> &amp; <a href="https://squeakykleaners.com.au/privacy-policy/">Privacy Policy</a>.
+            </p>
+            <button type="submit" class="sk-gb-submit" id="sk-gb-submit">Get My Bundle Quote →</button>
+          </form>
+        </div>
+
+        <div class="sk-gb-done" id="sk-gb-done" role="status">
+          <div style="width:52px;height:52px;border-radius:50%;background:#dcfce7;color:#15803d;display:inline-flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;margin-bottom:8px;">✓</div>
+          <h3 style="margin:0 0 6px;font-size:19px;font-weight:900;color:#032524;">Bundle Quote Request Received!</h3>
+          <p style="margin:0;font-size:13.2px;color:#475569;line-height:1.5;">Our Sydney team will call or SMS <strong id="sk-gb-done-phone"></strong> within 15–30 minutes.</p>
+          <div class="sk-gb-done-box" id="sk-gb-done-box"></div>
+          <button type="button" class="sk-gb-btn-main" id="sk-gb-reset">Start New Bundle Quote</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+        var sec = document.getElementById("sk-gaq-bundle");
+        if (!sec) return;
+        var UNIFIED_URL = "https://script.google.com/macros/s/AKfycbysI55gd7NuCt7GmmPfQdTifY9nqXYt6EmldB_XSOJfx0DC5vWKGA_x2YF8twKApvHL4Q/exec";
+        var BUNDLE_DISCOUNT = 15;
+
+        var ICONS = {
+          junk: '<svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/><path d="M9 6V4h6v2"/></svg>',
+          eol: '<svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/></svg>',
+          carpet: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 12h10M7 15h10"/></svg>',
+          floors: '<svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>',
+          oven: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="7.5" cy="6.5" r="0.8"/><circle cx="11.5" cy="6.5" r="0.8"/></svg>',
+          commercial: '<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg>'
+        };
+
+        var CATALOG = [
+          { key: "junk", title: "Junk & Rubbish", from: "From $69", items: [
+            { id: "jk-card", label: "Cardboard removal", price: 69, note: "$69" },
+            { id: "jk-ewaste", label: "Electronic waste disposal", price: 69, note: "$69" },
+            { id: "jk-green", label: "Green Waste Removal Sydney", price: 99, note: "$99" },
+            { id: "jk-hard", label: "Hard rubbish removal", price: 99, note: "$99" },
+            { id: "jk-furn", label: "Furniture removal and disposal", price: 119, note: "$119" },
+            { id: "jk-comm", label: "Commercial rubbish removal", price: 129, note: "$129" },
+            { id: "jk-gar", label: "Garage cleanups", price: 129, note: "$129" },
+            { id: "jk-est", label: "Deceased Estate rubbish removal", price: 149, note: "$149" },
+            { id: "jk-const", label: "Light construction waste removal", price: 149, note: "$149" }
+          ]},
+          { key: "eol", title: "End of Lease", from: "From $284", items: [
+            { id: "eo-eol", label: "End of Lease Cleaning", price: 284, note: "$284" },
+            { id: "eo-house", label: "House Cleaning", price: 284, note: "$284" },
+            { id: "eo-air", label: "Air Bnb Cleaning", price: 284, note: "$284" }
+          ], addons: [
+            { id: "eo-carpet", label: "Carpet Steam Cleaning", price: 45, note: "$45 / room" },
+            { id: "eo-glass", label: "Exterior Glass Cleaning", price: 25, note: "$25 / panel" },
+            { id: "eo-balc", label: "Balcony Cleaning", price: 70, note: "$70 / balcony" },
+            { id: "eo-wmark", label: "Wall Mark Removal", price: 25, note: "$25 / wall" },
+            { id: "eo-wwash", label: "Complete Wall Cleaning", price: 35, note: "$35 / wall" }
+          ]},
+          { key: "carpet", title: "Carpet & Upholstery", from: "From $65", items: [
+            { id: "cp-carp", label: "Carpet Cleaning", price: 99, note: "$99" },
+            { id: "cp-couch", label: "Couch Cleaning Services", price: 95, note: "$95" },
+            { id: "cp-uph", label: "Upholstery Cleaning Services", price: 85, note: "$85" },
+            { id: "cp-mat", label: "Mattress Cleaning", price: 75, note: "$75" },
+            { id: "cp-rug", label: "Rug Cleaning Services", price: 65, note: "$65" }
+          ], addons: [
+            { id: "cp-pet", label: "Pet Stain & Odour Treatment", price: 35, note: "+$35" },
+            { id: "cp-guard", label: "Stain-Guard Fabric Protector", price: 45, note: "+$45" },
+            { id: "cp-stairs", label: "Hallway & Staircase Steam", price: 40, note: "+$40" },
+            { id: "cp-deod", label: "Deodorise & Sanitise", price: 25, note: "+$25" }
+          ]},
+          { key: "floors", title: "Hard Floors", from: "From $110", items: [
+            { id: "fl-win", label: "Window Cleaning", price: 110, note: "$110" },
+            { id: "fl-floor", label: "Floor Cleaning", price: 120, note: "$120" },
+            { id: "fl-tile", label: "Tile & Grout Cleaning", price: 145, note: "$145" },
+            { id: "fl-press", label: "High Pressure Cleaning", price: 149, note: "$149" },
+            { id: "fl-strip", label: "Floor Stripping & Sealing", price: 240, note: "$240" }
+          ]},
+          { key: "oven", title: "Oven & BBQ", from: "From $70", items: [
+            { id: "ob-std", label: "Standard Single Oven", price: 230, note: "$230" },
+            { id: "ob-90", label: "90cm Freestanding Oven", price: 280, note: "$280" },
+            { id: "ob-grill", label: "Single Oven with Grill Cavity", price: 280, note: "$280" },
+            { id: "ob-range", label: "Range oven", price: 340, note: "$340" },
+            { id: "ob-c4", label: "CookTop / Stove Top (4 Burners)", price: 100, note: "$100" },
+            { id: "ob-c5", label: "CookTop / Stove Top (5 Burners)", price: 110, note: "$110" },
+            { id: "ob-c6", label: "CookTop / Stove Top (6 Burners)", price: 120, note: "$120" },
+            { id: "ob-hood", label: "Domestic Rangehoods", price: 100, note: "$100" },
+            { id: "ob-chood", label: "Commercial Canopy & Filter Clean", price: 70, note: "$70 / filter" },
+            { id: "ob-bsm", label: "Outdoor BBQ Detailing (Small BBQ)", price: 280, note: "$280" },
+            { id: "ob-b3", label: "Outdoor BBQ Detailing (3-Burner)", price: 300, note: "$300" },
+            { id: "ob-b4", label: "Outdoor BBQ Detailing (4-Burner)", price: 320, note: "$320" },
+            { id: "ob-b5", label: "Outdoor BBQ Detailing (5-Burner)", price: 340, note: "$340" },
+            { id: "ob-b6", label: "Outdoor BBQ Detailing (6-Burner)", price: 370, note: "$370" }
+          ], addons: [
+            { id: "ob-deep", label: "Oven Heavy-Duty Detail", price: 180, note: "$180 / oven" },
+            { id: "ob-kitch", label: "Kitchen Degrease Overhaul", price: 160, note: "$160 / kitchen" },
+            { id: "ob-alf", label: "Alfresco Kitchen & Second Oven", price: 250, note: "$250 / kitchen" }
+          ]},
+          { key: "commercial", title: "Commercial & Strata", from: "From $150", items: [
+            { id: "cm-off", label: "Office Cleaning", price: 150, note: "$150" },
+            { id: "cm-strata", label: "Strata Cleaning", price: 165, note: "$165" },
+            { id: "cm-comm", label: "Commercial Cleaning", price: 180, note: "$180" },
+            { id: "cm-kitch", label: "Commercial Kitchen Cleaning", price: 290, note: "$290" },
+            { id: "cm-build", label: "Builders Cleaning", price: 320, note: "$320" }
+          ]}
+        ];
+
+        var openCat = null, qtys = {}, itemMap = {};
+        CATALOG.forEach(function (c) {
+          c.items.forEach(function (it) { itemMap[it.id] = { label: it.label, price: it.price, note: it.note, cat: c.key }; });
+          if (c.addons) c.addons.forEach(function (it) { itemMap[it.id] = { label: it.label, price: it.price, note: it.note, cat: c.key }; });
+        });
+
+        var gridEl = sec.querySelector("#sk-gb-grid");
+        var subPanel = sec.querySelector("#sk-gb-subpanel");
+        var subTitle = sec.querySelector("#sk-gb-subpanel-title");
+        var subList = sec.querySelector("#sk-gb-sublist");
+        var subClose = sec.querySelector("#sk-gb-subpanel-close");
+        var qtyList = sec.querySelector("#sk-gb-qtylist");
+        var clearBtn = sec.querySelector("#sk-gb-clear");
+        var tStatus = sec.querySelector("#sk-gb-tstatus");
+        var tPill = sec.querySelector("#sk-gb-tpill");
+        var pFill = sec.querySelector("#sk-gb-pfill");
+        var estEx = sec.querySelector("#sk-gb-est-ex");
+        var estMeta = sec.querySelector("#sk-gb-est-meta");
+        var stamp = sec.querySelector("#sk-gb-stamp");
+        var openFormBtn = sec.querySelector("#sk-gb-open-form");
+        var formWrap = sec.querySelector("#sk-gb-form-wrap");
+        var formClose = sec.querySelector("#sk-gb-form-close");
+        var form = sec.querySelector("#sk-gb-form");
+        var errEl = sec.querySelector("#sk-gb-err");
+        var nameInp = sec.querySelector("#sk-gb-name");
+        var phoneInp = sec.querySelector("#sk-gb-phone");
+        var emailInp = sec.querySelector("#sk-gb-email");
+        var dateInp = sec.querySelector("#sk-gb-date");
+        var addrInp = sec.querySelector("#sk-gb-address");
+        var locBtn = sec.querySelector("#sk-gb-loc");
+        var astat = sec.querySelector("#sk-gb-astat");
+        var notesInp = sec.querySelector("#sk-gb-notes");
+        var submitBtn = sec.querySelector("#sk-gb-submit");
+        var doneBox = sec.querySelector("#sk-gb-done");
+        var donePhone = sec.querySelector("#sk-gb-done-phone");
+        var doneDetail = sec.querySelector("#sk-gb-done-box");
+        var resetBtn = sec.querySelector("#sk-gb-reset");
+
+        if (dateInp) {
+          var parts = new Intl.DateTimeFormat("en-CA", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+          var mp = {}; parts.forEach(function (p) { mp[p.type] = p.value; });
+          dateInp.min = mp.year + "-" + mp.month + "-" + mp.day;
+        }
+
+        function setErr(m) { errEl.textContent = m || ""; errEl.classList.toggle("is-visible", Boolean(m)); }
+
+        function calc() {
+          var base = 0, totalQty = 0, catQty = {}, lines = [];
+          Object.keys(qtys).forEach(function (id) {
+            var q = Math.max(0, Number(qtys[id] || 0));
+            var m = itemMap[id];
+            if (q > 0 && m) {
+              var sub = q * m.price;
+              base += sub; totalQty += q;
+              catQty[m.cat] = (catQty[m.cat] || 0) + q;
+              lines.push({ id: id, label: m.label, price: m.price, qty: q, sub: sub, text: q + "x " + m.label + " ($" + sub + ")" });
+            }
+          });
+          var catCount = Object.keys(catQty).length;
+          var discount = catCount >= 2 ? BUNDLE_DISCOUNT : 0;
+          var exGst = Math.max(0, base - discount);
+          var gst = Number((exGst * 0.1).toFixed(2));
+          var inclGst = Number((exGst + gst).toFixed(2));
+          return { base: base, discount: discount, exGst: exGst, gst: gst, inclGst: inclGst, totalQty: totalQty, catQty: catQty, catCount: catCount, lines: lines };
+        }
+
+        function renderSubpanel() {
+          if (!openCat) { subPanel.classList.remove("is-open"); return; }
+          var cat = CATALOG.filter(function (c) { return c.key === openCat; })[0];
+          if (!cat) return;
+          subTitle.textContent = cat.title + " — Choose Services";
+          function mkRow(it) {
+            var q = Math.max(0, Number(qtys[it.id] || 0));
+            return '<div class="sk-gb-sitem' + (q > 0 ? ' has-qty' : '') + '">' +
+              '<div class="sk-gb-sitem-info"><div class="sk-gb-sitem-name">' + it.label + '</div><div class="sk-gb-sitem-rate">' + it.note + '</div></div>' +
+              '<div class="sk-gb-stepper">' +
+                '<button type="button" class="sk-gb-sbtn sk-gb-minus" data-act="dec" data-id="' + it.id + '"' + (q <= 0 ? ' disabled' : '') + '>−</button>' +
+                '<span class="sk-gb-qval">' + q + '</span>' +
+                '<button type="button" class="sk-gb-sbtn sk-gb-plus" data-act="inc" data-id="' + it.id + '">+</button>' +
+              '</div></div>';
+          }
+          var html = cat.items.map(mkRow).join("");
+          if (cat.addons && cat.addons.length) {
+            html += '<div class="sk-gb-subhead">Approved Add-Ons</div>' + cat.addons.map(mkRow).join("");
+          }
+          subList.innerHTML = html;
+          subPanel.classList.add("is-open");
+        }
+
+        function render() {
+          var t = calc();
+          gridEl.innerHTML = CATALOG.map(function (c) {
+            var has = (t.catQty[c.key] || 0) > 0;
+            var isO = openCat === c.key;
+            return '<button type="button" class="sk-gb-cat-tile' + (has ? ' has-items' : '') + (isO ? ' is-open' : '') + '" data-cat="' + c.key + '">' +
+              '<div class="sk-gb-cat-top">' +
+                '<span class="sk-gb-cat-ico">' + ICONS[c.key] + '</span>' +
+                '<span class="sk-gb-cat-check">' + (has ? '✓' : '') + '</span>' +
+              '</div>' +
+              '<div><span class="sk-gb-cat-name">' + c.title + '</span><span class="sk-gb-cat-price">' + c.from + '</span></div>' +
+            '</button>';
+          }).join("");
+
+          renderSubpanel();
+
+          if (t.lines.length) {
+            qtyList.innerHTML = t.lines.map(function (l) {
+              return '<div class="sk-gb-qrow">' +
+                '<div><div class="sk-gb-qname">' + l.label + '</div><div class="sk-gb-qmath">' + l.qty + ' × $' + l.price + ' = $' + l.sub + '</div></div>' +
+                '<div class="sk-gb-stepper">' +
+                  '<button type="button" class="sk-gb-sbtn sk-gb-minus" data-act="dec" data-id="' + l.id + '">−</button>' +
+                  '<span class="sk-gb-qval">' + l.qty + '</span>' +
+                  '<button type="button" class="sk-gb-sbtn sk-gb-plus" data-act="inc" data-id="' + l.id + '">+</button>' +
+                '</div></div>';
+            }).join("");
+          } else {
+            qtyList.innerHTML = '<div class="sk-gb-qempty">Tap any category tile above to add services and adjust quantities.</div>';
+          }
+
+          var unlocked = t.catCount >= 2;
+          tStatus.textContent = unlocked ? "Bundle discount unlocked (-$15.00)" : (t.catCount === 1 ? "Add 1 more category to save $15" : "Add 2+ categories to unlock $15 off");
+          tPill.textContent = t.catCount + (t.catCount === 1 ? " category" : " categories") + " (" + t.totalQty + " qty)";
+          pFill.style.width = Math.min(100, t.catCount * 50) + "%";
+          estEx.textContent = "$" + t.exGst;
+          estMeta.textContent = (t.discount > 0 ? "Subtotal $" + t.base + " − $15 bundle • " : "") + "GST (10%): $" + t.gst.toFixed(2) + " • Final Total: $" + t.inclGst.toFixed(2) + " incl. GST";
+          stamp.classList.toggle("is-on", unlocked);
+          openFormBtn.textContent = t.catCount >= 2 ? "Quote my " + t.catCount + "-category bundle →" : "Get My Bundle Quote →";
+
+          var hadItems = formWrap.getAttribute("data-has-items") === "1";
+          var hasItems = t.totalQty > 0;
+          if (hasItems && !hadItems) {
+            formWrap.classList.add("is-open");
+            doneBox.classList.remove("is-visible");
+          } else if (!hasItems && hadItems) {
+            formWrap.classList.remove("is-open");
+          }
+          formWrap.setAttribute("data-has-items", hasItems ? "1" : "0");
+        }
+
+        gridEl.addEventListener("click", function (e) {
+          var tile = e.target.closest(".sk-gb-cat-tile");
+          if (!tile) return;
+          var k = tile.getAttribute("data-cat");
+          openCat = openCat === k ? null : k;
+          render();
+        });
+        subClose.addEventListener("click", function () { openCat = null; render(); });
+        sec.addEventListener("click", function (e) {
+          var btn = e.target.closest("[data-act][data-id]");
+          if (!btn) return;
+          var id = btn.getAttribute("data-id");
+          var act = btn.getAttribute("data-act");
+          if (act === "inc") qtys[id] = Math.min(10, (qtys[id] || 0) + 1);
+          if (act === "dec") qtys[id] = Math.max(0, (qtys[id] || 0) - 1);
+          setErr("");
+          render();
+        });
+        clearBtn.addEventListener("click", function () { qtys = {}; openCat = null; setErr(""); render(); });
+
+        openFormBtn.addEventListener("click", function () {
+          formWrap.classList.add("is-open");
+          doneBox.classList.remove("is-visible");
+          formWrap.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+        formClose.addEventListener("click", function () { formWrap.classList.remove("is-open"); });
+
+        locBtn.addEventListener("click", function () {
+          if (!navigator.geolocation) { astat.textContent = "Location unavailable — please enter manually."; astat.className = "sk-gb-astat is-visible is-error"; return; }
+          locBtn.disabled = true; locBtn.textContent = "Locating...";
+          navigator.geolocation.getCurrentPosition(function (pos) {
+            fetch("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + encodeURIComponent(pos.coords.latitude) + "&lon=" + encodeURIComponent(pos.coords.longitude) + "&addressdetails=1")
+              .then(function (r) { return r.json(); })
+              .then(function (d) {
+                var a = (d && d.address) || {};
+                var st = [a.house_number, a.road].filter(Boolean).join(" ");
+                var sub = a.suburb || a.town || a.city || "";
+                addrInp.value = [st, [sub, "NSW", a.postcode || ""].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+                astat.textContent = "Location filled — edit unit or street number if needed."; astat.className = "sk-gb-astat is-visible";
+              })
+              .catch(function () { astat.textContent = "Unable to detect address — please enter manually."; astat.className = "sk-gb-astat is-visible is-error"; })
+              .finally(function () { locBtn.disabled = false; locBtn.textContent = "Use my location"; });
+          }, function () {
+            astat.textContent = "Location permission denied — please enter manually."; astat.className = "sk-gb-astat is-visible is-error";
+            locBtn.disabled = false; locBtn.textContent = "Use my location";
+          }, { timeout: 9000 });
+        });
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var t = calc();
+          if (t.totalQty === 0) return setErr("Please select at least 1 service from the category tiles above.");
+          var nm = nameInp.value.trim(), ph = phoneInp.value.trim(), em = emailInp.value.trim(), ad = addrInp.value.trim();
+          if (!nm) { nameInp.focus(); return setErr("Please enter your full name."); }
+          if (!ph) { phoneInp.focus(); return setErr("Please enter your phone number."); }
+          if (!em || em.indexOf("@") === -1) { emailInp.focus(); return setErr("Please enter a valid email address."); }
+          if (!ad) { addrInp.focus(); return setErr("Please enter your Sydney address."); }
+
+          setErr(""); submitBtn.disabled = true; submitBtn.textContent = "Sending...";
+          var sydneyTime = new Date().toLocaleString("en-AU", { timeZone: "Australia/Sydney", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: true });
+          var payload = {
+            timestamp: sydneyTime,
+            service_section: "All-Services Bundle Quote",
+            source: "Get a Quote Page — Bottom Bundle Console",
+            service: "Multi-Service Bundle (" + t.catCount + " categories)",
+            items: t.lines.map(function (l) { return l.text; }).join(" | "),
+            total_items: t.totalQty,
+            base_subtotal: t.base,
+            bundle_discount: t.discount,
+            floor_access: "",
+            floor_fee: 0,
+            van_parking: "",
+            when_needed: (dateInp && dateInp.value) || "Flexible",
+            address: ad,
+            additional_info: (notesInp && notesInp.value.trim()) || "None provided",
+            subtotal_ex_gst: t.exGst,
+            gst_amount: t.gst.toFixed(2),
+            total_incl_gst: t.inclGst.toFixed(2),
+            full_name: nm,
+            phone: ph,
+            email: em,
+            page_url: window.location.href
+          };
+
+          fetch(UNIFIED_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) })
+            .then(function () {
+              formWrap.classList.remove("is-open");
+              donePhone.textContent = ph;
+              doneDetail.innerHTML =
+                "<strong>Selected Services:</strong> " + t.lines.map(function (l) { return l.text; }).join(", ") +
+                (t.discount > 0 ? "<br><span style='color:#15803d;font-weight:800;'>Bundle Discount: -$15.00</span>" : "") +
+                "<br><strong>Subtotal (ex. GST):</strong> $" + t.exGst.toFixed(2) + " • <strong>GST (10%):</strong> $" + t.gst.toFixed(2) +
+                "<br><strong>Estimated Total (incl. GST):</strong> <span style='color:#0a5f5e;font-weight:900;'>$" + t.inclGst.toFixed(2) + "</span>";
+              doneBox.classList.add("is-visible");
+            })
+            .catch(function () { setErr("Unable to send right now. Please call 02 9070 3139."); })
+            .finally(function () { submitBtn.disabled = false; submitBtn.textContent = "Get My Bundle Quote →"; });
+        });
+
+        resetBtn.addEventListener("click", function () {
+          form.reset(); qtys = {}; openCat = null;
+          doneBox.classList.remove("is-visible");
+          render();
+        });
+
+        render();
+
+        if (window.location.hash === "#sk-gaq-bundle") {
+          var el = document.getElementById("sk-gaq-bundle");
+          if (el) {
+            var targetTop = Math.max(0, Math.round(el.getBoundingClientRect().top + window.pageYOffset - 96));
+            try {
+              window.scrollTo({ top: targetTop, behavior: "instant" });
+            } catch (e) {
+              window.scrollTo(0, targetTop);
+            }
+          }
+          document.documentElement.classList.remove("sk-gaq-instant-jump");
+          document.documentElement.style.scrollBehavior = "";
+        }
+      })();
+    </script>
   </section>
 
 </div>

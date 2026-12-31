@@ -1077,7 +1077,7 @@
             <span>72-Hr Free Re-Clean Covered</span>
           </div>
         </div>
-        <a href="#sk-home-quote" class="sk-hm-btn-primary" data-preselect="End of Lease Cleaning">Build Your Bundle Quote →</a>
+        <a href="https://squeakykleaners.com.au/get-a-quote/#sk-gaq-bundle" class="sk-hm-btn-primary">Build Your Bundle Quote →</a>
       </div>
     </div>
   </section>

@@ -416,7 +416,7 @@
   .sk-bk-acc-body { display: none; padding: 12px 15px 14px; font-size: 12.8px; line-height: 1.56; color: var(--sk-body); border-top: 1px solid #e2e8f0; }
   .sk-bk-acc.is-open .sk-bk-acc-body { display: block; }
 
-  .sk-bk-trust-foot { padding-top: 16px; border-top: 1px solid #e2e8f0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; align-items: center; }
+  .sk-bk-trust-foot { padding-top: 16px; border-top: 1px solid #e2e8f0; display: grid; grid-template-columns: 1fr; gap: 14px; align-items: center; }
   .sk-bk-checks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 12px; font-size: 12.4px; font-weight: 700; color: var(--sk-body); }
   .sk-bk-checks li span { color: var(--sk-teal-mid); font-weight: 900; margin-right: 5px; }
   .sk-bk-keys-seal { text-align: center; max-width: 150px; }
@@ -1404,10 +1404,6 @@
               <li><span>✓</span>Free, no-obligation quotes</li>
               <li><span>✓</span>ABN GST tax invoice</li>
             </ul>
-            <div class="sk-bk-keys-seal">
-              <img src="https://squeakykleaners.com.au/wp-content/uploads/2026/12/keys.png" alt="Keys in Bond Guaranteed" loading="lazy">
-              <small>Backed by our 72-hr free re-clean guarantee. <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=end-of-lease-cleaning" style="color:#0a5f5e;text-decoration:underline;">Conditions apply</a></small>
-            </div>
           </div>
         </div>
 
@@ -1818,193 +1814,256 @@
         <p class="sk-el-hero-sub" style="margin-bottom:0;">
           Your selections stay synced with the top workbench—send your scope for a fast written quote within 15 minutes.
         </p>
-      </div>
+      
+        <div class="sk-lcta-actions sk-lcta-actions--left">
+          <a href="#sk-eol-hero-wb" class="sk-last-cta-btn">Get My Instant Quote →</a>
+          <a href="tel:0290703139" class="sk-lcta-call">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Call Us</span>
+          </a>
+        </div></div>
 
       <!-- BOTTOM WORKBENCH (STATIC HTML EMBEDDED) -->
-      <div class="sk-el-wb" id="sk-eol-bottom-wb" data-el-wb="bottom">
-
-          <div class="sk-q60-card" data-q60-card="bottom">
-            <div class="sk-q60-ribbon" aria-hidden="true">
-              <span class="sk-q60-ribbon-dot"></span>
-              <span class="sk-q60-ribbon-text">15-Min Fast Reply</span>
-              <span class="sk-q60-ribbon-sep"></span>
-              <span class="sk-q60-ribbon-sub">Sydney Dispatch Live</span>
-            </div>
-            <div class="sk-q60-head">
-              <span class="sk-q60-eyebrow">INSTANT QUOTE</span>
-              <h2 class="sk-q60-title">Your price in 60 seconds</h2>
-              <div class="sk-q60-prog" aria-hidden="true">
-                <span class="sk-q60-prog-bar is-active" data-q60="bar1"></span>
-                <span class="sk-q60-prog-bar" data-q60="bar2"></span>
-              </div>
-              <div class="sk-q60-meta">
-                <strong data-q60="step-name">Your clean</strong>
-                <span data-q60="step-num">Step 1 of 2</span>
-              </div>
-            </div>
-
-            <form class="sk-q60-form" data-q60="form" novalidate>
-              <!-- STEP 1 OF 2 -->
-              <div class="sk-q60-pane is-active" data-q60="step1">
-                <div class="sk-q60-grid2">
-                  <div class="sk-q60-field">
-                    <label>Service</label>
-                    <div class="sk-q60-dd" data-q60="svc-dd">
-                      <select class="sk-q60-native" data-q60="service" tabindex="-1" aria-hidden="true">
-                        <option value="End of Lease Cleaning" data-mult="1" selected>End of Lease Cleaning</option>
-                        <option value="House Cleaning" data-mult="0.72">House Cleaning</option>
-                        <option value="Airbnb Cleaning" data-mult="0.62">Airbnb Cleaning</option>
-                      </select>
-                      <button type="button" class="sk-q60-trigger" data-q60="svc-trigger" aria-expanded="false">
-                        <span class="sk-q60-trigger-txt" data-q60="svc-txt">End of Lease Cleaning</span>
-                        <svg class="sk-q60-chev" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                      </button>
-                      <div class="sk-q60-menu" data-q60="svc-menu" role="listbox"></div>
-                    </div>
-                  </div>
-
-                  <div class="sk-q60-field">
-                    <label>Home size</label>
-                    <div class="sk-q60-dd" data-q60="size-dd">
-                      <select class="sk-q60-native" data-q60="size" tabindex="-1" aria-hidden="true">
-                        <option value="" data-price="0" selected>Choose your home size</option>
-                        <option value="Studio Apartment" data-price="284">Studio Apartment</option>
-                        <option value="1 Bedroom, 1 Bathroom" data-price="310">1 Bedroom, 1 Bathroom</option>
-                        <option value="2 Bedrooms, 1 Bathroom" data-price="390">2 Bedrooms, 1 Bathroom</option>
-                        <option value="2 Bedrooms, 2 Bathrooms" data-price="410">2 Bedrooms, 2 Bathrooms</option>
-                        <option value="3 Bedrooms, 1 Bathroom" data-price="440">3 Bedrooms, 1 Bathroom</option>
-                        <option value="3 Bedrooms, 2 Bathrooms" data-price="475">3 Bedrooms, 2 Bathrooms</option>
-                        <option value="4 Bedrooms, 2 Bathrooms" data-price="540">4 Bedrooms, 2 Bathrooms</option>
-                        <option value="4 Bedrooms, 3 Bathrooms" data-price="580">4 Bedrooms, 3 Bathrooms</option>
-                        <option value="5 Bedrooms, 3 Bathrooms" data-price="720">5 Bedrooms, 3 Bathrooms</option>
-                        <option value="5 Bedrooms, 4 Bathrooms" data-price="750">5 Bedrooms, 4 Bathrooms</option>
-                        <option value="6 Bedrooms, 5 Bathrooms" data-price="930">6 Bedrooms, 5 Bathrooms</option>
-                        <option value="Large Residence, Duplex or Prestige Home" data-price="1125">Large Residence, Duplex or Prestige Home</option>
-                      </select>
-                      <button type="button" class="sk-q60-trigger" data-q60="size-trigger" aria-expanded="false">
-                        <span class="sk-q60-trigger-txt is-ph" data-q60="size-txt">Choose your home size</span>
-                        <svg class="sk-q60-chev" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                      </button>
-                      <div class="sk-q60-menu" data-q60="size-menu" role="listbox"></div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="sk-q60-field">
-                  <div class="sk-q60-lrow">
-                    <label>Sydney Address *</label>
-                    <button type="button" class="sk-q60-loc-btn" data-q60="loc-btn" aria-label="Use my current location">
-                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                      <span>Use my location</span>
-                    </button>
-                  </div>
-                  <input type="text" class="sk-q60-input" data-q60="suburb" placeholder="e.g. 200A Marion St, Bankstown NSW 2009, Australia" autocomplete="street-address">
-                  <span class="sk-q60-astat" data-q60="addr-stat" role="status" aria-live="polite"></span>
-                </div>
-
-                <div class="sk-q60-field">
-                  <label>Preferred date</label>
-                  <div class="sk-q60-date-wrap">
-                    <span class="sk-q60-date-ico" aria-hidden="true">
-                      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-                    </span>
-                    <input type="date" class="sk-q60-input sk-q60-date-inp" data-q60="date" aria-label="Preferred date">
-                  </div>
-                </div>
-
-                <div class="sk-q60-field">
-                  <label class="sk-q60-ico-lbl">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                    <span>Start time</span>
-                  </label>
-                  <div class="sk-q60-times" data-q60="times">
-                    <button type="button" class="sk-q60-time is-active" data-time="Morning (8–9am)"><strong>Morning</strong><span>8–9am</span></button>
-                    <button type="button" class="sk-q60-time" data-time="Midday (11am–12pm)"><strong>Midday</strong><span>11am–12pm</span></button>
-                    <button type="button" class="sk-q60-time" data-time="Afternoon (1–2pm)"><strong>Afternoon</strong><span>1–2pm</span></button>
-                  </div>
-                </div>
-
-                <p class="sk-q60-err" data-q60="err1" role="alert"></p>
-
-                <p class="sk-q60-agree">By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-3" data-sk-policy="tc">Terms &amp; Conditions</a> and <a href="https://squeakykleaners.com.au/privacy-policy/" data-sk-policy="privacy">Privacy Policy</a>.</p>
-                <button type="button" class="sk-q60-cta" data-q60="next-btn">Preview my quote →</button>
-                <p class="sk-q60-foot">Free quote • No payment required</p>
-              </div>
-
-              <!-- STEP 2 OF 2 -->
-              <div class="sk-q60-pane" data-q60="step2">
-                <div class="sk-q60-preview">
-                  <div>
-                    <span class="sk-q60-prev-tag" data-q60="prev-summary">End of Lease Cleaning • 2 bed, 1 bath</span>
-                    <div class="sk-q60-prev-price"><strong data-q60="prev-ex">$284</strong></div>
-                    <small data-q60="prev-incl">$350.90 incl. GST • 72-Hr Free Re-Clean Included</small>
-                  </div>
-                </div>
-
-                <div class="sk-q60-field">
-                  <label>Property condition</label>
-                  <select class="sk-q60-input" data-q60="cond">
-                    <option value="Everyday Lived-In (Base rate)" data-mult="1" data-tier="base" data-desc="Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies." selected>Everyday Lived-In (Base rate)</option>
-                    <option value="Fresh &amp; Well-Kept (Base rate)" data-mult="1" data-tier="base" data-desc="Lightly used and neatly looked after, needing only a thorough freshen-up before handover or guests. Ideal for newer or regularly cleaned homes. Standard base rate applies.">Fresh &amp; Well-Kept (Base rate)</option>
-                    <option value="Built-Up &amp; Overdue (+15%)" data-mult="1.15" data-tier="poor" data-desc="Noticeable dust, scuff marks, soap scum, or kitchen grease that needs extra soaking and elbow grease. A 15% surcharge applies to the base rate, with deep-clean extras unlocked.">Built-Up &amp; Overdue (+15%)</option>
-                    <option value="Intensive Restoration (+30%)" data-mult="1.3" data-tier="poor" data-desc="Heavy grease, mould, sticky residue, or long-term neglect requiring extended crew time and commercial-grade detailing. A 30% surcharge applies to the base rate, with deep-clean extras unlocked.">Intensive Restoration (+30%)</option>
-                  </select>
-                  <div class="sk-cond-desc-wrap"><button type="button" class="sk-cond-toggle" aria-expanded="false"><span class="sk-cond-toggle-ico" aria-hidden="true">+</span><span class="sk-cond-toggle-lbl">View condition details</span></button><p class="sk-cond-desc" data-q60="cond-desc" aria-live="polite">Normal day-to-day dust and light wear with no baked-on grease or stubborn build-up. Best if your Sydney home is kept reasonably tidy. Standard base rate applies.</p></div>
-                </div>
-
-                <div class="sk-q60-field">
-                  <label>Optional bond add-ons</label>
-                  <div class="sk-q60-chips" data-q60="addons">
-                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Carpet Steam Refresh ($45/room)" data-price="45"><span>Carpet Steam Refresh ($45/room)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
-                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Exterior Window Glass ($25/panel)" data-price="25"><span>Exterior Window Glass ($25/panel)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
-                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Balcony Patio Scrub ($70/balcony)" data-price="70"><span>Balcony Patio Scrub ($70/balcony)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
-                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Wall Scuff Spot-Clean ($25/wall)" data-price="25"><span>Wall Scuff Spot-Clean ($25/wall)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
-                    <div class="sk-q60-chip-row" data-q60-qty="0"><label class="sk-q60-chip-left"><input type="checkbox" value="Full Wall Wash-Down ($35/wall)" data-price="35"><span>Full Wall Wash-Down ($35/wall)</span></label><div class="sk-q60-step"><button type="button" class="sk-q60-sbtn sk-q60-sminus" aria-label="Decrease quantity" disabled>−</button><span class="sk-q60-sqty">0</span><button type="button" class="sk-q60-sbtn sk-q60-splus" aria-label="Increase quantity">+</button></div></div>
-                  </div>
-                </div>
-
-                <div class="sk-q60-grid2">
-                  <div class="sk-q60-field">
-                    <label>Full Name *</label>
-                    <input type="text" class="sk-q60-input" data-q60="name" placeholder="Your name" autocomplete="name" required>
-                  </div>
-                  <div class="sk-q60-field">
-                    <label>Phone *</label>
-                    <input type="tel" class="sk-q60-input" data-q60="phone" placeholder="04XX XXX XXX" autocomplete="tel" required>
-                  </div>
-                </div>
-
-                <div class="sk-q60-field">
-                  <label>Email *</label>
-                  <input type="email" class="sk-q60-input" data-q60="email" placeholder="you@email.com" autocomplete="email" required>
-                </div>
-
-                <div class="sk-q60-field">
-                  <label>Key Notes (Optional)</label>
-                  <input type="text" class="sk-q60-input" data-q60="notes" placeholder="Add any special instructions, parking details, access information or other notes...">
-                </div>
-
-                <p class="sk-q60-err" data-q60="err2" role="alert"></p>
-
-                <p class="sk-q60-agree">By submitting, you agree to our <a href="https://squeakykleaners.com.au/terms-and-conditions/#tc-3" data-sk-policy="tc">Terms &amp; Conditions</a> and <a href="https://squeakykleaners.com.au/privacy-policy/" data-sk-policy="privacy">Privacy Policy</a>.</p>
-                <div class="sk-q60-actions">
-                  <button type="button" class="sk-q60-back" data-q60="back-btn">← Back</button>
-                  <button type="submit" class="sk-q60-cta" data-q60="submit-btn">Lock In My Quote →</button>
-                </div>
-                <p class="sk-q60-foot">Official GST invoice • 72-hr bond re-clean guarantee • <a href="https://squeakykleaners.com.au/terms-and-conditions/?tc=end-of-lease-cleaning" style="color:#0a5f5e;font-weight:800;text-decoration:underline;">Terms &amp; Conditions</a></p>
-              </div>
-            </form>
-
-            <!-- THANK YOU STATE -->
-            <div class="sk-q60-done" data-q60="done" role="status">
-              <div class="sk-q60-done-ico">✓</div>
-              <h3>Quote Request Received!</h3>
-              <div data-q60="done-text"></div>
-              <button type="button" class="sk-q60-back" data-q60="reset-btn" style="margin-top:14px;">Build Another Quote</button>
-            </div>
-          </div>
-
+      <div class="sk-last-cta-col" data-sk-last-cta="sk-eol-hero-wb">
+        <style>
+          #sk-eol-hero-wb { scroll-margin-top: 110px !important; }
+          body section#sk-final-conversion,
+          body #sk-final-conversion {
+            padding: clamp(56px, 6.5vw, 84px) clamp(16px, 4vw, 48px) !important;
+            border-top: 1px solid rgba(255,210,63,0.22) !important;
+          }
+          body #sk-final-conversion > div {
+            position: relative !important;
+            z-index: 2 !important;
+            display: grid !important;
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr) !important;
+            gap: clamp(28px, 4vw, 56px) !important;
+            max-width: 1180px !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            align-items: center !important;
+          }
+          body #sk-final-conversion > div > div:first-child {
+            grid-column: 1 !important;
+            grid-row: 1 !important;
+            order: 1 !important;
+            min-width: 0 !important;
+            align-self: center !important;
+          }
+          body #sk-final-conversion .sk-lcta-actions {
+            display: flex !important;
+            align-items: center !important;
+            gap: 12px !important;
+            flex-wrap: wrap !important;
+            margin-top: 24px !important;
+          }
+          body #sk-final-conversion .sk-last-cta-btn {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            min-height: 52px !important;
+            padding: 14px 30px !important;
+            border-radius: 999px !important;
+            border: none !important;
+            text-decoration: none !important;
+            white-space: nowrap !important;
+            background: linear-gradient(135deg, #ffd23f 0%, #ff9f1c 100%) !important;
+            color: #021c1b !important;
+            font-size: 15.5px !important;
+            font-weight: 900 !important;
+            line-height: 1.2 !important;
+            box-shadow: 0 12px 28px rgba(255,159,28,0.36) !important;
+            transition: transform .18s ease, box-shadow .18s ease, filter .18s ease !important;
+          }
+          body #sk-final-conversion .sk-last-cta-btn:hover {
+            transform: translateY(-2px) !important;
+            box-shadow: 0 16px 34px rgba(255,159,28,0.46) !important;
+            filter: brightness(1.04) !important;
+          }
+          body #sk-final-conversion .sk-lcta-call {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 8px !important;
+            min-height: 52px !important;
+            padding: 13px 24px !important;
+            border-radius: 999px !important;
+            background: rgba(255,255,255,0.08) !important;
+            border: 1.5px solid rgba(255,255,255,0.28) !important;
+            color: #ffffff !important;
+            font-size: 14.5px !important;
+            font-weight: 800 !important;
+            text-decoration: none !important;
+            white-space: nowrap !important;
+            transition: background .18s ease, border-color .18s ease, transform .18s ease !important;
+          }
+          body #sk-final-conversion .sk-lcta-call:hover {
+            background: rgba(255,255,255,0.16) !important;
+            border-color: #ffd23f !important;
+            transform: translateY(-1px) !important;
+          }
+          body #sk-final-conversion .sk-lcta-call svg {
+            width: 16px !important;
+            height: 16px !important;
+            flex-shrink: 0 !important;
+          }
+          body #sk-final-conversion > div > .sk-last-cta-col {
+            grid-column: 2 !important;
+            grid-row: 1 !important;
+            order: 2 !important;
+            display: block !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            margin: 0 !important;
+            padding: 22px !important;
+            border-radius: 22px !important;
+            background: rgba(255,255,255,0.055) !important;
+            border: 1px solid rgba(255,210,63,0.28) !important;
+            box-shadow: 0 20px 46px rgba(0,0,0,0.26) !important;
+            backdrop-filter: blur(8px) !important;
+            -webkit-backdrop-filter: blur(8px) !important;
+          }
+          body #sk-final-conversion .sk-lcta-grid {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 12px !important;
+            margin: 0 !important;
+          }
+          body #sk-final-conversion .sk-lcta-tile {
+            display: flex !important;
+            align-items: center !important;
+            gap: 11px !important;
+            padding: 12px 13px !important;
+            border-radius: 13px !important;
+            background: rgba(255,255,255,0.06) !important;
+            border: 1px solid rgba(255,255,255,0.13) !important;
+          }
+          body #sk-final-conversion .sk-lcta-ico {
+            width: 34px !important;
+            height: 34px !important;
+            border-radius: 10px !important;
+            background: rgba(255,210,63,0.12) !important;
+            border: 1px solid rgba(255,210,63,0.34) !important;
+            color: #ffd23f !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            line-height: 0 !important;
+            flex-shrink: 0 !important;
+          }
+          body #sk-final-conversion .sk-lcta-ico svg {
+            width: 17px !important;
+            height: 17px !important;
+            display: block !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            flex-shrink: 0 !important;
+          }
+          body #sk-final-conversion .sk-lcta-tile strong {
+            display: block !important;
+            font-size: 13px !important;
+            font-weight: 900 !important;
+            color: #ffffff !important;
+            line-height: 1.25 !important;
+          }
+          body #sk-final-conversion .sk-lcta-tile > div > span {
+            display: block !important;
+            font-size: 11.5px !important;
+            color: #a7f3d0 !important;
+            line-height: 1.3 !important;
+            margin-top: 2px !important;
+          }
+          body #sk-final-conversion .sk-lcta-foot {
+            margin-top: 14px !important;
+            padding: 13px 16px !important;
+            border-radius: 14px !important;
+            background: rgba(2,28,27,0.65) !important;
+            border: 1px solid rgba(255,255,255,0.12) !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 12px !important;
+            flex-wrap: wrap !important;
+          }
+          body #sk-final-conversion .sk-lcta-foot strong {
+            display: block !important;
+            font-size: 13.5px !important;
+            font-weight: 900 !important;
+            color: #ffffff !important;
+          }
+          body #sk-final-conversion .sk-lcta-foot span {
+            display: block !important;
+            font-size: 12px !important;
+            color: #a7f3d0 !important;
+            font-weight: 600 !important;
+          }
+          body #sk-final-conversion .sk-lcta-foot a {
+            color: #ffd23f !important;
+            font-size: 13px !important;
+            font-weight: 900 !important;
+            text-decoration: none !important;
+            white-space: nowrap !important;
+          }
+          body #sk-final-conversion .sk-lcta-foot a:hover {
+            text-decoration: underline !important;
+          }
+          @media (max-width: 959px) {
+            body #sk-final-conversion > div {
+              grid-template-columns: 1fr !important;
+              gap: 26px !important;
+            }
+            body #sk-final-conversion > div > .sk-last-cta-col {
+              grid-column: 1 !important;
+              grid-row: 2 !important;
+            }
+          }
+          @media (max-width: 599px) {
+            body #sk-final-conversion .sk-lcta-actions {
+              flex-direction: column !important;
+              align-items: stretch !important;
+            }
+            body #sk-final-conversion .sk-last-cta-btn,
+            body #sk-final-conversion .sk-lcta-call {
+              width: 100% !important;
+            }
+            body #sk-final-conversion > div > .sk-last-cta-col {
+              padding: 16px !important;
+            }
+            body #sk-final-conversion .sk-lcta-grid {
+              grid-template-columns: 1fr !important;
+            }
+          }
+        </style>
+        <div class="sk-lcta-grid">
+          <div class="sk-lcta-tile"><span class="sk-lcta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg></span><div><strong>Reply in 15–30 Min</strong><span>We call or SMS you</span></div></div>
+          <div class="sk-lcta-tile"><span class="sk-lcta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span><div><strong>Price Confirmed First</strong><span>Before we start work</span></div></div>
+          <div class="sk-lcta-tile"><span class="sk-lcta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c2.5 3.2 4 5.5 4 8.2a4 4 0 1 1-8 0c0-1.6.7-3.1 1.8-4.7"/></svg></span><div><strong>Bond-Ready Quality</strong><span>Real estate checklist standard</span></div></div>
+          <div class="sk-lcta-tile"><span class="sk-lcta-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/></svg></span><div><strong>$0 Call-Out Fee</strong><span>GST tax invoice included</span></div></div>
         </div>
+        <div class="sk-lcta-foot">
+          <div>
+            <strong>Prefer to talk?</strong>
+            <span>Speak directly with our Sydney team • 7 days</span>
+          </div>
+          <a href="tel:0290703139">02 9070 3139 →</a>
+        </div>
+        <script>
+          (function () {
+            var sec = document.getElementById("sk-final-conversion");
+            if (!sec) return;
+            var btn = sec.querySelector(".sk-last-cta-btn");
+            if (!btn) return;
+            btn.addEventListener("click", function (e) {
+              var target = document.getElementById("sk-eol-hero-wb");
+              if (!target) return;
+              e.preventDefault();
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+          })();
+        </script>
+      </div>
     </div>
   </section>
 
@@ -2678,6 +2737,59 @@
       gap: 10px !important;
     }
   }
+/* SK-LCTA-COL-FIX-START */
+  @media (min-width: 960px) {
+    html body #sk-final-conversion#sk-final-conversion > .sk-el-inner,
+    html body #sk-final-conversion#sk-final-conversion > div {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr) !important;
+      max-width: 1180px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      gap: clamp(28px, 4vw, 56px) !important;
+      align-items: center !important;
+    }
+    html body #sk-final-conversion#sk-final-conversion > .sk-el-inner > div:not(.sk-last-cta-col),
+    html body #sk-final-conversion#sk-final-conversion > div > div:not(.sk-last-cta-col) {
+      grid-column: 1 !important;
+      grid-row: 1 !important;
+      order: 1 !important;
+      min-width: 0 !important;
+      align-self: center !important;
+      position: relative !important;
+      z-index: 2 !important;
+    }
+    html body #sk-final-conversion#sk-final-conversion > .sk-el-inner > .sk-last-cta-col,
+    html body #sk-final-conversion#sk-final-conversion > div > .sk-last-cta-col {
+      grid-column: 2 !important;
+      grid-row: 1 !important;
+      order: 2 !important;
+      min-width: 0 !important;
+      position: relative !important;
+      z-index: 2 !important;
+    }
+  }
+  @media (max-width: 959px) {
+    html body #sk-final-conversion#sk-final-conversion > .sk-el-inner,
+    html body #sk-final-conversion#sk-final-conversion > div {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) !important;
+      gap: 26px !important;
+    }
+    html body #sk-final-conversion#sk-final-conversion > .sk-el-inner > div:not(.sk-last-cta-col),
+    html body #sk-final-conversion#sk-final-conversion > div > div:not(.sk-last-cta-col) {
+      grid-column: 1 !important;
+      grid-row: 1 !important;
+      order: 1 !important;
+    }
+    html body #sk-final-conversion#sk-final-conversion > .sk-el-inner > .sk-last-cta-col,
+    html body #sk-final-conversion#sk-final-conversion > div > .sk-last-cta-col {
+      grid-column: 1 !important;
+      grid-row: 2 !important;
+      order: 2 !important;
+    }
+  }
+  /* SK-LCTA-COL-FIX-END */
 </style>
 <!-- SK-EOL-HERO-SCALE-END -->
 
