@@ -1639,8 +1639,8 @@
           }
 
           if (nextBtn) nextBtn.addEventListener("click", function (e) {
+            e.preventDefault();
             if (step < 3) {
-              e.preventDefault();
               var t = calc();
               if (step === 1) {
                 if (t.totalQty === 0) return setErr("Please add at least 1 Oven or BBQ cleaning service.");
@@ -1649,6 +1649,12 @@
               if (step === 2) {
                 if (!addrInp || !addrInp.value.trim()) { if (addrInp) addrInp.focus(); return setErr("Please enter your Sydney property address."); }
                 step = 3; setErr(""); render(); return;
+              }
+            } else if (form) {
+              if (typeof form.requestSubmit === "function") {
+                form.requestSubmit();
+              } else {
+                form.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
               }
             }
           });
